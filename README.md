@@ -12,9 +12,9 @@ Uma aventura de ação em pixel art sobre memória, controle e as pessoas que um
 ![Plataforma](https://img.shields.io/badge/plataforma-navegador-50d7e9?style=for-the-badge)
 ![Tecnologia](https://img.shields.io/badge/tecnologia-Canvas%202D-8267b6?style=for-the-badge)
 
-![Prévia de BLACKOUT: Lúmen](docs/gameplay_preview.png)
+![Prévia de BLACKOUT: Lúmen](docs/gameplay_preview.jpeg)
 
-*Imagem de uma versão anterior do protótipo; a arte em jogo continua em evolução.*
+*Captura do protótipo jogável; a arte em jogo continua em evolução.*
 
 </div>
 
