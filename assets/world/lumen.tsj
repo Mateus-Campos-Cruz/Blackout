@@ -1,0 +1,14 @@
+{
+    "type":  "tileset",
+    "version":  "1.10",
+    "name":  "lumen",
+    "tilewidth":  32,
+    "tileheight":  32,
+    "tilecount":  14,
+    "columns":  14,
+    "margin":  0,
+    "spacing":  0,
+    "image":  "tileset.png",
+    "imagewidth":  448,
+    "imageheight":  32
+}
