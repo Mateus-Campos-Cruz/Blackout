@@ -1,0 +1,27 @@
+{
+  "tileWidth": 32,
+  "tileHeight": 32,
+  "tileNames": [
+    "pavement",
+    "road",
+    "building",
+    "water",
+    "barrier",
+    "bridge",
+    "garden",
+    "rust",
+    "docks",
+    "plaza",
+    "wall",
+    "roof",
+    "bright-pavement",
+    "service-floor"
+  ],
+  "collisionTileIds": [
+    2,
+    3,
+    4,
+    10,
+    11
+  ]
+}

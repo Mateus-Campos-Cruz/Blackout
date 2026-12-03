@@ -1,0 +1,56 @@
+# Pipeline de arte e mapa — BLACKOUT
+
+## Atualização dos protagonistas
+
+`rebuild_characters.py` recria os sprites jogáveis de Mateus e Íon a partir das pranchas em `reference/matteo_ion/` (requer Pillow). Depois execute `pack_atlases.py` para atualizar os atlases. Os recortes usam escala e alinhamento fixos; as sequências de ataque são reproduzidas uma vez, sem reiniciar antes de terminar. As pranchas de esquiva e PEM contêm resíduos de fundo, então essas ações usam poses limpas de caminhada ou repouso com os efeitos do próprio jogo. O voo, laser e varredura de Íon compartilham o ciclo limpo de asas; o laser é desenhado pelo jogo. Os estados antigos de dano e queda ainda não foram substituídos e não são usados na renderização atual.
+
+## Status real das imagens
+
+Pranchas visuais criadas por IA são **conceitos**, não atlases com pixels rigorosamente alinhados. Os quadros em `assets/sprites/` foram recortados, receberam máscara para descartar transparência residual e foram centralizados em células de tamanho padronizado. Isso fornece elementos utilizáveis no protótipo, mas ainda pede correção manual para produção.
+
+## Assets efetivamente exportados
+
+Os inimigos são gerados a partir das pranchas em `reference/Enemys/` por `rebuild_enemies.py` (requer Pillow). Cada um tem cinco poses; o jogo seleciona repouso, movimento e dano conforme o estado, e o cão também usa a pose de ataque. Execute `pack_atlases.py` após gerar os sprites para atualizar o atlas.
+
+O drone é gerado separadamente por `rebuild_drone.py` usando as cinco imagens individuais em `reference/Enemys/Drone/`. O sensor vermelho serve de ponto de registro. O jogo usa as imagens 0 a 4 para parado, esquerda, direita, cima e baixo, respectivamente. As referências são poses frontais, portanto cima e baixo não são vistas de costas ou de perfil. Após regenerar o drone, execute `pack_atlases.py`.
+
+- `mateus_{down,right,up,left}_idle.png`: quatro direções básicas.
+- `mateus_{direction}_{walk,attack,dodge,pem}_{0..3}.png`: quatro quadros por ação e direção.
+- `ion_{hover,laser,scan}_{0..7}.png`: 24 quadros separados.
+- `{drone,dog,humanoid}_{0..4}.png`: quinze quadros de adversários.
+- `mateus_hurt.png` e `mateus_downed.png`: estados adicionais.
+
+## Tilemap e colisão
+
+- Grid de 32 × 32 px.
+- Mapa JSON de 64 × 44 tiles.
+- IDs sólidos definidos em `tileset.json` e no JSON do mapa: `[2,3,4,10,11]`.
+- O portão energético fica na célula `(34,18)` e se torna atravessável somente após PEM + laser.
+- IDs são independentes da aparência do mapa; substituir o atlas sem mudar IDs preserva as colisões.
+
+## Refinamento recomendado em Aseprite
+
+1. Abrir cada quadro PNG de personagem.
+2. Corrigir cabelos, contornos, dedos e sapatos frame a frame.
+3. Recentrar a planta dos pés e padronizar o ponto de origem.
+4. Garantir o mesmo tamanho e paleta em todos os quadros.
+5. Exportar sprite atlases com uma sequência por ação/direção e metadados.
+6. Revisar o movimento em 8–12 FPS.
+
+## Refinamento recomendado em Tiled
+
+1. Importar o `tileset.png` de 32px.
+2. Importar/recriar o mapa `lumen_map.json`.
+3. Separar camadas `ground`, `decoration`, `objects`, `collision`, `interactions`.
+4. Redesenhar pisos, paredes, fachadas, escadas, barreiras e móveis com novas peças consistentes com a prancha de Lúmen.
+5. Exportar mapa com posições e metadados para Phaser.
+
+## Migração futura para Phaser
+
+- `game.js/step` → `Scene.update`.
+- `collides`, `solidTile` → camada de colisão do Tilemap / corpos Arcade.
+- `assets/sprites` → spritesheets de animação.
+- `GameState` e `save` → sistemas de estado e persistência TypeScript.
+- UI HTML → UI Scene ou HUD híbrido.
+
+A versão atual é um **vertical slice em Canvas 2D**, não Phaser. A migração deve ser feita sem perder comportamento e dados de colisão.

@@ -1,0 +1,128 @@
+<div align="center">
+
+# BLACKOUT
+
+### LÚMEN · ATO I: VOZES FORA DA REDE
+
+**Uma rua desapareceu do mapa. Seus moradores continuam lá.**
+
+Uma aventura de ação em pixel art sobre memória, controle e as pessoas que uma cidade decidiu apagar.
+
+![Estado](https://img.shields.io/badge/estado-vertical%20slice-ef4c8d?style=for-the-badge)
+![Plataforma](https://img.shields.io/badge/plataforma-navegador-50d7e9?style=for-the-badge)
+![Tecnologia](https://img.shields.io/badge/tecnologia-Canvas%202D-8267b6?style=for-the-badge)
+
+![Prévia de BLACKOUT: Lúmen](docs/gameplay_preview.png)
+
+*Imagem de uma versão anterior do protótipo; a arte em jogo continua em evolução.*
+
+</div>
+
+---
+
+## 18h43 · Rua 19
+
+Os postes se apagam. Um minuto depois, a Rua 19 desaparece do mapa oficial. Mas o bairro não está vazio — e o apagão não parece ter sido um acidente.
+
+**Mateus**, autor do primeiro protocolo de emergência, volta às ruas de **Lúmen** acompanhado de **Íon**, seu falcão robótico. Para descobrir o que aconteceu, os dois precisarão atravessar uma cidade vigiada, enfrentar máquinas e recuperar um registro que aponta para as Docas de Ferrugem.
+
+> A Rua 19 era só o começo.
+
+## Sobre o jogo
+
+BLACKOUT é um protótipo jogável de aventura e ação com visão superior. Esta versão apresenta uma **vertical slice de Lúmen**, a primeira região da história: um trecho independente para experimentar exploração, combate, diálogo e um puzzle de energia.
+
+- Explore a cidade e converse com Maia para iniciar a investigação.
+- Combine ataques, esquiva e **PEM** para interromper máquinas e sistemas.
+- Use o laser de **Íon** para atingir alvos e acionar mecanismos.
+- Enfrente drones, cães cibernéticos e um humanoide automatizado.
+- Encontre uma melhoria opcional e salve o progresso no navegador.
+
+## Comece a jogar
+
+Você precisa de um navegador moderno e de **Python 3** instalado. O jogo em si não precisa de pacotes externos.
+
+```bash
+git clone https://github.com/Mateus-Campos-Cruz/Blackout.git
+cd Blackout
+python -m http.server 8000
+```
+
+Abra **[localhost:8000](http://localhost:8000/)** no navegador. Se o comando `python` não funcionar no seu sistema, tente `python3` ou `py`.
+
+O servidor local é necessário porque o jogo carrega o mapa JSON via `fetch`. Abrir o arquivo HTML diretamente pelo explorador de arquivos não é suficiente.
+
+Também é possível usar um servidor local como a extensão Live Server do VS Code. Em dispositivos móveis, há joystick e botões na tela; a orientação horizontal é recomendada.
+
+## Controles
+
+| Tecla | Ação |
+| :--- | :--- |
+| **WASD / setas** | Mover Mateus |
+| **J** | Ataque corpo a corpo |
+| **K** | Pulso eletromagnético (PEM) |
+| **L** | Laser de Íon com mira automática |
+| **Shift** | Esquiva |
+| **Q** | Alternar PEM amplo e concentrado |
+| **E / Enter** | Interagir e avançar diálogos |
+| **M** | Abrir ou fechar o mapa |
+| **P** | Salvar manualmente |
+| **Esc** | Pausar |
+
+O progresso é guardado no `localStorage` do navegador, no próprio dispositivo. Limpar os dados do navegador pode apagá-lo.
+
+## Sua missão em Lúmen
+
+1. Encontre **Maia** perto da oficina na Rua 19.
+2. Siga até a barreira a leste e use o **PEM** para interrompê-la.
+3. Enquanto a barreira estiver instável, use o **laser de Íon** para ativar o interruptor.
+4. Recupere o registro do desligamento e encontre a passagem para as **Docas de Ferrugem**.
+5. Opcionalmente, procure a **Célula de Pulso** nos jardins para reduzir a recarga do PEM.
+
+## O que existe nesta versão
+
+O protótipo inclui mapa com colisões, câmera, combate, inimigos com perseguição, diálogos, objetivos, checkpoints, salvamento local, controles de toque e efeitos sonoros sintetizados. O mapa tem **64 × 44 células**, com tiles de **32 × 32 pixels**.
+
+O jogo usa **JavaScript e Canvas 2D**, sem framework ou etapa de build. As imagens de personagens e inimigos foram preparadas a partir dos materiais em `reference/`; os arquivos individuais usados pelo jogo ficam em `assets/sprites/`.
+
+### Em desenvolvimento
+
+- As animações e os recortes de arte ainda precisam de revisão e acabamento quadro a quadro.
+- O cenário jogável usa um tileset procedural inicial; as pranchas de Lúmen são referências para sua evolução visual.
+- A inteligência dos inimigos é básica, os efeitos sonoros são sintetizados e ainda não há trilha musical.
+- As Docas e as demais regiões, chefes e finais ainda não estão implementados.
+
+## Estrutura do projeto
+
+```text
+Blackout/
+├── index.html                  # página e interface do jogo
+├── style.css                   # apresentação e controles de toque
+├── game.js                     # lógica, renderização e interação
+├── assets/
+│   ├── sprites/                # imagens usadas em jogo
+│   ├── atlases/                # imagens agrupadas e metadados
+│   └── world/                  # mapa, tileset e colisões
+├── reference/                  # referências visuais do projeto
+├── docs/                       # pipeline de arte e próximos passos
+├── rebuild_characters.py       # gera sprites de Mateus e Íon
+├── rebuild_enemies.py          # gera sprites do cão e do humanoide
+├── rebuild_drone.py            # gera os cinco sprites do drone
+├── pack_atlases.py             # recompõe os atlases
+├── build_map.py                # gera o mapa de Lúmen
+└── create_assets.py            # pipeline original de assets e tiles
+```
+
+Os scripts de geração de imagens exigem **Pillow**; ele não é necessário para jogar. Consulte [o pipeline de arte](docs/ASSET_PIPELINE.md) antes de regenerar os arquivos: `create_assets.py` é o pipeline original e pode sobrescrever sprites atualizados. Para a direção técnica futura, veja [o documento de continuidade](docs/PROMPT_CODEX_ANTIGRAVITY.md).
+
+## Arte e referências
+
+Os materiais em `reference/` registram estudos visuais e conceitos do projeto. As pranchas geradas por IA são referências e seus recortes ainda não representam uma entrega final de produção.
+
+---
+
+<div align="center">
+
+**BLACKOUT** · Lúmen ainda está no mapa de quem vive aqui.
+
+</div>
