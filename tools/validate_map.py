@@ -12,8 +12,8 @@ from pathlib import Path
 WORLD = Path("assets/world")
 FORMATS = {
     "lumen_map.json": "legacy",
-    "lumen.tmj": "tiled-terrain",
-    "lumen_collision_candidate.tmj": "tiled-collision",
+    "lumen_terrain.tmj": "tiled-terrain",
+    "lumen.tmj": "tiled-collision",
 }
 
 
@@ -21,11 +21,14 @@ class ValidationError(Exception):
     """A map violates the current BLACKOUT map contract."""
 
 
-def read_map(path: Path) -> dict:
+FIXTURE = Path(__file__).resolve().parents[1] / "tests/fixtures/lumen_terrain.tmj"
+
+
+def read_map(path: Path, *, terrain=False) -> dict:
     """Use BlackoutMaps.load with a local, restricted transport."""
     try:
         result = subprocess.run(
-            ["node", str(Path(__file__).with_name("read-map.js")), str(path.absolute())],
+            ["node", str(Path(__file__).with_name("read-map.js")), str(path.absolute())] + (["--terrain"] if terrain else []),
             capture_output=True, encoding="utf-8", check=False,
         )
     except OSError as exc:
@@ -58,7 +61,7 @@ def compare(directory: Path) -> tuple[list[str], bool]:
     lines = []
     maps = {}
     for name, expected in FORMATS.items():
-        data = read_map(directory / name)
+        data = read_map(FIXTURE, terrain=True) if expected == "tiled-terrain" else read_map(directory / name)
         if data["format"] != expected:
             raise ValidationError(f"{name}: esperado {expected} na migração")
         lines.append(summary(name, data))
@@ -82,11 +85,25 @@ def main() -> int:
     parser.add_argument("map", nargs="?", type=Path)
     parser.add_argument("--compare", nargs="?", const=WORLD, type=Path, metavar="DIRETORIO",
                         help="comparar os três mapas com a referência legada")
+    parser.add_argument("--terrain", action="store_true", help="validar a referência de uma camada")
+    parser.add_argument("--roundtrip", type=Path, help="comparar o oficial com a reimportação")
     args = parser.parse_args()
+    if sum(x is not None for x in (args.map, args.compare, args.roundtrip)) + args.terrain > 1:
+        parser.error("selecione uma operação")
     try:
+        if args.terrain:
+            print(summary(FIXTURE.name, read_map(FIXTURE, terrain=True)))
+            return 0
+        if args.roundtrip is not None:
+            original = read_map(WORLD / "lumen.tmj")
+            exported = read_map(args.roundtrip / "lumen.tmj")
+            for key in ("tiles", "collision"):
+                count = len(differences(original[key], exported[key]))
+                print(f"Reimportação ({key}): divergencias={count}")
+                if count:
+                    return 1
+            return 0
         if args.compare is not None:
-            if args.map:
-                parser.error("use um mapa ou --compare [DIRETORIO]")
             lines, equivalent = compare(args.compare)
         else:
             lines, equivalent = validate(args.map or WORLD / "lumen.tmj"), True

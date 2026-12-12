@@ -1,21 +1,21 @@
-param([switch]$ExportTileset, [switch]$Candidate, [string]$World)
+param([switch]$ExportTileset, [switch]$Collision, [string]$World)
 $ErrorActionPreference = 'Stop'
 $ProjectRoot = Split-Path -Parent $PSScriptRoot
 if (-not $World) { $World = Join-Path $ProjectRoot 'assets\world' }
 $World = (Resolve-Path -LiteralPath $World).ProviderPath
 $Tiled = Join-Path $env:ProgramFiles 'Tiled\tiled.exe'
 if (-not (Test-Path -LiteralPath $Tiled)) { throw "Tiled ausente: $Tiled" }
-$Map = if ($Candidate) { 'Candidate' } else { 'Official' }
-& (Join-Path $PSScriptRoot 'validate-lumen.ps1') -Map $Map -World $World
+if ($Collision -and -not $ExportTileset) { throw 'Use -Collision com -ExportTileset' }
+& (Join-Path $PSScriptRoot 'validate-lumen.ps1') -Map Official -World $World
 if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
 
 if ($ExportTileset) {
-    $Name = if ($Candidate) { 'collision' } else { 'lumen' }
+    $Name = if ($Collision) { 'collision' } else { 'lumen' }
     $Source = Join-Path $World "$Name.tsj"
     $Target = Join-Path $World "$($Name)_export.tsj"
     $Mode = '--export-tileset'
 } else {
-    $Name = if ($Candidate) { 'lumen_collision_candidate' } else { 'lumen' }
+    $Name = 'lumen'
     $Source = Join-Path $World "$Name.tmj"
     $Target = Join-Path $World "$($Name)_export.json"
     $Mode = '--export-map'

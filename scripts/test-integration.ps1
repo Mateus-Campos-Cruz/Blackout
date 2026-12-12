@@ -4,7 +4,7 @@ $World = Join-Path $ProjectRoot 'assets\world'
 $Tiled = Join-Path $env:ProgramFiles 'Tiled\tiled.exe'
 $Validate = Join-Path $PSScriptRoot 'validate-lumen.ps1'
 $Export = Join-Path $PSScriptRoot 'export-lumen.ps1'
-$Files = @('lumen_map.json', 'lumen.tmj', 'lumen_collision_candidate.tmj',
+$Files = @('lumen_map.json', 'lumen.tmj',
            'lumen.tsj', 'collision.tsj', 'tileset.png', 'collision.png')
 function Get-WorldHashes {
     foreach ($File in $Files) {
@@ -13,8 +13,8 @@ function Get-WorldHashes {
 }
 
 $Before = Get-WorldHashes
-& $Validate -Compare
-if ($LASTEXITCODE -ne 0) { throw 'Falha na comparacao dos mapas de origem' }
+& $Validate
+if ($LASTEXITCODE -ne 0) { throw 'Falha na validacao do mapa de origem' }
 Write-Output "Tiled $((Get-Item -LiteralPath $Tiled).VersionInfo.ProductVersion)"
 $TempRoot = [IO.Path]::GetFullPath([IO.Path]::GetTempPath())
 $Temp = Join-Path $TempRoot ('blackout-tiled-' + [guid]::NewGuid().ToString('N'))
@@ -24,25 +24,23 @@ try {
     foreach ($File in $Files) {
         Copy-Item -LiteralPath (Join-Path $World $File) -Destination $Temp
     }
-    foreach ($Candidate in @($false, $true)) {
-        foreach ($Tileset in @($false, $true)) {
-            & $Export -World $Temp -Candidate:$Candidate -ExportTileset:$Tileset
-            if ($LASTEXITCODE -ne 0) { throw 'Falha ao validar entrada da exportacao' }
-        }
-    }
+    & $Export -World $Temp
+    & $Export -World $Temp -ExportTileset
+    & $Export -World $Temp -ExportTileset -Collision
 
     # Load the exported maps against the exported tilesets, never the originals.
     $Result = New-Item -ItemType Directory -Path (Join-Path $Temp 'roundtrip')
     foreach ($File in @('lumen_map.json', 'tileset.png', 'collision.png')) {
         Copy-Item -LiteralPath (Join-Path $World $File) -Destination $Result.FullName
     }
-    foreach ($Name in @('lumen', 'lumen_collision_candidate')) {
-        Copy-Item -LiteralPath (Join-Path $Temp "$($Name)_export.json") -Destination (Join-Path $Result.FullName "$Name.tmj")
-    }
+    Copy-Item -LiteralPath (Join-Path $Temp 'lumen_export.json') -Destination (Join-Path $Result.FullName 'lumen.tmj')
     foreach ($Name in @('lumen', 'collision')) {
         Copy-Item -LiteralPath (Join-Path $Temp "$($Name)_export.tsj") -Destination (Join-Path $Result.FullName "$Name.tsj")
     }
-    & $Validate -World $Result.FullName -Compare
+    Push-Location $ProjectRoot
+    try {
+        & (Join-Path $ProjectRoot '.venv\Scripts\python.exe') tools/validate_map.py --roundtrip $Result.FullName
+    } finally { Pop-Location }
     if ($LASTEXITCODE -ne 0) { throw 'Divergencia na reimportacao' }
 
     $SmokeArgs = '--evaluate "' + (Join-Path $ProjectRoot 'tiled\scripts\blackout-smoke.js') + '"'

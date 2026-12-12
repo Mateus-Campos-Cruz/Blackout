@@ -4,8 +4,8 @@ const path=require('node:path'),crypto=require('node:crypto'),zlib=require('node
 const {generate}=require('../scripts/generate-collision.js');
 const C=require('../collision.js'),root=path.join(__dirname,'../assets/world');
 const read=n=>JSON.parse(fs.readFileSync(path.join(root,n),'utf8'));
-const original=read('lumen.tmj'),legacy=read('lumen_map.json'),visual=read('lumen.tsj');
-const logical=read('collision.tsj'),candidate=read('lumen_collision_candidate.tmj');
+const original=read('../../tests/fixtures/lumen_terrain.tmj'),legacy=read('lumen_map.json'),visual=read('lumen.tsj');
+const logical=read('collision.tsj'),candidate=read('lumen.tmj');
 const sha=buf=>crypto.createHash('sha256').update(buf).digest('hex');
 test('PNG 32x32 RGBA vermelho translúcido com contorno',()=>{
  const b=fs.readFileSync(path.join(root,'collision.png'));
@@ -39,7 +39,7 @@ test('terrain, propriedades e metadados permanecem idênticos',()=>{
 test('geração determinística e candidato corresponde ao gerador',()=>{
  const a=JSON.stringify(generate(original,legacy,visual).candidate,null,2)+'\n';
  const b=JSON.stringify(generate(original,legacy,visual).candidate,null,2)+'\n';
- assert.equal(sha(a),sha(b));assert.equal(sha(a),sha(fs.readFileSync(path.join(root,'lumen_collision_candidate.tmj'))));
+ assert.equal(sha(a),sha(b));assert.equal(sha(a),sha(fs.readFileSync(path.join(root,'lumen.tmj'),'utf8').replace(/\r\n/g,'\n')));
 });
 test('entradas inválidas e GIDs visuais divergentes são rejeitados',()=>{
  const m=structuredClone(original);m.layers[0].data[0]=0;

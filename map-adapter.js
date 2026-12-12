@@ -69,7 +69,7 @@
       map.renderorder === 'right-down' && !map.parallaxoriginx && !map.parallaxoriginy,
       'esperado Tiled ortogonal finito 64 × 44, grade 32 × 32, right-down, sem parallax.');
     check(Array.isArray(map.layers) && [1, 2].includes(map.layers.length),
-      'use terrain e, opcionalmente, Collision.');
+      'use terrain e uma única Collision no mapa físico.');
     validateLayer(map.layers[0], 'terrain');
     const hasCollision = map.layers.length === 2;
     if (hasCollision) {
@@ -165,7 +165,15 @@
     return response.json();
   }
 
-  async function load(source = 'tiled', options = {}) {
+  function load(source = 'tiled', options = {}) {
+    return loadWorld(source, options, 'tiled-collision');
+  }
+
+  function loadTerrain(options = {}) {
+    return loadWorld('tiled', options, 'tiled-terrain');
+  }
+
+  async function loadWorld(source, options, expected) {
     check(source === 'tiled' || source === 'legacy', 'fonte deve ser tiled ou legacy.');
     const root = new URL('assets/world/', options.baseUrl || document.baseURI);
     const fetcher = options.fetcher || fetch;
@@ -176,20 +184,22 @@
     }
 
     const { mapName = 'lumen.tmj' } = options;
-    const candidate = mapName === 'lumen_collision_candidate.tmj';
-    check(candidate || mapName === 'lumen.tmj', 'mapa Tiled não autorizado.');
-    const mapUrl = new URL(mapName, root).href;
-    const map = await read(mapUrl, fetcher);
+    check(mapName === 'lumen.tmj', 'mapa Tiled não autorizado.');
+    const mapUrl = expected === 'tiled-terrain'
+      ? new URL('../../tests/fixtures/lumen_terrain.tmj', root)
+      : new URL(mapName, root);
+    const map = await read(mapUrl.href, fetcher);
     const { format } = inspectStructure(map);
     check(format !== 'legacy', 'esperado mapa Tiled.');
-    check(!candidate || format === 'tiled-collision', 'Collision ausente no candidato.');
+    check(format === expected, expected === 'tiled-collision'
+      ? 'Collision ausente no mapa físico.' : 'Referência deve ter apenas terrain.');
     check(Array.isArray(map.properties), 'referência blackoutLegacy ausente.');
     const properties = map.properties.filter(p => p?.name === 'blackoutLegacy');
     check(properties.length === 1 && properties[0].type === 'file', 'blackoutLegacy deve ser uma propriedade file única.');
-    const legacyUrl = resource(properties[0].value, mapUrl, root, '.json');
+    const legacyUrl = resource(properties[0].value, root, root, '.json');
     check(legacyUrl === new URL('lumen_map.json', root).href, 'use metadados legados originais.');
     const [visual, logical] = map.tilesets;
-    const tsUrl = visual.source ? resource(visual.source, mapUrl, root, '.tsj') : mapUrl;
+    const tsUrl = visual.source ? resource(visual.source, root, root, '.tsj') : root;
     const [legacy, ts, logicalTileset] = await Promise.all([
       read(legacyUrl, fetcher),
       visual.source ? read(tsUrl, fetcher) : { ...visual, type: 'tileset' },
@@ -198,5 +208,5 @@
     return convertLayers(map, ts, legacy, tsUrl, root, logicalTileset);
   }
 
-  window.BlackoutMaps = Object.freeze({ load, validateLegacy, convertTiled, inspectStructure });
+  window.BlackoutMaps = Object.freeze({ load, loadTerrain, validateLegacy, convertTiled, inspectStructure });
 })();

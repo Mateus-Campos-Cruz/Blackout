@@ -24,9 +24,9 @@ O drone é gerado separadamente por `rebuild_drone.py` usando as cinco imagens i
 
 - Grid de 32 × 32 px.
 - Mapa JSON de 64 × 44 tiles.
-- IDs sólidos definidos em `tileset.json` e no JSON do mapa: `[2,3,4,10,11]`.
+- Os IDs sólidos 2, 3, 4, 10 e 11 valem apenas para a conversão de formatos antigos.
 - O portão energético fica na célula `(34,18)` e se torna atravessável somente após PEM + laser.
-- O jogo consulta a máscara física em `solidTile`. Para o legado e o oficial de uma camada, o adaptador a deriva dos IDs durante a carga. No candidato isolado, a camada `Collision` fornece a máscara independentemente de `terrain`.
+- O jogo consulta a máscara de `Collision` por `solidTile`. O desenho usa apenas `terrain`. O tileset lógico `collision.tsj` aponta para `collision.png`, uma peça de editor.
 
 ## Refinamento recomendado em Aseprite
 
@@ -39,7 +39,7 @@ O drone é gerado separadamente por `rebuild_drone.py` usando as cinco imagens i
 
 ## Edição em Tiled
 
-Abra `assets/world/lumen.tmj` para editar o terreno oficial. Preserve o legado e suas propriedades. O mapa candidato separado contém a camada lógica `Collision` com esse nome exato. Consulte o [contrato e a validação](TILED_INTEGRATION.md) antes de exportar. Camadas gráficas adicionais e objetos de gameplay ainda não são aceitos.
+Abra `assets/world/lumen.tmj` para editar o terreno oficial. Preserve o legado e suas propriedades. Para alterar a arte, bloqueie `Collision` e pinte `terrain` com `lumen.tsj`. Para alterar a geometria, bloqueie `terrain`, exiba `Collision` e pinte com a peça de `collision.tsj` para bloquear ou apague para liberar. Oculte a camada lógica ao salvar. O candidato foi retirado e `tests/fixtures/lumen_terrain.tmj` é apenas uma referência. Consulte o [contrato e a validação](TILED_INTEGRATION.md) antes de exportar. Camadas gráficas adicionais e objetos de gameplay ainda não são aceitos.
 
 ## Migração futura para Phaser
 

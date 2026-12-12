@@ -24,7 +24,7 @@
     assert(legacy.imageUrl === tiled.imageUrl, 'imagem diferente');
     assert(tiled.map.tiles.flat().length === 2816, 'quantidade');
   });
-  const raw = await (await get('assets/world/lumen.tmj')).json();
+  const raw = await (await get('tests/fixtures/lumen_terrain.tmj')).json();
   const ts = await (await get('assets/world/lumen.tsj')).json();
   const clone = v => JSON.parse(JSON.stringify(v));
   const convert = (m, t = ts) => BlackoutMaps.convertTiled(m, t, legacy.map, new URL('lumen.tsj', root).href, root);
@@ -59,7 +59,7 @@
     assert(rejected, 'aceitou recurso incompatível');
   });
   async function fakeLoad(m, t = ts) {
-    return BlackoutMaps.load('tiled', { baseUrl, fetcher: async url => ({ ok: true,
+    return BlackoutMaps.loadTerrain({ baseUrl, fetcher: async url => ({ ok: true,
       json: async () => url.endsWith('.tmj') ? m : url.endsWith('.tsj') ? t : legacy.map }) });
   }
   await test('Tileset incorporado', async () => {
@@ -97,6 +97,11 @@
     const instrumented = source.replace('\nboot();', '\n'+hook).trim().replace(/;$/, '');
     const api = frame.contentWindow.Function('localStorage', 'requestAnimationFrame', 'BlackoutMaps', 'BlackoutCollision', 'location',
       `return (${instrumented});`)(storage, () => 0, { load }, physics, { search: `?map=${mode}` });
+    const css = doc.querySelector('link[rel=stylesheet]');
+    if (!css.sheet) await new Promise((resolve, reject) => {
+      css.addEventListener('load', resolve, {once:true});
+      css.addEventListener('error', () => reject(Error('style.css indisponível')), {once:true});
+    });
     await api.boot();
     return { api, memory, errors, doc, dispose: () => { frame.contentWindow.actx?.close(); frame.remove(); } };
   }
@@ -165,8 +170,8 @@
     r.dispose();
   }
   await test('Imagem inicial idêntica pixel a pixel entre fontes', () => assert(fingerprints.length===2 && fingerprints[0]===fingerprints[1], 'render divergente'));
-  // D1: run the real gameplay against isolated worlds. Only the harness can select the candidate.
-  const mapName = 'lumen_collision_candidate.tmj';
+  // D1: run the real gameplay against isolated worlds.
+  const mapName = 'lumen.tmj';
   const snapshot = r => {
     r.api.render();
     return r.doc.querySelector('canvas').toDataURL();
@@ -177,7 +182,7 @@
     return a.game;
   }
 
-  for (const mode of ['legacy', 'tiled', 'candidate']) {
+  for (const mode of ['legacy', 'tiled', 'alternate', 'terrain']) {
     await test(mode + ': um modelo no boot e consultas reais em isSolid', async () => {
       const created = [], calls = [];
       const physics = { create(map) {
@@ -188,9 +193,19 @@
           return model.isSolid(x, y, options);
         }};
       }};
-      const candidate = mode === 'candidate';
-      const load = source => BlackoutMaps.load(source, candidate ? {baseUrl, mapName} : {baseUrl});
-      const r = await runtime(candidate ? 'tiled' : mode, { load, physics });
+      const load = source => {
+        if (mode === 'terrain') return BlackoutMaps.loadTerrain({baseUrl});
+        if (mode !== 'alternate') return BlackoutMaps.load(source, {baseUrl});
+        return BlackoutMaps.load(source, {baseUrl, fetcher: async (url, options) => {
+          const response = await fetch(url, options);
+          if (!response.ok || url !== new URL(mapName, root).href) return response;
+          const input = await response.json();
+          input.tilesets[1].firstgid = 72;
+          input.layers[1].data = input.layers[1].data.map(gid => gid ? 72 : 0);
+          return Response.json(input);
+        }});
+      };
+      const r = await runtime(mode === 'legacy' ? mode : 'tiled', { load, physics });
       try {
         const a = r.api;
         assert(!r.errors.length && a.game && !r.doc.querySelector('#new-game').disabled, 'boot incompleto');
@@ -233,12 +248,12 @@
   for (const physical of [false, true]) {
     const name = physical ? 'somente Collision muda o movimento sem mudar pixels'
                           : 'somente terrain muda pixels sem bloquear o movimento';
-    await test('candidato: ' + name, async () => {
+    await test('oficial: ' + name, async () => {
       const input = await (await get('assets/world/' + mapName)).json();
       const index = 12 * input.width + 11;
       const layer = physical ? 1 : 0;
       input.layers[layer].data[index] = input.tilesets[layer].firstgid + (physical ? 0 : 2);
-      const load = source => BlackoutMaps.load(source, { baseUrl, mapName,
+      const load = source => BlackoutMaps.load(source, { baseUrl,
         fetcher: (url, options) => url === new URL(mapName, root).href
           ? Response.json(input) : fetch(url, options)
       });
@@ -325,7 +340,7 @@
     });
   } finally { gateRuntime.dispose(); }
 
-  // D2: http-backed candidate per scenario. Optional edits affect one response only.
+  // D2: http-backed official map per scenario. Optional edits affect one response only.
   const evidence = [];
   const saved = r => JSON.parse(r.memory.get('blackout_lumen_v1'));
   const rates = [1/120, 1/60, .033];
@@ -344,7 +359,7 @@
     await test(name, async () => {
       let models = 0;
       const physics = { create(map) { models++; return BlackoutCollision.create(map); } };
-      const load = source => BlackoutMaps.load(source, { baseUrl, mapName,
+      const load = source => BlackoutMaps.load(source, { baseUrl,
         fetcher: async (url, options) => {
           const response = await fetch(url, options);
           if (!edit || !response.ok || url !== new URL(mapName, root).href) return response;
@@ -355,7 +370,7 @@
       });
       const r = await runtime('tiled', { load, physics });
       try {
-        assert(r.api.game && !r.errors.length, 'boot do candidato: ' + r.errors.join(' '));
+        assert(r.api.game && !r.errors.length, 'boot do oficial: ' + r.errors.join(' '));
         run(r.api, r);
         assert(models === 1, 'modelo reconstruído durante a partida');
         assert(!r.errors.length, r.errors.join(' '));
@@ -543,7 +558,7 @@
       !a.solidTile(34,18) && !blocked(), 'checkpoint ou portão não restaurado');
   });
 
-  await scenario('Candidato: Collision visível no editor não altera nenhum pixel', input => {
+  await scenario('Oficial: Collision visível no editor não altera nenhum pixel', input => {
     input.layers[1].visible = true;
   }, (a,r) => {
     const image = snapshot(r);
@@ -552,10 +567,10 @@
     evidence.push('Canvas 960x576: PNG idêntico ao legado e ao oficial com Collision visível.');
   });
 
-  await scenario('Candidato: campanha a pé, combate, portão, registro, save v1 e saída', null, (a,r) => {
+  await scenario('Oficial: campanha a pé, combate, portão, registro, save v1 e saída', null, (a,r) => {
     // No writes to game state in this run. Traverse the actual map at 60 Hz.
     const initial = snapshot(r);
-    assert(fingerprints.length === 2 && fingerprints.every(image => image === initial), 'candidato inicial divergente');
+    assert(fingerprints.length === 2 && fingerprints.every(image => image === initial), 'oficial inicial divergente');
     const g = fresh(a);
     let frames = 0;
     function walk(axis,cell) {
@@ -608,7 +623,7 @@
     assert(resumed.complete && end.version === 1 && end.phase === 4 && end.complete, 'missão incompleta');
     a.start(false);
     assert(a.game.complete && a.game.phase === 4 && a.game.archive && !a.solidTile(34,18), 'save final não restaurado');
-    evidence.push('Candidato: ' + frames + ' quadros de caminhada, fases 0-1-2-3-4, inimigos derrotados ' +
+    evidence.push('Oficial: ' + frames + ' quadros de caminhada, fases 0-1-2-3-4, inimigos derrotados ' +
       end.dead.join(',') + ', HP ' + end.player.hp + ', save v1 restaurado nas fases 3 e 4.');
   });
 

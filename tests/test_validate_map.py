@@ -13,7 +13,7 @@ from tools import validate_map as validator
 
 ROOT = Path(__file__).resolve().parents[1]
 WORLD = ROOT / "assets/world"
-CANDIDATE = "lumen_collision_candidate.tmj"
+OFFICIAL = "lumen.tmj"
 
 
 class ValidatorTests(unittest.TestCase):
@@ -22,8 +22,9 @@ class ValidatorTests(unittest.TestCase):
         self.addCleanup(temp.cleanup)
         self.world = Path(temp.name)
         for name in (*validator.FORMATS, "lumen.tsj", "collision.tsj", "tileset.png", "collision.png"):
-            shutil.copyfile(WORLD / name, self.world / name)
-        self.path = self.world / CANDIDATE
+            source = validator.FIXTURE if name == validator.FIXTURE.name else WORLD / name
+            shutil.copyfile(source, self.world / name)
+        self.path = self.world / OFFICIAL
         self.raw = json.loads(self.path.read_text(encoding="utf-8"))
         self.terrain, self.layer = self.raw["layers"]
         self.visual, self.logical = self.raw["tilesets"]
@@ -39,14 +40,14 @@ class ValidatorTests(unittest.TestCase):
     def generate(self):
         target = self.world / "generated.tmj"
         result = subprocess.run(
-            ["node", ROOT / "scripts/generate-collision.js", self.world / "lumen.tmj",
+            ["node", ROOT / "scripts/generate-collision.js", self.world / "lumen_terrain.tmj",
              self.world / "lumen_map.json", target],
             capture_output=True, encoding="utf-8",
         )
         return result, target
 
     def test_generator_rejects_unauthorized_visual_source(self):
-        source = self.world / "lumen.tmj"
+        source = self.world / "lumen_terrain.tmj"
         data = json.loads(source.read_text(encoding="utf-8"))
         data["tilesets"][0]["source"] = "other.tsj"
         shutil.copyfile(self.world / "lumen.tsj", self.world / "other.tsj")
@@ -79,9 +80,9 @@ class ValidatorTests(unittest.TestCase):
         self.assertIn("(legacy)", validator.validate(self.world / "lumen_map.json")[0])
 
     def test_official(self):
-        self.assertIn("(tiled-terrain)", validator.validate(self.world / "lumen.tmj")[0])
+        self.assertIn("(tiled-collision,", validator.validate(self.world / "lumen.tmj")[0])
 
-    def test_candidate_uses_adapter_mask(self):
+    def test_official_uses_adapter_mask(self):
         data = validator.read_map(self.path)
         self.assertEqual(data["format"], "tiled-collision")
         self.assertEqual(data["logicalGid"], self.logical["firstgid"])
@@ -114,11 +115,11 @@ class ValidatorTests(unittest.TestCase):
         self.save()
         self.assertEqual(validator.read_map(self.path), original)
 
-    def test_candidate_export_requires_collision(self):
-        exported = self.world / "lumen_collision_candidate_export.json"
+    def test_official_export_requires_collision(self):
+        exported = self.world / "lumen_export.json"
         shutil.copyfile(self.path, exported)
         self.assertEqual(validator.read_map(exported), validator.read_map(self.path))
-        shutil.copyfile(self.world / "lumen.tmj", exported)
+        shutil.copyfile(self.world / "lumen_terrain.tmj", exported)
         with self.assertRaisesRegex(validator.ValidationError, "Collision ausente"):
             validator.validate(exported)
 
@@ -140,7 +141,7 @@ class ValidatorTests(unittest.TestCase):
         self.assertEqual(validator.differences(original["tiles"], edited["tiles"]), [(0, 0)])
         lines, ok = validator.compare(self.world)
         self.assertFalse(ok)
-        self.assertIn(f"{CANDIDATE} x legado (tiles): divergencias=1", lines)
+        self.assertIn(f"{OFFICIAL} x legado (tiles): divergencias=1", lines)
 
     def test_physical_change_is_valid_but_fails_migration(self):
         original = validator.read_map(self.path)
@@ -155,9 +156,9 @@ class ValidatorTests(unittest.TestCase):
         self.assertEqual(subprocess.run(command + [self.path], capture_output=True).returncode, 0)
         result = subprocess.run(command + ["--compare", self.world], capture_output=True, text=True)
         self.assertEqual(result.returncode, 1)
-        self.assertIn(f"{CANDIDATE} x legado (collision): divergencias=1", result.stdout)
+        self.assertIn(f"{OFFICIAL} x legado (collision): divergencias=1", result.stdout)
         self.assertIn("(7, 2):", result.stdout)
-        self.assertIn(f"{CANDIDATE} x legado (tiles): divergencias=0", result.stdout)
+        self.assertIn(f"{OFFICIAL} x legado (tiles): divergencias=0", result.stdout)
 
     def test_firstgid_overlap_or_invalid(self):
         for gid in (1, 14, 0, -1, 15.5, 0x10000000):

@@ -71,3 +71,32 @@ Os 148 testes de referência passaram antes das alterações. A suíte final pre
 Sondagens separadas reproduziram três limitações de quina tanto em `eaa5c61` quanto na 003-D1. O projétil e o laser podem perder interseções curtas. A separação de drones testa o destino e pode cortar o canto entre duas posições livres. Não foi constatada regressão introduzida pela integração. Nenhum código de produção foi alterado nesta etapa.
 
 O oficial de uma camada continua ativo. A promoção e a 003-D3 seguem pendentes. Ver [cobertura, evidências e reprodução das limitações](docs/TILED_INTEGRATION.md#validação-física-003-d2).
+
+## Implementação 003-D3 — ensaio controlado de promoção
+
+**Aprovada.** A partir de `c3bae3c`, o candidato ocupou o caminho `assets/world/lumen.tmj` apenas em uma cópia temporária. O oficial da árvore principal permanece com uma camada. O [plano de promoção de Lúmen](docs/PLANO_PROMOCAO_LUMEN.md) registra as dependências, os hashes, a ordem proposta e a recuperação. O [executor isolado](tests/rehearse_promotion.py) reproduz as alterações de contrato e os erros de carga sem editar a produção.
+
+- A referência passou com 60 testes Node, 27 Python e 72 Chrome. O ensaio passou com 60 Node, 27 Python e 73 Chrome. Foram **159 e 160 aprovações**, respectivamente, zero falhas e zero bloqueios. O caso adicional cobre a carga explícita do Tiled antigo.
+- Em oito verificações separadas de `index.html`, o oficial promovido liberou o menu e as sete entradas inválidas bloquearam a partida. A ausência de `Collision` gerou erro explícito, sem recorrer à arte.
+- A integração Tiled 1.12.2 passou antes e depois da troca simulada. As quatro fontes coincidiram nas 2.816 células, com 1.709 livres e 1.107 bloqueadas. Os PNGs do quadro inicial foram idênticos. Na célula (11, 12), editar a arte mudou somente os pixels e editar a física bloqueou movimento e visada sem mudar a imagem.
+- A campanha terminou após 833 quadros de caminhada. O save v1 anterior foi aceito e a restauração nas fases 3 e 4 passou em memória. Os hashes dos 169 arquivos preexistentes conferidos permaneceram iguais. Os ambientes temporários foram removidos.
+
+A 003-D4 permanece pendente. A proposta é exigir a camada física no carregamento oficial, preservar uma amostra de uma camada nos testes e manter apenas um mapa editável. DEF-001, DEF-002 e DEF-003 permanecem abertas conforme a 003-D2.
+
+## Implementação 003-D4 — promoção definitiva de Lúmen
+
+**Aprovada localmente.** O oficial `assets/world/lumen.tmj` recebeu exatamente os bytes do candidato. Após validar a campanha, a cópia técnica foi retirada e as suítes foram repetidas sem ela. O adaptador exige `Collision` na produção e mantém entradas explícitas para o legado e para `tests/fixtures/lumen_terrain.tmj`. A referência conserva o antigo oficial byte a byte. O commit de recuperação é `c3bae3c`. Ver [operação e validação](docs/TILED_INTEGRATION.md) e [recuperação](docs/PLANO_PROMOCAO_LUMEN.md#10-procedimento-de-recuperação).
+
+A referência nesta etapa passou com 159 casos e integração Tiled. Na execução final passaram **60 Node, 27 Python e 73 Chrome**, total de **160 aprovações, zero reprovações e zero bloqueios**. O teste do antigo candidato agora verifica uma cópia em memória com GID lógico 72. Em oito inicializações separadas, o mapa válido liberou o menu e sete respostas inválidas impediram iniciar a partida. A ausência da camada produziu `Collision ausente no mapa físico.`
+
+As 2.816 células coincidiram com a referência, incluindo 1.709 livres e 1.107 bloqueadas. Os testes distinguiram as alterações de arte e física em (11, 12) e confirmaram o mesmo PNG inicial de 960 × 576 com a camada lógica visível. A campanha terminou em 833 quadros de caminhada, com 3 pontos de vida. O save v1 anterior e as restaurações nas fases 3 e 4 passaram com armazenamento em memória.
+
+O Tiled 1.12.2 exportou o único TMJ e os dois TSJs. A reimportação teve zero divergências visuais e físicas, com seis hashes de entrada preservados. A validação foi automatizada pela CLI. O conjunto independente de 151 arquivos protegidos manteve o resumo SHA-256 `12c5e49704c1d159b5e8135e36824af51725166c1ebed1291b6a4c3b3e57c54e`. O hash do oficial corresponde ao candidato e o da referência ao antigo oficial na tabela da 003-D3.
+
+Permanecem DEF-001 (projéteis em quinas), DEF-002 (amostragem do laser) e DEF-003 (trajetória intermediária dos drones). A 003-E e a 004 não foram iniciadas.
+
+## Implementação 003-E — auditoria e encerramento
+
+**Aprovada no escopo automatizado.** Foram repetidos 60 testes Node, 27 Python e 73 Chrome, com 160 aprovações, zero falhas e zero bloqueios. O jogo válido inicializou e sete respostas inválidas foram recusadas. A integração Tiled exportou e reimportou o mapa e os dois tilesets sem divergências. A campanha terminou em 833 quadros de caminhada e o save v1 foi restaurado nas fases 3 e 4. A comparação histórica confirmou 2.816 células, com 1.709 livres e 1.107 bloqueadas. Os 151 arquivos protegidos conservaram os hashes.
+
+O [encerramento da implementação 003](docs/ENCERRAMENTO_IMPLEMENTACAO_003.md) registra contratos, resultados, recuperação, backlog e ponto de partida para a 004. As três limitações preexistentes permanecem abertas. Não houve inspeção visual manual confirmada. A implementação 004 não foi iniciada.
