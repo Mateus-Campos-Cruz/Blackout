@@ -1,8 +1,12 @@
 # Integração BLACKOUT × Tiled
 
-## Auditoria 003-C4
+## Física do jogo na 003-D1
 
-Consulte o [relatório técnico](AUDITORIA_003_C4.md) para reproduzir as suítes e o Chrome com perfil temporário. O gameplay ainda usa os IDs visuais. O gerador de migração agora verifica o candidato em memória pelo leitor local antes de criar um arquivo novo. Ele aceita como origem o terreno oficial de uma camada com `lumen.tsj`.
+O mapa oficial continua com uma camada. O adaptador gera a máscara do legado e do oficial na carga. O candidato usa a camada `Collision` e permanece separado. Em `game.js`, `boot` exige a máscara e cria o modelo uma vez por mapa. `solidTile` usa o estado atual do portão e `isLineBlocked` sinaliza a consulta do laser. A exceção do interruptor permanece em `laser`. O jogo só consulta `map.tiles` para desenho.
+
+## Validação do candidato
+
+Consulte o [relatório técnico](AUDITORIA_003_C4.md) para reproduzir as suítes e o Chrome com perfil temporário. O gerador de migração agora verifica o candidato em memória pelo leitor local antes de criar um arquivo novo. Ele aceita como origem o terreno oficial de uma camada com `lumen.tsj`.
 
 A presença de `Collision` determina a fonte física na conversão. A obrigação de ter essa camada é adicional e depende do papel do arquivo. O carregador exige a camada em `lumen_collision_candidate.tmj` e o validador local também em `lumen_collision_candidate_export.json`. Uma cópia com outro nome sem camada nem referência lógica pode ter a estrutura válida do formato antigo. Preserve os nomes ao testar a migração. Antes de promover o candidato será preciso tornar a camada obrigatória no novo oficial.
 
@@ -52,7 +56,6 @@ A suíte de navegador em `tests/tiled.html` compara o legado e o mapa oficial vi
 
 - múltiplas camadas gráficas, object layers e templates;
 - AutoMapping de ruas/quarteirões;
-- uso da máscara física pelo gameplay;
 - posicionamento de inimigos e pontos de interesse a partir de objetos Tiled;
 - exportadores específicos do BLACKOUT e toolkit completo.
 
@@ -103,4 +106,41 @@ O primeiro comando abre o mapa oficial. Os demais validam a entrada e geram, na 
 
 A suíte Python usa cópias temporárias para testar entradas inválidas, outros GIDs, visibilidade e alterações independentes nas duas matrizes. A integração compara os três mapas, exporta cópias dos dois TMJs e dos dois TSJs pelo Tiled e revalida as saídas juntas em outra pasta temporária. Em seguida, executa `--evaluate` com `blackout-smoke.js`, remove os temporários e confere os hashes SHA-256 dos sete arquivos de origem. O teste de integração inclui a equivalência da migração atual.
 
-Para repetir os testes históricos, execute `.\scripts\serve-game.ps1` e abra `http://127.0.0.1:8000/tests/tiled.html` no Chrome com perfil temporário. A comparação visual dessa suíte abrange o legado e o oficial. A verificação do candidato é feita pelos dados das matrizes e pelos testes do adaptador.
+Para repetir os testes históricos, execute `.\scripts\serve-game.ps1` e abra `http://127.0.0.1:8000/tests/tiled.html` no Chrome com perfil temporário. A suíte agora exercita também o candidato no jogo isolado. Compara a imagem inicial das três fontes e edita cópias das camadas em memória. Para automatizar, use o [bloco PowerShell da auditoria](AUDITORIA_003_C4.md#chrome-isolado) com a contagem final `72 passaram; 0 falharam` no lugar da contagem histórica de 48. O perfil é descartável e o salvamento dos testes fica em memória.
+
+## Validação física 003-D2
+
+A execução de referência passou nos 148 testes existentes. A execução final passou em 60 casos Node, 27 Python e 72 Chrome, sem falhas ou bloqueios. A integração Tiled 1.12.2 foi executada separadamente nas duas rodadas. O oficial, o legado e o candidato mantiveram 1.709 células livres e 1.107 bloqueadas. A comparação com o legado registrou zero divergências antes e depois das quatro exportações. Os sete arquivos de origem mantiveram seus hashes SHA-256.
+
+### Cobertura reaproveitada e ampliada
+
+Os 48 testes históricos e os 13 da 003-D1 permanecem na suíte. Estes últimos já verificavam o uso de um modelo nos três formatos, erros de máscara ausente ou inválida, edição independente das duas camadas, quatro estados do portão, reinício, save v1 e a exceção do interruptor. A 003-D2 acrescenta 11 cenários em [tiled-tests.js](../tests/tiled-tests.js). Cada cenário carrega o candidato via HTTP em um iframe isolado, usa armazenamento em memória e verifica uma única criação do modelo. Os casos de geometria controlada modificam somente a resposta JSON em memória.
+
+| Cenários novos | Evidência |
+| --- | --- |
+| 3 de Mateus | Cada canto do volume com semieixos de 10 × 9 px detectou a peça isolada. O passo diagonal manteve a velocidade normalizada, deslizou pela parede e parou na quina. A esquiva respeitou o corredor de 32 px, a parede invisível e os quatro limites. |
+| 3 de inimigos | Drone, cão e humanoide patrulharam, respeitaram a borda, perseguiram no corredor e atravessaram o portão apenas após a abertura. Pares de drones se separaram sem terminar dentro da parede ou sair do mapa, inclusive partindo de posições coincidentes. |
+| 1 de projéteis | O disparo atravessou a peça apenas visual e foi removido na parede invisível ou nos limites. O impacto na parede prevaleceu quando a verificação de dano também alcançaria Mateus. |
+| 1 de Íon | Com PEM ativo, o laser não acertou o inimigo atrás da parede física. Atingiu o alvo livre atrás da peça somente visual. A exceção do interruptor continua restrita ao alvo da missão. |
+| 1 de transições | O laser comum atravessou a barreira em 4,983 s e voltou a ser bloqueado em 5,016 s. A reativação abriu o portão. Após dano fatal, o personagem retornou ao checkpoint (10,12) e o estado aberto persistiu na continuação. |
+| 2 do candidato | Comparação visual com a camada lógica visível e campanha completa no arquivo original do candidato. |
+
+O corredor, a esquiva nos limites e os projéteis foram exercitados com passos de 1/120 s, 1/60 s e 0,033 s. O último é o teto de `frame`. Nesse intervalo, a esquiva a 440 px/s percorre no máximo 14,52 px e o projétil a 195 px/s percorre 6,435 px. Nos cenários frontais testados, nenhum deles atravessou a parede de 32 px. Isso não garante a detecção de uma interseção curta numa diagonal.
+
+### Partida e comparação visual
+
+A campanha utiliza `start`, controles de direção em `pressed`, `step(1/60)`, ações reais e diálogos. O teste não atribui posição, fase, vida, mortes, flags de missão nem estado do portão. A rota sai de (10,12), conversa com Maia a partir de (18,12), alcança (33,18), cruza o portão e segue por (42,18) e (42,30) até o registro em (45,30). Após continuar o save, alcança (45,35) e a saída em (59,35). O roteiro aguarda a recarga do laser após o combate antes de acionar o interruptor.
+
+O Chrome registrou 833 quadros de caminhada, fases 0 → 1 → 2 → 3 → 4, inimigos derrotados 0, 2, 3 e 4 e 3 pontos de vida ao final. O teste restaurou o save v1 em memória após o registro e após a conclusão. A igualdade integral dos PNGs obtidos por `canvas.toDataURL()` confirmou a mesma imagem inicial de 960 × 576 no legado, oficial e candidato com `Collision` oculta ou visível. A verificação de pixels abrange o quadro inicial. A partida automatizada verifica estados e consultas físicas ao longo da rota.
+
+### Limitações preexistentes reproduzidas
+
+Em sondagens adicionais, executei o código de `git show eaa5c61:game.js` e o da 003-D1 em contextos Node isolados, com o mesmo terreno, máscara equivalente, DOM mínimo e save em memória. O teste chamou as funções reais de simulação sem alterar arquivos. Os resultados abaixo foram iguais nas duas versões e ficam fora da contagem de testes aprovados. A quina examinada é a superior direita da célula sólida (13,20), em (448,640) px.
+
+| Caso | Reprodução e impacto |
+| --- | --- |
+| Projétil, prioridade média | Posicione um drone a (449 − 6d, 635 − 6d), com d = 195 × 0,033 / √2, e Mateus 20d adiante nos dois eixos. Simule 0,66 s. A 33 ms por quadro, o disparo passa de (449,635) a aproximadamente (453,55; 639,55) sem testar o ponto intermediário em que o volume toca a parede. A vida cai de 6 para 5. A 16,5 ms, o disparo desaparece no quadro 13 e a vida permanece 6. |
+| Laser, prioridade média | Com Mateus em (390,608), Íon em (428,623) e o único drone em (470,665), o segmento cruza a parede por cerca de 4,24 px entre amostras. O raio atinge o drone, que passa de 2 para 1 de vida. Deslocar Íon e o alvo 5 px para baixo faz a linha detectar a parede e o drone mantém 2 de vida. |
+| Separação dos drones, prioridade baixa | Use dois drones atordoados em (451,628) e (431,608), com passo de 33 ms. O primeiro termina perto de (461,51; 638,51). As duas posições finais são livres. O volume ocuparia parte do obstáculo no ponto médio do deslocamento linear. A separação verifica apenas os destinos. |
+
+Não houve correção de gameplay na 003-D2. Os três casos merecem decisão separada sobre colisão contínua e interseção de segmentos. A promoção futura ainda exige ajustar a obrigatoriedade de `Collision` no oficial e preservar o teste do formato antigo.

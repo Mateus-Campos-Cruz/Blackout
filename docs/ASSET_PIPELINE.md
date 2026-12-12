@@ -26,7 +26,7 @@ O drone é gerado separadamente por `rebuild_drone.py` usando as cinco imagens i
 - Mapa JSON de 64 × 44 tiles.
 - IDs sólidos definidos em `tileset.json` e no JSON do mapa: `[2,3,4,10,11]`.
 - O portão energético fica na célula `(34,18)` e se torna atravessável somente após PEM + laser.
-- O gameplay ainda decide colisões pelos IDs visuais em `solidTile`. Substituir apenas a arte do atlas preserva essa classificação. No candidato, o adaptador já extrai a física de `Collision` independentemente de `terrain`.
+- O jogo consulta a máscara física em `solidTile`. Para o legado e o oficial de uma camada, o adaptador a deriva dos IDs durante a carga. No candidato isolado, a camada `Collision` fornece a máscara independentemente de `terrain`.
 
 ## Refinamento recomendado em Aseprite
 

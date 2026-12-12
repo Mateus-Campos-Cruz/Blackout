@@ -47,3 +47,27 @@ Passaram 60 testes em Node.js, 24 novos testes do validador e 48 testes históri
 A execução inicial passou nos 132 casos existentes. Dois novos testes reproduziram a gravação de candidatos inválidos pelo gerador. Após a correção, o gerador valida a saída antes de gravar. Um terceiro teste cobre a saída válida e a proteção contra sobrescrita. Também foi corrigido o teste que simulava a entrega do tileset errado. A execução final passou nos 60 testes Node, 27 Python e 48 Chrome, totalizando 135 aprovações, zero falhas e zero bloqueios.
 
 A integração pelo Tiled 1.12.2 passou com quatro exportações e sete hashes preservados. As matrizes mantiveram zero divergências nas 2.816 células. A comparação isolada do portão confirmou a regra atual em quatro estados. O mapa oficial continua ativo e `game.js` ainda classifica os obstáculos pelos IDs visuais.
+
+## Implementação 003-D1 — integração inicial da física
+
+Partindo do commit de segurança `eaa5c61`, o jogo passou a usar a máscara física entregue pelo adaptador. O mapa oficial continua sendo `assets/world/lumen.tmj`, com apenas `terrain`. Para esse mapa e o legado, o adaptador gera a máscara a partir dos IDs durante a carga. O candidato com `Collision` foi usado apenas nos testes isolados.
+
+- `boot` exige `map.collision` e prepara um único modelo com `BlackoutCollision.create(world.map)` antes de liberar o menu e o primeiro quadro. Uma máscara ausente ou inválida interrompe a carga com erro explícito.
+- `solidTile` delega a `isSolid` com o estado atual do jogo. `isLineBlocked` indica a consulta de laser. O PEM permite que o raio atravesse a célula do portão sem liberar personagens ou projéteis. A exceção do interruptor continua em `laser`.
+- As três leituras restantes de `map.tiles` desenham o terreno, o minimapa e o mapa ampliado. O formato de save v1, os volumes, as velocidades e a geometria foram preservados.
+
+A execução passou nos 60 testes do Node, 27 do Python e 61 do Chrome com perfil temporário (48 históricos e 13 novos). **148 aprovações, zero falhas e zero bloqueios.** Os novos casos observam chamadas reais ao modelo nos três formatos, os quatro limites, erros de inicialização, esquiva, perseguição, projéteis, visada, interruptor e restauração do portão. Em cópias do candidato, alterar só o terreno em (11,12) mudou pixels sem bloquear o passo. Alterar só a camada física bloqueou o passo e a visada mantendo a imagem inicial idêntica.
+
+O teste adicional do `index.html` sem instrumentação atingiu `SISTEMA PRONTO` sem solicitar o candidato. A integração Tiled 1.12.2 passou com quatro exportações e sete hashes preservados. As comparações das 2.816 células tiveram zero divergências visuais e físicas, com 1.709 livres e 1.107 bloqueadas. A sintaxe JavaScript e `git diff --check` passaram.
+
+A 003-D2 permanece pendente. Antes de uma eventual promoção, revisar os papéis e caminhos dos mapas, exigir `Collision` no futuro oficial e manter uma amostra do formato de uma camada para regressão. Ver [procedimentos e limitações](docs/TILED_INTEGRATION.md).
+
+## Implementação 003-D2 — validação das mecânicas físicas
+
+**Aprovada com ressalvas.** A partida no candidato foi concluída pela movimentação normal em 833 quadros de caminhada a 60 Hz. Mateus falou com Maia, combateu, usou o PEM e o laser, atravessou o portão, recuperou o registro e alcançou a saída. O teste retomou o save v1 nas fases 3 e 4. A imagem inicial do candidato coincidiu pixel a pixel com o legado e o oficial mesmo com a camada lógica visível nos dados do editor.
+
+Os 148 testes de referência passaram antes das alterações. A suíte final preservou esses casos e acrescentou 11 cenários no Chrome. Passaram 60 testes Node, 27 Python e 72 Chrome, totalizando **159 aprovações, zero falhas e zero bloqueios**. Integração Tiled, sintaxe e verificação do diff passaram. As quatro exportações mantiveram zero divergências visuais e físicas nas 2.816 células e os sete hashes de origem foram preservados.
+
+Sondagens separadas reproduziram três limitações de quina tanto em `eaa5c61` quanto na 003-D1. O projétil e o laser podem perder interseções curtas. A separação de drones testa o destino e pode cortar o canto entre duas posições livres. Não foi constatada regressão introduzida pela integração. Nenhum código de produção foi alterado nesta etapa.
+
+O oficial de uma camada continua ativo. A promoção e a 003-D3 seguem pendentes. Ver [cobertura, evidências e reprodução das limitações](docs/TILED_INTEGRATION.md#validação-física-003-d2).

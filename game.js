@@ -1,11 +1,11 @@
 /* BLACKOUT — Lúmen playable vertical slice. Dependency-free canvas runtime.
    Real PNG frames are separated from the supplied AI concept sheets.
-   Tile IDs and JSON map are the collision source of truth.
+   The map adapter provides separate visual tiles and a physical mask.
    Architecture intentionally isolates map, rendering, systems and persistence for Phaser migration. */
 (()=>{'use strict';
 const canvas=document.getElementById('game'),ctx=canvas.getContext('2d',{alpha:false});ctx.imageSmoothingEnabled=false;
 const W=960,H=576,T=32,SAVE='blackout_lumen_v1';const $=s=>document.querySelector(s);
-let map=null,tilesImage=null,assets={},game=null,last=0,dialogue=[],dialogueAfter=null,toaster=0,shake=0,mouse={x:0,y:0,active:false};
+let map=null,collision=null,tilesImage=null,assets={},game=null,last=0,dialogue=[],dialogueAfter=null,toaster=0,shake=0,mouse={x:0,y:0,active:false};
 const pressed=new Set(),joy={x:0,y:0};
 const ui={title:$('#title-overlay'),pause:$('#pause-overlay'),dlg:$('#dialogue'),speaker:$('#speaker'),text:$('#dialogue-text')};
 const spriteKey=(ch,d,a,f)=>`assets/sprites/${ch}_${d}_${a}${typeof f==='number'?'_'+f:''}.png`;
@@ -30,7 +30,9 @@ function nextDialogue(){if(dialogue.length){let [who,msg]=dialogue.shift();ui.sp
 function isSpeaking(){return !ui.dlg.classList.contains('hidden')}
 function objectives(){return['FALE COM MAIA NA RUA 19','USE PEM NA BARREIRA E LASER DE ÍON NO INTERRUPTOR','RECUPERE O REGISTRO DE DESLIGAMENTO','ALCANCE O ACESSO ÀS DOCAS','SETOR LÚMEN LIBERTADO'][game.phase]}
 function start(fresh=false){game=fresh?newState():(restore()||newState());game.playing=true;ui.title.classList.add('hidden');ui.pause.classList.add('hidden');last=performance.now();if(fresh){speak([['NARRADOR','18h43. Os postes da Rua 19 se apagam. Às 18h44, a rua desaparece do mapa oficial.'],['MATEUS','Fui eu quem escreveu o primeiro protocolo de emergência. Isso não foi feito para apagar pessoas.'],['ÍON','Sistemas locais reativados. Um sinal de patrulha aponta para as Docas de Ferrugem.'],['MATEUS','Antes precisamos descobrir quem ficou para trás.']]);}else toast('Campanha retomada. '+objectives());}
-const solidTile=(tx,ty)=>{if(tx<0||ty<0||tx>=map.width||ty>=map.height)return true;let n=map.tiles[ty][tx];if(tx===34&&ty===18&&game.gateOpen)return false;return [2,3,4,10,11].includes(n);};
+const solidTile=(tx,ty,forLaser=false)=>collision.isSolid(tx,ty,{
+  gateOpen:game.gateOpen, gateStunned:game.gateStun>game.time, forLaser
+});
 function collides(x,y,rx=10,ry=9){return [[x-rx,y-ry],[x+rx,y-ry],[x-rx,y+ry],[x+rx,y+ry]].some(([xx,yy])=>solidTile(Math.floor(xx/T),Math.floor(yy/T)));}
 function moveObj(o,vx,vy,dt,speed,rx=10,ry=9){let dx=vx*speed*dt,dy=vy*speed*dt;if(!collides(o.x+dx,o.y,rx,ry))o.x+=dx;if(!collides(o.x,o.y+dy,rx,ry))o.y+=dy;}
 function particle(x,y,color,count=12,power=90){for(let i=0;i<count;i++){let a=Math.random()*Math.PI*2,v=(Math.random()*.7+.3)*power;game.fx.push({x,y,vx:Math.cos(a)*v,vy:Math.sin(a)*v,t:Math.random()*.3+.3,max:.6,color,kind:'spark'});}}
@@ -42,7 +44,7 @@ function emp(){if(!game||!game.playing||game.paused||isSpeaking()||game.complete
 let barrier=xy(34,18);let d=dist(p,barrier),dot=((barrier.x-p.x)*dir[0]+(barrier.y-p.y)*dir[1])/Math.max(1,d);
 if(!game.gateOpen&&game.phase>=1&&d<=r&&(wide||dot>.65)){game.gateStun=n+5;toast('Barreira interrompida! Laser de Íon no núcleo à direita.');}
 effect(p.x,p.y,'emp',r);particle(p.x,p.y,'#56edfb',22,140);beep(115,.24,'sawtooth');if(hits&&game.gateStun<n)toast(`PEM: ${hits} unidade(s) interrompida(s)`);}
-function isLineBlocked(ax,ay,bx,by){let steps=Math.max(2,Math.ceil(Math.hypot(bx-ax,by-ay)/13));for(let i=1;i<steps;i++){let x=ax+(bx-ax)*i/steps,y=ay+(by-ay)*i/steps;let tx=Math.floor(x/T),ty=Math.floor(y/T);if(tx===34&&ty===18&&game.gateStun>game.time)continue;if(solidTile(tx,ty))return true;}return false;}
+function isLineBlocked(ax,ay,bx,by){let steps=Math.max(2,Math.ceil(Math.hypot(bx-ax,by-ay)/13));for(let i=1;i<steps;i++){let x=ax+(bx-ax)*i/steps,y=ay+(by-ay)*i/steps;let tx=Math.floor(x/T),ty=Math.floor(y/T);if(solidTile(tx,ty,true))return true;}return false;}
 function laser(){if(!game||!game.playing||game.paused||isSpeaking()||game.complete)return;const n=game.time,p=game.player,ion=game.ion;if(n-p.laserAt<1.5)return;let target=null,type='enemy',sw=xy(37,18);const nearSwitch=dist(p,sw)<290&&(!game.gateOpen);if(nearSwitch){target=sw;type='switch';}
 if(!target){let possibilities=game.enemies.filter(e=>!e.dead&&dist(p,e)<275&&!isLineBlocked(ion.x,ion.y,e.x,e.y)).sort((a,b)=>dist(a,p)-dist(b,p));if(possibilities.length)target=possibilities[0];}
 if(!target){toast('Íon: nenhum alvo ao alcance');return;}if(isLineBlocked(ion.x,ion.y,target.x,target.y)&&!(type==='switch'&&game.gateStun>n)){toast('Íon: linha de tiro bloqueada');return;}p.laserAt=n;ion.laserUntil=n+.2;ion.laserFrom={x:ion.x,y:ion.y};ion.laserTo={x:target.x,y:target.y};particle(target.x,target.y,'#65edff',13,90);beep(750,.14);
@@ -79,7 +81,7 @@ let x0=Math.max(0,Math.floor(camx/T)-1),x1=Math.min(map.width,Math.ceil((camx+W)
 for(let y=y0;y<y1;y++)for(let x=x0;x<x1;x++){let id=map.tiles[y][x];if(game.gateOpen&&x===34&&y===18)id=0;ctx.drawImage(tilesImage,id*T,0,T,T,x*T,y*T,T,T);}
 // Large building signage / rooftop textures.
 ctx.font='bold 18px monospace';ctx.fillStyle='#63d7e9';ctx.fillText('OFICINA 19',6*T,3*T+24);ctx.fillStyle='#d75ca5';ctx.fillText('REGENTE // ZONA LÚMEN',24*T,3*T+22);ctx.fillStyle='#70b9da';ctx.fillText('ACESSO CONTROLADO',45*T,3*T+22);
-// Decorative objects, but the tilemap remains the single collision authority.
+// Decorative objects do not affect the physical mask.
 for(let [x,y] of map.props.trees)propTree((x+.5)*T,(y+.65)*T);
 for(let [x,y] of map.props.crates)propBox((x+.5)*T,(y+.5)*T);
 for(let [x,y] of map.props.lamps)propLamp((x+.5)*T,(y+.65)*T);
@@ -118,6 +120,31 @@ let stickEl=$('#stick'),knob=$('#knob'),stickPid=null;
 function moveStick(ev){let r=stickEl.getBoundingClientRect(),cx=r.left+r.width/2,cy=r.top+r.height/2,dx=ev.clientX-cx,dy=ev.clientY-cy,k=Math.max(1,Math.hypot(dx,dy)),lim=r.width*.32;joy.x=clamp(dx/lim,-1,1);joy.y=clamp(dy/lim,-1,1);knob.style.transform=`translate(${dx/k*Math.min(k,lim)}px,${dy/k*Math.min(k,lim)}px)`;}
 stickEl.addEventListener('pointerdown',e=>{stickPid=e.pointerId;stickEl.setPointerCapture(e.pointerId);moveStick(e)});stickEl.addEventListener('pointermove',e=>{if(e.pointerId===stickPid)moveStick(e)});for(let ev of ['pointerup','pointercancel','lostpointercapture'])stickEl.addEventListener(ev,e=>{if(stickPid===null||e.pointerId===stickPid){stickPid=null;joy.x=0;joy.y=0;knob.style.transform='translate(0,0)'}});
 for(let b of document.querySelectorAll('[data-act]'))b.addEventListener('pointerdown',e=>{e.preventDefault();let a=b.dataset.act;if(a==='attack')attack();if(a==='emp')emp();if(a==='laser')laser();if(a==='dodge')dodge();if(a==='interact')interact();if(a==='mode'&&game){game.player.mode=1-game.player.mode;toast(game.player.mode?'PEM concentrado':'PEM amplo')}});
-async function boot(){try{const source=new URLSearchParams(location.search).get('map')||'tiled';const world=await BlackoutMaps.load(source);map=world.map;let loaded=await Promise.all([loadImg(world.imageUrl),...allSpritePaths.map(loadImg)]);for(let [src,im] of loaded)assets[src]=im;tilesImage=assets[world.imageUrl];if(!tilesImage||tilesImage.naturalWidth!==448||tilesImage.naturalHeight!==32)throw Error('Tileset ausente ou dimensões incompatíveis');game=newState();let hasSave=false;try{hasSave=!!localStorage.getItem(SAVE)}catch(e){}$('#continue-game').disabled=!hasSave;$('#save-state').textContent='SISTEMA PRONTO';requestAnimationFrame(frame);}catch(err){console.error(err);$('#save-state').textContent='ERRO NO CARREGAMENTO';$('#title-overlay .sub').textContent='Erro ao carregar o mapa: '+err.message+' Use um servidor HTTP local e confira a exportação Tiled.';}}
+async function boot(){
+  $('#new-game').disabled=$('#continue-game').disabled=true;
+  try{
+    const source=new URLSearchParams(location.search).get('map')||'tiled';
+    const world=await BlackoutMaps.load(source);
+    // Even legacy maps must arrive with a mask prepared by the adapter.
+    if(!Array.isArray(world.map.collision))throw Error('Matriz de colisões ausente ou inválida');
+    collision=BlackoutCollision.create(world.map);
+    map=world.map;
+    const loaded=await Promise.all([loadImg(world.imageUrl),...allSpritePaths.map(loadImg)]);
+    for(const [src,im] of loaded)assets[src]=im;
+    tilesImage=assets[world.imageUrl];
+    if(!tilesImage||tilesImage.naturalWidth!==448||tilesImage.naturalHeight!==32)throw Error('Tileset ausente ou dimensões incompatíveis');
+    game=newState();
+    let hasSave=false;
+    try{hasSave=!!localStorage.getItem(SAVE)}catch(e){}
+    $('#new-game').disabled=false;
+    $('#continue-game').disabled=!hasSave;
+    $('#save-state').textContent='SISTEMA PRONTO';
+    requestAnimationFrame(frame);
+  }catch(err){
+    console.error(err);
+    $('#save-state').textContent='ERRO NO CARREGAMENTO';
+    $('#title-overlay .sub').textContent='Erro ao carregar o mapa: '+err.message+' Use um servidor HTTP local e confira a exportação Tiled.';
+  }
+}
 boot();
 })();
