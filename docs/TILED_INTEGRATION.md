@@ -2,11 +2,12 @@
 
 ## Operação após a promoção 003-D4
 
-`assets/world/lumen.tmj` é o único mapa editável. A cópia técnica do candidato foi retirada. A grade ortogonal finita de 64 × 44 células de 32 × 32 px cobre 2048 × 1408 px. Preserve duas camadas `tilelayer` em ordem, sem deslocamentos ou transformações, com 2.816 GIDs cada em arrays JSON sem compressão.
+`assets/world/lumen.tmj` é o único mapa editável. A cópia técnica do candidato foi retirada. A grade ortogonal finita de 64 × 44 células de 32 × 32 px cobre 2048 × 1408 px. Mantenha `terrain`, as camadas opcionais `details`, `structures` e `foreground` nessa ordem, e `Collision` ao final. Todas são `tilelayer`, sem deslocamentos ou transformações, com 2.816 GIDs em arrays JSON sem compressão.
 
 | Camada | Tileset | Edição |
 | --- | --- | --- |
 | `terrain` | `lumen.tsj` e `tileset.png`, 14 peças | Bloqueie a camada lógica e pinte somente a arte. Mantenha o terreno visível. |
+| `details`, `structures`, `foreground` | `lumen.tsj` e `tileset.png` | Opcionais, editáveis com células vazias, visibilidade e opacidade próprias. |
 | `Collision` | `collision.tsj` e `collision.png`, uma peça | Bloqueie o terreno. Mostre a camada lógica, pinte a peça para bloquear ou apague para liberar. Oculte antes de salvar. |
 
 O adaptador converte a arte em IDs locais. A matriz física congelada aceita apenas zero e o `firstgid` lógico sem sobreposição com a faixa visual, inicialmente 15. A visibilidade no editor não afeta o desenho. `BlackoutMaps.load()` e `load('tiled')` exigem física explícita antes da conversão. Erros interrompem a inicialização com os controles desabilitados. O jogo cria o modelo em `boot`. O portão em (34, 18) permanece sólido até a abertura. O PEM permite a visada prevista e a exceção do interruptor permanece em `laser`.
@@ -93,3 +94,11 @@ Em sondagens adicionais, executei o código de `git show eaa5c61:game.js` e o da
 | Separação dos drones, prioridade baixa | Use dois drones atordoados em (451,628) e (431,608), com passo de 33 ms. O primeiro termina perto de (461,51; 638,51). As duas posições finais são livres. O volume ocuparia parte do obstáculo no ponto médio do deslocamento linear. A separação verifica apenas os destinos. |
 
 Não houve correção de gameplay na 003-D2. Os três casos merecem decisão separada sobre colisão contínua e interseção de segmentos. A promoção futura ainda exige ajustar a obrigatoriedade de `Collision` no oficial e preservar o teste do formato antigo.
+
+## Operação multicamadas 004-D
+
+Para o procedimento atualizado de edição, validação individual, exportação, comparação integral e inspeção de um exemplo temporário, consulte o [contrato operacional 004-D](ARQUITETURA_GRAFICA_004.md#implementação-004-d--integração-operacional-multicamadas). O script `test-integration.ps1` aceita `-World` para validar uma cópia e compara as camadas gráficas, metadados e Collision por meio do adaptador. A comparação histórica permanece separada. Até a 004-D, a inspeção manual não havia sido confirmada. Veja a atualização da 004-E abaixo.
+
+## Inspeção manual informada na 004-E
+
+Conforme relato do usuário, quatro capturas do Tiled 1.12.2 confirmaram a abertura do exemplo, ordem e composição das cinco camadas, tilesets, orientação e dimensões, visibilidade e sobreposição de Collision, opacidade de details em 50% e 100% e ativação de structures. A opacidade 0% foi verificada por testes automatizados, sem demonstração nas capturas. A orientação informada foi fechar o exemplo sem salvar. A exportação e reimportação automatizadas foram executadas separadamente e passaram. Ver [encerramento da 004](ENCERRAMENTO_IMPLEMENTACAO_004.md).

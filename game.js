@@ -76,9 +76,23 @@ function propLamp(x,y){px(x-2,y-27,4,29,'#171d2d');px(x-5,y-29,10,6,'#f7b55d');p
 function propTree(x,y){px(x-8,y-9,16,24,'#4c344c');for(const [dx,dy,r,c] of [[-9,-24,17,'#632e72'],[8,-29,18,'#c1539c'],[-10,-38,14,'#de69a6'],[11,-43,14,'#f176bc']]){ctx.fillStyle=c;ctx.beginPath();ctx.arc(x+dx,y+dy,r,0,Math.PI*2);ctx.fill();}px(x-24,y+4,48,8,'#60727a');}
 function propBox(x,y){px(x-14,y-18,28,24,'#9e4c45');px(x-12,y-17,24,5,'#da7052');px(x-10,y-12,3,14,'#693956');px(x+7,y-12,3,14,'#693956');}
 function propConsole(x,y){px(x-15,y-26,30,33,'#11182b');px(x-12,y-23,24,18,'#32a7b8');px(x-9,y-20,18,10,'#0a3048');px(x-6,y-18,13,3,'#8feff6');px(x-4,y+1,8,4,'#e1a35d');px(x-18,y+6,36,3,'#8591b2');}
+function drawGraphicLayer(layer,x0,x1,y0,y1){
+  if(!layer.visible || layer.opacity===0)return;
+  ctx.save();
+  try{
+    ctx.globalAlpha*=layer.opacity;
+    for(let y=y0;y<Math.min(y1,layer.height);y++)for(let x=x0;x<Math.min(x1,layer.width);x++){
+      let id=layer.tiles[y][x];
+      if(id===null)continue;
+      if(layer.name==='terrain'&&game.gateOpen&&x===34&&y===18)id=0;
+      ctx.drawImage(tilesImage,id*T,0,T,T,x*T,y*T,T,T);
+    }
+  }finally{ctx.restore();}
+}
 function drawWorld(){let p=game.player,camx=clamp(p.x-W/2,0,map.width*T-W),camy=clamp(p.y-H/2,0,map.height*T-H);if(shake>0){camx+=Math.sin(game.time*80)*3;camy+=Math.cos(game.time*70)*2;shake=Math.max(0,shake-.01);}game.camx=camx;game.camy=camy;ctx.save();ctx.translate(-Math.round(camx),-Math.round(camy));
-let x0=Math.max(0,Math.floor(camx/T)-1),x1=Math.min(map.width,Math.ceil((camx+W)/T)+1),y0=Math.max(0,Math.floor(camy/T)-1),y1=Math.min(map.height,Math.ceil((camy+H)/T)+1);
-for(let y=y0;y<y1;y++)for(let x=x0;x<x1;x++){let id=map.tiles[y][x];if(game.gateOpen&&x===34&&y===18)id=0;ctx.drawImage(tilesImage,id*T,0,T,T,x*T,y*T,T,T);}
+let viewX=Math.round(camx),viewY=Math.round(camy);
+let x0=Math.max(0,Math.floor(viewX/T)),x1=Math.min(map.width,Math.ceil((viewX+W)/T)),y0=Math.max(0,Math.floor(viewY/T)),y1=Math.min(map.height,Math.ceil((viewY+H)/T));
+for(const layer of map.graphicLayers)if(layer.name==='terrain'||layer.name==='details'||layer.name==='structures')drawGraphicLayer(layer,x0,x1,y0,y1);
 // Large building signage / rooftop textures.
 ctx.font='bold 18px monospace';ctx.fillStyle='#63d7e9';ctx.fillText('OFICINA 19',6*T,3*T+24);ctx.fillStyle='#d75ca5';ctx.fillText('REGENTE // ZONA LÚMEN',24*T,3*T+22);ctx.fillStyle='#70b9da';ctx.fillText('ACESSO CONTROLADO',45*T,3*T+22);
 // Decorative objects do not affect the physical mask.
@@ -102,6 +116,7 @@ if(ion.laserUntil>game.time){let k=(ion.laserUntil-game.time)/.2;ctx.strokeStyle
 for(let fx of game.fx){ctx.globalAlpha=Math.max(0,fx.t/fx.max);if(fx.kind==='ring'){ctx.strokeStyle=fx.type==='emp'?'#73f4fd':fx.type==='stun'?'#b1faff':'#f7c770';ctx.lineWidth=fx.type==='emp'?4:3;ctx.beginPath();ctx.arc(fx.x,fx.y,fx.radius*(1-fx.t/fx.max)+8,0,Math.PI*2);ctx.stroke();}else px(fx.x,fx.y,3,3,fx.color);ctx.globalAlpha=1;}
 // Interaction marker and guidance.
 for(let [pos,condition] of [[npc,true],[ar,game.phase>=2],[ex,game.phase>=3],[cell,!game.upgrades]])if(condition&&dist(pl,pos)<80){px(pos.x-10,pos.y-67,20,19,'#12243e');ctx.font='bold 13px monospace';ctx.fillStyle='#79e6f7';ctx.fillText('E',pos.x-4,pos.y-52);}
+for(const layer of map.graphicLayers)if(layer.name==='foreground')drawGraphicLayer(layer,x0,x1,y0,y1);
 ctx.restore();}
 function uiBar(x,y,w,h,frac,color){px(x,y,w,h,'#0d182b');px(x+2,y+2,(w-4)*clamp(frac,0,1),h-4,color);ctx.strokeStyle='#4f829e';ctx.lineWidth=2;ctx.strokeRect(x+.5,y+.5,w-1,h-1);}
 function drawHUD(){px(0,0,W,72,'#0a1124e9');px(0,69,W,3,'#6d5694');const p=game.player,g=game,t=g.time;ctx.fillStyle='#ffffff';ctx.font='bold 20px monospace';ctx.fillText('BLACK',17,26);ctx.fillStyle='#fb4f8a';ctx.fillText('OUT',77,26);ctx.fillStyle='#67daea';ctx.font='12px monospace';ctx.fillText('LÚMEN / RUA 19',19,51);
@@ -111,7 +126,7 @@ px(14,535,645,31,'#0d172bbb');ctx.font='11px monospace';ctx.fillStyle='#c2d6e3';
 // Mini-map shows geometry and player marker.
 const mx=804,my=95,s=2.18;px(mx-9,my-17,150,119,'#081423d9');ctx.fillStyle='#a7d2ef';ctx.font='10px monospace';ctx.fillText('MAPA / LÚMEN',mx,my-4);for(let yy=0;yy<44;yy+=2)for(let xx=0;xx<64;xx+=2){let id=map.tiles[yy][xx];let c=id===2?'#515172':id===3?'#27748a':id===4?'#b15396':'#252d47';px(mx+xx*s,my+yy*s*.84,4.3,3.6,c)}px(mx+(p.x/T)*s-3,my+(p.y/T)*s*.84-3,7,7,'#f1db63');
 if(game.gateStun>t&&!game.gateOpen){ctx.fillStyle='#aef7ff';ctx.font='bold 13px monospace';ctx.fillText('BARREIRA INSTÁVEL',355,96);}}
-function render(){ctx.fillStyle='#141a2d';ctx.fillRect(0,0,W,H);if(!game||!map||!tilesImage){ctx.fillStyle='#83eafa';ctx.font='20px monospace';ctx.fillText('CARREGANDO LÚMEN…',370,280);return;}drawWorld();drawHUD();if(game.mapOpen){px(230,111,500,350,'#0a1529ec');ctx.fillStyle='#84e8f1';ctx.font='bold 24px monospace';ctx.fillText('MAPA DE LÚMEN',275,151);const z=7,offx=255,offy=170;for(let y=0;y<44;y++)for(let x=0;x<64;x++){let id=map.tiles[y][x];px(offx+x*z,offy+y*z,id===2?'#4b5065':id===3?'#12637c':id===4?'#9d4183':id===6?'#31634d':'#2f3a54');}px(offx+(game.player.x/T)*z-5,offy+(game.player.y/T)*z-5,10,10,'#ffe183');ctx.fillStyle='#fff';ctx.font='12px monospace';ctx.fillText('M PARA FECHAR',560,448);}}
+function render(){ctx.fillStyle='#141a2d';ctx.fillRect(0,0,W,H);if(!game||!map||!tilesImage){ctx.fillStyle='#83eafa';ctx.font='20px monospace';ctx.fillText('CARREGANDO LÚMEN…',370,280);return;}drawWorld();drawHUD();if(game.mapOpen){px(230,111,500,350,'#0a1529ec');ctx.fillStyle='#84e8f1';ctx.font='bold 24px monospace';ctx.fillText('MAPA DE LÚMEN',275,151);const z=7,offx=255,offy=170;for(let y=0;y<44;y++)for(let x=0;x<64;x++){let id=map.tiles[y][x];px(offx+x*z,offy+y*z,z,z,id===2?'#4b5065':id===3?'#12637c':id===4?'#9d4183':id===6?'#31634d':'#2f3a54');}px(offx+(game.player.x/T)*z-5,offy+(game.player.y/T)*z-5,10,10,'#ffe183');ctx.fillStyle='#fff';ctx.font='12px monospace';ctx.fillText('M PARA FECHAR',560,448);}}
 function frame(ts){let dt=Math.min(.033,(ts-last)/1000||.016);last=ts;if(game)step(dt);render();if(toaster&&now()>toaster){$('#toast').classList.remove('shown');toaster=0}requestAnimationFrame(frame);}
 function onKey(e){let k=e.code;if(['ArrowUp','ArrowDown','ArrowLeft','ArrowRight','Space','Tab'].includes(k))e.preventDefault();if(['KeyJ','KeyK','KeyL','KeyE','KeyQ','KeyP','KeyM','Escape','Enter','ShiftLeft','ShiftRight'].includes(k)&&e.repeat)return;if(e.type==='keydown'){pressed.add(k);if(isSpeaking()){if(['Enter','KeyE','Space'].includes(k))nextDialogue();return;}if(k==='KeyJ')attack();if(k==='KeyK')emp();if(k==='KeyL')laser();if(k==='KeyE')interact();if(k==='ShiftLeft'||k==='ShiftRight')dodge();if(k==='KeyQ'&&game){game.player.mode=1-game.player.mode;toast(game.player.mode?'PEM concentrado':'PEM amplo');}if(k==='KeyP')save();if(k==='KeyM'&&game)game.mapOpen=!game.mapOpen;if(k==='Escape')pause();}else pressed.delete(k);}
 window.addEventListener('keydown',onKey);window.addEventListener('keyup',onKey);window.addEventListener('blur',()=>pressed.clear());ui.dlg.addEventListener('pointerdown',nextDialogue);

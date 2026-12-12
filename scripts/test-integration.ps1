@@ -1,6 +1,9 @@
+param([string]$World)
 $ErrorActionPreference = 'Stop'
+[Console]::OutputEncoding = [System.Text.UTF8Encoding]::new($false)
 $ProjectRoot = Split-Path -Parent $PSScriptRoot
-$World = Join-Path $ProjectRoot 'assets\world'
+if (-not $World) { $World = Join-Path $ProjectRoot 'assets\world' }
+$World = (Resolve-Path -LiteralPath $World).ProviderPath
 $Tiled = Join-Path $env:ProgramFiles 'Tiled\tiled.exe'
 $Validate = Join-Path $PSScriptRoot 'validate-lumen.ps1'
 $Export = Join-Path $PSScriptRoot 'export-lumen.ps1'
@@ -13,7 +16,7 @@ function Get-WorldHashes {
 }
 
 $Before = Get-WorldHashes
-& $Validate
+& $Validate -World $World
 if ($LASTEXITCODE -ne 0) { throw 'Falha na validacao do mapa de origem' }
 Write-Output "Tiled $((Get-Item -LiteralPath $Tiled).VersionInfo.ProductVersion)"
 $TempRoot = [IO.Path]::GetFullPath([IO.Path]::GetTempPath())
@@ -39,7 +42,7 @@ try {
     }
     Push-Location $ProjectRoot
     try {
-        & (Join-Path $ProjectRoot '.venv\Scripts\python.exe') tools/validate_map.py --roundtrip $Result.FullName
+        & (Join-Path $ProjectRoot '.venv\Scripts\python.exe') -X utf8 tools/validate_map.py --roundtrip $Result.FullName --source (Join-Path $World 'lumen.tmj')
     } finally { Pop-Location }
     if ($LASTEXITCODE -ne 0) { throw 'Divergencia na reimportacao' }
 

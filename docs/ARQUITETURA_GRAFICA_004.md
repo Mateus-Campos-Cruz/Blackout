@@ -188,3 +188,133 @@ Os seis testes novos cobrem as combinações individuais e completas, vazios, í
 A referência passou nesta etapa com 160 casos. A execução final passou em 66 Node, 27 Python e 73 Chrome, total de **166 aprovados, zero reprovados e zero bloqueados**, além das oito inicializações. Tiled 1.12.2 exportou e reimportou o mapa e os dois tilesets com zero divergências de terreno e física. A campanha terminou em 833 quadros, com saves v1 restaurados nas fases 3 e 4. O quadro inicial foi idêntico pixel a pixel nas fontes testadas. O SHA-256 agregado dos 151 arquivos protegidos permaneceu `12c5e49704c1d159b5e8135e36824af51725166c1ebed1291b6a4c3b3e57c54e`.
 
 Limitações até a 004-C e 004-D. O jogo ainda desenha apenas `map.tiles`, portanto aceitar as novas matrizes não significa renderizá-las. `tools/read-map.js` e `tools/validate_map.py` ainda retornam e comparam terreno e física, sem verificar as matrizes gráficas adicionais na reimportação. Os scripts existentes foram validados no mapa oficial atual e não foram ampliados. A 004-C deverá compor camadas no Canvas, preservar alpha, câmera, ordem, portão e pixels. A 004-D deverá atualizar as verificações operacionais de todas as camadas e metadados. Múltiplos tilesets, ordenação Y e os defeitos físicos anteriores permanecem fora do escopo.
+
+## Implementação 004-C — composição no Canvas 2D
+
+A função `drawGraphicLayer(layer,x0,x1,y0,y1)` usa matriz, dimensões, visibilidade e opacidade do descritor. O único atlas gráfico corresponde à chave `lumen` validada pelo adaptador. O ID local seleciona a coluna de origem de 32 × 32 px. `null` é ignorado explicitamente e o ID 0 é desenhado. Não há reconversão de GIDs ou cópia de `map.tiles` por quadro.
+
+```mermaid
+flowchart TD
+ A[terrain] --> B[details]
+ B --> C[structures]
+ C --> D[procedurais, portão, entidades, projéteis, Íon, efeitos e marcadores]
+ D --> E[foreground]
+ E --> F[HUD e minimapa]
+ F --> G[mapa ampliado]
+ H[Collision] --> I[modelo físico]
+```
+
+`drawWorld` mantém a câmera e a translação inteira. O recorte é calculado a partir das coordenadas arredondadas da translação e limitado ao mapa, evitando tiles inteiramente fora do canvas. Todas as camadas usam os mesmos limites e transformação. O tile em (34,18) troca para ID 0 somente em `terrain` quando o portão abre. O bloco procedural e dinâmico preserva sua ordem. `foreground` é composto após efeitos e marcadores e pode ocultá-los. O HUD é desenhado depois e seu fundo é parcialmente translúcido. O mapa ampliado mantém a ordem anterior. Não há ordenação por Y.
+
+Camadas ocultas ou de opacidade zero são ignoradas. Para outras, `save` e `restore` cercam a alteração de `globalAlpha` em `try/finally`. Um teste simula falha de `drawImage` e confirma a restauração de alpha, transformação e modo de composição. O Canvas continua em 960 × 576, com `imageSmoothingEnabled=false` e escala CSS anterior.
+
+### Validação executada
+
+A referência em `dae6a5d` passou com 66 testes Node, 27 Python e 73 Chrome, além de oito inicializações e integração Tiled. A execução final passou com **66 Node, 27 Python e 81 Chrome**, total de **174 aprovações, zero falhas e zero bloqueios**, além das oito inicializações. As suítes Node incluem `tests/graphic-layers.test.js`. O Tiled 1.12.2 exportou o oficial e os dois tilesets e reimportou terreno e física com zero divergências.
+
+`tests/fixtures/game-004c-baseline.js` conserva o renderizador anterior. Seu objeto Git é `1d829760165eec1e15e28b3b12c6442fd4e9cd2f`, igual ao de `dae6a5d:game.js`. O teste executa ambos em iframes isolados com armazenamento em memória e quadros controlados. SHA-256 dos pixels RGBA coincidiu em inicialização, movimento, combate, portão fechado, PEM ativo, portão aberto, HUD e mapa ampliado. O quadro inicial nesta execução resultou em `294e094bd94731b3a5d69d274dd086a55a64b73375ba325099f5fda1ba4bb04f`. A comparação calcula ambos no mesmo navegador, sem depender desse hash em outros ambientes.
+
+Os testes de Canvas usam um atlas sintético somente em memória. Confirmam ordem de `details` e `structures`, personagem sobre as camadas inferiores, `foreground` sobre personagem, HUD acima do mundo, distinção entre `null` e tile 0, opacidade parcial e ausência de desenho nas camadas ocultas e transparentes. As oito posições de câmera incluem deslocamento horizontal, vertical, diagonal, posição fracionária e quatro cantos. A instrumentação verifica os quatro tiles na mesma célula e rejeita chamadas totalmente fora do recorte. Os testes também verificam que as camadas não alteram máscara ou movimento. Os testes anteriores cobrem Collision visível sem desenho, alterações físicas isoladas, portão fechado, PEM ativo, expirado e aberto e exceção do interruptor.
+
+A campanha foi percorrida novamente, sem teletransporte no roteiro. Foram 833 quadros de caminhada, fases 0 a 4, inimigos 0, 2, 3 e 4 derrotados e vida final 3. O save v1 foi restaurado nas fases 3 e 4 em armazenamento temporário.
+
+### Medição controlada
+
+No Chrome headless local, 30 renderizações por cenário usaram a mesma câmera fracionária, canvas 960 × 576 e atlas sintético. A instrumentação conta leituras de células com proxies e chamadas de tiles. As médias aproximadas abaixo medem `render` completo, incluindo objetos, HUD e custo dos proxies. Não são garantias de FPS.
+
+| Cenário | Células por quadro | Chamadas de tiles por quadro | Média observada |
+| --- | ---: | ---: | ---: |
+| Uma camada visível | 570 | 570 | 2,21 ms |
+| Quatro camadas preenchidas | 2.280 | 2.280 | 6,81 ms |
+| Três adicionais ocultas | 570 | 570 | 1,61 ms |
+| Três adicionais vazias e visíveis | 2.280 | 570 | 2,55 ms |
+
+O relógio virtual da suíte reporta tempo zero. Os tempos da tabela foram medidos em outra execução local com relógio real. O número de quadros e a instrumentação limitam a precisão.
+
+### Integridade e pendências
+
+`game.js` teve alterações restritas à composição e ao recorte. Adaptador, física, mapas, tilesets, sprites e interface foram preservados. Os hashes dos demais grupos protegidos coincidiram com a referência anterior. O mapa oficial e a referência histórica conservaram os hashes `0e64932b4db78f118eacd6bd7c8b716f46f44914e80e185c551b55f87a5c1a86` e `3200fda971479d5583b8953a445775caaca75727de20fcb82123a31bf3e18425`.
+
+A 004-D ainda deve ampliar as ferramentas para comparar matrizes e metadados de todas as camadas na exportação e reimportação Tiled. A integração atual comprova somente terreno e física. Minimapa e mapa ampliado continuam usando `map.tiles`. A profundidade fixa de `foreground` pode ocultar marcadores e efeitos, e a solução por posição Y continua planejada para a 006. DEF-001, DEF-002 e DEF-003 permanecem abertos. Não houve inspeção visual manual no Tiled.
+
+## Implementação 004-D — integração operacional multicamadas
+
+O leitor `tools/read-map.js` continua usando `BlackoutMaps.load` e `loadTerrain` com transporte local restrito. Além de `tiles`, `collision`, formato e `logicalGid`, retorna `graphicLayers` com nome, ordem canônica, dimensões, visibilidade, opacidade, chave do tileset e matriz normalizados pelo adaptador. O leitor acrescenta IDs e propriedades Tiled do mapa e das camadas para verificar sua preservação. Retorna também `collisionLayer` com nome, ID, propriedades, dimensões, visibilidade, opacidade e identidade do tileset. `Collision` permanece independente e não integra a coleção gráfica. A visibilidade da camada física é metadado de editor e não muda a máscara.
+
+`compare_full` em `tools/validate_map.py` compara ordem e presença, metadados por camada, todas as células gráficas e a matriz física. Informa categoria, coordenadas e valores esperados e encontrados. Exibe até dez exemplos por categoria, preservando a contagem total e os totais por camada. `null` e índice local 0 são distintos. Erros estruturais são rejeitados pelo adaptador antes da comparação. Comparações internas normalizadas não exigem igualdade textual de JSON nem `firstgid` numérico idêntico. Referências externas continuam restritas. A opacidade é comparada numericamente sem tolerância arbitrária. No ensaio, o Tiled 1.12.2 preservou exatamente 0 e 0,5.
+
+Exemplo real de divergência entre dois mapas válidos.
+
+```text
+Camada details: gráfica, divergencias=1
+  (10,12): esperado=null; encontrado=0
+Camada details: total=1
+Total geral de divergências=1
+```
+
+### Operações
+
+```powershell
+# Verificação individual, sem exigir igualdade com o legado
+.\scripts\validate-lumen.ps1
+
+# Comparação histórica da migração inicial
+.\scripts\validate-lumen.ps1 -Compare
+
+# Exporta em pasta temporária, reimporta e compara todas as camadas
+.\scripts\test-integration.ps1
+
+# Validar e exercitar um mundo experimental com os mesmos recursos locais
+.\scripts\validate-lumen.ps1 -World $demo
+.\scripts\test-integration.ps1 -World $demo
+
+# Comparar uma reimportação já organizada com lumen.tmj e recursos vizinhos
+.\.venv\Scripts\python.exe -X utf8 tools/validate_map.py --roundtrip $reimportado --source $original
+```
+
+O primeiro comando valida estrutura e física independentemente da equivalência histórica. A comparação histórica mantém seus valores apenas como referência da migração. O round trip compara o original indicado, ou o oficial por padrão, com `lumen.tmj` no diretório reimportado. `--source` exige `--roundtrip`. O script de integração aceita `-World`, preserva o comportamento padrão, exporta cópias e reimporta ambos os TSJs e imagens. Os processos PowerShell usam saída UTF-8 localmente. `export-lumen.ps1 -World $demo` também exporta ao lado da cópia, recusa destino existente e nunca substitui o mapa.
+
+### Procedimento de edição
+
+1. Abra com `.\scripts\open-lumen.ps1` e identifique `terrain` e `Collision`.
+2. Se necessário, adicione camadas `details`, `structures` e `foreground` como tile layers nessa ordem, antes de `Collision`. O uso delas é opcional.
+3. Use `lumen.tsj` para a arte. Edite cada camada gráfica com as demais protegidas. Células vazias das adicionais são permitidas.
+4. Proteja `Collision` durante edição artística. Para editar a física separadamente, selecione `collision.tsj`, pinte bloqueios ou apague para liberar e mantenha a camada ao final.
+5. Configure visibilidade e opacidade de 0 a 1 para camadas opcionais. Oculte Collision ao salvar. Salve e execute a validação individual e a integração temporária acima.
+6. Execute o jogo pelo servidor local descrito no [guia Tiled](TILED_INTEGRATION.md). Em caso de erro, leia a camada e coordenada informadas, verifique ordem, dimensões, GIDs e caminhos e valide novamente.
+
+### Inspeção manual de exemplo temporário
+
+O utilitário cria somente o arquivo solicitado e usa criação exclusiva. O diretório deve conter as dependências necessárias, ao lado do destino.
+
+```powershell
+$demo = Join-Path ([IO.Path]::GetTempPath()) ('blackout-demo-' + [guid]::NewGuid().ToString('N'))
+New-Item -ItemType Directory -Path $demo -ErrorAction Stop | Out-Null
+foreach ($nome in @('lumen_map.json','lumen.tsj','collision.tsj','tileset.png','collision.png')) {
+    Copy-Item -LiteralPath (Join-Path 'assets/world' $nome) -Destination $demo
+}
+node scripts/create-multilayer-example.js (Join-Path $demo 'lumen.tmj')
+.\scripts\validate-lumen.ps1 -World $demo
+.\scripts\test-integration.ps1 -World $demo
+& (Join-Path $env:ProgramFiles 'Tiled\tiled.exe') (Join-Path $demo 'lumen.tmj')
+```
+
+No editor, verifique a ordem, alternância de visibilidade, opacidade, células vazias, sobreposição e separação de Collision. O exemplo tem `details` com opacidade 0, `structures` oculta com opacidade 0,5 e `foreground` visível com opacidade 0,5. Contém células preenchidas e vazias, primeiro tile local 0, `firstgid` visual 17 e físico 72. O diretório é escolhido explicitamente e não é fonte oficial.
+
+### Resultados efetivos
+
+A referência passou com 66 Node, 27 Python e 81 Chrome, total de 174, mais oito inicializações. A execução final passou com **66 Node, 33 Python e 82 Chrome**, total de **181 aprovações, zero falhas e zero bloqueios**, mais as oito inicializações. Os seis novos testes Python verificam matrizes, metadados, presença, resumo, equivalência com `firstgid` alterado, rejeições, CLI e proteção contra sobrescrita. O teste anterior de visibilidade física foi adaptado para verificar que a máscara não muda e que o metadado muda. Os testes de Chrome mantiveram os oito quadros equivalentes entre renderizadores e executaram a campanha de 833 quadros e os saves v1 nas fases 3 e 4.
+
+O Tiled 1.12.2 exportou o exemplo com todas as camadas em 48.698 bytes, além dos dois TSJs. Na reimportação, todas as matrizes e metadados comparados apresentaram zero divergências. O teste usou uma pasta temporária, preservou os seis hashes de entrada e a removeu. Os campos presentes no contrato normalizado são comparados; propriedades Tiled arbitrárias que o adaptador não expõe não fazem parte dessa comparação.
+
+O teste do Chrome confirmou 704 leituras do terreno no minimapa, 2.816 leituras adicionais no mapa ampliado e o marcador preservado ao variar as camadas opcionais e o estado do portão. Foi identificada uma limitação preexistente em `game.js:render`: a chamada a `px` para cada célula do mapa ampliado fornece três argumentos, mas `px` exige cinco. Assim a grade não é desenhada e o fundo translúcido deixa o mundo aparecer. A mudança das camadas pode alterar a aparência desse fundo. Na 004-D, o comportamento anterior foi preservado e ainda não havia inspeção manual confirmada. A 004-E corrigiu a grade e registra o relato da inspeção abaixo. O minimapa mantém suas células e marcador.
+
+A cópia de referência `tests/fixtures/game-004c-baseline.js` corresponde ao objeto `dae6a5d:game.js`. O renderizador, o adaptador, a física e os mapas foram preservados. DEF-001, DEF-002 e DEF-003 permanecem abertos. `foreground` pode cobrir efeitos e marcadores, e a ordenação por Y permanece fora do escopo. A 004-E deverá auditar a integração e tratar a ressalva do mapa ampliado antes da aprovação do encerramento.
+
+## Implementação 004-E — encerramento e correção do mapa ampliado
+
+O DEF-004 descrito na seção histórica da 004-D foi corrigido em `render`. A chamada a `px` agora fornece largura e altura `z=7`. O teste reproduziu zero células antes da correção e 2.816 depois, verificando coordenadas, cores, marcador, objetivo e controles. Os sete quadros de referência sem mapa ampliado permaneceram idênticos. Na imagem ampliada, 137.834 pixels mudaram dentro da grade e nenhum fora.
+
+A execução final passou com 66 Node, 33 Python e 83 Chrome, total de 182 aprovações e zero falhas ou bloqueios, além de oito inicializações. O round trip multicamadas pelo Tiled e a campanha com save v1 passaram. A grade usa somente terrain e permaneceu igual com alterações nas camadas opcionais e na condição do portão.
+
+Conforme relato do usuário, a inspeção manual no Tiled 1.12.2 examinou quatro capturas e confirmou abertura, ordem e composição das cinco camadas, tilesets, grade, visibilidade de Collision e opacidade de details em 50% e 100%. A opacidade de 0% foi coberta por testes automatizados, sem demonstração nas capturas. O usuário informou que foi orientado a fechar o exemplo sem salvar. O [encerramento](ENCERRAMENTO_IMPLEMENTACAO_004.md) diferencia essa inspeção das verificações automatizadas e registra o backlog e a preparação da 005.

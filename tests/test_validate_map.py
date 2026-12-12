@@ -127,7 +127,10 @@ class ValidatorTests(unittest.TestCase):
         original = validator.read_map(self.path)
         self.layer["visible"] = not self.layer["visible"]
         self.save()
-        self.assertEqual(validator.read_map(self.path), original)
+        changed = validator.read_map(self.path)
+        self.assertEqual(changed["collision"], original["collision"])
+        self.assertEqual(changed["graphicLayers"], original["graphicLayers"])
+        self.assertNotEqual(changed["collisionLayer"]["visible"], original["collisionLayer"]["visible"])
 
     def test_visual_change_preserves_mask(self):
         original = validator.read_map(self.path)

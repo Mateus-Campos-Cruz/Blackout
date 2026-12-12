@@ -50,3 +50,9 @@ Abra `assets/world/lumen.tmj` para editar o terreno oficial. Preserve o legado e
 - UI HTML → UI Scene ou HUD híbrido.
 
 A versão atual é um **vertical slice em Canvas 2D**, não Phaser. A migração deve ser feita sem perder comportamento e dados de colisão.
+
+## Edição operacional multicamadas 004-D
+
+As camadas gráficas opcionais são `details`, `structures` e `foreground`, nessa ordem entre `terrain` e `Collision`. Use o atlas visual existente, edite física separadamente e mantenha `Collision` ao final. Para gerar e abrir um exemplo temporário, validar a edição e comparar uma exportação, siga o [procedimento operacional](ARQUITETURA_GRAFICA_004.md#implementação-004-d--integração-operacional-multicamadas). As imagens oficiais não foram modificadas.
+
+A inspeção manual do exemplo multicamadas no Tiled 1.12.2 foi informada pelo usuário na 004-E. Os detalhes, os limites das capturas e os testes automatizados estão no [encerramento da 004](ENCERRAMENTO_IMPLEMENTACAO_004.md).

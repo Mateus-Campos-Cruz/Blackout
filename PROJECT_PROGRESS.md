@@ -112,3 +112,23 @@ A execução atual passou em 60 testes Node, 27 Python e 73 Chrome, total de 160
 **Aprovada.** O adaptador aceita `details`, `structures` e `foreground` opcionais em ordem, além de `terrain` e `Collision`. A coleção `map.graphicLayers` compartilha a matriz de terreno com `map.tiles`. GID 0 das camadas opcionais vira `null`, preservando o índice visual 0. A máscara física segue independente. O [contrato efetivo e os testes](docs/ARQUITETURA_GRAFICA_004.md#implementação-004-b--contrato-gráfico-no-adaptador) incluem o exemplo das quatro camadas.
 
 A referência passou com 160 testes. A execução final passou com 66 Node, 27 Python e 73 Chrome, total de **166 aprovações, zero falhas e zero bloqueios**, além de oito inicializações e integração Tiled. O quadro inicial permaneceu idêntico, a campanha terminou em 833 quadros e o save v1 foi restaurado. Código gráfico, mapas e recursos permaneceram intactos. As camadas extras ainda não são desenhadas e a comparação operacional completa delas permanece para a 004-D. A 004-C não foi iniciada.
+
+## Implementação 004-C — renderização das camadas
+
+**Aprovada.** O Canvas desenha `terrain`, `details` e `structures`, o bloco procedural e dinâmico existente, `foreground` e o HUD nessa ordem. Collision permanece física. O [registro técnico](docs/ARQUITETURA_GRAFICA_004.md#implementação-004-c--composição-no-canvas-2d) descreve recorte, visibilidade, opacidade, testes e desempenho. O minimapa e o mapa ampliado preservam o uso do terreno.
+
+A referência passou com 166 testes. A execução final passou com 66 Node, 27 Python e 81 Chrome, total de **174 aprovações, zero falhas e zero bloqueios**, além de oito inicializações e integração Tiled. O navegador comparou oito quadros controlados do renderizador anterior e do novo, sem diferença de pixels. Os testes cobriram composição, câmera, estado Canvas e física independente. A campanha terminou em 833 quadros, com save v1 restaurado nas fases 3 e 4. Mapas, adaptador físico, tilesets e recursos gráficos permaneceram intactos. A comparação operacional das novas camadas segue pendente para a 004-D.
+
+## Implementação 004-D — integração operacional multicamadas
+
+**Aprovada com ressalvas.** O leitor retorna camadas normalizadas pelo adaptador e o comparador verifica presença, ordem, metadados, células de todas as camadas gráficas e física, distinguindo `null` de índice 0. O Tiled 1.12.2 exportou e reimportou um mapa temporário com as cinco camadas, `firstgid` visual 17 e físico 72, sem divergências. O [registro operacional](docs/ARQUITETURA_GRAFICA_004.md#implementação-004-d--integração-operacional-multicamadas) contém os comandos e um exemplo de divergência.
+
+Passaram 66 testes Node, 33 Python e 82 Chrome, total de **181 aprovações, zero falhas e zero bloqueios**, além de oito inicializações. Os oito quadros comparados permaneceram idênticos. A campanha foi concluída em 833 quadros e o save v1 restaurado nas fases 3 e 4. O minimapa manteve as leituras do terreno e o marcador. Foi identificada uma limitação preexistente no mapa ampliado, cuja chamada a `px` não desenha as células e deixa o fundo translúcido mostrar o mundo. Ela foi preservada e registrada para decisão na 004-E. O renderizador, os mapas e os recursos gráficos permaneceram intactos.
+
+## Implementação 004-E — correção e encerramento
+
+**Aprovada.** O DEF-004 foi reproduzido antes da correção, com zero células desenhadas, e corrigido com os dois argumentos de dimensão na chamada existente. O teste final verificou 2.816 células de 7 × 7, cores, marcador e abertura e fechamento pela tecla M. Os sete quadros de referência sem mapa ampliado permaneceram idênticos. Na imagem ampliada, 137.834 pixels mudaram na grade e nenhum fora dela.
+
+A referência passou com 181 testes. A execução final passou com 66 Node, 33 Python e 83 Chrome, total de **182 aprovações, zero falhas e zero bloqueios**, além de oito inicializações. A exportação e reimportação multicamadas pelo Tiled 1.12.2 preservou as matrizes e metadados comparados. A campanha terminou em 833 quadros e o save v1 foi restaurado nas fases 3 e 4. Conforme relato do usuário, a inspeção manual no Tiled confirmou a composição e as configurações descritas no [encerramento da implementação 004](docs/ENCERRAMENTO_IMPLEMENTACAO_004.md). Opacidade 0% foi verificada automaticamente.
+
+O DEF-004 está corrigido. DEF-001, DEF-002, DEF-003, VIS-001 e PERF-001 permanecem registrados. A implementação 005 não foi iniciada.

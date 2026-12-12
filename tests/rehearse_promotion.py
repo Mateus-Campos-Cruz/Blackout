@@ -94,6 +94,7 @@ def serve(root):
     with ThreadingHTTPServer(("127.0.0.1", 0), Handler) as server:
         files = [root / f for f in (*RUNTIME, "tests/tiled.html", "tests/tiled-tests.js")]
         files.append(FIXTURE)
+        files.append(root / "tests/fixtures/game-004c-baseline.js")
         files.extend(f for f in (root / "assets").rglob("*") if f.is_file())
         server.files = {"/" + f.relative_to(root).as_posix(): f for f in files}
         thread = threading.Thread(target=server.serve_forever, daemon=True)
@@ -160,7 +161,7 @@ def browser_tests(root, profiles):
         results = re.search(r'<pre id="results">([\s\S]*?)</pre>', dom)
         check(results is not None, "Chrome sem resultados")
         print(results[1])
-        check("73 passaram; 0 falharam" in results[1] and results[1].count("PASS ") == 73,
+        check("83 passaram; 0 falharam" in results[1] and results[1].count("PASS ") == 83,
               "Suíte Chrome incompleta")
 
 

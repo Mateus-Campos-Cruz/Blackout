@@ -57,7 +57,23 @@ async function readMap(input, generated, terrain = false) {
         throw new Error('Cabeçalho ou dimensões inválidas: ' + png);
     }
   }
-  return { format, tiles: map.tiles, collision: map.collision, logicalGid: raw.tilesets?.[1]?.firstgid };
+  const properties = object => {
+    if (object.properties === undefined) return [];
+    if (!Array.isArray(object.properties)) throw new Error('Propriedades Tiled inválidas');
+    return [...object.properties].sort((a, b) => JSON.stringify(a).localeCompare(JSON.stringify(b)));
+  };
+  const layers = map.graphicLayers.map(layer => {
+    const original = !legacy && raw.layers.find(item => item.name === layer.name);
+    return { ...layer, id: original ? original.id : null,
+      properties: original ? properties(original) : [] };
+  });
+  const physical = !legacy && raw.layers.find(layer => layer.name === 'Collision');
+  const collisionLayer = physical ? {
+    name: 'Collision', id: physical.id, properties: properties(physical), width: physical.width, height: physical.height,
+    visible: physical.visible ?? true, opacity: physical.opacity ?? 1, tileset: 'collision'
+  } : null;
+  return { format, tiles: map.tiles, collision: map.collision, graphicLayers: layers,
+    mapProperties: legacy ? [] : properties(raw), collisionLayer, logicalGid: raw.tilesets?.[1]?.firstgid };
 }
 
 module.exports = { readMap };

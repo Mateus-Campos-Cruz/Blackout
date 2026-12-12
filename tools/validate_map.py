@@ -80,6 +80,56 @@ def compare(directory: Path) -> tuple[list[str], bool]:
     return lines, equivalent
 
 
+
+def compare_full(reference: dict, current: dict, *, limit: int = 10) -> tuple[list[str], bool]:
+    """Compare normalized semantics. Limit examples, never the total."""
+    lines = []
+    total = 0
+    per_layer = {}
+    def report(name, category, changes):
+        nonlocal total
+        total += len(changes)
+        per_layer[name] = per_layer.get(name, 0) + len(changes)
+        lines.append(f"Camada {name}: {category}, divergencias={len(changes)}")
+        lines.extend("  " + detail for detail in changes[:limit])
+        if len(changes) > limit:
+            lines.append(f"  ... {len(changes) - limit} diferenças adicionais")
+    def canonical(value):
+        return json.dumps(value, ensure_ascii=False, sort_keys=True, separators=(",", ":"))
+    left, right = reference["graphicLayers"], current["graphicLayers"]
+    a, b = reference.get("mapProperties", []), current.get("mapProperties", [])
+    report("mapa", "propriedades", [] if canonical(a) == canonical(b) else
+           [f"esperado={canonical(a)}; encontrado={canonical(b)}"])
+    report("gráficas", "ordem", [] if [l["name"] for l in left] == [l["name"] for l in right] else
+           [f"esperado={[l['name'] for l in left]!r}; encontrado={[l['name'] for l in right]!r}"])
+    lm, rm = {x["name"]: x for x in left}, {x["name"]: x for x in right}
+    for name in dict.fromkeys([*lm, *rm]):
+        a, b = lm.get(name), rm.get(name)
+        if a is None or b is None:
+            report(name, "estrutura", [f"esperado={'presente' if a else 'ausente'}; encontrado={'presente' if b else 'ausente'}"])
+            continue
+        changes = [f"{key}: esperado={a[key]!r}; encontrado={b[key]!r}"
+                   for key in ("id", "order", "width", "height", "visible", "opacity", "tileset", "properties")
+                   if canonical(a[key]) != canonical(b[key])]
+        report(name, "metadados", changes)
+        coords = differences(a["tiles"], b["tiles"]) if a["height"] == b["height"] and a["width"] == b["width"] else []
+        report(name, "gráfica", [f"({x},{y}): esperado={json.dumps(a['tiles'][y][x])}; encontrado={json.dumps(b['tiles'][y][x])}" for x, y in coords])
+    a, b = reference.get("collisionLayer"), current.get("collisionLayer")
+    if a is None or b is None:
+        report("Collision", "estrutura", [] if a is b else [f"esperado={a!r}; encontrado={b!r}"])
+    else:
+        changes = [f"{key}: esperado={a[key]!r}; encontrado={b[key]!r}"
+                   for key in ("name", "id", "width", "height", "visible", "opacity", "tileset", "properties")
+                   if canonical(a[key]) != canonical(b[key])]
+        report("Collision", "metadados", changes)
+    coords = differences(reference["collision"], current["collision"])
+    report("Collision", "física", [f"({x},{y}): esperado={json.dumps(reference['collision'][y][x])}; encontrado={json.dumps(current['collision'][y][x])}" for x,y in coords])
+    for name, count in per_layer.items():
+        lines.append(f"Camada {name}: total={count}")
+    lines.append(f"Total geral de divergências={total}")
+    return lines, total == 0
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("map", nargs="?", type=Path)
@@ -87,7 +137,10 @@ def main() -> int:
                         help="comparar os três mapas com a referência legada")
     parser.add_argument("--terrain", action="store_true", help="validar a referência de uma camada")
     parser.add_argument("--roundtrip", type=Path, help="comparar o oficial com a reimportação")
+    parser.add_argument("--source", type=Path, help="mapa original para comparar com --roundtrip")
     args = parser.parse_args()
+    if args.source and args.roundtrip is None:
+        parser.error("--source requer --roundtrip")
     if sum(x is not None for x in (args.map, args.compare, args.roundtrip)) + args.terrain > 1:
         parser.error("selecione uma operação")
     try:
@@ -95,14 +148,12 @@ def main() -> int:
             print(summary(FIXTURE.name, read_map(FIXTURE, terrain=True)))
             return 0
         if args.roundtrip is not None:
-            original = read_map(WORLD / "lumen.tmj")
+            original = read_map(args.source or WORLD / "lumen.tmj")
             exported = read_map(args.roundtrip / "lumen.tmj")
-            for key in ("tiles", "collision"):
-                count = len(differences(original[key], exported[key]))
-                print(f"Reimportação ({key}): divergencias={count}")
-                if count:
-                    return 1
-            return 0
+            lines, equivalent = compare_full(original, exported)
+            for line in lines:
+                print(line)
+            return 0 if equivalent else 1
         if args.compare is not None:
             lines, equivalent = compare(args.compare)
         else:
