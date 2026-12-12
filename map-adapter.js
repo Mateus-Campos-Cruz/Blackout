@@ -4,6 +4,7 @@
   const physics = window.BlackoutCollision;
   const VISUAL_COUNT = 14;
   const MAX_GID = 0x0fffffff;
+  const GRAPHICS = Object.freeze(['terrain', 'details', 'structures', 'foreground']);
   const fail = message => { throw new Error(`Mapa BLACKOUT: ${message}`); };
   const check = (condition, message) => { if (!condition) fail(message); };
   const equal = (a, b) => JSON.stringify(a) === JSON.stringify(b);
@@ -50,8 +51,10 @@
       layer.width === 64 && layer.height === 44, 'camada ' + name + ' inválida.');
     const { x = 0, y = 0, offsetx = 0, offsety = 0, opacity = 1, visible = true,
       parallaxx = 1, parallaxy = 1, blendmode = 'normal' } = layer;
-    check(x === 0 && y === 0 && offsetx === 0 && offsety === 0 && opacity === 1 &&
-      typeof visible === 'boolean' && (name === 'Collision' || visible) &&
+    check(x === 0 && y === 0 && offsetx === 0 && offsety === 0 &&
+      typeof opacity === 'number' && Number.isFinite(opacity) && opacity >= 0 && opacity <= 1 &&
+      (name !== 'terrain' && name !== 'Collision' || opacity === 1) &&
+      typeof visible === 'boolean' && (name !== 'terrain' || visible) &&
       parallaxx === 1 && parallaxy === 1 && !layer.tintcolor && blendmode === 'normal',
       'efeitos, visibilidade ou deslocamentos inválidos em ' + name + '.');
     check(layer.encoding === undefined && layer.compression === undefined &&
@@ -68,16 +71,22 @@
       map.width === 64 && map.height === 44 && map.tilewidth === 32 && map.tileheight === 32 &&
       map.renderorder === 'right-down' && !map.parallaxoriginx && !map.parallaxoriginy,
       'esperado Tiled ortogonal finito 64 × 44, grade 32 × 32, right-down, sem parallax.');
-    check(Array.isArray(map.layers) && [1, 2].includes(map.layers.length),
+    check(Array.isArray(map.layers) && map.layers.length >= 1 && map.layers.length <= 5,
       'use terrain e uma única Collision no mapa físico.');
-    validateLayer(map.layers[0], 'terrain');
-    const hasCollision = map.layers.length === 2;
-    if (hasCollision) {
-      validateLayer(map.layers[1], 'Collision');
-      check(map.layers[0].id !== map.layers[1].id, 'ID de camada duplicado.');
+    check(map.layers[0]?.name === 'terrain', 'camada terrain inválida.');
+    const ids = new Set();
+    let previous = -1, hasCollision = false;
+    for (const layer of map.layers) {
+      const index = layer?.name === 'Collision' ? GRAPHICS.length : GRAPHICS.indexOf(layer?.name);
+      check(index >= 0 && index > previous, 'use terrain e uma única Collision no mapa físico, com ordem e nomes válidos.');
+      validateLayer(layer, layer.name);
+      check(!ids.has(layer.id), 'ID de camada duplicado.');
+      ids.add(layer.id);
+      previous = index;
+      hasCollision = layer.name === 'Collision';
     }
 
-    check(Array.isArray(map.tilesets) && map.tilesets.length === map.layers.length,
+    check(Array.isArray(map.tilesets) && map.tilesets.length === (hasCollision ? 2 : 1),
       'cada camada requer o tileset correspondente.');
     const [visual, logical] = map.tilesets;
     check(Number.isInteger(visual?.firstgid) && visual.firstgid >= 1 &&
@@ -129,16 +138,31 @@
       }));
   }
 
+  function graphicDescriptor(name, tiles, visible = true, opacity = 1) {
+    return Object.freeze({ name, order: GRAPHICS.indexOf(name), width: 64, height: 44,
+      visible, opacity, tileset: 'lumen', tiles });
+  }
+
   function convertLayers(map, tileset, legacy, tilesetUrl, root, logicalTileset) {
     validateLegacy(legacy);
     const imageUrl = validateTileset(tileset, tilesetUrl, root);
-    const [terrain, physical] = map.layers;
+    const terrain = map.layers[0];
+    const physical = map.layers.find(layer => layer.name === 'Collision');
     const [visual, logical] = map.tilesets;
     const tiles = decodeLayer(terrain, gid => {
       const id = gid - visual.firstgid;
       check(id >= 0 && id < tileset.tilecount, 'GID vazio ou fora do tileset visual.');
       return id;
     });
+    const graphicLayers = Object.freeze(map.layers.filter(layer => layer.name !== 'Collision').map(layer => {
+      const matrix = layer === terrain ? tiles : decodeLayer(layer, gid => {
+        if (gid === 0) return null;
+        const id = gid - visual.firstgid;
+        check(id >= 0 && id < tileset.tilecount, 'GID vazio ou fora do tileset visual.');
+        return id;
+      });
+      return graphicDescriptor(layer.name, matrix, layer.visible ?? true, layer.opacity ?? 1);
+    }));
     let collision;
     if (physical) {
       const logicalUrl = resource(logical.source, root, root, '.tsj');
@@ -151,7 +175,7 @@
     } else {
       collision = physics.fromLegacy(tiles, map.width, map.height);
     }
-    return { map: { ...legacy, tiles, collision }, imageUrl };
+    return { map: { ...JSON.parse(JSON.stringify(legacy)), tiles, collision, graphicLayers }, imageUrl };
   }
 
   function convertTiled(map, tileset, legacy, tilesetUrl, root, logicalTileset) {
@@ -179,8 +203,10 @@
     const fetcher = options.fetcher || fetch;
     if (source === 'legacy') {
       const legacy = validateLegacy(await read(new URL('lumen_map.json', root).href, fetcher));
-      const collision = physics.fromLegacy(legacy.tiles, legacy.width, legacy.height);
-      return { map: { ...legacy, collision }, imageUrl: new URL('tileset.png', root).href };
+      const tiles = legacy.tiles.map(row => Array.from(row));
+      const collision = physics.fromLegacy(tiles, legacy.width, legacy.height);
+      const graphicLayers = Object.freeze([graphicDescriptor('terrain', tiles)]);
+      return { map: { ...JSON.parse(JSON.stringify(legacy)), tiles, collision, graphicLayers }, imageUrl: new URL('tileset.png', root).href };
     }
 
     const { mapName = 'lumen.tmj' } = options;

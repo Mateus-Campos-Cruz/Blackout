@@ -100,3 +100,15 @@ Permanecem DEF-001 (projéteis em quinas), DEF-002 (amostragem do laser) e DEF-0
 **Aprovada no escopo automatizado.** Foram repetidos 60 testes Node, 27 Python e 73 Chrome, com 160 aprovações, zero falhas e zero bloqueios. O jogo válido inicializou e sete respostas inválidas foram recusadas. A integração Tiled exportou e reimportou o mapa e os dois tilesets sem divergências. A campanha terminou em 833 quadros de caminhada e o save v1 foi restaurado nas fases 3 e 4. A comparação histórica confirmou 2.816 células, com 1.709 livres e 1.107 bloqueadas. Os 151 arquivos protegidos conservaram os hashes.
 
 O [encerramento da implementação 003](docs/ENCERRAMENTO_IMPLEMENTACAO_003.md) registra contratos, resultados, recuperação, backlog e ponto de partida para a 004. As três limitações preexistentes permanecem abertas. Não houve inspeção visual manual confirmada. A implementação 004 não foi iniciada.
+
+## Implementação 004-A — diagnóstico gráfico
+
+**Aprovada.** O [diagnóstico e contrato proposto](docs/ARQUITETURA_GRAFICA_004.md) descreve o renderizador real, a separação de células vazias e ID local zero, compatibilidade física e etapas 004-B a 004-E. A estrutura proposta ainda não foi implementada.
+
+A execução atual passou em 60 testes Node, 27 Python e 73 Chrome, total de 160 aprovações, zero falhas e zero bloqueios. As oito verificações de inicialização e a integração Tiled também passaram. A campanha foi concluída e o save v1 restaurado. A inspeção visual manual do editor não foi realizada. Código de produção, mapas e recursos permaneceram intactos.
+
+## Implementação 004-B — camadas gráficas no adaptador
+
+**Aprovada.** O adaptador aceita `details`, `structures` e `foreground` opcionais em ordem, além de `terrain` e `Collision`. A coleção `map.graphicLayers` compartilha a matriz de terreno com `map.tiles`. GID 0 das camadas opcionais vira `null`, preservando o índice visual 0. A máscara física segue independente. O [contrato efetivo e os testes](docs/ARQUITETURA_GRAFICA_004.md#implementação-004-b--contrato-gráfico-no-adaptador) incluem o exemplo das quatro camadas.
+
+A referência passou com 160 testes. A execução final passou com 66 Node, 27 Python e 73 Chrome, total de **166 aprovações, zero falhas e zero bloqueios**, além de oito inicializações e integração Tiled. O quadro inicial permaneceu idêntico, a campanha terminou em 833 quadros e o save v1 foi restaurado. Código gráfico, mapas e recursos permaneceram intactos. As camadas extras ainda não são desenhadas e a comparação operacional completa delas permanece para a 004-D. A 004-C não foi iniciada.

@@ -36,14 +36,14 @@ test('carregamento rejeita tileset visual no lugar do lógico',async()=>{
 });
 test('carregamento histórico preserva mapa completo',async()=>{
  const actual=await api.loadTerrain({baseUrl,fetcher});
- const {collision, ...original} = actual.map;
+ const {collision, graphicLayers, ...original} = actual.map;
  assert.equal(JSON.stringify(original),JSON.stringify(legacy));
  assert.deepEqual(collision,ctx.window.BlackoutCollision.fromLegacy(legacy.tiles,64,44));
  assert.equal(actual.imageUrl,'http://localhost/assets/world/tileset.png');
 });
 test('carregamento legado preservado',async()=>{
  const actual=await api.load('legacy',{baseUrl,fetcher});
- const {collision, ...original} = actual.map;
+ const {collision, graphicLayers, ...original} = actual.map;
  assert.equal(JSON.stringify(original),JSON.stringify(legacy));
  assert.deepEqual(collision,ctx.window.BlackoutCollision.fromLegacy(legacy.tiles,64,44));
 });
