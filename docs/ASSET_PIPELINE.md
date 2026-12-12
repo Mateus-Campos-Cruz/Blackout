@@ -26,7 +26,7 @@ O drone é gerado separadamente por `rebuild_drone.py` usando as cinco imagens i
 - Mapa JSON de 64 × 44 tiles.
 - IDs sólidos definidos em `tileset.json` e no JSON do mapa: `[2,3,4,10,11]`.
 - O portão energético fica na célula `(34,18)` e se torna atravessável somente após PEM + laser.
-- IDs são independentes da aparência do mapa; substituir o atlas sem mudar IDs preserva as colisões.
+- O gameplay ainda decide colisões pelos IDs visuais em `solidTile`. Substituir apenas a arte do atlas preserva essa classificação. No candidato, o adaptador já extrai a física de `Collision` independentemente de `terrain`.
 
 ## Refinamento recomendado em Aseprite
 
@@ -37,13 +37,9 @@ O drone é gerado separadamente por `rebuild_drone.py` usando as cinco imagens i
 5. Exportar sprite atlases com uma sequência por ação/direção e metadados.
 6. Revisar o movimento em 8–12 FPS.
 
-## Refinamento recomendado em Tiled
+## Edição em Tiled
 
-1. Importar o `tileset.png` de 32px.
-2. Importar/recriar o mapa `lumen_map.json`.
-3. Separar camadas `ground`, `decoration`, `objects`, `collision`, `interactions`.
-4. Redesenhar pisos, paredes, fachadas, escadas, barreiras e móveis com novas peças consistentes com a prancha de Lúmen.
-5. Exportar mapa com posições e metadados para Phaser.
+Abra `assets/world/lumen.tmj` para editar o terreno oficial. Preserve o legado e suas propriedades. O mapa candidato separado contém a camada lógica `Collision` com esse nome exato. Consulte o [contrato e a validação](TILED_INTEGRATION.md) antes de exportar. Camadas gráficas adicionais e objetos de gameplay ainda não são aceitos.
 
 ## Migração futura para Phaser
 

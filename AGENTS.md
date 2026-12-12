@@ -4,7 +4,7 @@
 
 - O Tiled é o editor oficial de cenários; o mapa de referência é `assets/world/lumen.tmj`.
 - Preserve a narrativa, a escala dos personagens e os assets oficiais existentes.
-- O contrato atual é deliberadamente mínimo: mapa ortogonal finito de 64×44 células, grade de 32×32, uma camada `terrain` e um tileset externo `lumen.tsj`.
+- O mapa oficial é ortogonal finito de 64×44 células, grade de 32×32, com `terrain` e `lumen.tsj`. O candidato separado `lumen_collision_candidate.tmj` exige também a camada `Collision` e o tileset `collision.tsj`. O gameplay ainda consulta IDs visuais.
 - Preserve os IDs persistentes de entidades e propriedades de gameplay no arquivo legado `assets/world/lumen_map.json`.
 - Valide mapas com `scripts/validate-lumen.ps1` antes de integrá-los ao jogo.
 - Não altere combate, movimentação, missões ou salvamento sem autorização explícita.
@@ -20,4 +20,4 @@
 4. Execute o validador e os testes de integração.
 5. Revise o diff antes de commit/push.
 
-Recursos de AutoMapping, colisões geradas, ruas, quarteirões, inimigos e pontos de interesse ainda são planejados; não os simule como suportados.
+A geração inicial de `Collision` e a validação do candidato estão documentadas em `docs/TILED_INTEGRATION.md`. O uso da máscara no gameplay, AutoMapping e a geração de ruas, quarteirões, inimigos e pontos de interesse continuam planejados.

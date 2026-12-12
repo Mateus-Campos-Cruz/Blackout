@@ -1,26 +1,61 @@
 $ErrorActionPreference = 'Stop'
 $ProjectRoot = Split-Path -Parent $PSScriptRoot
-& (Join-Path $PSScriptRoot 'validate-lumen.ps1')
-if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
-$Tiled = 'C:\Program Files\Tiled\tiled.exe'
-if (-not (Test-Path -LiteralPath $Tiled)) { throw "Tiled não encontrado em $Tiled" }
-$temp = Join-Path ([System.IO.Path]::GetTempPath()) ('blackout-tiled-' + [guid]::NewGuid().ToString('N'))
-New-Item -ItemType Directory -Path $temp | Out-Null
+$World = Join-Path $ProjectRoot 'assets\world'
+$Tiled = Join-Path $env:ProgramFiles 'Tiled\tiled.exe'
+$Validate = Join-Path $PSScriptRoot 'validate-lumen.ps1'
+$Export = Join-Path $PSScriptRoot 'export-lumen.ps1'
+$Files = @('lumen_map.json', 'lumen.tmj', 'lumen_collision_candidate.tmj',
+           'lumen.tsj', 'collision.tsj', 'tileset.png', 'collision.png')
+function Get-WorldHashes {
+    foreach ($File in $Files) {
+        (Get-FileHash -LiteralPath (Join-Path $World $File) -Algorithm SHA256).Hash
+    }
+}
+
+$Before = Get-WorldHashes
+& $Validate -Compare
+if ($LASTEXITCODE -ne 0) { throw 'Falha na comparacao dos mapas de origem' }
+Write-Output "Tiled $((Get-Item -LiteralPath $Tiled).VersionInfo.ProductVersion)"
+$TempRoot = [IO.Path]::GetFullPath([IO.Path]::GetTempPath())
+$Temp = Join-Path $TempRoot ('blackout-tiled-' + [guid]::NewGuid().ToString('N'))
+New-Item -ItemType Directory -Path $Temp | Out-Null
 try {
-    $mapOut = Join-Path $temp 'lumen.json'
-    $tilesetOut = Join-Path $temp 'lumen.tsj'
-    $mapArgs = '--export-map json "' + (Join-Path $ProjectRoot 'assets\world\lumen.tmj') + '" "' + $mapOut + '"'
-    $tilesetArgs = '--export-tileset json "' + (Join-Path $ProjectRoot 'assets\world\lumen.tsj') + '" "' + $tilesetOut + '"'
-    foreach ($case in @(@($mapArgs, $mapOut), @($tilesetArgs, $tilesetOut))) {
-        $process = Start-Process -FilePath $Tiled -ArgumentList $case[0] -WorkingDirectory $ProjectRoot -Wait -PassThru
-        if ($process.ExitCode -ne 0 -or -not (Test-Path -LiteralPath $case[1])) {
-            throw "comando Tiled falhou: $($case[0]) (código $($process.ExitCode))"
+    # Export beside temporary copies to preserve relative paths in Tiled JSON.
+    foreach ($File in $Files) {
+        Copy-Item -LiteralPath (Join-Path $World $File) -Destination $Temp
+    }
+    foreach ($Candidate in @($false, $true)) {
+        foreach ($Tileset in @($false, $true)) {
+            & $Export -World $Temp -Candidate:$Candidate -ExportTileset:$Tileset
+            if ($LASTEXITCODE -ne 0) { throw 'Falha ao validar entrada da exportacao' }
         }
     }
-    $smokeArgs = '--evaluate "' + (Join-Path $ProjectRoot 'tiled\scripts\blackout-smoke.js') + '"'
-    $process = Start-Process -FilePath $Tiled -ArgumentList $smokeArgs -WorkingDirectory $ProjectRoot -Wait -PassThru
-    if ($process.ExitCode -ne 0) { throw "--evaluate falhou (código $($process.ExitCode))" }
-    Write-Output 'Integração BLACKOUT/Tiled: PASS'
+
+    # Load the exported maps against the exported tilesets, never the originals.
+    $Result = New-Item -ItemType Directory -Path (Join-Path $Temp 'roundtrip')
+    foreach ($File in @('lumen_map.json', 'tileset.png', 'collision.png')) {
+        Copy-Item -LiteralPath (Join-Path $World $File) -Destination $Result.FullName
+    }
+    foreach ($Name in @('lumen', 'lumen_collision_candidate')) {
+        Copy-Item -LiteralPath (Join-Path $Temp "$($Name)_export.json") -Destination (Join-Path $Result.FullName "$Name.tmj")
+    }
+    foreach ($Name in @('lumen', 'collision')) {
+        Copy-Item -LiteralPath (Join-Path $Temp "$($Name)_export.tsj") -Destination (Join-Path $Result.FullName "$Name.tsj")
+    }
+    & $Validate -World $Result.FullName -Compare
+    if ($LASTEXITCODE -ne 0) { throw 'Divergencia na reimportacao' }
+
+    $SmokeArgs = '--evaluate "' + (Join-Path $ProjectRoot 'tiled\scripts\blackout-smoke.js') + '"'
+    $Process = Start-Process -FilePath $Tiled -ArgumentList $SmokeArgs -WorkingDirectory $ProjectRoot -WindowStyle Hidden -Wait -PassThru
+    if ($Process.ExitCode -ne 0) { throw "--evaluate falhou (codigo $($Process.ExitCode))" }
 } finally {
-    Remove-Item -LiteralPath $temp -Recurse -Force -ErrorAction SilentlyContinue
+    $Resolved = (Resolve-Path -LiteralPath $Temp).ProviderPath
+    if ($Resolved -ne $Temp -or (Split-Path -Parent $Resolved) -ne $TempRoot.TrimEnd('\') -or
+        (Split-Path -Leaf $Resolved) -notmatch '^blackout-tiled-[a-f0-9]{32}$') {
+        throw "Diretorio temporario inesperado: $Resolved"
+    }
+    Remove-Item -LiteralPath $Resolved -Recurse -Force
+    if (($Before -join ',') -ne ((Get-WorldHashes) -join ',')) { throw 'SHA256 de origem alterado' }
+    Write-Output "SHA256 preservado nos $($Files.Count) arquivos de origem"
 }
+Write-Output 'Integracao BLACKOUT/Tiled: PASS'

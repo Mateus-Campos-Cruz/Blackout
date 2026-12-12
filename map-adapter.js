@@ -1,20 +1,22 @@
-/* Initial Tiled bridge: one finite terrain layer, unchanged BLACKOUT gameplay. */
+/* Lúmen: terrain visual e máscara de colisões separada. */
 (() => {
   'use strict';
-  const SOLID = [2, 3, 4, 10, 11];
+  const physics = window.BlackoutCollision;
+  const VISUAL_COUNT = 14;
+  const MAX_GID = 0x0fffffff;
   const fail = message => { throw new Error(`Mapa BLACKOUT: ${message}`); };
   const check = (condition, message) => { if (!condition) fail(message); };
   const equal = (a, b) => JSON.stringify(a) === JSON.stringify(b);
 
   function validateLegacy(map) {
-    check(map && map.width === 64 && map.height === 44 && map.tileSize === 32,
+    check(map && map.layers === undefined && map.tilesets === undefined && map.width === 64 && map.height === 44 && map.tileSize === 32,
       'esperado mundo 64 × 44 com tiles 32 × 32.');
     check(Array.isArray(map.tiles) && map.tiles.length === 44, 'matriz inválida.');
     for (const row of map.tiles) {
       check(Array.isArray(row) && row.length === 64, 'linha deve conter 64 células.');
-      check(row.every(id => Number.isInteger(id) && id >= 0 && id < 14), 'ID legado fora de 0–13.');
+      check(Array.from(row).every(id => Number.isInteger(id) && id >= 0 && id < VISUAL_COUNT), 'ID legado fora de 0–13.');
     }
-    check(equal(map.collisionTiles, SOLID), 'IDs de colisão incompatíveis.');
+    check(equal(map.collisionTiles, physics.LEGACY_SOLID_IDS), 'IDs de colisão incompatíveis.');
     const props = map.props;
     check(props && typeof props === 'object', 'props ausentes.');
     const point = p => Array.isArray(p) && p.length >= 2 &&
@@ -26,7 +28,7 @@
     const fixed = { npc: [18,13], gate: [34,18], switch: [37,18], archive: [45,30],
       exit: [59,35], cell: [25,27], start: [10,12], checkpoint: [10,12] };
     for (const [key, value] of Object.entries(fixed)) {
-      check(equal(props[key], value), `posição de gameplay ${key} alterada; fora do escopo 001.`);
+      check(equal(props[key], value), `posição de gameplay ${key} alterada.`);
     }
     return map;
   }
@@ -42,51 +44,119 @@
     return url.href;
   }
 
-  function validateTileset(ts, url, root) {
-    check(ts && ts.type === 'tileset' && ts.tilewidth === 32 && ts.tileheight === 32 &&
-      ts.tilecount === 14 && ts.columns === 14 && ts.imagewidth === 448 && ts.imageheight === 32,
-      'tileset deve conter 14 tiles de 32px em uma faixa 448 × 32.');
+  function validateLayer(layer, name) {
+    check(layer?.name === name && layer.type === 'tilelayer' &&
+      Number.isSafeInteger(layer.id) && layer.id > 0 &&
+      layer.width === 64 && layer.height === 44, 'camada ' + name + ' inválida.');
+    const { x = 0, y = 0, offsetx = 0, offsety = 0, opacity = 1, visible = true,
+      parallaxx = 1, parallaxy = 1, blendmode = 'normal' } = layer;
+    check(x === 0 && y === 0 && offsetx === 0 && offsety === 0 && opacity === 1 &&
+      typeof visible === 'boolean' && (name === 'Collision' || visible) &&
+      parallaxx === 1 && parallaxy === 1 && !layer.tintcolor && blendmode === 'normal',
+      'efeitos, visibilidade ou deslocamentos inválidos em ' + name + '.');
+    check(layer.encoding === undefined && layer.compression === undefined &&
+      layer.chunks === undefined && Array.isArray(layer.data) && layer.data.length === 64 * 44,
+      name + ' requer 2816 GIDs em array JSON sem compressão.');
+  }
+
+  function inspectStructure(map) {
+    if (map?.type !== 'map') {
+      validateLegacy(map);
+      return Object.freeze({ format: 'legacy' });
+    }
+    check(map.orientation === 'orthogonal' && map.infinite === false &&
+      map.width === 64 && map.height === 44 && map.tilewidth === 32 && map.tileheight === 32 &&
+      map.renderorder === 'right-down' && !map.parallaxoriginx && !map.parallaxoriginy,
+      'esperado Tiled ortogonal finito 64 × 44, grade 32 × 32, right-down, sem parallax.');
+    check(Array.isArray(map.layers) && [1, 2].includes(map.layers.length),
+      'use terrain e, opcionalmente, Collision.');
+    validateLayer(map.layers[0], 'terrain');
+    const hasCollision = map.layers.length === 2;
+    if (hasCollision) {
+      validateLayer(map.layers[1], 'Collision');
+      check(map.layers[0].id !== map.layers[1].id, 'ID de camada duplicado.');
+    }
+
+    check(Array.isArray(map.tilesets) && map.tilesets.length === map.layers.length,
+      'cada camada requer o tileset correspondente.');
+    const [visual, logical] = map.tilesets;
+    check(Number.isInteger(visual?.firstgid) && visual.firstgid >= 1 &&
+      visual.firstgid <= MAX_GID - VISUAL_COUNT + 1, 'firstgid visual inválido.');
+    // A versão anterior também permite o tileset visual incorporado.
+    check(visual.source === 'lumen.tsj' || (visual.source === undefined && visual.image === 'tileset.png'),
+      'referência visual não autorizada.');
+    if (hasCollision) {
+      check(logical?.source === 'collision.tsj' &&
+        Object.keys(logical).every(key => key === 'firstgid' || key === 'source'),
+        'referência ao tileset Collision inválida.');
+      const gid = logical.firstgid;
+      check(Number.isInteger(gid) && gid >= 1 && gid <= MAX_GID &&
+        (gid < visual.firstgid || gid >= visual.firstgid + VISUAL_COUNT),
+        'firstgid de Collision inválido ou sobreposto ao terreno.');
+    }
+    return Object.freeze({ format: hasCollision ? 'tiled-collision' : 'tiled-terrain' });
+  }
+
+  function validateTileset(ts, url, root, logical = false) {
+    const count = logical ? 1 : VISUAL_COUNT;
+    const name = logical ? 'Collision' : 'terrain';
+    const image = logical ? 'collision.png' : 'tileset.png';
+    check(ts?.type === 'tileset' && ts.tilewidth === 32 && ts.tileheight === 32 &&
+      ts.tilecount === count && ts.columns === count &&
+      ts.imagewidth === count * 32 && ts.imageheight === 32,
+      'dimensões ou contagem inválidas no tileset ' + name + '.');
     check((ts.margin ?? 0) === 0 && (ts.spacing ?? 0) === 0 &&
       !ts.tileoffset && !ts.tiles && !ts.transformations,
-      'margens, espaçamento, offsets, definições por tile e transformações não suportados.');
+      'configuração não suportada no tileset ' + name + '.');
+    if (logical) {
+      const allowed = ['type', 'version', 'tiledversion', 'name', 'tilewidth', 'tileheight',
+        'tilecount', 'columns', 'margin', 'spacing', 'image', 'imagewidth', 'imageheight'];
+      check(ts.name === 'collision' && Object.keys(ts).every(key => allowed.includes(key)),
+        'nome ou configuração inválida em collision.tsj.');
+    }
     const imageUrl = resource(ts.image, url, root, '.png');
-    check(imageUrl === new URL('tileset.png', root).href, 'use o tileset original nesta etapa.');
+    check(imageUrl === new URL(image, root).href, 'imagem esperada para ' + name + ' é ' + image + '.');
     return imageUrl;
   }
 
-  function convertTiled(map, tileset, legacy, tilesetUrl, root) {
+  function decodeLayer(layer, decode) {
+    return Array.from({ length: layer.height }, (_, y) =>
+      Array.from({ length: layer.width }, (_, x) => {
+        const gid = layer.data[y * layer.width + x];
+        check(Number.isInteger(gid) && gid >= 0 && gid <= MAX_GID,
+          layer.name + ' contém GID inválido ou transformado em (' + x + ', ' + y + ').');
+        return decode(gid);
+      }));
+  }
+
+  function convertLayers(map, tileset, legacy, tilesetUrl, root, logicalTileset) {
     validateLegacy(legacy);
-    check(map && map.type === 'map' && map.orientation === 'orthogonal' && map.infinite === false &&
-      map.width === 64 && map.height === 44 && map.tilewidth === 32 && map.tileheight === 32,
-      'Tiled deve ser ortogonal, finito, 64 × 44, tiles 32 × 32.');
-    check(map.renderorder === 'right-down', 'renderorder não suportado.');
-    check(!map.parallaxoriginx && !map.parallaxoriginy, 'origem de parallax não suportada.');
-    check(Array.isArray(map.tilesets) && map.tilesets.length === 1, 'use exatamente um tileset.');
-    const first = map.tilesets[0].firstgid;
-    check(Number.isInteger(first) && first >= 1 && first <= 0x0fffffff - 13, 'firstgid inválido.');
-    check(Array.isArray(map.layers) && map.layers.length === 1, 'use apenas a camada terrain.');
-    const layer = map.layers[0];
-    check(layer.type === 'tilelayer' && layer.name === 'terrain' && layer.width === 64 && layer.height === 44,
-      'camada terrain inválida.');
-    check((layer.x ?? 0) === 0 && (layer.y ?? 0) === 0 &&
-      (layer.offsetx ?? 0) === 0 && (layer.offsety ?? 0) === 0 &&
-      (layer.opacity ?? 1) === 1 && (layer.visible ?? true) === true &&
-      (layer.parallaxx ?? 1) === 1 && (layer.parallaxy ?? 1) === 1 && !layer.tintcolor &&
-      (!layer.blendmode || layer.blendmode === 'normal'), 'efeitos ou deslocamentos de camada não suportados.');
-    check(!layer.encoding && !layer.compression && !layer.chunks &&
-      Array.isArray(layer.data) && layer.data.length === 64 * 44,
-      'use 2816 GIDs em array JSON sem compressão.');
-    const ids = layer.data.map(gid => {
-      check(Number.isInteger(gid) && gid >= 0 && gid <= 0xffffffff, 'GID inválido.');
-      check((gid >>> 28) === 0, 'flips/rotações de tiles ainda não suportados.');
-      check(gid !== 0, 'GID 0 é vazio; pinte pavimento, não apague a célula.');
-      const id = gid - first;
-      check(id >= 0 && id < 14, 'GID fora do tileset.');
+    const imageUrl = validateTileset(tileset, tilesetUrl, root);
+    const [terrain, physical] = map.layers;
+    const [visual, logical] = map.tilesets;
+    const tiles = decodeLayer(terrain, gid => {
+      const id = gid - visual.firstgid;
+      check(id >= 0 && id < tileset.tilecount, 'GID vazio ou fora do tileset visual.');
       return id;
     });
-    const imageUrl = validateTileset(tileset, tilesetUrl, root);
-    const tiles = Array.from({ length: 44 }, (_, y) => ids.slice(y * 64, (y + 1) * 64));
-    return { map: { ...legacy, tiles }, imageUrl };
+    let collision;
+    if (physical) {
+      const logicalUrl = resource(logical.source, root, root, '.tsj');
+      validateTileset(logicalTileset, logicalUrl, root, true);
+      const mask = decodeLayer(physical, gid => {
+        check(gid === 0 || gid === logical.firstgid, 'GID fora do tileset Collision: ' + gid);
+        return gid !== 0;
+      });
+      collision = physics.copyMask(mask, map.width, map.height);
+    } else {
+      collision = physics.fromLegacy(tiles, map.width, map.height);
+    }
+    return { map: { ...legacy, tiles, collision }, imageUrl };
+  }
+
+  function convertTiled(map, tileset, legacy, tilesetUrl, root, logicalTileset) {
+    check(inspectStructure(map).format !== 'legacy', 'esperado mapa Tiled.');
+    return convertLayers(map, tileset, legacy, tilesetUrl, root, logicalTileset);
   }
 
   async function read(url, fetcher) {
@@ -100,23 +170,33 @@
     const root = new URL('assets/world/', options.baseUrl || document.baseURI);
     const fetcher = options.fetcher || fetch;
     if (source === 'legacy') {
-      return { map: validateLegacy(await read(new URL('lumen_map.json', root).href, fetcher)),
-        imageUrl: new URL('tileset.png', root).href };
+      const legacy = validateLegacy(await read(new URL('lumen_map.json', root).href, fetcher));
+      const collision = physics.fromLegacy(legacy.tiles, legacy.width, legacy.height);
+      return { map: { ...legacy, collision }, imageUrl: new URL('tileset.png', root).href };
     }
-    const mapUrl = new URL('lumen.tmj', root).href;
+
+    const { mapName = 'lumen.tmj' } = options;
+    const candidate = mapName === 'lumen_collision_candidate.tmj';
+    check(candidate || mapName === 'lumen.tmj', 'mapa Tiled não autorizado.');
+    const mapUrl = new URL(mapName, root).href;
     const map = await read(mapUrl, fetcher);
+    const { format } = inspectStructure(map);
+    check(format !== 'legacy', 'esperado mapa Tiled.');
+    check(!candidate || format === 'tiled-collision', 'Collision ausente no candidato.');
     check(Array.isArray(map.properties), 'referência blackoutLegacy ausente.');
-    const properties = map.properties.filter(p => p.name === 'blackoutLegacy');
+    const properties = map.properties.filter(p => p?.name === 'blackoutLegacy');
     check(properties.length === 1 && properties[0].type === 'file', 'blackoutLegacy deve ser uma propriedade file única.');
     const legacyUrl = resource(properties[0].value, mapUrl, root, '.json');
     check(legacyUrl === new URL('lumen_map.json', root).href, 'use metadados legados originais.');
-    check(Array.isArray(map.tilesets) && map.tilesets.length === 1, 'use exatamente um tileset.');
-    const ref = map.tilesets[0];
-    const tsUrl = ref.source ? resource(ref.source, mapUrl, root, '.tsj') : mapUrl;
-    const [legacy, ts] = await Promise.all([
-      read(legacyUrl, fetcher), ref.source ? read(tsUrl, fetcher) : Promise.resolve({ ...ref, type: 'tileset' })
+    const [visual, logical] = map.tilesets;
+    const tsUrl = visual.source ? resource(visual.source, mapUrl, root, '.tsj') : mapUrl;
+    const [legacy, ts, logicalTileset] = await Promise.all([
+      read(legacyUrl, fetcher),
+      visual.source ? read(tsUrl, fetcher) : { ...visual, type: 'tileset' },
+      logical ? read(resource(logical.source, mapUrl, root, '.tsj'), fetcher) : undefined
     ]);
-    return convertTiled(map, ts, legacy, tsUrl, root);
+    return convertLayers(map, ts, legacy, tsUrl, root, logicalTileset);
   }
-  window.BlackoutMaps = Object.freeze({ load, validateLegacy, convertTiled });
+
+  window.BlackoutMaps = Object.freeze({ load, validateLegacy, convertTiled, inspectStructure });
 })();
