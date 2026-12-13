@@ -132,3 +132,15 @@ Passaram 66 testes Node, 33 Python e 82 Chrome, total de **181 aprovações, zer
 A referência passou com 181 testes. A execução final passou com 66 Node, 33 Python e 83 Chrome, total de **182 aprovações, zero falhas e zero bloqueios**, além de oito inicializações. A exportação e reimportação multicamadas pelo Tiled 1.12.2 preservou as matrizes e metadados comparados. A campanha terminou em 833 quadros e o save v1 foi restaurado nas fases 3 e 4. Conforme relato do usuário, a inspeção manual no Tiled confirmou a composição e as configurações descritas no [encerramento da implementação 004](docs/ENCERRAMENTO_IMPLEMENTACAO_004.md). Opacidade 0% foi verificada automaticamente.
 
 O DEF-004 está corrigido. DEF-001, DEF-002, DEF-003, VIS-001 e PERF-001 permanecem registrados. A implementação 005 não foi iniciada.
+
+## Implementação 005-A — diagnóstico de múltiplos tilesets
+
+**Aprovada.** O [diagnóstico e contrato proposto](docs/ARQUITETURA_TILESETS_005.md) registra o atlas atual, os consumidores de `map.tiles`, a resolução segura de GIDs e a proposta de catálogo por identidade e índice local. O contrato contempla atlas diferentes na mesma camada, mantém a física independente e exige migrar os consumidores antes de habilitar mapas mistos na produção. As etapas 005-B a 005-G foram planejadas sem implementação nesta fase.
+
+A execução atual passou em **66 testes Node, 33 Python e 83 Chrome**, total de 182 aprovações, zero falhas e zero bloqueios. As oito inicializações, a integração Tiled e o round trip multicamadas temporário também passaram. A campanha e o save v1 foram verificados com armazenamento isolado. Código, mapas, ferramentas e recursos permaneceram intactos.
+
+## Implementação 005-B — conversão experimental de múltiplos tilesets
+
+**Aprovada.** `BlackoutMaps.convertExperimental` valida um catálogo controlado, intervalos gráficos e físico, e produz uma tabela central com identidade de atlas e índice local. As matrizes gráficas usam índices normalizados ou `null`, sem projeção ambígua para `map.tiles`. A carga padrão do jogo rejeita mapas mistos antes de iniciar. Os mapas anteriores e o renderizador permanecem compatíveis. O [contrato e exemplo](docs/ARQUITETURA_TILESETS_005.md#implementação-005-b--contrato-experimental-efetivo) registram limites e preparação da 005-C.
+
+A referência teve 182 testes aprovados. A execução final passou com **77 Node, 33 Python e 83 Chrome**, total de **193 aprovações, zero falhas e zero bloqueios**. As oito verificações de inicialização anteriores e a rejeição adicional do mapa misto passaram no navegador. Integração Tiled, campanha e save v1 passaram. A exportação realizada cobre os formatos anteriores. Os dois atlas experimentais são dados sintéticos e não foram adicionados aos assets oficiais. A 005-C não foi iniciada.

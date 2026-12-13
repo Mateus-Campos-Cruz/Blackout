@@ -86,6 +86,8 @@
       hasCollision = layer.name === 'Collision';
     }
 
+    check(!Array.isArray(map.tilesets) || map.tilesets.length <= 2,
+      'cada camada requer o tileset correspondente; múltiplos tilesets experimentais não estão habilitados na produção.');
     check(Array.isArray(map.tilesets) && map.tilesets.length === (hasCollision ? 2 : 1),
       'cada camada requer o tileset correspondente.');
     const [visual, logical] = map.tilesets;
@@ -183,6 +185,127 @@
     return convertLayers(map, tileset, legacy, tilesetUrl, root, logicalTileset);
   }
 
+
+  // Controlled experimental catalog. No file or map can add entries to it.
+  const EXPERIMENTAL_ATLASES = Object.freeze({
+    'lumen.tsj': Object.freeze({ id: 'lumen', name: 'lumen', image: 'tileset.png' }),
+    'tilesets/experimental_a.tsj': Object.freeze({ id: 'experimental_a', name: 'experimental_a', image: 'experimental_a.png' }),
+    'tilesets/experimental_b.tsj': Object.freeze({ id: 'experimental_b', name: 'experimental_b', image: 'experimental_b.png' })
+  });
+
+  function freezeJSON(value) {
+    if (value && typeof value === 'object') {
+      for (const child of Object.values(value)) freezeJSON(child);
+      Object.freeze(value);
+    }
+    return value;
+  }
+
+  function convertExperimental(map, descriptors, legacy, baseUrl) {
+    check(map && Array.isArray(map.tilesets) && descriptors && typeof descriptors === 'object',
+      'tilesets experimentais inválidos.');
+    const root = new URL('assets/world/', baseUrl);
+    const refs = map.tilesets;
+    check(refs.length >= 2 && refs.length <= 4, 'quantidade de tilesets experimentais inválida.');
+    const seen = new Set(), registry = [];
+    for (const ref of refs) {
+      check(ref && typeof ref.source === 'string' &&
+        Object.keys(ref).every(k => k === 'source' || k === 'firstgid'),
+        'referência de tileset experimental inválida.');
+      const source = ref.source;
+      resource(source, root, root, '.tsj');
+      const physical = source === 'collision.tsj';
+      const known = EXPERIMENTAL_ATLASES[source];
+      check(physical || Object.hasOwn(EXPERIMENTAL_ATLASES, source),
+        'tileset experimental não autorizado.');
+      const identity = physical ? 'collision' : known.id;
+      check(!seen.has(identity), 'identidade de tileset duplicada.');
+      seen.add(identity);
+      check(Object.hasOwn(descriptors, source), 'descritor de tileset ausente: ' + source);
+      const ts = descriptors[source];
+      check(ts && typeof ts === 'object' && ts.type === 'tileset' &&
+        ts.name === (physical ? 'collision' : known.name) &&
+        ts.tilewidth === 32 && ts.tileheight === 32 &&
+        Number.isSafeInteger(ts.tilecount) && ts.tilecount > 0 && ts.tilecount <= 4096 &&
+        Number.isSafeInteger(ts.columns) && ts.columns > 0 && ts.columns <= ts.tilecount && ts.columns <= 256 &&
+        Number.isSafeInteger(ts.imagewidth) && Number.isSafeInteger(ts.imageheight) &&
+        ts.imagewidth === ts.columns * 32 &&
+        ts.imageheight === Math.ceil(ts.tilecount / ts.columns) * 32 &&
+        (ts.margin ?? 0) === 0 && (ts.spacing ?? 0) === 0 &&
+        !ts.tileoffset && !ts.tiles && !ts.transformations &&
+        (ts.properties === undefined || Array.isArray(ts.properties)),
+        'descritor de tileset inválido: ' + identity);
+      if (physical) {
+        validateTileset(ts, new URL(source, root).href, root, true);
+        check(ts.tilecount === 1 && ts.columns === 1, 'tileset Collision inválido.');
+      } else if (identity === 'lumen') {
+        check(ts.tilecount === VISUAL_COUNT && ts.columns === VISUAL_COUNT, 'tileset terrain inválido.');
+      }
+      const tsUrl = new URL(source, root);
+      const image = resource(ts.image, tsUrl, root, '.png');
+      check(image === new URL(physical ? 'collision.png' : known.image, tsUrl).href,
+        'imagem de tileset não autorizada.');
+      check(Number.isSafeInteger(ref.firstgid) && ref.firstgid > 0 &&
+        ref.firstgid <= MAX_GID && ts.tilecount - 1 <= MAX_GID - ref.firstgid,
+        'intervalo GID inválido.');
+      registry.push(Object.freeze({
+        id: identity, name: ts.name, type: physical ? 'logical' : 'graphic',
+        source, imageUrl: image, firstgid: ref.firstgid, tilecount: ts.tilecount,
+        columns: ts.columns, tilewidth: 32, tileheight: 32,
+        imagewidth: ts.imagewidth, imageheight: ts.imageheight, margin: 0, spacing: 0,
+        properties: freezeJSON(JSON.parse(JSON.stringify(ts.properties ?? [])))
+      }));
+    }
+    check(seen.has('lumen') && seen.has('collision'), 'terrain e Collision obrigatórios.');
+    const ranges = [...registry].sort((a,b) => a.firstgid - b.firstgid);
+    for (let i = 1; i < ranges.length; i++)
+      check(ranges[i-1].firstgid + ranges[i-1].tilecount <= ranges[i].firstgid,
+        'intervalos GID sobrepostos ou duplicados.');
+    const visual = registry.find(t => t.id === 'lumen');
+    const logical = registry.find(t => t.id === 'collision');
+    // Reuse the full production map and layer structural checks.
+    const structure = inspectStructure({ ...map, tilesets: [
+      { firstgid: visual.firstgid, source: 'lumen.tsj' },
+      { firstgid: logical.firstgid, source: 'collision.tsj' }
+    ] });
+    check(structure.format === 'tiled-collision', 'Collision ausente no mapa físico.');
+    check(Array.isArray(map.properties), 'referência blackoutLegacy ausente.');
+    const props = map.properties.filter(p => p?.name === 'blackoutLegacy');
+    check(props.length === 1 && props[0].type === 'file' &&
+      resource(props[0].value, root, root, '.json') === new URL('lumen_map.json', root).href,
+      'metadados legados inválidos.');
+    validateLegacy(legacy);
+
+    // Catalog contains every declared graphical tile, sorted by stable identity.
+    const catalog = [], offsets = new Map();
+    for (const tileset of registry.filter(t => t.type === 'graphic').sort((a,b) => a.id < b.id ? -1 : a.id > b.id ? 1 : 0)) {
+      offsets.set(tileset.id, catalog.length);
+      for (let localId = 0; localId < tileset.tilecount; localId++)
+        catalog.push(Object.freeze({ tilesetId: tileset.id, localId }));
+    }
+    function resolve(gid, type) {
+      check(Number.isSafeInteger(gid) && gid > 0 && gid <= MAX_GID, 'GID inválido ou transformado.');
+      const tile = ranges.find(t => gid >= t.firstgid && gid < t.firstgid + t.tilecount);
+      check(tile && tile.type === type, 'GID fora do intervalo autorizado: ' + gid);
+      const localId = gid - tile.firstgid;
+      return type === 'graphic' ? offsets.get(tile.id) + localId : localId;
+    }
+    const graphicLayers = Object.freeze(map.layers.filter(layer => layer.name !== 'Collision').map(layer => {
+      const tiles = decodeLayer(layer, gid => {
+        if (gid === 0 && layer.name !== 'terrain') return null;
+        return resolve(gid, 'graphic');
+      });
+      return Object.freeze({ name: layer.name, order: GRAPHICS.indexOf(layer.name),
+        width: layer.width, height: layer.height, visible: layer.visible ?? true,
+        opacity: layer.opacity ?? 1, tiles });
+    }));
+    const physical = map.layers.find(layer => layer.name === 'Collision');
+    const mask = decodeLayer(physical, gid => gid === 0 ? false : (resolve(gid, 'logical'), true));
+    return Object.freeze({ experimental: true, tilesets: Object.freeze(registry),
+      tileCatalog: Object.freeze(catalog), graphicLayers,
+      collision: physics.copyMask(mask, map.width, map.height) });
+  }
+
   async function read(url, fetcher) {
     const response = await fetcher(url, { cache: 'no-store', redirect: 'error' });
     check(response.ok, `falha HTTP ${response.status} em ${url}.`);
@@ -215,6 +338,8 @@
       ? new URL('../../tests/fixtures/lumen_terrain.tmj', root)
       : new URL(mapName, root);
     const map = await read(mapUrl.href, fetcher);
+    check(!Array.isArray(map.tilesets) || map.tilesets.length <= 2,
+      'múltiplos tilesets experimentais não estão habilitados na produção.');
     const { format } = inspectStructure(map);
     check(format !== 'legacy', 'esperado mapa Tiled.');
     check(format === expected, expected === 'tiled-collision'
@@ -234,5 +359,5 @@
     return convertLayers(map, ts, legacy, tsUrl, root, logicalTileset);
   }
 
-  window.BlackoutMaps = Object.freeze({ load, loadTerrain, validateLegacy, convertTiled, inspectStructure });
+  window.BlackoutMaps = Object.freeze({ load, loadTerrain, validateLegacy, convertTiled, convertExperimental, inspectStructure });
 })();

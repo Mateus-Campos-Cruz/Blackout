@@ -140,6 +140,9 @@ def browser_tests(root, profiles):
         ("referência insegura", {tmj: data({**raw, "tilesets": [raw["tilesets"][0],
             {**raw["tilesets"][1], "source": "../collision.tsj"}]})}, "referência ao tileset Collision"),
         ("TSJ indisponível", {tsj: None}, "HTTP 404"),
+        ("mapa misto bloqueado", {tmj: data({**raw, "tilesets": raw["tilesets"] +
+            [{"firstgid": 40, "source": "tilesets/experimental_a.tsj"}]})},
+            "tilesets experimentais não estão habilitados"),
     ]
     with serve(root) as server:
         for name, changes, expected in cases:

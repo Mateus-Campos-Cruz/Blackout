@@ -1,0 +1,244 @@
+# Arquitetura de múltiplos tilesets — 005-A
+
+## 1. Resumo executivo
+
+Este documento diagnostica o commit `300f9b2` e propõe contratos para a 005. O suporte descrito como futuro não está implementado. A proposta permite tiles de atlas diferentes na mesma camada sem usar `firstgid` como identidade permanente. A conversão será feita na carga e as células apontarão para uma tabela central normalizada. A física continuará independente.
+
+Ambiente observado. Node.js 24.14.0, Python 3.11.9 na `.venv`, pip 24.0, setuptools 65.5.0, Tiled 1.12.2 e Chrome 158.0.8127.109. Os testes utilizam bibliotecas padrão, Node e ferramentas já instaladas, sem pacote adicional do projeto. As pastas existentes de assets incluem `world`, `sprites` e `atlases`. Os atlas de personagens e inimigos existentes não foram inspecionados como arte final de cenário.
+
+A referência foi executada nesta etapa. Passaram 66 testes Node, 33 Python e 83 Chrome, total de 182, zero falhas e zero bloqueios. Passaram também oito verificações de inicialização, integração Tiled, migração histórica e exportação e reimportação multicamadas. O teste de mapa ampliado confirmou 2.816 células e a campanha restaurou o save v1.
+
+## 2. Arquitetura atual
+
+O oficial é `assets/world/lumen.tmj`, ortogonal finito de 64 × 44 células de 32 × 32. Contém `terrain` e `Collision`. O adaptador aceita as camadas opcionais `details`, `structures` e `foreground`. As quatro camadas gráficas compartilham o único atlas visual. `map.tiles` é a mesma matriz de terreno em `map.graphicLayers`. `map.collision` é uma máscara booleana separada. O legado é carregado explicitamente e fornece metadados do gameplay.
+
+## 3. Inventário dos tilesets existentes
+
+| Arquivo | Papel | Firstgid no oficial | Tiles / colunas | Tile | Imagem real | Margem / espaçamento |
+| --- | --- | ---: | --- | --- | --- | --- |
+| `lumen.tsj` | Gráfico `lumen` | 1 | 14 / 14 | 32 × 32 | `tileset.png`, 448 × 32 | 0 / 0 |
+| `collision.tsj` | Lógico `collision` | 15 | 1 / 1 | 32 × 32 | `collision.png`, 32 × 32 | 0 / 0 |
+
+Os tamanhos de imagem foram lidos dos cabeçalhos PNG locais. Ambos os TSJ referenciam suas imagens por caminhos relativos. O oficial tem propriedade `blackoutLegacy` com `lumen_map.json`. A referência histórica `tests/fixtures/lumen_terrain.tmj` usa apenas `lumen.tsj` com firstgid 1. O legado JSON tem 64 × 44 e índices locais, sem tabela Tiled de tilesets. Os TSJ atuais não declaram margem ou espaçamento diferentes de zero.
+
+O adaptador aceita o tileset visual externo autorizado ou a forma visual incorporada com a imagem esperada. Exige o tileset lógico externo específico, um atlas de 14 peças em uma linha e um lógico de uma peça. Rejeita margens, espaçamento, transformações e configurações de tile não suportadas. Essas são restrições de runtime, não uma lista completa de recursos do editor Tiled.
+
+## 4. Diagnóstico do carregamento
+
+`BlackoutMaps.load()` chama `loadWorld` com o contrato físico obrigatório e solicita `lumen.tmj`. `loadTerrain()` seleciona explicitamente a referência de uma camada. `load('legacy')` carrega o JSON legado e gera sua máscara de compatibilidade. `loadWorld` valida `blackoutLegacy`, carrega JSON legado, TSJ visual e TSJ lógico em paralelo e usa `convertLayers`. O visual incorporado é transformado em objeto equivalente. `read` exige resposta HTTP bem-sucedida e recusa redirecionamentos.
+
+`resource` exige caminho relativo, mesma origem, diretório de mundo permitido e extensão esperada. Proíbe traversal, barra invertida, escape percentual, query, fragmento e esquema no caminho. `validateTileset` exige caminhos e nomes de imagens específicos. `boot` chama `loadImg` em paralelo para o atlas e sprites, armazena resultados em `assets` por URL, seleciona `tilesImage` e exige imagem visual decodificada de 448 × 32. Uma falha bloqueia o menu. Falhas individuais de sprites retornam `null`, comportamento a avaliar separadamente.
+
+O leitor operacional valida assinatura PNG, marcador IHDR e dimensões do cabeçalho. Isso não comprova a decodificação integral de PNG. O navegador decodifica a imagem visual via `Image.onload` e verifica `naturalWidth` e `naturalHeight`. A imagem lógica é verificada pelo leitor operacional, mas não é carregada para renderização pelo jogo.
+
+## 5. Diagnóstico do renderizador
+
+`drawGraphicLayer` usa `tilesImage` e calcula origem `(id*32,0)`, logo pressupõe um atlas em linha. Preserva `null`, opacidade e estado Canvas. `drawWorld` fornece o recorte e a câmera e desenha camadas inferiores, elementos procedurais e `foreground`. `drawHUD` e `render` usam `map.tiles` para mapas de interface. Não existe seleção de imagem por célula.
+
+## 6. Mapeamento das funções afetadas
+
+| Função e localização atual | Responsabilidade e dependência | Alteração futura recomendada |
+| --- | --- | --- |
+| `resource`, `map-adapter.js:38` | Restringe caminhos locais | Generalizar para diretório autorizado e identidades canônicas sem enfraquecer validação |
+| `inspectStructure`, 65 | Camadas, ordem e exatamente um visual mais lógico | Classificar descritores por papel, validar unicidade e faixas de todos os tilesets |
+| `validateTileset`, 109 | TSJ de uma linha e imagens fixas | Validar cada atlas e seus metadados, mantendo o lógico separado |
+| `decodeLayer`, 131 | Confere GID e chama conversor | Resolver faixas na carga e rejeitar lacunas, flags e papel incorreto |
+| `graphicDescriptor`, 141 | Fixa `tileset: 'lumen'` | Associar células à tabela central em vez de um atlas por camada |
+| `convertLayers`, 146 e `convertTiled`, 181 | Convertem IDs locais e máscara | Normalizar pares atlas/índice em cada célula, preservando contratos antigos por modo explícito |
+| `read`, 186 e `loadWorld`, 200 | Fetch seguro, TSJs e legado | Carregar todos os TSJs e descrever imagens sem fallback |
+| `loadImg`, `game.js:17`, `boot`, 138 | Cria imagens e inicia jogo | Registro de imagens deduplicado, validação obrigatória e erro por recurso |
+| `drawGraphicLayer`, 79 | Recorte, alpha e único atlas | Resolver entrada normalizada e usar coluna e linha do atlas já carregado |
+| `drawWorld`, 92 | Ordem e substituição visual do portão | Preservar ordem e identificar explicitamente o atlas da peça de substituição |
+| `drawHUD`, 122 e `render`, 129 | Minimapa e ampliado por índices locais | Usar categoria semântica ou tabela por identidade de atlas e índice |
+| `readMap`, `tools/read-map.js:12` | Executa adaptador e valida cabeçalhos | Transportar todos os TSJs e PNGs autorizados e expor identidades das células |
+| `read_map`, `compare_full`, `tools/validate_map.py` | Ponte Node e comparação | Comparar identidade e índice normalizados, sem duplicar regras GID |
+
+## 7. Limitações atuais
+
+O par de referências Tiled é posicional. `inspectStructure` exige exatamente dois tilesets no oficial. `validateTileset` aceita apenas 14 colunas visuais. `graphicDescriptor` nomeia `lumen` para a camada inteira. As matrizes atuais guardam apenas números locais, insuficientes para distinguir dois atlas. `tools/read-map.js` só fornece três JSON de recurso e verifica dois PNG fixos. Os scripts exportam dois TSJ com nomes fixos.
+
+## 8. Contrato proposto de múltiplos tilesets
+
+Permitir um ou mais atlas gráficos PNG e exatamente um tileset lógico no oficial. Uma camada pode misturar células de qualquer atlas gráfico. As camadas mantêm nomes, ordem, dimensões, visibilidade e opacidade da 004. O lógico permanece separado, com intervalo validado e exclusivamente associado a Collision.
+
+Cada descritor de atlas terá identidade estável, nome, caminho TSJ canônico ou identidade incorporada, caminho PNG canônico, `firstgid` daquela instância do mapa, `tilecount`, `columns`, dimensões de tile e imagem, margem e espaçamento. O registro deve verificar dimensões e faixas antes de disponibilizar o mapa. O valor `firstgid` pertence à instância de mapa e pode mudar.
+
+## 9. Identidade dos tilesets
+
+Proposta inicial. Um identificador estável explícito e único em catálogo controlado aponta para um caminho de TSJ canônico relativo à raiz permitida. O nome legível é metadado, não é suficiente como chave. A forma incorporada histórica recebe identidade reservada equivalente a `lumen` somente após verificar seu conteúdo e imagem. O tileset lógico usa identidade reservada distinta. Rejeitar IDs duplicados com conteúdo ou papéis conflitantes e referências canônicas duplicadas incompatíveis. Renomear ou mover um TSJ exige migração explícita do catálogo, não deve alterar silenciosamente a identidade.
+
+## 10. Resolução de GIDs
+
+Na carga, validar números inteiros sem flags, positivos e até `0x0fffffff`. GID zero é vazio. Resolver todos os descritores, classificá-los por identidade e papel e calcular intervalos fechados `[firstgid, firstgid + tilecount - 1]`, conferindo limite e overflow. Ordenar uma cópia por `firstgid`, independentemente da ordem de declaração. Rejeitar firstgids duplicados, faixas sobrepostas e intervalos que excedam o limite.
+
+Para cada GID não zero, localizar o intervalo cujo início é o maior não superior ao GID e verificar também seu fim. GIDs em lacunas ou acima do último fim são inválidos. Em camadas gráficas, rejeitar o intervalo lógico. Em Collision, aceitar somente vazio ou os valores físicos autorizados pelo contrato. O lógico pode estar entre faixas gráficas. Testar primeiro e último GID de cada faixa, lacunas e firstgids alternativos. Resolver uma vez ao converter o mapa, não durante cada quadro.
+
+## 11. Representação interna das células
+
+Objetos por célula `{tilesetId, localId}` são claros e fáceis de inspecionar, mas multiplicam objetos em mapas grandes. Matrizes paralelas de índices de atlas e índices locais reduzem objetos, mas exigem sincronização e sentinelas coerentes. Números locais sem um registro central são ambíguos. Recomenda-se uma tabela central de tiles normalizados e matrizes com chaves dessa tabela ou `null`.
+
+```js
+// Conceito futuro, sem implementação.
+world.tilesets = {
+  lumen: { id: 'lumen', imageUrl: '...', columns: 14, tileWidth: 32, tileHeight: 32 },
+  detalhes: { id: 'detalhes', imageUrl: '...', columns: 8, tileWidth: 32, tileHeight: 32 }
+};
+world.tileCatalog = [
+  { tilesetId: 'lumen', localId: 0 },
+  { tilesetId: 'detalhes', localId: 0 }
+];
+layer.cells[y][x] = null; // vazio
+layer.cells[y][x] = 0;    // entrada 0 do catálogo, tile local 0 de lumen
+layer.cells[y][x] = 1;    // entrada 1, tile local 0 de detalhes
+```
+
+A tabela é construída uma vez, pode compartilhar entradas entre células e ser congelada. O índice normalizado só tem significado junto ao catálogo. Preservar `null` explicitamente e nunca usar teste de falsidade para identificar vazio. O custo de indirection e memória deve ser medido. O exemplo não determina se a tabela incluirá todos os tiles declarados ou apenas os usados. Essa decisão deve manter a igualdade semântica estável por identidade e índice, e não pelo número de entrada atribuído na carga.
+
+## 12. Compatibilidade com map.tiles
+
+Hoje `drawWorld`, `drawHUD` e `render` dependem de índices locais de `map.tiles`. Os testes de conversão, comparação histórica, gerador, Chrome e mapas de interface também os utilizam. Manter uma projeção numérica somente para mapas que usem exclusivamente o atlas histórico. Ela não pode representar de forma segura terreno com dois atlas que tenham o mesmo índice local.
+
+Na migração, a entrada pública de produção deve continuar rejeitando mapas multitileset até carregamento, renderização e mapas de interface serem migrados juntos. A 005-B pode disponibilizar um modo experimental explícito para testes, mantendo o caminho oficial anterior. Não produzir fallback nem projeção numérica ambígua para um terreno misto. Antes de permitir esse formato em produção, migrar todos os consumidores para a identidade normalizada ou uma projeção semântica explícita. Manter mapas legado e de uma camada em testes.
+
+## 13. Minimapa e mapa ampliado
+
+`drawHUD` amostra terreno e associa IDs locais 2, 3 e 4 a cores. `render` percorre as 2.816 células e associa também o ID 6. A correção DEF-004 fornece largura e altura de 7 px. Atualmente ambos usam somente `map.tiles` e marcador do jogador. Não compõem as camadas opcionais e não derivam aparência de Collision.
+
+Proposta. Definir categoria ou cor semântica por par `(tilesetId, localId)`, usando propriedades Tiled validadas ou catálogo versionado. Uma tabela específica de `lumen` preservará exatamente as cores históricas, inclusive as diferenças entre as duas interfaces. Para tile sem categoria, usar cor neutra definida no contrato e registrar a ausência no validador. Não interpretar local ID igual de outro atlas como se fosse `lumen`. Preservar marcadores, controles e 2.816 retângulos no mapa atual. Novas camadas não entram automaticamente.
+
+## 14. Tratamentos especiais do portão
+
+`drawGraphicLayer` substitui a célula de terreno em (34,18) pelo índice local 0 quando `game.gateOpen`, independentemente do ID visual anterior. O portão e o interruptor são também desenhados por primitivas. A máscara dinâmica e a exceção do laser são físicas e devem permanecer no modelo atual.
+
+No novo contrato, representar a peça de substituição explicitamente como `(lumen, 0)` ou outro recurso configurado e validado. Não atribuir 0 ao atlas encontrado na célula, pois outro atlas pode ter um tile 0 diferente. Preservar a condição por posição e estado no mapa existente. O minimapa e o ampliado conservam sua política atual baseada no terreno. Não mover objetos procedurais para tiles sem migração explícita.
+
+## 15. Gerenciamento de imagens
+
+Criar um registro central por identidade, com metadados e referência à imagem já carregada. Deduplicar por URL canônica quando identidades diferentes compartilham PNG, mantendo seus metadados separados. Resolver TSJs e PNGs autorizados, iniciar carregamento assíncrono e aguardar todos os recursos obrigatórios antes de liberar o jogo. Recusar HTTP, redirecionamento, decodificação ou dimensões inválidas com erro que identifique o tileset e mantenha o menu bloqueado. Não usar atlas histórico como fallback.
+
+Dimensionar memória em função de imagens efetivamente carregadas e versões decodificadas, evitando duplicar imagens. Não estimar memória apenas pelo tamanho comprimido do PNG. Usar o navegador para confirmar decodificação real e `naturalWidth/naturalHeight`; o leitor local também verificará cabeçalho e dimensões, sem alegar que isso prova integridade integral.
+
+## 16. Renderização de atlas
+
+Para cada célula não nula, buscar uma entrada do catálogo e o atlas carregado, sem pesquisar intervalos GID no quadro. Para índice local `i` e `columns` positivas, `col=i % columns` e `row=Math.floor(i/columns)`. Com margem e espaçamento zero, origem é `(col*32,row*32)`. O destino continua 32 × 32 no mundo. Se margem e espaçamento forem futuramente aceitos, origem deverá incluir `margin + col*(32+spacing)` e equivalente vertical, com validação explícita.
+
+Preservar câmera, recorte, ordem, `save/restore`, alpha e `imageSmoothingEnabled=false`. Não agrupar por atlas de modo que altere a ordem visual ou a interação com entidades. Atlas em múltiplas linhas exigem conferir se cada retângulo de origem cabe na imagem e se `tilecount` e `columns` são coerentes.
+
+## 17. Segurança e validação
+
+Continuar recusando esquemas e origens não autorizados, traversal, referências com query ou fragmento, escapes e recursos fora do diretório permitido. A ampliação para subdiretórios deve validar a URL final normalizada e também o caminho real local, sem seguir links para fora da raiz. O leitor deve usar uma lista de recursos derivados de TSJs validados, não abrir caminhos arbitrários vindos do mapa.
+
+Rejeitar identidades conflitantes, recursos ausentes, TSJs e imagens inválidos, duplicidades, intervalos sobrepostos, GIDs transformados e dados corrompidos antes da inicialização. Não usar fallback visual. Limitar contagens, dimensões e tamanhos por parâmetros justificados na implementação para evitar alocação não controlada. Não reduzir proteções do navegador.
+
+## 18. Independência física
+
+Nenhum atlas gráfico define solidez no oficial. Collision usa seu tileset lógico e o módulo `collision.js`. Adicionar, remover ou reordenar atlas gráficos, mudar suas faixas, visibilidade ou opacidade não muda a máscara. GIDs físicos são recusados nas camadas gráficas e vice-versa. Mapas legados mantêm sua derivação histórica somente nos modos explícitos de compatibilidade.
+
+## 19. Integração operacional
+
+`tools/read-map.js` executa o adaptador em VM, fornece recursos por lista fixa e checa cabeçalhos de dois PNG. Deverá fornecer cada TSJ e imagem validada e retornar identidade por célula. `tools/validate_map.py` compara matrizes e metadados já normalizados. Deverá comparar pares estáveis de identidade e índice, incluindo dois atlas com mesmo índice local, independentemente de firstgid e de índices internos do catálogo.
+
+`validate-lumen.ps1` delega ao Python. `export-lumen.ps1` escolhe entre `lumen` e `collision`. `test-integration.ps1` copia e reimporta seis nomes fixos. Na 005-E deverão descobrir recursos a partir do registro validado, exportar todos os TSJs necessários para um diretório temporário e comparar conteúdo, identidades e propriedades. O transporte deve continuar confinado. `generate-collision.js` e `rehearse_promotion.py` preservam a migração histórica e não devem recalcular máscaras de mapas artísticos. `create-multilayer-example.js` terá fixture separada para novos atlas, sem sobrescrita.
+
+Manter operações distintas de validação individual, round trip e comparação histórica. O primeiro não exige igualdade com o legado.
+
+## 20. Pipeline de assets
+
+Organização proposta, sujeita à compatibilidade dos caminhos existentes. Manter `assets/world/lumen.tsj` e `tileset.png` como atlas histórico. Para novas peças, usar `assets/world/tilesets/<regiao>/<categoria>/` com PNG, TSJ e catálogo revisado de IDs locais, sem mover recursos atuais. Categorias iniciais são terrenos, detalhes, construções, coberturas e objetos ambientais.
+
+Usar nomes estáveis, minúsculos e descritivos. Associar identidade imutável ao TSJ e manter PNG e metadados versionados juntos. Reservar IDs antigos e acrescentar peças sem reorganizar índices já usados. Alterações incompatíveis devem gerar nova identidade ou migração verificável de mapas. A referência `reference/Prancha de Desenvolvimento Ambiental Lúmen.png` está disponível localmente. Sua presença não comprova que os assets finais estejam prontos.
+
+Entregar tiles finais de 32 × 32 px, mesmo quando compostos artisticamente com submódulos de 16 × 16. Usar PNG sem antialiasing, transparência onde necessário, perspectiva top-down ortogonal, escala coerente com personagens e identidade cyberpunk de Lúmen. Verificar visualmente a arte e o encaixe antes de integrá-la.
+
+## 21. Desempenho
+
+A carga de mais imagens aumenta latência e memória decodificada. Deduplicar URLs e aguardar carregamento em paralelo com limite razoável. A resolução de intervalos acontece uma vez. Por quadro, reutilizar catálogo, imagens e recorte, ignorando vazios e camadas ocultas. Medir também o custo de alternar atlas sem mudar ordem. Comparar desktop e dispositivos móveis reais antes de garantir desempenho.
+
+As medições locais da 004-C, de 2,21 ms com uma camada e 6,81 ms com quatro preenchidas, incluem instrumentação e não garantem FPS. Não introduzir WebGL, workers, OffscreenCanvas, cache complexo ou biblioteca adicional sem evidência.
+
+## 22. Estratégia de testes
+
+Criar fixtures temporárias com dois ou mais atlas na mesma camada, quantidades de colunas e linhas distintas e IDs locais 0 iguais em atlas diferentes. Testar primeiro e último GID, lacunas, sobreposição, duplicidade, firstgid alternativo e lógico entre faixas. Verificar `null`, transformações, recursos ausentes ou corrompidos, dimensões e caminhos inseguros.
+
+No Canvas, conferir imagem e retângulo de origem por pixel, câmera, visibilidade, opacidade, estado restaurado, portão e ordem. Testar categorias do minimapa e ampliado sem confundir atlas, incluindo as 2.816 células do oficial. Alterar só arte e provar física inalterada. Repetir campanha e save v1 em memória. No Tiled, exportar todos os TSJs, reimportar e comparar pares estáveis mesmo com firstgids diferentes. Adicionar testes negativos por atlas e propriedades.
+
+Para regressão visual, comparar quadros controlados do código futuro com `game.js` do commit `300f9b2` no mesmo navegador, mantendo a referência de 004-C existente intacta. Comparar pixels e explicar qualquer mudança autorizada. Um snapshot novo deve ser claramente identificado e preservado como fixture de teste, sem substituir o histórico.
+
+## 23. Planejamento das etapas 005-B a 005-G
+
+| Etapa | Objetivo, escopo e arquivos prováveis | Dependências, riscos, testes e aceite |
+| --- | --- | --- |
+| 005-B | Resolver TSJs, faixas GID e tabela central em `map-adapter.js`, com testes do adaptador e transporte isolado. | Após 005-A. Modo experimental explícito, produção rejeita mapas mistos até os consumidores estarem prontos. Testar faixas, lógico entre atlas, segurança e formatos antigos. Aceite exige ausência de ambiguidade e física intacta. Recuperação em commit de segurança anterior. |
+| 005-C | Registro de imagens e carga em `game.js`, testes de inicialização. | Depende de B. Manter atlas único oficial e falhar com recurso obrigatório ausente. Testar HTTP, decodificação, dimensões e deduplicação. Aceite exige boot antigo e isolamento de save. Criar ponto de recuperação após B. |
+| 005-D | Migrar `drawGraphicLayer`, portão e consumidores de mapas de interface para catálogo e categorias. | Depende de B e C. Testar atlas na mesma camada, várias linhas, alpha, câmera e cor semântica, além de equivalência visual e campanha. Aceite exige consumidores coordenados antes de habilitar terreno misto. Criar ponto de recuperação após C. |
+| 005-E | Atualizar leitor, validador Python, scripts de exportação, integração e testes Tiled. | Depende de B a D. Validar cada TSJ, transporte confinado e round trip semântico com firstgids alterados. Aceite exige comparação por identidade e índice e preservação dos comandos históricos. Criar ponto de recuperação após D. |
+| 005-F | Integrar experimentalmente um primeiro atlas artístico validado em mapa temporário e documentação do pipeline. | Depende de E e de recursos efetivamente disponíveis e aprovados. Testar encaixe, escala, aparência, colisões e portão. Não alterar o oficial sem autorização própria. Aceite exige inspeção e regressões documentadas. Criar ponto de recuperação após E. |
+| 005-G | Auditoria final, suítes completas, campanha, Tiled, integridade e preparação para versionamento. | Depende das etapas anteriores. Verificar legado, save v1, segurança e referências do usuário. Aceite exige resultados reais, riscos documentados e revisão de arquivos. Criar ponto de recuperação antes de publicar. |
+
+## 24. Riscos e decisões arquiteturais
+
+Um índice local não identifica o atlas. A posição do tileset na lista não é identidade. Firstgids podem mudar sem mudar a cena. Projeções antigas não podem ocultar atlas mistos. O gerenciador deve rejeitar falhas antes do gameplay, inclusive imagens que têm cabeçalho plausível mas não decodificam. Identidades de paths podem mudar ao mover arquivos, por isso o catálogo exige migração explícita. O tile visual especial do portão deve apontar para o atlas histórico. A ordenação fixa de `foreground` ainda pode cobrir marcadores e efeitos.
+
+## 25. Critérios de aceitação
+
+A 005-B deve identificar corretamente pelo menos dois atlas na mesma camada, com firstgids e ordem variáveis, rejeitar sobreposição, lacunas usadas, GIDs físicos em arte e referências inseguras, preservar `null` e ID local 0, manter os mapas históricos e a máscara, e bloquear o uso de mapas mistos na produção até os consumidores estarem preparados. Deve possuir testes efetivamente executados e um ponto de recuperação.
+
+A 005 completa também exige carga segura de imagens, atlas em múltiplas linhas, mapas de interface por identidade, portão, pixels de regressão, campanha, save v1 e exportação e reimportação de todos os recursos, com zero regressões bloqueantes.
+
+## 26. Fora do escopo inicial
+
+Propõe-se aceitar inicialmente atlas PNG estáticos, TSJ externos e o visual incorporado histórico, tiles 32 × 32, mapas ortogonais finitos e margem e espaçamento zero. Coleções de imagens individuais, animação Tiled, tamanhos heterogêneos, flags de transformação, grupos, object layers e mapas infinitos permanecem rejeitados. Ferramentas de terreno automático e Wang podem ser usadas no editor para produzir tiles finais, sem exigir interpretação em runtime.
+
+DEF-001, DEF-002 e DEF-003 permanecem abertos. DEF-004 está corrigido. VIS-001 e PERF-001 permanecem no backlog. Nenhuma alteração de código ou mapa foi realizada na 005-A.
+
+## Implementação 005-B — contrato experimental efetivo
+
+A seção anterior registra o diagnóstico da 005-A. Foi adicionada a entrada explícita `BlackoutMaps.convertExperimental(map, descriptors, legacy, baseUrl)`. Ela apenas converte dados fornecidos pelo código chamador. Não busca TSJs, PNGs nem faz requisições. O retorno experimental não é um mundo para o renderizador atual e não fornece `map.tiles`, evitando uma projeção numérica ambígua. As entradas públicas `load()`, `load('legacy')`, `loadTerrain()` e `convertTiled()` mantêm os formatos anteriores.
+
+### Catálogo e validação
+
+O catálogo interno fixo autoriza `lumen.tsj → lumen`, `tilesets/experimental_a.tsj → experimental_a` e `tilesets/experimental_b.tsj → experimental_b`. `collision.tsj` é identificado separadamente pela referência exata. Os nomes e imagens dos descritores devem coincidir com a entrada controlada. Os caminhos passam por `resource`, sem traversal, URL externa, caminho absoluto, escape percentual, query ou fragmento. O chamador controla `baseUrl`; a função não acessa a rede. Os dois atlas experimentais existem somente como descritores sintéticos de teste, não como assets oficiais.
+
+O registro contém identidade, nome, tipo, origem, URL normalizada da imagem, firstgid, contagem, colunas, dimensões do tile e da imagem, margem, espaçamento e cópia congelada das propriedades. Cada identidade é única. São aceitos atlas de 32 × 32 com múltiplas linhas, margem e espaçamento zero. A largura deve ser `columns × 32` e a altura `ceil(tilecount / columns) × 32`. Para limitar alocações nesta etapa, cada atlas tem no máximo 4.096 tiles e 256 colunas. A decodificação efetiva dos PNGs e as dimensões naturais serão tratadas na 005-C.
+
+A função valida todos os intervalos `[firstgid, firstgid + tilecount - 1]` antes de converter células. Aceita referências em qualquer ordem, incluindo o tileset lógico entre faixas gráficas. Rejeita firstgids inválidos ou duplicados, sobreposição, overflow acima de `0x0fffffff`, GIDs de lacunas, flags e papel incorreto. Reutiliza `inspectStructure`, `validateLayer`, `validateLegacy` e a validação estrita do tileset lógico. Collision é obrigatória nessa entrada experimental.
+
+### Tabela e células
+
+`tileCatalog` contém **todos os tiles gráficos declarados**, ordenados pela identidade do catálogo e depois por índice local. Cada entrada congelada é `{tilesetId, localId}`. O índice no catálogo não é identidade persistente entre mapas. As matrizes de `graphicLayers` guardam índices dessa tabela ou `null`, com nomes, ordem, dimensões, visibilidade e opacidade. Collision é uma matriz booleana congelada independente. O registro e a coleção de descritores são congelados. As matrizes gráficas são novas, e os descritores de entrada não são compartilhados com o registro.
+
+Exemplo real verificado em `tests/multi-tilesets.test.js`. As faixas são `lumen=1–14`, `collision=15`, `experimental_a=17–32` e `experimental_b=40–55`. O catálogo tem 46 entradas, em ordem lexical das identidades. A primeira linha de `details` usa os GIDs `[1,14,17,32,40,55,0]` e produz índices normalizados `[32,45,0,15,16,31,null]`. Seus pares são:
+
+```text
+32 → {tilesetId: "lumen", localId: 0}
+45 → {tilesetId: "lumen", localId: 13}
+ 0 → {tilesetId: "experimental_a", localId: 0}
+15 → {tilesetId: "experimental_a", localId: 15}
+16 → {tilesetId: "experimental_b", localId: 0}
+31 → {tilesetId: "experimental_b", localId: 15}
+null → célula vazia
+```
+
+Os índices locais 0 dos três atlas são distintos, e o índice normalizado 0 também é um tile válido. O teste altera firstgids e GIDs correspondentes e compara os pares de identidade e índice, não os números internos. A máscara física permanece equivalente. As camadas opcionais podem misturar atlas, manter células vazias, visibilidade e opacidade.
+
+### Proteção e compatibilidade
+
+A carga padrão rejeita mais de dois tilesets antes de buscar recursos ou entregar o mapa ao jogo. `experimental:true`, nome de arquivo e dados do mapa não ativam a interface experimental. No navegador real, um mapa misto entregue como `lumen.tmj` produziu:
+
+```text
+Mapa BLACKOUT: múltiplos tilesets experimentais não estão habilitados na produção.
+```
+
+A tela informou erro de carregamento e manteve início e continuação desabilitados. O leitor operacional também rejeita explicitamente a estrutura experimental. A exportação Tiled executada nesta etapa valida apenas os formatos anteriores, não é evidência de round trip dos atlas experimentais. A ampliação das ferramentas pertence à 005-E.
+
+No oficial e nos formatos históricos, `map.tiles` continua sendo a matriz de índices locais de terrain e a mesma referência do descritor gráfico. O jogo, minimapa, mapa ampliado e portão continuam com o contrato anterior. Um único atlas histórico também pode ser interpretado pela entrada experimental, que sempre retorna a estrutura experimental normalizada.
+
+### Testes e limites
+
+A referência desta etapa teve 66 testes Node, 33 Python e 83 Chrome, total 182. A execução final passou com **77 Node, 33 Python e 83 Chrome**, total **193 aprovados, zero falhas e zero bloqueios**, além das oito verificações anteriores e uma rejeição complementar de mapa misto. Os 11 testes novos verificam resolução de primeiro e último tile, atlas na mesma camada, índices locais coincidentes, vazios, firstgids alterados, limite numérico, cópias, física, referências inseguras, sobreposições, lacunas, formatos inválidos e bloqueio na produção. As suítes anteriores mantiveram suas expectativas.
+
+O Tiled 1.12.2 passou na integração oficial e no round trip multicamadas anterior, sem divergências. O Chrome preservou as comparações visuais e a correção DEF-004. A campanha terminou em 833 quadros e o save v1 foi restaurado nas fases 3 e 4. As imagens e os mapas oficiais permaneceram inalterados.
+
+### Preparação para a 005-C
+
+`game.js:loadImg` e `boot` ainda carregam um único atlas visual em `assets` e `tilesImage`, com validação fixa de 448 × 32. A 005-C deverá criar registro de imagens por identidade, deduplicar URLs, aguardar decodificação e conferir dimensões naturais, relatando falhas antes de liberar o menu. A 005-D deverá adaptar `drawGraphicLayer`, portão e mapas de interface ao catálogo. O formato experimental permanece bloqueado no gameplay até todos esses consumidores e suas validações estarem prontos. Não há carregamento ou desenho de múltiplos atlas nesta etapa.
