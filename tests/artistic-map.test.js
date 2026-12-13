@@ -5,14 +5,24 @@ const {readMap}=require('../tools/read-map.js'),{readMultiMap}=require('../tools
 const root=path.resolve(__dirname,'..'),world=path.join(root,'assets/world'),tmp=fs.mkdtempSync(path.join(os.tmpdir(),'blackout-f2-test-'));
 const source=path.join(world,'lumen_artistic.tmj'),official=path.join(world,'lumen.tmj'),demo=path.join(tmp,'demo');
 const clone=v=>JSON.parse(JSON.stringify(v)),read=dir=>readMultiMap(path.join(dir,'lumen_artistic.tmj'));
+const preparation=path.join(root,'tests/fixtures/lumen_artistic_005f2.tmj');
 before(()=>{const r=spawnSync(process.execPath,[path.join(root,'scripts/create-artistic-demonstration.js'),demo],{encoding:'utf8'});assert.equal(r.status,0,r.stderr)});
 after(()=>{const t=fs.realpathSync(tmp),p=fs.realpathSync(os.tmpdir());if(path.dirname(t)!==p||!path.basename(t).startsWith('blackout-f2-test-'))throw Error('Destino inesperado');fs.rmSync(t,{recursive:true})});
 function copy(name){const d=path.join(tmp,name);fs.cpSync(demo,d,{recursive:true});return d}
+test('preparação 005-F2 isolada preserva terreno histórico e camadas extras vazias',async()=>{
+ const bytes=fs.readFileSync(preparation),hash=require('node:crypto').createHash('sha256').update(bytes).digest('hex');
+ assert.equal(hash,'16bc3da3019d5f260732dfc862751d2bed505ba55827887f48ad421e9f9d3a87');
+ const m=JSON.parse(bytes),a=await readMultiMap(source,m),b=await readMap(official);
+ assert.deepEqual(m.layers[0].data,JSON.parse(fs.readFileSync(official)).layers[0].data);
+ assert.deepEqual(clone(a.collision),clone(b.collision));
+ assert.equal(a.graphicLayers.slice(1).every(l=>l.tiles.flat().every(v=>v===null)),true);
+});
 test('mapa permanente preserva 2816 células, cinco camadas e cinco tilesets',async()=>{
  const a=await readMultiMap(source),b=await readMap(official),m=JSON.parse(fs.readFileSync(source,'utf8'));
  assert.deepEqual(clone(a.collision),clone(b.collision));assert.equal(a.collision.flat().filter(Boolean).length,1107);
  assert.deepEqual(Array.from(a.graphicLayers,x=>x.name),['terrain','details','structures','foreground']);
- assert.equal(a.graphicLayers.slice(1).every(l=>l.tiles.flat().every(v=>v===null)),true);assert.equal(a.collisionLayer.visible,false);
+ assert(a.graphicLayers[1].tiles.flat().some(v=>v!==null));
+ assert.equal(a.graphicLayers.slice(2).every(l=>l.tiles.flat().every(v=>v===null)),true);assert.equal(a.collisionLayer.visible,false);
  assert.deepEqual(Array.from(m.tilesets,x=>x.firstgid),[1,15,16,32,48]);assert.equal(a.tilesets.length,5);
  const model=physics.create({width:64,height:44,collision:a.collision});assert(model.isSolid(34,18,{gateOpen:false}));assert(!model.isSolid(34,18,{gateOpen:true}));
 });

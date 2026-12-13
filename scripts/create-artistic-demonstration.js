@@ -11,7 +11,8 @@ const files=['lumen_map.json','lumen.tsj','collision.tsj','tileset.png','collisi
  'tilesets/lumen/lumen_terrain_01.tsj','tilesets/lumen/lumen_terrain_02.tsj','tilesets/lumen/lumen_terrain_02_completion.tsj',
  'tilesets/lumen/lumen_terrain_01.png','tilesets/lumen/lumen_terrain_02.png','tilesets/lumen/lumen_terrain_02_completion.png'];
 for(const name of files)fs.copyFileSync(path.join(world,name),path.join(dest,name),fs.constants.COPYFILE_EXCL);
-const m=JSON.parse(fs.readFileSync(path.join(world,'lumen_artistic.tmj'),'utf8'));
+// Freeze the 005-F2 demonstration independently of later permanent paintings.
+const m=JSON.parse(fs.readFileSync(path.join(root,'tests/fixtures/lumen_artistic_005f2.tmj'),'utf8'));
 const terrain=m.layers[0].data,details=m.layers[1].data;
 // Asfalto, calçada, meios-fios, cantos, transição, rampa e locais zero dos três atlas.
 [16,20,22,24,32,40,44,47,48].forEach((gid,i)=>terrain[8*64+2+i]=gid);
