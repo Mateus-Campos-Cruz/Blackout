@@ -358,3 +358,25 @@ Medição pontual local: leitura operacional do mapa e TSJs 14,6 ms, conversão 
 ### Preparação atualizada da 005-F
 
 A biblioteca auditada contém LUM-T01 (16 tiles, 128 × 128), LUM-T02 (16, 128 × 128) e LUM-T02-C01 (8, 128 × 64), total de 40 tiles de 32 px. O [relatório artístico](../art/lumen/VALIDACAO_BIBLIOTECA_TERRENOS.md) registra suas ressalvas e hashes. Planejar inclusão **incremental** dos três atlas, após aprovação visual humana, preservando `lumen` histórico, índices locais por identidade, Collision e a semântica do minimapa. T01 00–11, T02 00–15 e C01 00–05 são terrain; T01 12–15 e C01 06–07 são details. Validar cada PNG, transparência, TSJ, identidade, caminhos e GIDs, round trip Tiled, Canvas, física e regressão antes da próxima inclusão. A 005-F deverá decidir a política controlada de catálogo e liberação, sem derivar colisões da arte. Nenhum TSJ artístico, cadastro ou integração foi criado aqui.
+
+## Implementação 005-F1 — candidatos artísticos
+
+As identidades experimentais controladas `lumen_terrain_01`, `lumen_terrain_02` e `lumen_terrain_02_completion` apontam para descritores futuros em `tilesets/lumen/` e imagens portáveis de mesmo nome. Seus tiles e dimensões são validados estritamente, preservando autenticação e limite de quatro atlas gráficos mais Collision. A carga oficial permanece bloqueada para mapas mistos. `game.js:mapColor` adiciona categorias e cores por identidade e índice local; as cores históricas e a física do portão foram preservadas.
+
+Os 40 tiles foram verificados em Canvas real e os quatro atlas gráficos decodificados. A execução passou com 248 testes e 12 verificações complementares, mantendo os oito quadros oficiais e a campanha. Na época, T01 tinha aprovação experimental; posteriormente o desenvolvedor aprovou também T02 e C01. A ferramenta operacional ainda não aceita os caminhos artísticos e os TSJ definitivos ficam para a 005-F2. Registro, hashes, capturas e limitações em [Integração artística 005-F1](INTEGRACAO_ARTISTICA_005F.md).
+
+
+## Implementação 005-F2 — descritores e mapa artístico
+
+A lista operacional restrita passou a reconhecer os três TSJ artísticos já autorizados pelo catálogo da 005-F1. Os descritores externos e o mapa separado `assets/world/lumen_artistic.tmj` foram criados, com firstgids 1, 15, 16, 32 e 48 para lumen, collision e os três atlas artísticos. Terrain histórico e a máscara de 2.816 células permaneceram equivalentes; as demais camadas gráficas estão vazias e Collision inicia oculta.
+
+O Tiled 1.12.2 exportou e reabriu o mapa preparado e uma demonstração temporária com tiles reais; as comparações semânticas e físicas tiveram zero divergências. O Chrome carregou os arquivos exportados e os desenhou pelo renderizador existente, incluindo overlays; o fluxo normal rejeitou a ativação. A execução final teve 262 testes aprovados e 12 verificações complementares. A inspeção manual foi posteriormente confirmada pelo desenvolvedor. Os TSJ artísticos mantiveram suas contagens completas, e a normalização 15 → 16 do caso sintético anterior continua tratada. Detalhes, comandos e planejamento sem execução da 005-F3 estão em [Integração artística 005-F](INTEGRACAO_ARTISTICA_005F.md).
+
+
+## Encerramento 005-F1 e 005-F2 — inspeção e aprovação experimental
+
+Conforme relato do desenvolvedor, as capturas da inspeção manual no Tiled confirmaram a abertura do mapa artístico, orientação ortogonal, 64 × 44 células de 32 × 32 pixels, as cinco camadas em ordem, o atlas histórico, os atlas LUM-T01 e LUM-T02 com 16 tiles cada e LUM-T02-C01 com oito, além da alternância de Collision e sua sobreposição sobre a geometria física. A inspeção é evidência manual relatada, distinta dos testes automatizados; não substitui a comparação integral da máscara.
+
+O desenvolvedor aprovou os três atlas para integração experimental após avaliar as capturas reais do Canvas da 005-F1. A aprovação artística definitiva depende do cenário composto e do gameplay. Os resultados automatizados de 005-F1 e 005-F2 continuam os registrados acima; não são apresentados como nova execução. Após a inspeção, o validador operacional do mapa artístico passou: 2.816 células, 1.709 livres e 1.107 bloqueadas. A comparação direta com o oficial constatou zero divergências nas 2.816 células de Collision e de terrain. Permanecem as ressalvas da normalização de tilecount pelo Tiled e da instabilidade inicial dos testes Chrome. A 005-F3 não foi iniciada.
+
+Na conferência de integridade, os 91 hashes listados na ART-002 coincidiram. O 92º arquivo é o próprio relatório art/lumen/VALIDACAO_BIBLIOTECA_TERRENOS.md: seu SHA-256 atual é 08cea12c6344963bcffd3de3e0cceb0b2997b83e28a8cd0c3b294a36a9349b68; não há hash anterior disponível no próprio relatório para comparar sua integridade histórica.

@@ -1,4 +1,4 @@
-param([Parameter(Mandatory)][string]$World, [Parameter(Mandatory)][string]$Destination)
+param([Parameter(Mandatory)][string]$World, [Parameter(Mandatory)][string]$Destination, [switch]$Artistic)
 $ErrorActionPreference='Stop'
 [Console]::OutputEncoding=[Text.UTF8Encoding]::new($false)
 $Project=Split-Path -Parent $PSScriptRoot
@@ -10,16 +10,20 @@ if($DestParent -ne $TempRoot -or (Test-Path -LiteralPath $Destination)){throw 'D
 $Python=Join-Path $Project '.venv\Scripts\python.exe'
 $Validator=Join-Path $Project 'tools\validate_map.py'
 $Tiled=Join-Path $env:ProgramFiles 'Tiled\tiled.exe'
-$files=@('lumen.tmj','lumen_map.json','lumen.tsj','collision.tsj','tileset.png','collision.png',
- 'tilesets/experimental_a.tsj','tilesets/experimental_b.tsj','tilesets/experimental_a.png','tilesets/experimental_b.png')
+$MapName=if($Artistic){'lumen_artistic.tmj'}else{'lumen.tmj'}
+$TileNames=if($Artistic){@('lumen','collision','tilesets/lumen/lumen_terrain_01','tilesets/lumen/lumen_terrain_02','tilesets/lumen/lumen_terrain_02_completion')}else{@('lumen','collision','tilesets/experimental_a','tilesets/experimental_b')}
+$Images=if($Artistic){@('tileset.png','collision.png','tilesets/lumen/lumen_terrain_01.png','tilesets/lumen/lumen_terrain_02.png','tilesets/lumen/lumen_terrain_02_completion.png')}else{@('tileset.png','collision.png','tilesets/experimental_a.png','tilesets/experimental_b.png')}
+$files=@($MapName,'lumen_map.json')+@($TileNames | ForEach-Object {"$_.tsj"})+$Images
 $before=@($files | ForEach-Object {(Get-FileHash -LiteralPath (Join-Path $World $_) -Algorithm SHA256).Hash})
-& $Python -X utf8 -B $Validator --experimental (Join-Path $World 'lumen.tmj')
+& $Python -X utf8 -B $Validator --experimental (Join-Path $World $MapName)
 if($LASTEXITCODE -ne 0){throw 'Mapa de origem inválido'}
 $stage=Join-Path $TempRoot ('blackout-005e-stage-'+[guid]::NewGuid().ToString('N'))
 New-Item -ItemType Directory -Path $stage | Out-Null
 New-Item -ItemType Directory -Path (Join-Path $stage 'tilesets') | Out-Null
+if($Artistic){New-Item -ItemType Directory -Path (Join-Path $stage 'tilesets/lumen') | Out-Null}
 try {
  foreach($f in $files){Copy-Item -LiteralPath (Join-Path $World $f) -Destination (Join-Path $stage $f)}
+ if($Artistic){Copy-Item -LiteralPath (Join-Path $stage $MapName) -Destination (Join-Path $stage 'lumen.tmj')}
  function Export-One([string]$Mode,[string]$Source,[string]$Target){
   $args="$Mode json `"$Source`" `"$Target`""
   $watch=[Diagnostics.Stopwatch]::StartNew()
@@ -29,16 +33,17 @@ try {
   Write-Output "Tiled ${Mode}: $([math]::Round($watch.Elapsed.TotalMilliseconds,1)) ms"
  }
  Export-One '--export-map' (Join-Path $stage 'lumen.tmj') (Join-Path $stage 'lumen_export.json')
- foreach($f in @('lumen','collision','tilesets/experimental_a','tilesets/experimental_b')){
+ foreach($f in $TileNames){
   Export-One '--export-tileset' (Join-Path $stage "$f.tsj") (Join-Path $stage "${f}_export.tsj")
  }
  New-Item -ItemType Directory -Path $Destination | Out-Null
  New-Item -ItemType Directory -Path (Join-Path $Destination 'tilesets') | Out-Null
- foreach($f in @('lumen_map.json','tileset.png','collision.png','tilesets/experimental_a.png','tilesets/experimental_b.png')){
+ if($Artistic){New-Item -ItemType Directory -Path (Join-Path $Destination 'tilesets/lumen') | Out-Null}
+ foreach($f in (@('lumen_map.json')+$Images)){
   Copy-Item -LiteralPath (Join-Path $stage $f) -Destination (Join-Path $Destination $f)
  }
  Copy-Item -LiteralPath (Join-Path $stage 'lumen_export.json') -Destination (Join-Path $Destination 'lumen.tmj')
- foreach($f in @('lumen','collision','tilesets/experimental_a','tilesets/experimental_b')){
+ foreach($f in $TileNames){
   $original=Get-Content -Raw -Encoding UTF8 -LiteralPath (Join-Path $stage "$f.tsj") | ConvertFrom-Json
   $exported=Get-Content -Raw -Encoding UTF8 -LiteralPath (Join-Path $stage "${f}_export.tsj") | ConvertFrom-Json
   if($original.tilecount -ne $exported.tilecount){
@@ -46,7 +51,7 @@ try {
    Copy-Item -LiteralPath (Join-Path $stage "$f.tsj") -Destination (Join-Path $Destination "$f.tsj")
   }else{Copy-Item -LiteralPath (Join-Path $stage "${f}_export.tsj") -Destination (Join-Path $Destination "$f.tsj")}
  }
- & $Python -X utf8 -B $Validator --experimental --roundtrip $Destination --source (Join-Path $World 'lumen.tmj')
+ & $Python -X utf8 -B $Validator --experimental --roundtrip $Destination --source (Join-Path $World $MapName)
  if($LASTEXITCODE -ne 0){throw 'Divergência no round trip'}
  # Tiled opens the exported map again and writes a second real export.
  Export-One '--export-map' (Join-Path $Destination 'lumen.tmj') (Join-Path $Destination 'lumen_reimport.json')

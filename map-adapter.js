@@ -199,7 +199,10 @@
   const EXPERIMENTAL_ATLASES = Object.freeze({
     'lumen.tsj': Object.freeze({ id: 'lumen', name: 'lumen', image: 'tileset.png' }),
     'tilesets/experimental_a.tsj': Object.freeze({ id: 'experimental_a', name: 'experimental_a', image: 'experimental_a.png', shared: 'shared.png' }),
-    'tilesets/experimental_b.tsj': Object.freeze({ id: 'experimental_b', name: 'experimental_b', image: 'experimental_b.png', shared: 'shared.png' })
+    'tilesets/experimental_b.tsj': Object.freeze({ id: 'experimental_b', name: 'experimental_b', image: 'experimental_b.png', shared: 'shared.png' }),
+    'tilesets/lumen/lumen_terrain_01.tsj': Object.freeze({ id: 'lumen_terrain_01', name: 'lumen_terrain_01', image: 'lumen_terrain_01.png', count: 16 }),
+    'tilesets/lumen/lumen_terrain_02.tsj': Object.freeze({ id: 'lumen_terrain_02', name: 'lumen_terrain_02', image: 'lumen_terrain_02.png', count: 16 }),
+    'tilesets/lumen/lumen_terrain_02_completion.tsj': Object.freeze({ id: 'lumen_terrain_02_completion', name: 'lumen_terrain_02_completion', image: 'lumen_terrain_02_completion.png', count: 8 })
   });
 
   function freezeJSON(value) {
@@ -215,7 +218,7 @@
       'tilesets experimentais inválidos.');
     const root = new URL('assets/world/', baseUrl);
     const refs = map.tilesets;
-    check(refs.length >= 2 && refs.length <= 4, 'quantidade de tilesets experimentais inválida.');
+    check(refs.length >= 2 && refs.length <= 5, 'quantidade de tilesets experimentais inválida.');
     const seen = new Set(), registry = [];
     for (const ref of refs) {
       check(ref && typeof ref.source === 'string' &&
@@ -247,6 +250,9 @@
       if (physical) {
         validateTileset(ts, new URL(source, root).href, root, true);
         check(ts.tilecount === 1 && ts.columns === 1, 'tileset Collision inválido.');
+      } else if (known.count !== undefined) {
+        check(ts.tilecount === known.count && ts.columns === 4 && ts.imagewidth === 128 && ts.imageheight === (known.count / 4) * 32,
+          'dimensões ou contagem inválidas no atlas artístico: ' + identity);
       } else if (identity === 'lumen') {
         check(ts.tilecount === VISUAL_COUNT && ts.columns === VISUAL_COUNT, 'tileset terrain inválido.');
       }

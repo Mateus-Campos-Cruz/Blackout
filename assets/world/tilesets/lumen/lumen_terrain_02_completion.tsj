@@ -1,0 +1,14 @@
+{
+  "type": "tileset",
+  "version": "1.10",
+  "name": "lumen_terrain_02_completion",
+  "tilewidth": 32,
+  "tileheight": 32,
+  "tilecount": 8,
+  "columns": 4,
+  "margin": 0,
+  "spacing": 0,
+  "image": "lumen_terrain_02_completion.png",
+  "imagewidth": 128,
+  "imageheight": 64
+}

@@ -1,7 +1,7 @@
 [CmdletBinding(DefaultParameterSetName='Single')]
 param(
     [Parameter(ParameterSetName='Single')]
-    [ValidateSet('Official', 'Legacy', 'Terrain')]
+    [ValidateSet('Official', 'Legacy', 'Terrain', 'Artistic')]
     [string]$Map = 'Official',
     [Parameter(ParameterSetName='Compare', Mandatory)]
     [switch]$Compare,
@@ -15,10 +15,13 @@ $Python = Join-Path $PSScriptRoot '..\.venv\Scripts\python.exe'
 if (-not (Test-Path -LiteralPath $Python)) { throw "Python ausente: $Python" }
 $Validator = Join-Path $PSScriptRoot '..\tools\validate_map.py'
 if ($Experimental) {
-    if ($Compare -or $Map -ne 'Official') { throw 'Experimental exige mapa Official sem Compare' }
-    & $Python -X utf8 -B $Validator --experimental (Join-Path $World 'lumen.tmj')
+    if ($Compare -or $Map -notin @('Official','Artistic')) { throw 'Experimental exige mapa Official ou Artistic sem Compare' }
+    $Name = if ($Map -eq 'Artistic') { 'lumen_artistic.tmj' } else { 'lumen.tmj' }
+    & $Python -X utf8 -B $Validator --experimental (Join-Path $World $Name)
 } elseif ($Compare) {
     & $Python -X utf8 $Validator --compare $World
+} elseif ($Map -eq 'Artistic') {
+    throw 'Mapa artístico requer -Experimental'
 } elseif ($Map -eq 'Terrain') {
     & $Python -X utf8 $Validator --terrain
 } else {

@@ -125,7 +125,7 @@ Nesta execução, origem: `C:\Users\lilmu\AppData\Local\Temp\blackout-005e-a-6c0
 .\.venv\Scripts\python.exe -X utf8 -B tests/rehearse_multiatlas.py $export
 ```
 
-O ensaio sintético cobre `lumen`, `experimental_a`, `experimental_b` e `collision`; ele não integra a biblioteca artística. A abertura visual interativa pelo desenvolvedor continua pendente até sua confirmação.
+O ensaio sintético cobre `lumen`, `experimental_a`, `experimental_b` e `collision`; ele não integra a biblioteca artística. A abertura visual interativa do exemplo 005-E foi posteriormente confirmada pelo desenvolvedor.
 
 Comandos de regressão usados nesta etapa, incluindo as suítes novas:
 
@@ -136,3 +136,20 @@ node --test --test-isolation=none tests/collision.test.js tests/collision-map.te
 .\.venv\Scripts\python.exe -X utf8 -B -u tests/rehearse_multiatlas.py $export
 git diff --check
 ```
+
+
+## Mapa artístico experimental — 005-F2
+
+O mapa preparado é `assets/world/lumen_artistic.tmj`, separado do oficial. Para validar e executar round trip real com Tiled em um diretório temporário novo:
+
+```powershell
+Set-Location C:\Mateus\Blackout
+powershell -NoProfile -File scripts/validate-lumen.ps1 -Experimental -Map Artistic
+$dest = Join-Path $env:TEMP ('blackout-f2-export-' + [guid]::NewGuid().ToString('N'))
+powershell -NoProfile -File scripts/test-multiatlas.ps1 -World (Join-Path (Get-Location) 'assets/world') -Destination $dest -Artistic
+Start-Process -FilePath (Join-Path $env:ProgramFiles 'Tiled\tiled.exe') -ArgumentList '"C:\Mateus\Blackout\assets\world\lumen_artistic.tmj"'
+```
+
+O Tiled processa quatro atlas gráficos e Collision; as cinco camadas e a máscara são comparadas com a origem. Os três TSJ artísticos completos mantiveram suas contagens; a ressalva do TSJ sintético parcialmente preenchido permanece. O mapa preparado não tem composição artística aplicada e não é carregado pelo jogo normal. A inspeção visual do desenvolvedor ainda não foi confirmada; conferir os cinco tilesets, a ordem das camadas e Collision e fechar sem salvar alterações acidentais.
+
+O ensaio de demonstração usa `scripts/create-artistic-demonstration.js <novo-diretorio-temporario>`, `scripts/test-multiatlas.ps1 -Artistic` e `tests/rehearse_artistic_roundtrip.py <diretorio-exportado>`. Os comandos das suítes incluem adicionalmente `tests/artistic-map.test.js` no Node, `tests/test_artistic_map.py` no unittest e o ensaio Chrome artístico; nenhum deles exige modificar o mapa preparado.

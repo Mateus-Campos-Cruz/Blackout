@@ -115,9 +115,23 @@ function prepareGraphics(world,images){
   if(!gateFloor)throw Error('Tile histórico do portão ausente.');
   return {catalog,terrain,gateFloor};
 }
+// Artistic semantics are keyed by identity and local index, never by GID.
+const ART_SEMANTICS=Object.freeze({
+  lumen_terrain_01:Object.freeze(['asfalto','asfalto','asfalto','asfalto','calcada','calcada','transicao_urbana','transicao_urbana','transicao_urbana','transicao_urbana','metal','grade','detalhe','detalhe','detalhe','detalhe']),
+  lumen_terrain_02:Object.freeze(['transicao_urbana','transicao_urbana','transicao_urbana','transicao_urbana','transicao_urbana','transicao_urbana','transicao_urbana','transicao_urbana','transicao_industrial','transicao_industrial','transicao_industrial','transicao_industrial','rampa','rampa','rampa','rampa']),
+  lumen_terrain_02_completion:Object.freeze(['transicao_industrial','transicao_industrial','transicao_industrial','transicao_industrial','transicao_urbana','transicao_urbana','detalhe','detalhe'])
+});
+const ART_MAP_COLORS=Object.freeze({
+  asfalto:['#30364e','#343b52'],calcada:['#6c596f','#75627a'],
+  transicao_urbana:['#817486','#8a7d8c'],metal:['#4a435c','#514a65'],
+  grade:['#383546','#413d51'],transicao_industrial:['#5f596d','#686174'],
+  rampa:['#9c8b89','#aa9995'],detalhe:['#252d47','#2f3a54']
+});
 function mapColor(index,expanded){
   const tile=index===null?null:graphics.catalog[index];
   const id=tile&&tile.id==='lumen'?tile.localId:-1;
+  const category=tile&&Object.hasOwn(ART_SEMANTICS,tile.id)?ART_SEMANTICS[tile.id][tile.localId]:null;
+  if(category)return ART_MAP_COLORS[category][expanded?1:0];
   return expanded?(id===2?'#4b5065':id===3?'#12637c':id===4?'#9d4183':id===6?'#31634d':'#2f3a54'):
     (id===2?'#515172':id===3?'#27748a':id===4?'#b15396':'#252d47');
 }
