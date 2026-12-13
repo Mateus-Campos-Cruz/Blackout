@@ -4,6 +4,12 @@
   const physics = window.BlackoutCollision;
   const VISUAL_COUNT = 14;
   const MAX_GID = 0x0fffffff;
+  const validImageDescriptors = new WeakSet();
+  function imageDescriptor(data) {
+    const value = Object.freeze(data);
+    validImageDescriptors.add(value);
+    return value;
+  }
   const GRAPHICS = Object.freeze(['terrain', 'details', 'structures', 'foreground']);
   const fail = message => { throw new Error(`Mapa BLACKOUT: ${message}`); };
   const check = (condition, message) => { if (!condition) fail(message); };
@@ -177,7 +183,10 @@
     } else {
       collision = physics.fromLegacy(tiles, map.width, map.height);
     }
-    return { map: { ...JSON.parse(JSON.stringify(legacy)), tiles, collision, graphicLayers }, imageUrl };
+    return { map: { ...JSON.parse(JSON.stringify(legacy)), tiles, collision, graphicLayers }, imageUrl,
+      imageTilesets: Object.freeze([imageDescriptor({id:'lumen',type:'graphic',imageUrl,
+        imagewidth:tileset.imagewidth,imageheight:tileset.imageheight,tilewidth:32,tileheight:32,
+        tilecount:tileset.tilecount,columns:tileset.columns,margin:0,spacing:0})]) };
   }
 
   function convertTiled(map, tileset, legacy, tilesetUrl, root, logicalTileset) {
@@ -189,8 +198,8 @@
   // Controlled experimental catalog. No file or map can add entries to it.
   const EXPERIMENTAL_ATLASES = Object.freeze({
     'lumen.tsj': Object.freeze({ id: 'lumen', name: 'lumen', image: 'tileset.png' }),
-    'tilesets/experimental_a.tsj': Object.freeze({ id: 'experimental_a', name: 'experimental_a', image: 'experimental_a.png' }),
-    'tilesets/experimental_b.tsj': Object.freeze({ id: 'experimental_b', name: 'experimental_b', image: 'experimental_b.png' })
+    'tilesets/experimental_a.tsj': Object.freeze({ id: 'experimental_a', name: 'experimental_a', image: 'experimental_a.png', shared: 'shared.png' }),
+    'tilesets/experimental_b.tsj': Object.freeze({ id: 'experimental_b', name: 'experimental_b', image: 'experimental_b.png', shared: 'shared.png' })
   });
 
   function freezeJSON(value) {
@@ -243,12 +252,13 @@
       }
       const tsUrl = new URL(source, root);
       const image = resource(ts.image, tsUrl, root, '.png');
-      check(image === new URL(physical ? 'collision.png' : known.image, tsUrl).href,
+      check(image === new URL(physical ? 'collision.png' : known.image, tsUrl).href ||
+        (!physical && known.shared && image === new URL(known.shared, tsUrl).href),
         'imagem de tileset não autorizada.');
       check(Number.isSafeInteger(ref.firstgid) && ref.firstgid > 0 &&
         ref.firstgid <= MAX_GID && ts.tilecount - 1 <= MAX_GID - ref.firstgid,
         'intervalo GID inválido.');
-      registry.push(Object.freeze({
+      registry.push(imageDescriptor({
         id: identity, name: ts.name, type: physical ? 'logical' : 'graphic',
         source, imageUrl: image, firstgid: ref.firstgid, tilecount: ts.tilecount,
         columns: ts.columns, tilewidth: 32, tileheight: 32,
@@ -329,7 +339,10 @@
       const tiles = legacy.tiles.map(row => Array.from(row));
       const collision = physics.fromLegacy(tiles, legacy.width, legacy.height);
       const graphicLayers = Object.freeze([graphicDescriptor('terrain', tiles)]);
-      return { map: { ...JSON.parse(JSON.stringify(legacy)), tiles, collision, graphicLayers }, imageUrl: new URL('tileset.png', root).href };
+      const imageUrl = new URL('tileset.png', root).href;
+      return { map: { ...JSON.parse(JSON.stringify(legacy)), tiles, collision, graphicLayers }, imageUrl,
+        imageTilesets: Object.freeze([imageDescriptor({id:'lumen',type:'graphic',imageUrl,
+          imagewidth:448,imageheight:32,tilewidth:32,tileheight:32,tilecount:14,columns:14,margin:0,spacing:0})]) };
     }
 
     const { mapName = 'lumen.tmj' } = options;
@@ -359,5 +372,6 @@
     return convertLayers(map, ts, legacy, tsUrl, root, logicalTileset);
   }
 
-  window.BlackoutMaps = Object.freeze({ load, loadTerrain, validateLegacy, convertTiled, convertExperimental, inspectStructure });
+  window.BlackoutMaps = Object.freeze({ load, loadTerrain, validateLegacy, convertTiled, convertExperimental, inspectStructure,
+    isValidatedImageDescriptor: value => validImageDescriptors.has(value) });
 })();

@@ -242,3 +242,93 @@ O Tiled 1.12.2 passou na integração oficial e no round trip multicamadas anter
 ### Preparação para a 005-C
 
 `game.js:loadImg` e `boot` ainda carregam um único atlas visual em `assets` e `tilesImage`, com validação fixa de 448 × 32. A 005-C deverá criar registro de imagens por identidade, deduplicar URLs, aguardar decodificação e conferir dimensões naturais, relatando falhas antes de liberar o menu. A 005-D deverá adaptar `drawGraphicLayer`, portão e mapas de interface ao catálogo. O formato experimental permanece bloqueado no gameplay até todos esses consumidores e suas validações estarem prontos. Não há carregamento ou desenho de múltiplos atlas nesta etapa.
+
+## Implementação 005-C — gerenciamento das imagens
+
+O arquivo `tileset-images.js` concentra exclusivamente as imagens de tilesets; o nome distingue esse serviço do adaptador de mapas e do carregador dos sprites. `BlackoutTilesetImages.create({baseUrl})` cria um gerenciador, cujo método assíncrono `load(descriptors)` retorna, somente após todas as imagens gráficas estarem prontas, um registro congelado com `size`, `ids` e `get(id)`. Identidade desconhecida gera erro. A entrada é a lista produzida pelo próprio adaptador: `world.imageTilesets` nos formatos anteriores ou `world.tilesets` na conversão experimental. A entrada lógica `collision` é ignorada para a renderização.
+
+O adaptador passou a autenticar objetos de descritor por identidade em um `WeakSet` interno e a expor `isValidatedImageDescriptor`. O objeto é congelado; cópias ou objetos forjados não são aceitos. Isso foi necessário para que a nova interface não aceite caminhos fabricados à margem do catálogo. O contrato anterior `map` e `imageUrl` foi mantido e um descritor gráfico autenticado foi acrescentado aos retornos históricos. Para testar deduplicação sem criar um arquivo oficial, o catálogo controlado também autoriza exatamente `shared.png` para os dois atlas experimentais; outros nomes continuam rejeitados.
+
+Exemplo experimental usando os dados válidos já montados em `tests/tileset-images-browser.js`:
+
+```js
+const world = BlackoutMaps.convertExperimental(map, descriptors, legacy, baseUrl);
+const loader = BlackoutTilesetImages.create({ baseUrl });
+const images = await loader.load(world.tilesets);
+const lumen = images.get('lumen');
+const atlasA = images.get('experimental_a');
+const atlasB = images.get('experimental_b');
+```
+
+O teste entrega o mapa e os TSJs ao adaptador real e serve as imagens sintéticas apenas em memória. O exemplo não habilita esse mapa no gameplay. O fluxo oficial continua rejeitando múltiplos tilesets antes de liberar os controles.
+
+O carregamento usa `Image`, evento de erro, `decode()` quando disponível e, como alternativa, desenho e leitura em um Canvas de um pixel para forçar a decodificação. A validação separa o descritor da imagem efetivamente decodificada; não certifica que um arquivo é PNG apenas por ser decodificável. As dimensões naturais devem coincidir com largura, altura, colunas, contagem e tiles de 32 px informados pelo descritor. Atlas com mais de uma linha são aceitos. A origem e o diretório são verificados antes das requisições e o adaptador mantém as regras de catálogo e caminhos.
+
+Cada instância mantém cache de promessas pela URL normalizada durante sua própria vida. Chamadas concorrentes e identidades autorizadas com a mesma URL compartilham imagem e decodificação, mas continuam com IDs distintos e cada descritor tem suas dimensões conferidas. Uma falha de carregamento ou decode remove a entrada do cache e permite nova tentativa. Um erro impede a entrega do registro inteiro; não há substituição automática. O cache não é global. Um erro de dimensão não invalida a imagem decodificada, que pode continuar útil para um descritor compatível.
+
+Na inicialização, `boot` carrega o atlas histórico pelo gerenciador em paralelo com os 107 caminhos de sprites existentes; recupera `lumen`, preenche `tilesImage` e `assets[world.imageUrl]` e só então cria o estado e libera o menu. A ordem de scripts foi atualizada. `drawGraphicLayer`, `drawWorld`, `drawHUD` e `render` não foram modificadas. O jogo atual continua com um atlas, 107 caminhos de sprites e 108 imagens na verificação de boot.
+
+### Evidências e comandos
+
+A referência desta execução teve 77 testes Node, 33 Python e 83 Chrome, todos aprovados, além das nove verificações de boot e dos dois ensaios Tiled. Após as mudanças passaram **83 Node, 33 Python e 93 Chrome: 209 testes, zero falhas e zero bloqueios**. Os 93 Chrome incluem os 83 anteriores e dez novos testes reais de imagens. As 12 verificações complementares de boot compreendem as nove anteriores e ausência, corrupção e dimensões inválidas do atlas oficial.
+
+```powershell
+node --test --test-isolation=none tests/collision.test.js tests/collision-map.test.js tests/map-structure.test.js tests/map-conversion.test.js tests/graphic-layers.test.js tests/multi-tilesets.test.js tests/tileset-images.test.js
+.\.venv\Scripts\python.exe -B -m unittest discover -s tests -p "test_*.py"
+.\.venv\Scripts\python.exe -X utf8 -B -u tests/rehearse_promotion.py
+powershell -NoProfile -File scripts/test-integration.ps1
+git diff --check
+```
+
+O ensaio de integração foi repetido com o exemplo multicamadas gerado em diretório temporário, exportado e reimportado pelo Tiled 1.12.2: zero divergências. Essa verificação cobre os formatos operacionais anteriores; as ferramentas ainda rejeitam explicitamente mapas experimentais mistos. O ensaio também reproduziu a migração 003 sem modificar os originais. O navegador usou perfil isolado e servidor local.
+
+No Chrome real, três imagens 448 × 32, 512 × 32 e 128 × 128 foram carregadas e decodificadas. Dois IDs com URL compartilhada resultaram em duas imagens no total contando o atlas histórico, mesmo com chamadas concorrentes. Nos cenários de 404, arquivo com cabeçalho PNG mas dados truncados e tamanho incorreto, dois atlas já tinham decodificado quando o terceiro falhou e nenhum registro foi entregue; uma falha transitória foi recuperada na mesma instância. A simulação adicional de rejeição de `decode()` confirmou a propagação. O atlas oficial falho manteve início e continuação desabilitados.
+
+Oito quadros de 960 × 576 foram idênticos ao código corrigido do commit `300f9b2`, inclusive o mapa ampliado; a referência histórica da 004-C permanece preservada. O DEF-004 continua com 2.816 células. A campanha terminou em 833 quadros de caminhada, com save v1 restaurado nas fases 3 e 4. Os hashes anteriores e posteriores coincidiram para 127 arquivos de assets, 18 arquivos de referência presentes, `collision.js`, `style.css`, scripts, ferramentas e o arquivo pessoal não rastreado. A exclusão pessoal preexistente da imagem de referência permaneceu intacta.
+
+Na medição local de uma execução Chrome headless em Windows, sem tempo virtual, os três carregamentos e decodificações concorrentes levaram aproximadamente 117,4 ms; a soma das durações individuais de `decode()` foi 319,3 ms, valores sobrepostos que não devem ser somados ao tempo de parede. Foram três instâncias e três chamadas de decode. O PNG original tem 1.679 bytes e os PNGs sintéticos de teste 220 e 360 bytes; as três imagens representam aproximadamente 188.416 bytes RGBA descomprimidos, sem contar estruturas e overhead do navegador. A medição não prevê desempenho de outros dispositivos.
+
+### Preparação para 005-D
+
+A futura migração deve resolver cada célula gráfica pela tabela central `tileCatalog`, obter `{tilesetId, localId}`, buscar a imagem no registro e calcular `coluna = localId % columns` e `linha = Math.floor(localId / columns)`; a origem é `(coluna * 32, linha * 32)` no contrato atual de margem e espaçamento zero. A composição e recorte das camadas devem permanecer iguais. Os consumidores de `map.tiles`, inclusive minimapa, mapa ampliado e a identificação histórica do tile do portão, precisam migrar para identidades sem depender do índice da tabela nem confundir tiles locais iguais de atlas diferentes. Mapas anteriores precisam de adaptação explícita e a proteção da produção só poderá ser revista depois da migração coordenada e testes. As ferramentas de múltiplos atlas continuam para a 005-E. DEF-001, DEF-002, DEF-003, VIS-001 e PERF-001 permanecem no backlog; DEF-004 segue corrigido.
+
+## Implementação 005-D — composição de múltiplos atlas
+
+`game.js:prepareGraphics` prepara uma tabela privada de referências de desenho depois do carregamento atômico das imagens e antes de publicar mapa e estado. O contrato histórico usa os índices locais do atlas `lumen` e é normalizado explicitamente; o contrato experimental usa `tileCatalog`, cujos índices se resolvem em `{tilesetId, localId}`. Os descritores são autenticados pelo adaptador e as imagens vêm do registro da 005-C. A preparação verifica a matriz, a existência do atlas, índices locais e a região do atlas, rejeitando falhas antes de liberar o menu.
+
+Para cada referência, a tabela calcula uma vez `sx = (localId % columns) * tilewidth` e `sy = floor(localId / columns) * tileheight`, preservando dimensões de tile e grade de destino 32 × 32. O renderizador não procura intervalos de GIDs, cria imagens ou faz requisições por quadro. `drawGraphicLayer` usa a imagem e o retângulo preparados, distingue `null` de índice zero, mantém o recorte, visibilidade, opacidade e restauração do Canvas. Atlas parcialmente preenchidos na última linha são suportados conforme o contrato do adaptador.
+
+O minimapa e o mapa ampliado leem `terrain` e compartilham `mapColor`. As cores históricas aplicam-se somente a `lumen` com o índice local correspondente. Outros atlas usam as cores neutras existentes: `#252d47` no minimapa e `#2f3a54` no ampliado. Os indicadores e a correção das 2.816 células do DEF-004 permanecem. Quando o portão abre na posição (34,18), o terreno histórico usa inequivocamente `lumen`, índice local 0; um tile de outro atlas nessa posição não é substituído. A física continua em `collision.js`, sem alteração.
+
+A ordem permanece terrain, details, structures, elementos procedurais e dinâmicos, foreground, HUD e mapa ampliado. O fluxo de produção continua chamando `BlackoutMaps.load`, que bloqueia mapas mistos; o cenário de teste injeta somente em um iframe isolado o resultado real de `convertExperimental`, um mapa legado para propriedades e o gerenciador real. Não existe ativação experimental por URL ou propriedade de mapa. As ferramentas operacionais continuam compatíveis com formatos anteriores e rejeitam mapas mistos.
+
+### Evidências da execução
+
+A referência inicial executada passou com 83 Node, 33 Python e 93 Chrome, total 209, e 12 verificações complementares. Após a alteração passaram **83 Node, 33 Python e 101 Chrome: 217 testes aprovados, zero falhas e zero bloqueios**, mais 12 verificações complementares. O ensaio Chrome inclui os 83 testes anteriores de gameplay e Canvas, oito novos testes de composição e dez testes anteriores de imagens. Os dois ensaios Tiled 1.12.2, integração oficial e exportação/reimportação multicamadas histórica, passaram com zero divergências; a migração histórica 003 foi reproduzida em temporário.
+
+O Chrome real desenhou `lumen`, `experimental_a` e `experimental_b` na mesma camada. Os atlas sintéticos existem somente como respostas em memória do servidor de teste. A leitura RGBA confirmou respectivamente A local 0 `[200,30,100,255]`, B local 0 `[50,30,100,255]`, B local 3 `[50,60,115,255]`, B local 4 na segunda linha `[50,70,120,255]` e B local 14 na última linha parcialmente preenchida `[50,170,170,255]`. O índice central zero e `null` foram testados separadamente. Os testes cobriram camadas, mistura de alfa, identidade no minimapa e mapa ampliado, recorte, validação de dados incorretos, física e portão.
+
+Os oito quadros do oficial permaneceram pixel a pixel idênticos ao commit corrigido `300f9b2`. A campanha durou 833 quadros de caminhada e o save v1 foi restaurado nas fases 3 e 4. O mapa misto entregue pelo endereço oficial continuou rejeitado com controles desabilitados. As duas capturas reais em perfil isolado foram gravadas fora do projeto:
+
+- `C:\Users\lilmu\AppData\Local\Temp\blackout-005d-evidence-6ssdxsou\official.png`
+- `C:\Users\lilmu\AppData\Local\Temp\blackout-005d-evidence-6ssdxsou\mixed.png`
+
+Os hashes dos 127 arquivos de assets, 18 referências existentes, `collision.js`, adaptador, gerenciador, scripts e ferramentas permaneceram iguais aos da referência inicial. As alterações pessoais já existentes foram preservadas. O mapa oficial tem SHA-256 `0e64932b4db78f118eacd6bd7c8b716f46f44914e80e185c551b55f87a5c1a86` antes e depois.
+
+### Desempenho observado
+
+Chrome headless local, Canvas 960 × 576, mesmo recorte de 30 × 19 células, dez quadros de aquecimento e 50 medições por cenário; tempos abaixo são médias de uma execução, não garantias de FPS. A comparação usa o código corrigido `300f9b2` e o atual com os mesmos dados históricos. O cenário misto só pode ser medido no renderizador atual.
+
+| Cenário | Células percorridas | drawImage | Anterior ms | Atual ms |
+| --- | ---: | ---: | ---: | ---: |
+| Um atlas, uma camada | 570 | 570 | 1,566 | 1,418 |
+| Quatro camadas preenchidas | 2.280 | 2.280 | 7,412 | 8,284 |
+| Três camadas ocultas | 570 | 570 | 4,334 | 1,810 |
+| Três camadas vazias | 2.280 | 570 | 3,954 | 1,744 |
+| Três atlas, uma camada | 570 | 570 | não suportado | 2,108 |
+
+As medições variam com o navegador e a máquina; não representam dispositivos móveis. O cenário histórico tem uma imagem de atlas e o misto tem três.
+
+### Preparação para 005-E
+
+A integração futura deverá ler e validar cada TSJ autorizado, exportar todos os atlas, comparar células por identidade e índice local em vez de firstgid, verificar equivalência semântica quando firstgids mudam, executar exportação e reimportação no Tiled real e validar imagens e referências. A liberação de mapas mistos dependerá dessas verificações operacionais, da preservação da física e dos testes completos de regressão e segurança. A 005-E não foi implementada. DEF-001, DEF-002, DEF-003, VIS-001 e PERF-001 permanecem no backlog; DEF-004 continua corrigido.

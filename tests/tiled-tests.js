@@ -92,12 +92,12 @@
     const memory = new Map(), errors = [];
     frame.contentWindow.console.error = (...args) => errors.push(args.map(String).join(' '));
     const storage = { getItem: k => memory.get(k) ?? null, setItem: (k,v) => memory.set(k,String(v)) };
-    const graphicsHook = sourceCode.includes('function drawGraphicLayer(') ? 'drawGraphicLayer,setTileImage(image){tilesImage=image},' : '';
+    const graphicsHook = sourceCode.includes('function drawGraphicLayer(') ? (sourceCode.includes('function prepareGraphics(') ? 'drawGraphicLayer,prepareGraphics,setTileImage(image){tilesImage=image;for(const t of graphics.catalog)if(t.id===\'lumen\')t.image=image},' : 'drawGraphicLayer,setTileImage(image){tilesImage=image},') : '';
     const hook = 'return {boot,start,step,render,drawWorld,'+graphicsHook+'interact,nextDialogue,emp,laser,attack,dodge,save,restore,solidTile,isLineBlocked,collides,moveObj,pressed,get game(){return game},get map(){return map},get assets(){return assets}};';
     assert(sourceCode.includes('\nboot();'), 'ponto de instrumentação mudou');
     const instrumented = sourceCode.replace('\nboot();', '\n'+hook).trim().replace(/;$/, '');
-    const api = frame.contentWindow.Function('localStorage', 'requestAnimationFrame', 'BlackoutMaps', 'BlackoutCollision', 'location',
-      `return (${instrumented});`)(storage, () => 0, { load }, physics, { search: `?map=${mode}` });
+    const api = frame.contentWindow.Function('localStorage', 'requestAnimationFrame', 'BlackoutMaps', 'BlackoutCollision', 'BlackoutTilesetImages', 'location',
+      `return (${instrumented});`)(storage, () => 0, { load, isValidatedImageDescriptor:BlackoutMaps.isValidatedImageDescriptor }, physics, BlackoutTilesetImages, { search: `?map=${mode}` });
     const css = doc.querySelector('link[rel=stylesheet]');
     if (!css.sheet) await new Promise((resolve, reject) => {
       css.addEventListener('load', resolve, {once:true});
@@ -723,8 +723,8 @@
     });
     await test('Mapas de interface: leituras do terreno e marcador independem das outras camadas',()=>{
       clearLayers();player.x=336;player.y=400;cgame.gateOpen=false;cgame.mapOpen=false;
-      const originalRows=syntheticMap.tiles.slice();let terrainReads=0;
-      for(let y=0;y<44;y++)syntheticMap.tiles[y]=new Proxy(originalRows[y],{get(target,key,receiver){
+      const originalRows=syntheticTerrain.tiles.slice();let terrainReads=0;
+      for(let y=0;y<44;y++)syntheticTerrain.tiles[y]=new Proxy(originalRows[y],{get(target,key,receiver){
         if(typeof key==='string' && /^[0-9]+$/.test(key))terrainReads++;
         return Reflect.get(target,key,receiver);
       }});
@@ -747,7 +747,7 @@
       };
       try{
         const baseMini=mini(),baseExpanded=expanded();
-        assert(baseMini.count===704 && baseExpanded.count===704+2816,'contagem de terreno incorreta');
+        assert(baseMini.count===570+704 && baseExpanded.count===570+704+2816,'contagem de terreno incorreta');
         assert(pixelNear(baseExpanded.marker,[255,225,131,255]),'marcador ampliado ausente');
         for(const layer of testLayers)for(const row of layer.tiles)row.fill(2);
         assert(equal(mini(),baseMini),'camada opcional alterou células do minimapa');
@@ -758,7 +758,7 @@
         evidence.push('MAPAS_004D 704 leituras minimapa, 2816 ampliado, grade e marcador preservados');
       }finally{
         cgame.mapOpen=false;cgame.gateOpen=false;
-        for(let y=0;y<44;y++)syntheticMap.tiles[y]=originalRows[y];
+        for(let y=0;y<44;y++)syntheticTerrain.tiles[y]=originalRows[y];
       }
     });
     await test('Canvas: métricas de uma e quatro camadas, vazias e ocultas',()=>{
@@ -782,7 +782,7 @@
         const hidden=measure();
         for(const l of testLayers){l.visible=true;for(const row of l.tiles)row.fill(null);}
         const empty=measure();
-        assert(one.cells>0 && four.calls===one.calls*4 && hidden.calls===one.calls && empty.calls===one.calls && four.cells===one.cells*4 && hidden.cells===one.cells && empty.cells===four.cells,'chamadas inesperadas '+JSON.stringify({one,four,hidden,empty}));
+        assert(one.cells>0 && four.calls===one.calls*4 && hidden.calls===one.calls && empty.calls===one.calls && four.cells===(one.cells-704)*4+704 && hidden.cells===one.cells && empty.cells===four.cells,'chamadas inesperadas '+JSON.stringify({one,four,hidden,empty}));
         evidence.push('METRICAS_004C '+JSON.stringify({one,four,hidden,empty,viewport:[960,576],frames:30}));
       } finally {cctx.drawImage=originalDraw;}
     });
@@ -828,11 +828,13 @@
 
   await test('Referência visual controlada', async () => {
     const baseline = await (await get('tests/fixtures/game-004c-baseline.js')).text();
+    const correctedBaseline = await (await get('tests/fixtures/game-005c-baseline.js')).text();
     const oldRuntime = await runtime('tiled', {sourceCode:baseline});
     const newRuntime = await runtime('tiled');
+    const correctedRuntime = await runtime('tiled', {sourceCode:correctedBaseline});
     try {
       const outputs=[], expandedFrames=[];
-      for (const r of [oldRuntime,newRuntime]) {
+      for (const r of [oldRuntime,newRuntime,correctedRuntime]) {
         const a=r.api;
         a.start(true);for(let i=0;i<5;i++)a.nextDialogue();
         const g=a.game,p=g.player,canvas=r.doc.querySelector('canvas');
@@ -849,6 +851,7 @@
         const hashes=[];
         for(const [name,setup] of cases){
           setup();a.render();
+          if(name==='inicial'&&r===newRuntime)window.evidenceOfficial=canvas.toDataURL('image/png');
           const pixels=canvas.getContext('2d').getImageData(0,0,960,576).data;
           if(name==='mapa_ampliado')expandedFrames.push(pixels.slice());
           const digest=await crypto.subtle.digest('SHA-256',pixels);
@@ -857,6 +860,8 @@
         outputs.push(hashes);
       }
       assert(equal(outputs[0].slice(0,7),outputs[1].slice(0,7)),'quadros fora do mapa divergentes: '+JSON.stringify(outputs));
+      assert(equal(outputs[1],outputs[2]),'quadros divergentes do commit 300f9b2: '+JSON.stringify(outputs));
+      evidence.push('QUADROS_005C oito quadros idênticos ao commit 300f9b2');
       let inside=0,outside=0;
       for(let i=0;i<expandedFrames[0].length;i+=4){
         const differs=[0,1,2,3].some(k=>expandedFrames[0][i+k]!==expandedFrames[1][i+k]);
@@ -867,8 +872,129 @@
       assert(inside>0&&outside===0,'diferenças fora da grade: '+inside+'/'+outside);
       evidence.push('DEF-004 pixels alterados dentro='+inside+' fora='+outside);
       evidence.push('QUADROS_004C '+outputs[1].join(' '));
-    } finally {oldRuntime.dispose();newRuntime.dispose();}
+    } finally {oldRuntime.dispose();newRuntime.dispose();correctedRuntime.dispose();}
   });
+
+
+  // 005-D: real adapter, validated image manager and production Canvas renderer.
+  const mixedRaw=await (await get('assets/world/lumen.tmj')).json();
+  const logicalTs=await (await get('assets/world/collision.tsj')).json();
+  const A='tilesets/experimental_a.tsj', B='tilesets/experimental_b.tsj';
+  const mixedAtlas=(name,columns)=>({type:'tileset',name,tilewidth:32,tileheight:32,tilecount:name==='experimental_b'?15:16,columns,image:name+'.png',imagewidth:columns*32,imageheight:Math.ceil(16/columns)*32,margin:0,spacing:0});
+  const mixedLayer=(name,id)=>({id,name,type:'tilelayer',width:64,height:44,opacity:1,visible:true,data:Array(2816).fill(0)});
+  mixedRaw.tilesets.push({firstgid:17,source:A},{firstgid:40,source:B});
+  mixedRaw.layers.splice(1,0,mixedLayer('details',10),mixedLayer('structures',11),mixedLayer('foreground',12));
+  const mixed=BlackoutMaps.convertExperimental(mixedRaw,{'lumen.tsj':ts,'collision.tsj':logicalTs,[A]:mixedAtlas('experimental_a',16),[B]:mixedAtlas('experimental_b',4)},legacy.map,baseUrl);
+  const mixedLayers=mixed.graphicLayers.map(l=>({...l,tiles:l.tiles.map(row=>row.slice())}));
+  const mixedMap={...legacy.map,collision:mixed.collision,graphicLayers:mixedLayers};delete mixedMap.tiles;
+  const mixedWorld={...mixed,map:mixedMap};
+  const mr=await runtime('tiled',{load:async()=>mixedWorld}), ma=mr.api, mc=mr.doc.querySelector('canvas'), mxctx=mc.getContext('2d');
+  const [mt,md,ms,mf]=mixedLayers;
+  const mid=(id,local)=>mixed.tileCatalog.findIndex(t=>t.tilesetId===id&&t.localId===local);
+  const rgbaAt=(x,y)=>Array.from(mxctx.getImageData(x,y,1,1).data);
+  const drawCell=(layer,x,y)=>ma.drawGraphicLayer(layer,x,x+1,y,y+1);
+  const sample=(x,y)=>rgbaAt(x*32+16,y*32+16);
+  try {
+    ma.start(true);for(let i=0;i<5;i++)ma.nextDialogue();
+    await test('005D: atlas mistos na mesma camada, linhas, colunas e zero',()=>{
+      const ids=[mid('experimental_a',0),mid('experimental_b',0),mid('experimental_b',3),mid('experimental_b',4),mid('experimental_b',14),mid('lumen',0)];
+      assert(ids[0]===0,'índice central zero não exercitado');
+      ids.forEach((v,i)=>{mt.tiles[8][i+2]=v});
+      mxctx.fillStyle='#000';mxctx.fillRect(0,0,960,576);ma.drawGraphicLayer(mt,2,8,8,9);
+      const expected=[[200,30,100,255],[50,30,100,255],[50,60,115,255],[50,70,120,255],[50,170,170,255]];
+      for(let i=0;i<expected.length;i++)assert(equal(sample(i+2,8),expected[i]),'pixel atlas '+i+' '+sample(i+2,8));
+      assert(!equal(sample(7,8),expected[0]),'atlas histórico não selecionado');
+      evidence.push('PIXELS_005D '+JSON.stringify(expected));
+    });
+    await test('005D: details, structures, foreground, null, opacidade e estado Canvas',()=>{
+      const x=8,y=8;mt.tiles[y][x]=mid('experimental_a',0);md.tiles[y][x]=null;ms.tiles[y][x]=null;mf.tiles[y][x]=null;
+      mxctx.fillStyle='#000';mxctx.fillRect(0,0,960,576);drawCell(mt,x,y);drawCell(md,x,y);
+      assert(equal(sample(x,y),[200,30,100,255]),'null desenhado');
+      md.tiles[y][x]=mid('experimental_b',0);drawCell(md,x,y);assert(equal(sample(x,y),[50,30,100,255]),'details');
+      ms.tiles[y][x]=mid('experimental_b',4);drawCell(ms,x,y);assert(equal(sample(x,y),[50,70,120,255]),'structures');
+      mf.tiles[y][x]=mid('experimental_a',0);mf.opacity=.5;drawCell(mf,x,y);
+      assert(sample(x,y).every((v,i)=>Math.abs(v-[125,50,110,255][i])<=1),'alpha foreground '+sample(x,y));
+      assert(mxctx.globalAlpha===1,'estado Canvas vazou');
+      mf.visible=false;drawCell(ms,x,y);drawCell(mf,x,y);assert(equal(sample(x,y),[50,70,120,255]),'camada oculta');
+      mf.visible=true;mf.opacity=1;
+    });
+    await test('005D: minimapa e mapa ampliado classificam atlas pela identidade',()=>{
+      for(const [x,id] of [[4,mid('lumen',2)],[6,mid('experimental_a',2)],[8,mid('experimental_b',2)]])mt.tiles[10][x]=id;
+      ma.game.mapOpen=false;ma.render();
+      const mini=x=>rgbaAt(Math.round(804+x*2.18)+2,Math.round(95+10*2.18*.84)+2);
+      assert(equal(mini(4),[81,81,114,255])&&equal(mini(6),[37,45,71,255])&&equal(mini(8),[37,45,71,255]),'cores minimapa '+JSON.stringify([mini(4),mini(6),mini(8)]));
+      ma.game.mapOpen=true;ma.render();const large=x=>rgbaAt(255+x*7+3,170+10*7+3);
+      assert(equal(large(4),[75,80,101,255])&&equal(large(6),[47,58,84,255])&&equal(large(8),[47,58,84,255]),'cores ampliado');
+      ma.game.mapOpen=false;
+    });
+    await test('005D: portão aberto só substitui identidade histórica',()=>{
+      const x=34,y=18;mxctx.save();mxctx.translate(-1024,-320);try{
+      const gatePixel=()=>rgbaAt(x*32+16-1024,y*32+16-320);
+      mt.tiles[y][x]=mid('experimental_b',4);ma.game.gateOpen=false;drawCell(mt,x,y);const before=gatePixel();
+      ma.game.gateOpen=true;drawCell(mt,x,y);assert(equal(gatePixel(),before),'substituiu atlas experimental');
+      mt.tiles[y][x]=mid('lumen',4);drawCell(mt,x,y);const open=gatePixel();mt.tiles[y][x]=mid('lumen',0);drawCell(mt,x,y);
+      assert(equal(open,gatePixel()),'não substituiu tile histórico');ma.game.gateOpen=false;}finally{mxctx.restore()}
+    });
+    await test('005D: máscara física independente dos atlas e da apresentação',()=>{
+      const physics=BlackoutCollision.create(mixedMap),before=JSON.stringify(mixedMap.collision),solid=physics.isSolid(4,10);
+      mt.tiles[10][4]=mid('experimental_b',14);md.opacity=.25;md.visible=false;ma.render();
+      assert(physics.isSolid(4,10)===solid&&JSON.stringify(mixedMap.collision)===before,'física alterada');
+      md.opacity=1;md.visible=true;
+    });
+    await test('005D: preparação rejeita referências, matrizes e registros inválidos',async()=>{
+      const images=await BlackoutTilesetImages.create({baseUrl}).load(mixed.tilesets);
+      const reject=(world,registry,part)=>{let e;try{ma.prepareGraphics(world,registry)}catch(err){e=err}assert(e&&(!part||e.message.includes(part)),'aceitou '+part)};
+      reject({...mixedWorld,tileCatalog:[{tilesetId:'experimental_b',localId:15}]},images,'Referência gráfica');
+      reject({...mixedWorld,tileCatalog:[{tilesetId:'ausente',localId:0}]},images,'Referência gráfica');
+      reject({...mixedWorld,tilesets:[{...mixed.tilesets[0]}]},images,'não autenticado');
+      reject(mixedWorld,{get(){throw Error('imagem não registrada')}},'imagem não registrada');
+      const layers=mixedLayers.map(l=>({...l,tiles:l.tiles.map(r=>r.slice())}));layers[0].tiles[0][0]=9999;
+      reject({...mixedWorld,map:{...mixedMap,graphicLayers:layers}},images,'Referência central');
+      layers[0].tiles.pop();reject({...mixedWorld,map:{...mixedMap,graphicLayers:layers}},images,'Matriz gráfica');
+    });
+    await test('005D: câmera e recorte misto não desenham fora da área',()=>{
+      let calls=[];const original=mxctx.drawImage;
+      mxctx.drawImage=function(...args){calls.push(args);return original.apply(this,args)};
+      try {ma.drawGraphicLayer(mt,2,8,8,9);assert(calls.length===6&&calls.every(a=>a[5]>=64&&a[5]<256&&a[6]===256),'recorte incorreto');}
+      finally{mxctx.drawImage=original}
+    });
+
+    await test('005D: medição comparativa controlada de composição',async()=>{
+      const w=await BlackoutMaps.load('tiled',{baseUrl}),oldSource=await (await get('tests/fixtures/game-005c-baseline.js')).text();
+      const layers=['terrain','details','structures','foreground'].map((name,i)=>({name,width:64,height:44,visible:i===0,opacity:1,tiles:Array.from({length:44},()=>Array(64).fill(0))}));
+      const perfWorld={...w,map:{...w.map,graphicLayers:layers}};
+      const old=await runtime('tiled',{load:async()=>perfWorld,sourceCode:oldSource}),cur=await runtime('tiled',{load:async()=>perfWorld});
+      try {
+        old.api.start(true);cur.api.start(true);
+        const measure=(r,selected)=>{
+          const ctx=r.doc.querySelector('canvas').getContext('2d'),fn=ctx.drawImage;let calls=0;
+          ctx.drawImage=function(...args){calls++;return fn.apply(this,args)};
+          const one=()=>{for(const l of selected)r.api.drawGraphicLayer(l,0,30,0,19)};
+          try{for(let i=0;i<10;i++)one();calls=0;const t=performance.now();for(let i=0;i<50;i++)one();
+            return {msPerFrame:(performance.now()-t)/50,draws:calls/50};}
+          finally{ctx.drawImage=fn}
+        };
+        const out={};
+        for(const mode of ['one','four','hidden','empty']){
+          for(let i=1;i<4;i++){layers[i].visible=mode==='four'||mode==='empty';for(const row of layers[i].tiles)row.fill(mode==='empty'?null:0)}
+          out[mode]={old:measure(old,layers),current:measure(cur,layers),cells:mode==='four'||mode==='empty'?2280:570};
+        }
+        const mixedPerf={...mt,visible:true,opacity:1,tiles:Array.from({length:44},(_,y)=>Array.from({length:64},(_,x)=>[mid('lumen',0),mid('experimental_a',0),mid('experimental_b',4)][(x+y)%3]))};
+        out.mixed={current:measure(mr,[mixedPerf]),cells:570,images:3};
+        assert(out.one.old.draws===570&&out.one.current.draws===570&&out.four.current.draws===2280&&out.hidden.current.draws===570&&out.empty.current.draws===570&&out.mixed.current.draws===570,'chamadas divergentes');
+        evidence.push('METRICAS_005D '+JSON.stringify({warmup:10,frames:50,viewport:[960,576],results:out}));
+      } finally {old.dispose();cur.dispose()}
+    });
+
+    mt.tiles[8][2]=mid('experimental_a',0);mt.tiles[8][3]=mid('experimental_b',0);
+    mt.tiles[8][4]=mid('experimental_b',4);mt.tiles[8][5]=mid('experimental_b',14);
+    md.tiles[8][8]=mid('experimental_b',0);ms.tiles[8][8]=null;mf.tiles[8][8]=mid('experimental_a',0);mf.opacity=.5;
+    ma.game.player.x=336;ma.game.player.y=400;ma.game.gateOpen=false;ma.render();
+    window.evidenceMixed=mc.toDataURL('image/png');
+  } finally {mr.dispose();}
+  for(const [name,src] of [['official',window.evidenceOfficial],['mixed',window.evidenceMixed]]){
+    if(src){const img=document.createElement('img');img.id='evidence-'+name;img.hidden=true;img.src=src;document.body.append(img)}
+  }
 
   window.testResults = { passed: results.filter(r=>r.pass).length, failed: results.filter(r=>!r.pass).length, results };
   document.querySelector('#results').textContent += '\n' + evidence.join('\n');

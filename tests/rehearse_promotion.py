@@ -3,15 +3,19 @@
 from __future__ import annotations
 
 import contextlib
+import base64
 import hashlib
 import json
 import os
 import re
 import shutil
 import subprocess
+import struct
+import zlib
 import sys
 import tempfile
 import threading
+import time
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 from urllib.parse import urlsplit
@@ -21,7 +25,7 @@ WORLD = Path("assets/world")
 OFFICIAL = "lumen.tmj"
 TERRAIN = "lumen_terrain.tmj"
 FIXTURE = ROOT / "tests/fixtures" / TERRAIN
-RUNTIME = ("game.js", "collision.js", "map-adapter.js", "index.html", "style.css")
+RUNTIME = ("game.js", "collision.js", "map-adapter.js", "index.html", "style.css", "tileset-images.js")
 CHROME = Path(os.environ["ProgramFiles"]) / "Google/Chrome/Application/chrome.exe"
 
 
@@ -63,6 +67,29 @@ def replay(root):
     print("Migração original reproduzida em", root)
 
 
+def synthetic_png(width, height):
+    def chunk(name, data):
+        return struct.pack(">I", len(data)) + name + data + struct.pack(">I", zlib.crc32(name + data))
+    raw = (b"\x00" + b"\x33\x88\xcc\xff" * width) * height
+    return (b"\x89PNG\r\n\x1a\n" + chunk(b"IHDR", struct.pack(">IIBBBBB", width, height, 8, 6, 0, 0, 0))
+            + chunk(b"IDAT", zlib.compress(raw)) + chunk(b"IEND", b""))
+
+
+def patterned_png(columns, rows, red):
+    width, height = columns * 32, rows * 32
+    def chunk(name, data):
+        return struct.pack(">I", len(data)) + name + data + struct.pack(">I", zlib.crc32(name + data))
+    rows_data = []
+    for y in range(height):
+        line = bytearray(b"\x00")
+        for x in range(width):
+            index = (y // 32) * columns + x // 32
+            line.extend((red, 30 + index * 10, 100 + index * 5, 255))
+        rows_data.append(line)
+    return (b"\x89PNG\r\n\x1a\n" + chunk(b"IHDR", struct.pack(">IIBBBBB", width, height, 8, 6, 0, 0, 0))
+            + chunk(b"IDAT", zlib.compress(b"".join(rows_data))) + chunk(b"IEND", b""))
+
+
 class Handler(BaseHTTPRequestHandler):
     def log_message(self, *args):
         pass
@@ -70,7 +97,13 @@ class Handler(BaseHTTPRequestHandler):
     def do_GET(self):
         name = urlsplit(self.path).path
         self.server.requests.add(name)
+        if name in self.server.delayed:
+            time.sleep(.35)
         file = self.server.files.get(name)
+        if name in self.server.fail_once:
+            self.server.fail_once.remove(name)
+            self.send_error(404)
+            return
         if not file or self.server.overrides.get(name, True) is None:
             self.send_error(404)
             return
@@ -92,11 +125,14 @@ class Handler(BaseHTTPRequestHandler):
 @contextlib.contextmanager
 def serve(root):
     with ThreadingHTTPServer(("127.0.0.1", 0), Handler) as server:
-        files = [root / f for f in (*RUNTIME, "tests/tiled.html", "tests/tiled-tests.js")]
+        files = [root / f for f in (*RUNTIME, "tests/tiled.html", "tests/tiled-tests.js", "tests/tileset-images.html", "tests/tileset-images-browser.js")]
         files.append(FIXTURE)
         files.append(root / "tests/fixtures/game-004c-baseline.js")
+        files.append(root / "tests/fixtures/game-005c-baseline.js")
         files.extend(f for f in (root / "assets").rglob("*") if f.is_file())
         server.files = {"/" + f.relative_to(root).as_posix(): f for f in files}
+        for name in ("experimental_a.png", "experimental_b.png", "shared.png"):
+            server.files["/assets/world/tilesets/" + name] = root / "assets/world/tileset.png"
         thread = threading.Thread(target=server.serve_forever, daemon=True)
         thread.start()
         try:
@@ -106,13 +142,17 @@ def serve(root):
             thread.join()
 
 
-def chrome(root, server, page, overrides):
+def chrome(root, server, page, overrides, fail_once=(), delayed=()):
     server.requests = set()
     server.overrides = overrides
+    server.fail_once = set(fail_once)
+    server.delayed = set(delayed)
     url = f"http://127.0.0.1:{server.server_port}/{page}"
     profile = tempfile.mkdtemp(prefix="browser-", dir=root)
+    if page.startswith("tests/tileset-images.html") or page == "tests/tiled.html":
+        return run(root, "node", ROOT / "tests/chrome-real.js", CHROME, profile, url, timeout=90)
     return run(root, CHROME, "--headless", "--no-first-run", "--user-data-dir=" + profile,
-               "--virtual-time-budget=20000", "--dump-dom", url, timeout=45)
+               ("--virtual-time-budget=120000" if page.startswith("tests/tileset-images.html") else "--virtual-time-budget=20000"), "--dump-dom", url, timeout=60)
 
 
 def browser_tests(root, profiles):
@@ -143,6 +183,9 @@ def browser_tests(root, profiles):
         ("mapa misto bloqueado", {tmj: data({**raw, "tilesets": raw["tilesets"] +
             [{"firstgid": 40, "source": "tilesets/experimental_a.tsj"}]})},
             "tilesets experimentais não estão habilitados"),
+        ("atlas ausente", {"/assets/world/tileset.png": None}, "Falha ao carregar imagem"),
+        ("atlas corrompido", {"/assets/world/tileset.png": synthetic_png(448, 32)[:33]}, "Falha ao carregar imagem"),
+        ("atlas dimensões", {"/assets/world/tileset.png": synthetic_png(32, 32)}, "Dimensões incompatíveis"),
     ]
     with serve(root) as server:
         for name, changes, expected in cases:
@@ -156,16 +199,45 @@ def browser_tests(root, profiles):
                 print("BOOT OK:", sorted(n for n in requests if n.startswith("/assets/world/")))
             else:
                 check("ERRO NO CARREGAMENTO" in dom and "SISTEMA PRONTO" not in dom and expected in dom
-                      and "/assets/world/tileset.png" not in requests
+                      and (("/assets/world/tileset.png" in requests) == name.startswith("atlas "))
                       and all(re.search(f'id="{btn}"[^>]*disabled', dom) for btn in ("new-game", "continue-game")),
                       f"Falha não tratada: {name}: {dom[:1800]}")
                 print("REJEITADO:", name, re.search(r'Erro ao carregar o mapa: (.*?) Use um servidor', dom)[1])
-        dom = chrome(profiles, server, "tests/tiled.html", {})
+        dom = chrome(profiles, server, "tests/tiled.html", {
+            "/assets/world/tilesets/experimental_a.png": patterned_png(16, 1, 200),
+            "/assets/world/tilesets/experimental_b.png": patterned_png(4, 4, 50),
+        })
         results = re.search(r'<pre id="results">([\s\S]*?)</pre>', dom)
         check(results is not None, "Chrome sem resultados")
         print(results[1])
-        check("83 passaram; 0 falharam" in results[1] and results[1].count("PASS ") == 83,
+        check("91 passaram; 0 falharam" in results[1] and results[1].count("PASS ") == 91,
               "Suíte Chrome incompleta")
+        evidence_dir = Path(tempfile.mkdtemp(prefix="blackout-005d-evidence-"))
+        for name in ("official", "mixed"):
+            shot = re.search(r'<img id="evidence-' + name + r'"[^>]*src="data:image/png;base64,([^"]+)"', dom)
+            check(shot is not None, "Captura ausente: " + name)
+            target = evidence_dir / (name + ".png")
+            target.write_bytes(base64.b64decode(shot[1], validate=True))
+            print("CAPTURA", name, target)
+        prefix = "/assets/world/tilesets/"
+        paths = {prefix+"experimental_a.png": synthetic_png(512,32),
+                 prefix+"experimental_b.png": synthetic_png(128,128),
+                 prefix+"shared.png": synthetic_png(512,32)}
+        for mode, expected in (("normal",6),("missing",1),("corrupt",1),("dimensions",1),("retry",1)):
+            changes = dict(paths)
+            if mode == "missing": changes[prefix+"experimental_b.png"] = None
+            if mode == "corrupt": changes[prefix+"experimental_b.png"] = synthetic_png(128,128)[:33]
+            if mode == "dimensions": changes[prefix+"experimental_b.png"] = synthetic_png(32,32)
+            fail_once = (prefix+"experimental_b.png",) if mode == "retry" else ()
+            dom = chrome(profiles, server, "tests/tileset-images.html?scenario="+mode, changes, fail_once,
+                         (prefix+"experimental_b.png",) if mode != "normal" else ())
+            output = re.search(r'<pre id="results"[^>]*>([\s\S]*?)</pre>', dom)
+            check(output is not None, "Chrome sem resultados de imagens")
+            print("IMAGENS", mode, output[1])
+            metrics = re.search(r'data-metrics="([^"]*)"', dom)
+            if metrics: print("MÉTRICAS", metrics[1])
+            check(f"{expected} passaram; 0 falharam." in output[1] and output[1].count("PASS ") == expected,
+                  "Suíte Chrome de imagens incompleta: "+mode)
 
 
 def main():

@@ -5,7 +5,7 @@
 (()=>{'use strict';
 const canvas=document.getElementById('game'),ctx=canvas.getContext('2d',{alpha:false});ctx.imageSmoothingEnabled=false;
 const W=960,H=576,T=32,SAVE='blackout_lumen_v1';const $=s=>document.querySelector(s);
-let map=null,collision=null,tilesImage=null,assets={},game=null,last=0,dialogue=[],dialogueAfter=null,toaster=0,shake=0,mouse={x:0,y:0,active:false};
+let map=null,collision=null,tilesImage=null,graphics=null,assets={},game=null,last=0,dialogue=[],dialogueAfter=null,toaster=0,shake=0,mouse={x:0,y:0,active:false};
 const pressed=new Set(),joy={x:0,y:0};
 const ui={title:$('#title-overlay'),pause:$('#pause-overlay'),dlg:$('#dialogue'),speaker:$('#speaker'),text:$('#dialogue-text')};
 const spriteKey=(ch,d,a,f)=>`assets/sprites/${ch}_${d}_${a}${typeof f==='number'?'_'+f:''}.png`;
@@ -76,16 +76,62 @@ function propLamp(x,y){px(x-2,y-27,4,29,'#171d2d');px(x-5,y-29,10,6,'#f7b55d');p
 function propTree(x,y){px(x-8,y-9,16,24,'#4c344c');for(const [dx,dy,r,c] of [[-9,-24,17,'#632e72'],[8,-29,18,'#c1539c'],[-10,-38,14,'#de69a6'],[11,-43,14,'#f176bc']]){ctx.fillStyle=c;ctx.beginPath();ctx.arc(x+dx,y+dy,r,0,Math.PI*2);ctx.fill();}px(x-24,y+4,48,8,'#60727a');}
 function propBox(x,y){px(x-14,y-18,28,24,'#9e4c45');px(x-12,y-17,24,5,'#da7052');px(x-10,y-12,3,14,'#693956');px(x+7,y-12,3,14,'#693956');}
 function propConsole(x,y){px(x-15,y-26,30,33,'#11182b');px(x-12,y-23,24,18,'#32a7b8');px(x-9,y-20,18,10,'#0a3048');px(x-6,y-18,13,3,'#8feff6');px(x-4,y+1,8,4,'#e1a35d');px(x-18,y+6,36,3,'#8591b2');}
+// Normalize historical local IDs and experimental catalog indices at startup.
+function prepareGraphics(world,images){
+  const m=world.map, experimental=world.experimental===true;
+  const descriptors=experimental?world.tilesets:world.imageTilesets;
+  if(!m||!Array.isArray(m.graphicLayers)||!Array.isArray(descriptors)||!images||typeof images.get!=='function')
+    throw Error('Contrato gráfico incompleto.');
+  const byId=new Map();
+  for(const d of descriptors){
+    if(!BlackoutMaps.isValidatedImageDescriptor(d))throw Error('Descritor gráfico não autenticado.');
+    if(d.type==='logical')continue;
+    if(d.type!=='graphic'||byId.has(d.id))throw Error('Identidade gráfica inválida.');
+    byId.set(d.id,{descriptor:d,image:images.get(d.id)});
+  }
+  const historical=byId.get('lumen');
+  if(!historical)throw Error('Atlas histórico ausente.');
+  const refs=experimental?world.tileCatalog:Array.from({length:historical.descriptor.tilecount},(_,localId)=>({tilesetId:'lumen',localId}));
+  if(!Array.isArray(refs)||!refs.length)throw Error('Tabela gráfica ausente.');
+  const catalog=refs.map(ref=>{
+    const item=byId.get(ref?.tilesetId), id=ref?.localId;
+    if(!item||!Number.isSafeInteger(id)||id<0||id>=item.descriptor.tilecount)throw Error('Referência gráfica inválida.');
+    const d=item.descriptor,sx=(id%d.columns)*d.tilewidth,sy=Math.floor(id/d.columns)*d.tileheight;
+    if(sx+d.tilewidth>d.imagewidth||sy+d.tileheight>d.imageheight)throw Error('Região gráfica fora do atlas.');
+    return {id:d.id,localId:id,image:item.image,sx,sy,tw:d.tilewidth,th:d.tileheight};
+  });
+  const terrain=m.graphicLayers.find(l=>l.name==='terrain');
+  if(!terrain||m.graphicLayers.filter(l=>l.name==='terrain').length!==1)throw Error('Terrain gráfico inválido.');
+  for(const layer of m.graphicLayers){
+    if(layer.width!==m.width||layer.height!==m.height||!Array.isArray(layer.tiles)||layer.tiles.length!==m.height)
+      throw Error('Matriz gráfica incompatível.');
+    for(const row of layer.tiles){
+      if(!Array.isArray(row)||row.length!==m.width)throw Error('Matriz gráfica incompatível.');
+      for(const index of row)if(index!==null&&(!Number.isSafeInteger(index)||index<0||index>=catalog.length))
+        throw Error('Referência central inexistente.');
+    }
+  }
+  const gateFloor=catalog.find(t=>t.id==='lumen'&&t.localId===0);
+  if(!gateFloor)throw Error('Tile histórico do portão ausente.');
+  return {catalog,terrain,gateFloor};
+}
+function mapColor(index,expanded){
+  const tile=index===null?null:graphics.catalog[index];
+  const id=tile&&tile.id==='lumen'?tile.localId:-1;
+  return expanded?(id===2?'#4b5065':id===3?'#12637c':id===4?'#9d4183':id===6?'#31634d':'#2f3a54'):
+    (id===2?'#515172':id===3?'#27748a':id===4?'#b15396':'#252d47');
+}
 function drawGraphicLayer(layer,x0,x1,y0,y1){
   if(!layer.visible || layer.opacity===0)return;
   ctx.save();
   try{
     ctx.globalAlpha*=layer.opacity;
     for(let y=y0;y<Math.min(y1,layer.height);y++)for(let x=x0;x<Math.min(x1,layer.width);x++){
-      let id=layer.tiles[y][x];
+      const id=layer.tiles[y][x];
       if(id===null)continue;
-      if(layer.name==='terrain'&&game.gateOpen&&x===34&&y===18)id=0;
-      ctx.drawImage(tilesImage,id*T,0,T,T,x*T,y*T,T,T);
+      let tile=graphics.catalog[id];
+      if(layer.name==='terrain'&&game.gateOpen&&x===34&&y===18&&tile.id==='lumen')tile=graphics.gateFloor;
+      ctx.drawImage(tile.image,tile.sx,tile.sy,tile.tw,tile.th,x*T,y*T,T,T);
     }
   }finally{ctx.restore();}
 }
@@ -124,9 +170,9 @@ ctx.fillStyle='#d3e7fd';ctx.font='bold 13px monospace';ctx.fillText('VIDA',209,1
 ctx.fillStyle='#fed28e';ctx.font='bold 12px monospace';ctx.fillText('OBJETIVO',20,96);ctx.fillStyle='#f0f6ff';ctx.font='bold 14px monospace';let objective=objectives();ctx.fillText(objective.length>58?objective.slice(0,56)+'…':objective,20,119);
 px(14,535,645,31,'#0d172bbb');ctx.font='11px monospace';ctx.fillStyle='#c2d6e3';ctx.fillText('WASD MOVER   J ATACAR   K PEM   L ÍON   E INTERAGIR   Q MODO   P SALVAR',24,554);
 // Mini-map shows geometry and player marker.
-const mx=804,my=95,s=2.18;px(mx-9,my-17,150,119,'#081423d9');ctx.fillStyle='#a7d2ef';ctx.font='10px monospace';ctx.fillText('MAPA / LÚMEN',mx,my-4);for(let yy=0;yy<44;yy+=2)for(let xx=0;xx<64;xx+=2){let id=map.tiles[yy][xx];let c=id===2?'#515172':id===3?'#27748a':id===4?'#b15396':'#252d47';px(mx+xx*s,my+yy*s*.84,4.3,3.6,c)}px(mx+(p.x/T)*s-3,my+(p.y/T)*s*.84-3,7,7,'#f1db63');
+const mx=804,my=95,s=2.18;px(mx-9,my-17,150,119,'#081423d9');ctx.fillStyle='#a7d2ef';ctx.font='10px monospace';ctx.fillText('MAPA / LÚMEN',mx,my-4);for(let yy=0;yy<44;yy+=2)for(let xx=0;xx<64;xx+=2){let id=graphics.terrain.tiles[yy][xx];let c=mapColor(id,false);px(mx+xx*s,my+yy*s*.84,4.3,3.6,c)}px(mx+(p.x/T)*s-3,my+(p.y/T)*s*.84-3,7,7,'#f1db63');
 if(game.gateStun>t&&!game.gateOpen){ctx.fillStyle='#aef7ff';ctx.font='bold 13px monospace';ctx.fillText('BARREIRA INSTÁVEL',355,96);}}
-function render(){ctx.fillStyle='#141a2d';ctx.fillRect(0,0,W,H);if(!game||!map||!tilesImage){ctx.fillStyle='#83eafa';ctx.font='20px monospace';ctx.fillText('CARREGANDO LÚMEN…',370,280);return;}drawWorld();drawHUD();if(game.mapOpen){px(230,111,500,350,'#0a1529ec');ctx.fillStyle='#84e8f1';ctx.font='bold 24px monospace';ctx.fillText('MAPA DE LÚMEN',275,151);const z=7,offx=255,offy=170;for(let y=0;y<44;y++)for(let x=0;x<64;x++){let id=map.tiles[y][x];px(offx+x*z,offy+y*z,z,z,id===2?'#4b5065':id===3?'#12637c':id===4?'#9d4183':id===6?'#31634d':'#2f3a54');}px(offx+(game.player.x/T)*z-5,offy+(game.player.y/T)*z-5,10,10,'#ffe183');ctx.fillStyle='#fff';ctx.font='12px monospace';ctx.fillText('M PARA FECHAR',560,448);}}
+function render(){ctx.fillStyle='#141a2d';ctx.fillRect(0,0,W,H);if(!game||!map||!tilesImage){ctx.fillStyle='#83eafa';ctx.font='20px monospace';ctx.fillText('CARREGANDO LÚMEN…',370,280);return;}drawWorld();drawHUD();if(game.mapOpen){px(230,111,500,350,'#0a1529ec');ctx.fillStyle='#84e8f1';ctx.font='bold 24px monospace';ctx.fillText('MAPA DE LÚMEN',275,151);const z=7,offx=255,offy=170;for(let y=0;y<44;y++)for(let x=0;x<64;x++){let id=graphics.terrain.tiles[y][x];px(offx+x*z,offy+y*z,z,z,mapColor(id,true));}px(offx+(game.player.x/T)*z-5,offy+(game.player.y/T)*z-5,10,10,'#ffe183');ctx.fillStyle='#fff';ctx.font='12px monospace';ctx.fillText('M PARA FECHAR',560,448);}}
 function frame(ts){let dt=Math.min(.033,(ts-last)/1000||.016);last=ts;if(game)step(dt);render();if(toaster&&now()>toaster){$('#toast').classList.remove('shown');toaster=0}requestAnimationFrame(frame);}
 function onKey(e){let k=e.code;if(['ArrowUp','ArrowDown','ArrowLeft','ArrowRight','Space','Tab'].includes(k))e.preventDefault();if(['KeyJ','KeyK','KeyL','KeyE','KeyQ','KeyP','KeyM','Escape','Enter','ShiftLeft','ShiftRight'].includes(k)&&e.repeat)return;if(e.type==='keydown'){pressed.add(k);if(isSpeaking()){if(['Enter','KeyE','Space'].includes(k))nextDialogue();return;}if(k==='KeyJ')attack();if(k==='KeyK')emp();if(k==='KeyL')laser();if(k==='KeyE')interact();if(k==='ShiftLeft'||k==='ShiftRight')dodge();if(k==='KeyQ'&&game){game.player.mode=1-game.player.mode;toast(game.player.mode?'PEM concentrado':'PEM amplo');}if(k==='KeyP')save();if(k==='KeyM'&&game)game.mapOpen=!game.mapOpen;if(k==='Escape')pause();}else pressed.delete(k);}
 window.addEventListener('keydown',onKey);window.addEventListener('keyup',onKey);window.addEventListener('blur',()=>pressed.clear());ui.dlg.addEventListener('pointerdown',nextDialogue);
@@ -142,12 +188,14 @@ async function boot(){
     const world=await BlackoutMaps.load(source);
     // Even legacy maps must arrive with a mask prepared by the adapter.
     if(!Array.isArray(world.map.collision))throw Error('Matriz de colisões ausente ou inválida');
-    collision=BlackoutCollision.create(world.map);
-    map=world.map;
-    const loaded=await Promise.all([loadImg(world.imageUrl),...allSpritePaths.map(loadImg)]);
+    const preparedCollision=BlackoutCollision.create(world.map);
+    const manager=BlackoutTilesetImages.create({baseUrl:document.baseURI});
+    const [imageRegistry,...loaded]=await Promise.all([manager.load(world.experimental===true?world.tilesets:world.imageTilesets),...allSpritePaths.map(loadImg)]);
+    const preparedGraphics=prepareGraphics(world,imageRegistry);
+    collision=preparedCollision;map=world.map;graphics=preparedGraphics;
     for(const [src,im] of loaded)assets[src]=im;
-    tilesImage=assets[world.imageUrl];
-    if(!tilesImage||tilesImage.naturalWidth!==448||tilesImage.naturalHeight!==32)throw Error('Tileset ausente ou dimensões incompatíveis');
+    tilesImage=imageRegistry.get('lumen');
+    assets[world.imageUrl]=tilesImage;
     game=newState();
     let hasSave=false;
     try{hasSave=!!localStorage.getItem(SAVE)}catch(e){}
