@@ -102,3 +102,37 @@ Para o procedimento atualizado de edição, validação individual, exportação
 ## Inspeção manual informada na 004-E
 
 Conforme relato do usuário, quatro capturas do Tiled 1.12.2 confirmaram a abertura do exemplo, ordem e composição das cinco camadas, tilesets, orientação e dimensões, visibilidade e sobreposição de Collision, opacidade de details em 50% e 100% e ativação de structures. A opacidade 0% foi verificada por testes automatizados, sem demonstração nas capturas. A orientação informada foi fechar o exemplo sem salvar. A exportação e reimportação automatizadas foram executadas separadamente e passaram. Ver [encerramento da 004](ENCERRAMENTO_IMPLEMENTACAO_004.md).
+
+## Fluxo experimental multiatlas — 005-E
+
+O gerador cria um diretório novo no temporário com imagens sintéticas; não escreve em `assets/world`. A autorização é explícita em `-Experimental` / `--experimental`. O mapa oficial e o carregamento normal não são habilitados para atlas experimentais. A validação confere CRC, descompressão e dimensões dos PNGs RGBA8 sem entrelaçamento; o teste Chrome confirma decodificação real.
+
+```powershell
+Set-Location C:\Mateus\Blackout
+$source = Join-Path $env:TEMP ('blackout-005e-manual-' + [guid]::NewGuid().ToString('N'))
+$export = Join-Path $env:TEMP ('blackout-005e-export-' + [guid]::NewGuid().ToString('N'))
+node scripts/create-multiatlas-example.js $source
+powershell -NoProfile -File scripts/validate-lumen.ps1 -Experimental -World $source
+powershell -NoProfile -File scripts/test-multiatlas.ps1 -World $source -Destination $export
+Start-Process -FilePath (Join-Path $env:ProgramFiles 'Tiled\tiled.exe') -ArgumentList ('"' + (Join-Path $export 'lumen.tmj') + '"')
+```
+
+O destino do ensaio deve ser novo e estar diretamente na pasta temporária. O Tiled exporta o mapa e quatro TSJ, reabre o mapa exportado e o exporta novamente; ambas as comparações exigem zero divergências. Em atlas parcialmente preenchido o Tiled 1.12.2 pode normalizar o número de tiles; o script relata a mudança e preserva o TSJ de origem validado se a contagem mudou. As imagens são copiadas sem alteração e hashes da origem são verificados.
+
+Nesta execução, origem: `C:\Users\lilmu\AppData\Local\Temp\blackout-005e-a-6c0208e54f4b4d2fb59ca0f99dcfc6f4`; exportação: `C:\Users\lilmu\AppData\Local\Temp\blackout-005e-roundtrip-06a89aca5c1f4aab9f668de8d2d985bb`. Para testar o resultado real em Canvas isolado:
+
+```powershell
+.\.venv\Scripts\python.exe -X utf8 -B tests/rehearse_multiatlas.py $export
+```
+
+O ensaio sintético cobre `lumen`, `experimental_a`, `experimental_b` e `collision`; ele não integra a biblioteca artística. A abertura visual interativa pelo desenvolvedor continua pendente até sua confirmação.
+
+Comandos de regressão usados nesta etapa, incluindo as suítes novas:
+
+```powershell
+node --test --test-isolation=none tests/collision.test.js tests/collision-map.test.js tests/map-structure.test.js tests/map-conversion.test.js tests/graphic-layers.test.js tests/multi-tilesets.test.js tests/tileset-images.test.js tests/multiatlas-operational.test.js
+.\.venv\Scripts\python.exe -X utf8 -B -m unittest discover -s tests -p "test_*.py"
+.\.venv\Scripts\python.exe -X utf8 -B -u tests/rehearse_promotion.py
+.\.venv\Scripts\python.exe -X utf8 -B -u tests/rehearse_multiatlas.py $export
+git diff --check
+```

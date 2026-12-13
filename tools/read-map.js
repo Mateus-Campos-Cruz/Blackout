@@ -9,7 +9,8 @@ const filename = path.join(__dirname, '..', 'map-adapter.js');
 vm.runInNewContext(fs.readFileSync(filename, 'utf8'), { window, URL }, { filename });
 const { inspectStructure, load } = window.BlackoutMaps;
 
-async function readMap(input, generated, terrain = false) {
+async function readMap(input, generated, terrain = false, experimental = false) {
+  if (experimental) return require('./read-multi-map.js').readMultiMap(input, generated);
   const fixture = path.resolve(__dirname, '../tests/fixtures/lumen_terrain.tmj');
   const archived = terrain && path.resolve(input) === fixture;
   const directory = fs.realpathSync(archived ? path.resolve(__dirname, '../assets/world') : path.dirname(input));
@@ -51,10 +52,7 @@ async function readMap(input, generated, terrain = false) {
       if (!ref) continue;
       const ts = ref.source ? loaded.get(ref.source) : ref;
       const bytes = local(png);
-      if (bytes.length < 24 || bytes.toString('hex', 0, 8) !== '89504e470d0a1a0a' ||
-          bytes.toString('ascii', 12, 16) !== 'IHDR' ||
-          bytes.readUInt32BE(16) !== ts.imagewidth || bytes.readUInt32BE(20) !== ts.imageheight)
-        throw new Error('Cabeçalho ou dimensões inválidas: ' + png);
+      require('./read-multi-map.js').validatePng(bytes, ts, png);
     }
   }
   const properties = object => {
@@ -79,7 +77,7 @@ async function readMap(input, generated, terrain = false) {
 module.exports = { readMap };
 
 if (require.main === module) {
-  readMap(process.argv[2], undefined, process.argv[3] === '--terrain').then(result => console.log(JSON.stringify(result))).catch(error => {
+  readMap(process.argv[2], undefined, process.argv.includes('--terrain'), process.argv.includes('--experimental')).then(result => console.log(JSON.stringify(result))).catch(error => {
     console.error(error.message);
     process.exitCode = 1;
   });

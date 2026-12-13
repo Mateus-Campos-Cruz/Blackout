@@ -56,3 +56,11 @@ A versão atual é um **vertical slice em Canvas 2D**, não Phaser. A migração
 As camadas gráficas opcionais são `details`, `structures` e `foreground`, nessa ordem entre `terrain` e `Collision`. Use o atlas visual existente, edite física separadamente e mantenha `Collision` ao final. Para gerar e abrir um exemplo temporário, validar a edição e comparar uma exportação, siga o [procedimento operacional](ARQUITETURA_GRAFICA_004.md#implementação-004-d--integração-operacional-multicamadas). As imagens oficiais não foram modificadas.
 
 A inspeção manual do exemplo multicamadas no Tiled 1.12.2 foi informada pelo usuário na 004-E. Os detalhes, os limites das capturas e os testes automatizados estão no [encerramento da 004](ENCERRAMENTO_IMPLEMENTACAO_004.md).
+
+## Planejamento 005-F — três atlas de terrenos
+
+A auditoria independente [ART-002](../art/lumen/VALIDACAO_BIBLIOTECA_TERRENOS.md) cobriu LUM-T01 (16 tiles; 128 × 128), LUM-T02 (16; 128 × 128) e LUM-T02-C01 (8; 128 × 64), todos em grade 32 × 32, com margem e espaçamento zero. A biblioteca contém 40 tiles e permanece em `art/`, fora do Git nesta etapa. Os três pacotes foram aprovados tecnicamente com ressalvas; a aprovação artística humana continua pendente.
+
+A 005-F deverá integrar os três atlas **incrementalmente**, e não apenas o T01. Para cada pacote: conferir hash, PNG e transparência; revisar visualmente; definir identidade estável e TSJ aprovado; manter índice local por atlas; importar em mapa de teste; verificar terreno e detalhes, round trip, imagens, Canvas e minimapa; e testar máscara física independente e gameplay antes de integrar o seguinte. Preservar o atlas histórico `lumen` e não inferir colisão a partir do desenho.
+
+Planejamento de camadas: T01 00–11, T02 00–15 e C01 00–05 em `terrain`; T01 12–15 e C01 06–07 em `details`. Categorias semânticas para minimapa e mapa ampliado devem distinguir via, calçada, transição, metal e rampa visual por identidade e índice; detalhes não devem substituir a categoria do terreno. O C01 completa cantos industriais externos; cantos internos industriais, repetição visual, diagonais e rampas são limitações que exigem decisão artística. Nenhum PNG, TSJ artístico ou catálogo de produção foi alterado na 005-E.

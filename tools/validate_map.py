@@ -24,11 +24,11 @@ class ValidationError(Exception):
 FIXTURE = Path(__file__).resolve().parents[1] / "tests/fixtures/lumen_terrain.tmj"
 
 
-def read_map(path: Path, *, terrain=False) -> dict:
+def read_map(path: Path, *, terrain=False, experimental=False) -> dict:
     """Use BlackoutMaps.load with a local, restricted transport."""
     try:
         result = subprocess.run(
-            ["node", str(Path(__file__).with_name("read-map.js")), str(path.absolute())] + (["--terrain"] if terrain else []),
+            ["node", str(Path(__file__).with_name("read-map.js")), str(path.absolute())] + (["--terrain"] if terrain else []) + (["--experimental"] if experimental else []),
             capture_output=True, encoding="utf-8", check=False,
         )
     except OSError as exc:
@@ -96,6 +96,19 @@ def compare_full(reference: dict, current: dict, *, limit: int = 10) -> tuple[li
             lines.append(f"  ... {len(changes) - limit} diferenças adicionais")
     def canonical(value):
         return json.dumps(value, ensure_ascii=False, sort_keys=True, separators=(",", ":"))
+    # Compare stable identity and actual image content, not firstgid or declaration order.
+    if "tilesets" in reference or "tilesets" in current:
+        for key in ("width", "height", "tilewidth", "tileheight", "orientation"):
+            if reference.get(key) != current.get(key):
+                report("mapa", "metadados", [f"{key}: esperado={reference.get(key)!r}; encontrado={current.get(key)!r}"])
+        def resources(data):
+            return {v["id"]: {k: value for k, value in v.items() if k not in ("firstgid", "source")}
+                    for v in data.get("tilesets", [])}
+        a_resources, b_resources = resources(reference), resources(current)
+        for ident in sorted(set(a_resources) | set(b_resources)):
+            a_res, b_res = a_resources.get(ident), b_resources.get(ident)
+            report("tileset " + ident, "descritor e imagem", [] if canonical(a_res) == canonical(b_res) else
+                   [f"esperado={canonical(a_res)}; encontrado={canonical(b_res)}"])
     left, right = reference["graphicLayers"], current["graphicLayers"]
     a, b = reference.get("mapProperties", []), current.get("mapProperties", [])
     report("mapa", "propriedades", [] if canonical(a) == canonical(b) else
@@ -138,6 +151,7 @@ def main() -> int:
     parser.add_argument("--terrain", action="store_true", help="validar a referência de uma camada")
     parser.add_argument("--roundtrip", type=Path, help="comparar o oficial com a reimportação")
     parser.add_argument("--source", type=Path, help="mapa original para comparar com --roundtrip")
+    parser.add_argument("--experimental", action="store_true", help="autoriza explicitamente atlas sintéticos no fluxo local")
     args = parser.parse_args()
     if args.source and args.roundtrip is None:
         parser.error("--source requer --roundtrip")
@@ -148,8 +162,8 @@ def main() -> int:
             print(summary(FIXTURE.name, read_map(FIXTURE, terrain=True)))
             return 0
         if args.roundtrip is not None:
-            original = read_map(args.source or WORLD / "lumen.tmj")
-            exported = read_map(args.roundtrip / "lumen.tmj")
+            original = read_map(args.source or WORLD / "lumen.tmj", experimental=args.experimental)
+            exported = read_map(args.roundtrip / "lumen.tmj", experimental=args.experimental)
             lines, equivalent = compare_full(original, exported)
             for line in lines:
                 print(line)
@@ -157,7 +171,7 @@ def main() -> int:
         if args.compare is not None:
             lines, equivalent = compare(args.compare)
         else:
-            lines, equivalent = validate(args.map or WORLD / "lumen.tmj"), True
+            lines, equivalent = ([summary((args.map or WORLD / "lumen.tmj").name, read_map(args.map or WORLD / "lumen.tmj", experimental=True))] if args.experimental else validate(args.map or WORLD / "lumen.tmj")), True
         for line in lines:
             print(line)
         return 0 if equivalent else 1
