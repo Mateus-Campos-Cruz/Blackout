@@ -4,7 +4,7 @@
    Architecture intentionally isolates map, rendering, systems and persistence for Phaser migration. */
 (()=>{'use strict';
 const canvas=document.getElementById('game'),ctx=canvas.getContext('2d',{alpha:false});ctx.imageSmoothingEnabled=false;
-const W=960,H=576,T=32,SAVE='blackout_lumen_v1';const $=s=>document.querySelector(s);
+const W=960,H=576,T=32,ARTISTIC=document.documentElement.dataset.blackoutMode==='artistic',SAVE=ARTISTIC?'blackout_lumen_artistic_v1':'blackout_lumen_v1';const $=s=>document.querySelector(s);
 let map=null,collision=null,tilesImage=null,graphics=null,assets={},game=null,last=0,dialogue=[],dialogueAfter=null,toaster=0,shake=0,mouse={x:0,y:0,active:false};
 const pressed=new Set(),joy={x:0,y:0};
 const ui={title:$('#title-overlay'),pause:$('#pause-overlay'),dlg:$('#dialogue'),speaker:$('#speaker'),text:$('#dialogue-text')};
@@ -28,8 +28,8 @@ function toast(text){const t=$('#toast');t.textContent=text;t.classList.add('sho
 function speak(lines,after){dialogue=lines.slice();dialogueAfter=after||null;nextDialogue();}
 function nextDialogue(){if(dialogue.length){let [who,msg]=dialogue.shift();ui.speaker.textContent=who;ui.text.textContent=msg;ui.dlg.classList.remove('hidden');}else{ui.dlg.classList.add('hidden');const cb=dialogueAfter;dialogueAfter=null;if(cb)cb();}}
 function isSpeaking(){return !ui.dlg.classList.contains('hidden')}
-function objectives(){return['FALE COM MAIA NA RUA 19','USE PEM NA BARREIRA E LASER DE ÍON NO INTERRUPTOR','RECUPERE O REGISTRO DE DESLIGAMENTO','ALCANCE O ACESSO ÀS DOCAS','SETOR LÚMEN LIBERTADO'][game.phase]}
-function start(fresh=false){game=fresh?newState():(restore()||newState());game.playing=true;ui.title.classList.add('hidden');ui.pause.classList.add('hidden');last=performance.now();if(fresh){speak([['NARRADOR','18h43. Os postes da Rua 19 se apagam. Às 18h44, a rua desaparece do mapa oficial.'],['MATEUS','Fui eu quem escreveu o primeiro protocolo de emergência. Isso não foi feito para apagar pessoas.'],['ÍON','Sistemas locais reativados. Um sinal de patrulha aponta para as Docas de Ferrugem.'],['MATEUS','Antes precisamos descobrir quem ficou para trás.']]);}else toast('Campanha retomada. '+objectives());}
+function objectives(){return['FALE COM MAIA NA RUA 9','USE PEM NA BARREIRA E LASER DE ÍON NO INTERRUPTOR','RECUPERE O REGISTRO DE DESLIGAMENTO','ALCANCE O ACESSO ÀS DOCAS','SETOR LÚMEN LIBERTADO'][game.phase]}
+function start(fresh=false){game=fresh?newState():(restore()||newState());game.playing=true;ui.title.classList.add('hidden');ui.pause.classList.add('hidden');last=performance.now();if(fresh){speak([['NARRADOR','18h43. Os postes da Rua 9 se apagam. Às 18h44, a rua desaparece do mapa oficial.'],['MATTEO','Fui eu quem escreveu o primeiro protocolo de emergência. Isso não foi feito para apagar pessoas.'],['ÍON','Sistemas locais reativados. Um sinal de patrulha aponta para as Docas de Ferrugem.'],['MATTEO','Antes precisamos descobrir quem ficou para trás.']]);}else toast('Campanha retomada. '+objectives());}
 const solidTile=(tx,ty,forLaser=false)=>collision.isSolid(tx,ty,{
   gateOpen:game.gateOpen, gateStunned:game.gateStun>game.time, forLaser
 });
@@ -51,10 +51,10 @@ if(!target){toast('Íon: nenhum alvo ao alcance');return;}if(isLineBlocked(ion.x
 if(type==='switch'){if(game.gateStun>n){game.gateOpen=true;game.phase=Math.max(2,game.phase);effect(sw.x,sw.y,'emp',65);toast('ACESSO LIBERADO! Registro de desligamento localizado a leste.');save(true);}else{toast('Núcleo protegido. Desative primeiro com o PEM.');}}
 else{target.hp-=target.stun>n?2:1;target.hitUntil=n+.3;if(target.hp<=0)defeat(target);}}
 function dodge(){if(!game||game.paused||isSpeaking()||game.complete)return;let p=game.player,n=game.time;if(n-p.dodgeAt<1.35)return;p.dodgeAt=n;p.dodgeUntil=n+.21;p.invuln=n+.28;particle(p.x,p.y,'#49cef0',5,50);beep(210,.08);}
-function interact(){if(!game||!game.playing||game.paused)return;if(isSpeaking()){nextDialogue();return;}let p=game.player,pr=map.props,npc=xy(...pr.npc),archive=xy(...pr.archive),exit=xy(...pr.exit),cell=xy(...pr.cell);if(dist(p,npc)<80){if(game.phase===0){speak([['MAIA','A Rua 19 continua habitada. Mas o mapa da cidade diz que aqui não mora ninguém.'],['MATEUS','O protocolo foi alterado depois que a Mesa entregou o controle ao REGENTE.'],['MAIA','Acesso leste está protegido. Desative a barreira e mande seu falcão atingir o interruptor.']],()=>{game.phase=1;save(true);toast('Objetivo atualizado: PEM + laser de Íon.');});}else speak([['MAIA','Não esqueça: primeiro interrompa a máquina com PEM, depois envie Íon com o laser.']]);return;}
+function interact(){if(!game||!game.playing||game.paused)return;if(isSpeaking()){nextDialogue();return;}let p=game.player,pr=map.props,npc=xy(...pr.npc),archive=xy(...pr.archive),exit=xy(...pr.exit),cell=xy(...pr.cell);if(dist(p,npc)<80){if(game.phase===0){speak([['MAIA','A Rua 9 continua habitada. Mas o mapa da cidade diz que aqui não mora ninguém.'],['MATTEO','O protocolo foi alterado depois que a Mesa entregou o controle ao REGENTE.'],['MAIA','Acesso leste está protegido. Desative a barreira e mande seu falcão atingir o interruptor.']],()=>{game.phase=1;save(true);toast('Objetivo atualizado: PEM + laser de Íon.');});}else speak([['MAIA','Não esqueça: primeiro interrompa a máquina com PEM, depois envie Íon com o laser.']]);return;}
 if(dist(p,cell)<72&&!game.upgrades){game.upgrades=1;effect(cell.x,cell.y,'emp',60);particle(cell.x,cell.y,'#fff3a0',24,130);toast('CÉLULA DE PULSO: recarga do PEM reduzida!');save(true);return;}
-if(dist(p,archive)<82){if(game.phase<2){toast('Primeiro atravesse a barreira de segurança');return;}if(!game.archive){speak([['REGISTRO 19-A','A interrupção de energia foi autorizada após a retirada preventiva de geradores e reservas.'],['MATEUS','Eles removeram os recursos primeiro. Só depois declararam os bairros inviáveis.'],['ÍON','Origem logística: Docas de Ferrugem. Rota adicionada ao mapa.']],()=>{game.archive=true;game.phase=3;save(true);toast('Arquivo recuperado. Siga para o acesso das Docas.');});}else speak([['REGISTRO 19-A','Manifesto do REGENTE: desvio de infraestrutura para Docas de Ferrugem.']]);return;}
-if(dist(p,exit)<96){if(game.phase===3){game.phase=4;game.complete=true;save(true);speak([['ÍON','Próxima ordem de patrulha detectada: Docas de Ferrugem.'],['MATEUS','A Rua 19 era só o começo. Vamos descobrir quantos outros bairros foram apagados.'],['NARRADOR','FIM DA DEMONSTRAÇÃO: LÚMEN. O Ato I continua nas Docas de Ferrugem.']]);}else toast('Acesso às Docas bloqueado. Recupere primeiro o registro da Rua 19.');return;}toast('Nenhum objeto próximo para interação');}
+if(dist(p,archive)<82){if(game.phase<2){toast('Primeiro atravesse a barreira de segurança');return;}if(!game.archive){speak([['REGISTRO 19-A','A interrupção de energia foi autorizada após a retirada preventiva de geradores e reservas.'],['MATTEO','Eles removeram os recursos primeiro. Só depois declararam os bairros inviáveis.'],['ÍON','Origem logística: Docas de Ferrugem. Rota adicionada ao mapa.']],()=>{game.archive=true;game.phase=3;save(true);toast('Arquivo recuperado. Siga para o acesso das Docas.');});}else speak([['REGISTRO 19-A','Manifesto do REGENTE: desvio de infraestrutura para Docas de Ferrugem.']]);return;}
+if(dist(p,exit)<96){if(game.phase===3){game.phase=4;game.complete=true;save(true);speak([['ÍON','Próxima ordem de patrulha detectada: Docas de Ferrugem.'],['MATTEO','A Rua 9 era só o começo. Vamos descobrir quantos outros bairros foram apagados.'],['NARRADOR','FIM DA DEMONSTRAÇÃO: LÚMEN. O Ato I continua nas Docas de Ferrugem.']]);}else toast('Acesso às Docas bloqueado. Recupere primeiro o registro da Rua 9.');return;}toast('Nenhum objeto próximo para interação');}
 function pause(){if(!game||!game.playing||isSpeaking())return;game.paused=!game.paused;ui.pause.classList.toggle('hidden',!game.paused);}
 function step(dt){if(!game||!game.playing||game.paused||isSpeaking())return;let g=game,p=g.player;g.time+=dt;g.flash=Math.max(0,g.flash-dt);if(g.complete)return;
 let dx=0,dy=0;if(pressed.has('KeyA')||pressed.has('ArrowLeft'))dx--;if(pressed.has('KeyD')||pressed.has('ArrowRight'))dx++;if(pressed.has('KeyW')||pressed.has('ArrowUp'))dy--;if(pressed.has('KeyS')||pressed.has('ArrowDown'))dy++;dx+=joy.x;dy+=joy.y;
@@ -68,7 +68,7 @@ for(let i=0;i<drones.length;i++)for(let j=i+1;j<drones.length;j++){let a=drones[
 for(let b of g.bullets){b.x+=b.vx*dt;b.y+=b.vy*dt;b.t-=dt;if(collides(b.x,b.y,4,4))b.t=0;if(b.t>0&&dist(b,p)<19&&p.invuln<g.time){p.hp--;p.invuln=g.time+1;shake=.15;particle(p.x,p.y,'#fd638d',12,90);beep(80,.15);b.t=0;}}
 g.bullets=g.bullets.filter(b=>b.t>0);
 for(let fx of g.fx){fx.t-=dt;if(fx.kind==='spark'){fx.x+=fx.vx*dt;fx.y+=fx.vy*dt;fx.vx*=.95;fx.vy*=.95;}}g.fx=g.fx.filter(x=>x.t>0);
-if(p.hp<=0){p.hp=p.maxhp;p.x=g.checkpoint.x;p.y=g.checkpoint.y;p.invuln=g.time+2;toast('Sinal perdido. Retornando à oficina da Rua 19.');save(true);}
+if(p.hp<=0){p.hp=p.maxhp;p.x=g.checkpoint.x;p.y=g.checkpoint.y;p.invuln=g.time+2;toast('Sinal perdido. Retornando à oficina da Rua 9.');save(true);}
 }
 function drawImage(name,x,y,w,h){let im=assets[name];if(!im)return false;ctx.drawImage(im,Math.round(x-w/2),Math.round(y-h),w,h);return true;}
 function px(x,y,w,h,c){ctx.fillStyle=c;ctx.fillRect(Math.round(x),Math.round(y),Math.round(w),Math.round(h));}
@@ -154,7 +154,7 @@ let viewX=Math.round(camx),viewY=Math.round(camy);
 let x0=Math.max(0,Math.floor(viewX/T)),x1=Math.min(map.width,Math.ceil((viewX+W)/T)),y0=Math.max(0,Math.floor(viewY/T)),y1=Math.min(map.height,Math.ceil((viewY+H)/T));
 for(const layer of map.graphicLayers)if(layer.name==='terrain'||layer.name==='details'||layer.name==='structures')drawGraphicLayer(layer,x0,x1,y0,y1);
 // Large building signage / rooftop textures.
-ctx.font='bold 18px monospace';ctx.fillStyle='#63d7e9';ctx.fillText('OFICINA 19',6*T,3*T+24);ctx.fillStyle='#d75ca5';ctx.fillText('REGENTE // ZONA LÚMEN',24*T,3*T+22);ctx.fillStyle='#70b9da';ctx.fillText('ACESSO CONTROLADO',45*T,3*T+22);
+ctx.font='bold 18px monospace';ctx.fillStyle='#63d7e9';ctx.fillText('OFICINA 9',6*T,3*T+24);ctx.fillStyle='#d75ca5';ctx.fillText('REGENTE // ZONA LÚMEN',24*T,3*T+22);ctx.fillStyle='#70b9da';ctx.fillText('ACESSO CONTROLADO',45*T,3*T+22);
 // Decorative objects do not affect the physical mask.
 for(let [x,y] of map.props.trees)propTree((x+.5)*T,(y+.65)*T);
 for(let [x,y] of map.props.crates)propBox((x+.5)*T,(y+.5)*T);
@@ -179,7 +179,7 @@ for(let [pos,condition] of [[npc,true],[ar,game.phase>=2],[ex,game.phase>=3],[ce
 for(const layer of map.graphicLayers)if(layer.name==='foreground')drawGraphicLayer(layer,x0,x1,y0,y1);
 ctx.restore();}
 function uiBar(x,y,w,h,frac,color){px(x,y,w,h,'#0d182b');px(x+2,y+2,(w-4)*clamp(frac,0,1),h-4,color);ctx.strokeStyle='#4f829e';ctx.lineWidth=2;ctx.strokeRect(x+.5,y+.5,w-1,h-1);}
-function drawHUD(){px(0,0,W,72,'#0a1124e9');px(0,69,W,3,'#6d5694');const p=game.player,g=game,t=g.time;ctx.fillStyle='#ffffff';ctx.font='bold 20px monospace';ctx.fillText('BLACK',17,26);ctx.fillStyle='#fb4f8a';ctx.fillText('OUT',77,26);ctx.fillStyle='#67daea';ctx.font='12px monospace';ctx.fillText('LÚMEN / RUA 19',19,51);
+function drawHUD(){px(0,0,W,72,'#0a1124e9');px(0,69,W,3,'#6d5694');const p=game.player,g=game,t=g.time;ctx.fillStyle='#ffffff';ctx.font='bold 20px monospace';ctx.fillText('BLACK',17,26);ctx.fillStyle='#fb4f8a';ctx.fillText('OUT',77,26);ctx.fillStyle='#67daea';ctx.font='12px monospace';ctx.fillText('LÚMEN / RUA 9',19,51);
 ctx.fillStyle='#d3e7fd';ctx.font='bold 13px monospace';ctx.fillText('VIDA',209,18);uiBar(209,26,140,17,p.hp/p.maxhp,'#f05280');ctx.fillText('PEM',370,18);uiBar(370,26,113,17,(t-p.empAt)/(g.upgrades?3.25:4.5),'#57e1ed');ctx.fillText('ÍON',498,18);uiBar(498,26,113,17,(t-p.laserAt)/1.5,'#99baf3');ctx.fillStyle='#d3e7fd';ctx.fillText('MODO '+(p.mode?'FOCO':'AMPLO'),635,31);
 ctx.fillStyle='#fed28e';ctx.font='bold 12px monospace';ctx.fillText('OBJETIVO',20,96);ctx.fillStyle='#f0f6ff';ctx.font='bold 14px monospace';let objective=objectives();ctx.fillText(objective.length>58?objective.slice(0,56)+'…':objective,20,119);
 px(14,535,645,31,'#0d172bbb');ctx.font='11px monospace';ctx.fillStyle='#c2d6e3';ctx.fillText('WASD MOVER   J ATACAR   K PEM   L ÍON   E INTERAGIR   Q MODO   P SALVAR',24,554);
@@ -199,7 +199,7 @@ async function boot(){
   $('#new-game').disabled=$('#continue-game').disabled=true;
   try{
     const source=new URLSearchParams(location.search).get('map')||'tiled';
-    const world=await BlackoutMaps.load(source);
+    const world=ARTISTIC?await BlackoutMaps.loadArtistic():await BlackoutMaps.load(source);
     // Even legacy maps must arrive with a mask prepared by the adapter.
     if(!Array.isArray(world.map.collision))throw Error('Matriz de colisões ausente ou inválida');
     const preparedCollision=BlackoutCollision.create(world.map);

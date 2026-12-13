@@ -2,7 +2,7 @@
 
 ## Atualização dos protagonistas
 
-`rebuild_characters.py` recria os sprites jogáveis de Mateus e Íon a partir das pranchas em `reference/matteo_ion/` (requer Pillow). Depois execute `pack_atlases.py` para atualizar os atlases. Os recortes usam escala e alinhamento fixos; as sequências de ataque são reproduzidas uma vez, sem reiniciar antes de terminar. As pranchas de esquiva e PEM contêm resíduos de fundo, então essas ações usam poses limpas de caminhada ou repouso com os efeitos do próprio jogo. O voo, laser e varredura de Íon compartilham o ciclo limpo de asas; o laser é desenhado pelo jogo. Os estados antigos de dano e queda ainda não foram substituídos e não são usados na renderização atual.
+`rebuild_characters.py` recria os sprites jogáveis de Matteo e Íon a partir das pranchas em `reference/matteo_ion/` (requer Pillow). Os nomes técnicos `mateus_*` dos recursos existentes permanecem por compatibilidade. Depois execute `pack_atlases.py` para atualizar os atlases. Os recortes usam escala e alinhamento fixos; as sequências de ataque são reproduzidas uma vez, sem reiniciar antes de terminar. As pranchas de esquiva e PEM contêm resíduos de fundo, então essas ações usam poses limpas de caminhada ou repouso com os efeitos do próprio jogo. O voo, laser e varredura de Íon compartilham o ciclo limpo de asas; o laser é desenhado pelo jogo. Os estados antigos de dano e queda ainda não foram substituídos e não são usados na renderização atual.
 
 ## Status real das imagens
 

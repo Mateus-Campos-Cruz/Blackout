@@ -83,6 +83,10 @@
   });
   const html = await (await get('index.html')).text();
   const source = await (await get('game.js')).text();
+  // Keep historical fixtures frozen; apply only the authorized narrative text
+  // changes to in-memory baselines before comparing renderer behavior.
+  const canon = text => text.replaceAll('Rua 19','Rua 9').replaceAll('RUA 19','RUA 9')
+    .replaceAll('MATEUS','MATTEO').replaceAll('OFICINA 19','OFICINA 9');
   async function runtime(mode, { load = source => BlackoutMaps.load(source, { baseUrl }), physics = BlackoutCollision, sourceCode = source } = {}) {
     const frame = document.createElement('iframe');
     frame.style.cssText = 'position:absolute;left:-10000px;width:960px;height:576px';
@@ -827,8 +831,8 @@
   });
 
   await test('Referência visual controlada', async () => {
-    const baseline = await (await get('tests/fixtures/game-004c-baseline.js')).text();
-    const correctedBaseline = await (await get('tests/fixtures/game-005c-baseline.js')).text();
+    const baseline = canon(await (await get('tests/fixtures/game-004c-baseline.js')).text());
+    const correctedBaseline = canon(await (await get('tests/fixtures/game-005c-baseline.js')).text());
     const oldRuntime = await runtime('tiled', {sourceCode:baseline});
     const newRuntime = await runtime('tiled');
     const correctedRuntime = await runtime('tiled', {sourceCode:correctedBaseline});
@@ -861,7 +865,7 @@
       }
       assert(equal(outputs[0].slice(0,7),outputs[1].slice(0,7)),'quadros fora do mapa divergentes: '+JSON.stringify(outputs));
       assert(equal(outputs[1],outputs[2]),'quadros divergentes do commit 300f9b2: '+JSON.stringify(outputs));
-      evidence.push('QUADROS_005C oito quadros idênticos ao commit 300f9b2');
+      evidence.push('QUADROS_005C oito quadros idênticos à referência 300f9b2 com textos canônicos adaptados em memória');
       let inside=0,outside=0;
       for(let i=0;i<expandedFrames[0].length;i+=4){
         const differs=[0,1,2,3].some(k=>expandedFrames[0][i+k]!==expandedFrames[1][i+k]);

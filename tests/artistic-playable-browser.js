@@ -1,0 +1,77 @@
+/* Exercise both actual entry documents and the unmodified game runtime in isolated memory. */
+(async()=>{
+ 'use strict';
+ const result=document.querySelector('#results'),results=[],base=new URL('/',location.href).href;
+ const check=(v,m)=>{if(!v)throw Error(m)},equal=(a,b)=>JSON.stringify(a)===JSON.stringify(b);
+ const get=async p=>{const r=await fetch(p,{cache:'no-store'});check(r.ok,'HTTP '+r.status+' '+p);return r.text()};
+ async function test(name,fn){try{await fn();results.push({name,ok:true})}catch(e){results.push({name,ok:false,error:e.stack||String(e)})}result.textContent=results.map(t=>`${t.ok?'PASS':'FAIL'} ${t.name}${t.error?' '+t.error:''}`).join('\n')}
+ const [officialHtml,artHtml,code]=await Promise.all(['/index.html','/artistic.html','/game.js'].map(get));
+ const memory=new Map(),officialKey='blackout_lumen_v1',artKey='blackout_lumen_artistic_v1';
+ async function runtime(html,fail){
+  const frame=document.createElement('iframe');frame.style.cssText='position:absolute;left:-10000px;width:960px;height:576px';document.body.append(frame);
+  const doc=frame.contentDocument;doc.open();doc.write(html.replace('<head>',`<head><base href="${base}">`).replace(/<script[\s\S]*?<\/script>/g,''));doc.close();
+  frame.contentWindow.confirm=()=>true;
+  const storage={getItem:k=>memory.get(k)??null,setItem:(k,v)=>memory.set(k,String(v))};
+  const hook='return {boot,start,step,render,interact,nextDialogue,emp,laser,attack,dodge,save,restore,solidTile,collides,pressed,get game(){return game},get map(){return map}};';
+  check(code.includes('\nboot();'),'ponto de instrumentação mudou');
+  const instrumented=code.replace('\nboot();','\n'+hook).trim().replace(/;$/,'');
+  const adapter={load:(source)=>BlackoutMaps.load(source,{baseUrl:base}),loadArtistic:()=>fail?Promise.reject(Error('falha controlada')):BlackoutMaps.loadArtistic({baseUrl:base}),isValidatedImageDescriptor:BlackoutMaps.isValidatedImageDescriptor};
+  const api=frame.contentWindow.Function('localStorage','requestAnimationFrame','BlackoutMaps','BlackoutCollision','BlackoutTilesetImages','location',`return (${instrumented});`)(storage,()=>0,adapter,BlackoutCollision,BlackoutTilesetImages,{search:''});
+  await api.boot();return {frame,doc,api,canvas:doc.querySelector('canvas')};
+ }
+ const shot=(r,name)=>{r.api.render();const img=document.createElement('img');img.hidden=true;img.id='evidence-'+name;img.src=r.canvas.toDataURL('image/png');document.body.append(img)};
+ function fresh(r){r.api.start(true);for(let i=0;i<5;i++)r.api.nextDialogue();return r.api.game}
+ const a=await runtime(artHtml),o=await runtime(officialHtml);
+ await test('duas páginas carregam mapas distintos e mantêm física idêntica',()=>{
+  check(a.doc.querySelector('#save-state').textContent==='SISTEMA PRONTO','artístico');check(o.doc.querySelector('#save-state').textContent==='SISTEMA PRONTO','oficial');
+  check(a.doc.querySelector('#continue-game').disabled&&o.doc.querySelector('#continue-game').disabled,'save ausente');
+  check(a.api.map.graphicLayers[0].tiles[12][10]!==o.api.map.graphicLayers[0].tiles[12][10],'terrain igual');
+  check(equal(a.api.map.collision,o.api.map.collision),'máscara');
+  check(a.doc.querySelector('.tag').textContent.includes('EXPERIMENTAL'),'identificação ausente');
+  check(!o.doc.querySelector('.tag').textContent.includes('EXPERIMENTAL'),'identificação oficial');
+ });
+ await test('falha artística mantém controles desabilitados sem fallback',async()=>{
+  const r=await runtime(artHtml,true);try{check(r.doc.querySelector('#save-state').textContent==='ERRO NO CARREGAMENTO','erro ausente');check(r.doc.querySelector('#new-game').disabled&&r.doc.querySelector('#continue-game').disabled,'controle habilitado')}finally{r.frame.remove()}
+ });
+ await test('saves isolados, nova partida e dados inválidos',()=>{
+  const marker='{"version":1,"phase":3,"archive":true,"gateOpen":true,"player":{"x":1200,"y":592},"dead":[]}';
+  memory.set(officialKey,marker);memory.set(artKey,'{inválido');
+  a.doc.querySelector('#new-game').click();check(memory.get(officialKey)===marker,'alterou oficial');
+  check(JSON.parse(memory.get(artKey)).version===1,'save artístico ausente');const artistic=memory.get(artKey);
+  o.doc.querySelector('#new-game').click();check(memory.get(artKey)===artistic,'alterou artístico');
+  memory.set(officialKey,'inválido');a.api.start(false);check(a.api.game.phase===0,'usou save oficial');
+  memory.set(artKey,'inválido');o.api.start(false);check(o.api.game.phase===0,'usou save artístico');
+  memory.clear();
+ });
+ await test('campanha artística a pé, combate, PEM, laser, save e continuação',()=>{
+  const g=fresh(a),api=a.api;let frames=0;shot(a,'nova-partida');
+  function walk(axis,cell){const target=(cell+.5)*32,state=api.game,p=state.player,key=axis==='x'?'KeyD':'KeyS';
+   const near=r=>state.enemies.some(e=>!e.dead&&Math.hypot(e.x-p.x,e.y-p.y)<r);
+   api.pressed.add(key);try{for(let i=0;p[axis]<target-1.4&&i<500;i++){api.step(1/60);frames++;check(!api.collides(p.x,p.y),'colisão');if(near(70))api.attack();if((state.gateOpen||p.x<880)&&near(250))api.laser()}}finally{api.pressed.delete(key)}
+   check(Math.abs(p[axis]-target)<1.5,'rota '+axis+cell);
+  }
+  function talk(speaker){api.interact();check(a.doc.querySelector('#speaker').textContent===speaker,'diálogo '+speaker);for(let i=0;i<4;i++)api.nextDialogue()}
+  walk('x',18);shot(a,'exploracao');api.interact();check(a.doc.querySelector('#speaker').textContent==='MAIA','Maia');shot(a,'maia');for(let i=0;i<4;i++)api.nextDialogue();check(g.phase===1,'fase 1');
+  walk('y',18);walk('x',33);check(g.dead.length&&g.player.laserAt>=0&&api.solidTile(34,18),'combate ou barreira');shot(a,'combate');
+  api.emp();shot(a,'pem');for(let i=0;i<100&&g.time-g.player.laserAt<1.5;i++)api.step(1/60);check(g.gateStun>g.time&&!g.gateOpen,'PEM');api.laser();check(g.phase===2&&g.gateOpen,'interruptor');shot(a,'portao-aberto');
+  walk('x',42);walk('y',30);walk('x',45);talk('REGISTRO 19-A');check(g.phase===3,'registro');
+  api.start(false);const resumed=api.game;check(resumed.phase===3&&resumed.archive&&resumed.gateOpen,'restauração');shot(a,'continuacao');
+  walk('y',35);walk('x',59);talk('ÍON');check(resumed.phase===4&&resumed.complete,'conclusão');shot(a,'conclusao');
+  api.start(false);check(api.game.complete&&api.game.phase===4,'save final');
+  check(frames===833,'quadros observados: '+frames);result.dataset.frames=frames;
+ });
+ await test('reabrir entrada restaura o save experimental isolado',async()=>{
+  const before=memory.get(artKey),r=await runtime(artHtml);try{
+   check(!r.doc.querySelector('#continue-game').disabled,'continuação indisponível');r.doc.querySelector('#continue-game').click();
+   check(r.api.game.phase===4&&r.api.game.complete&&r.api.game.gateOpen,'restauração após reinicialização');
+   check(memory.get(artKey)===before,'save modificado na leitura');
+  }finally{r.frame.remove()}
+ });
+ await test('mapa ampliado e marcador continuam dinâmicos',()=>{fresh(a);a.api.render();shot(a,'minimapa');a.api.game.mapOpen=true;shot(a,'mapa-ampliado');a.api.game.mapOpen=false;check(a.api.map.graphicLayers[0].tiles.flat().length===2816,'dimensões')});
+ await test('medição preliminar comparativa do renderizador',()=>{
+  function measure(r){fresh(r);const c=r.canvas.getContext('2d'),draw=c.drawImage;let calls=0;c.drawImage=function(...args){calls++;return draw.apply(this,args)};const start=performance.now();try{for(let i=0;i<60;i++)r.api.render()}finally{c.drawImage=draw}return {ms:(performance.now()-start)/60,draws:calls/60}}
+  result.dataset.performance=JSON.stringify({official:measure(o),artistic:measure(a)});
+ });
+ a.frame.remove();o.frame.remove();
+ result.textContent=results.map(t=>`${t.ok?'PASS':'FAIL'} ${t.name}${t.error?' '+t.error:''}`).join('\n');result.textContent+=`\n${results.filter(t=>t.ok).length} passaram; ${results.filter(t=>!t.ok).length} falharam.`;
+})().catch(e=>{document.querySelector('#results').textContent='FATAL: '+e.stack});

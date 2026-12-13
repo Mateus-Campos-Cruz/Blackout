@@ -1,0 +1,43 @@
+'use strict';
+const {test}=require('node:test'),assert=require('node:assert/strict');
+const fs=require('node:fs'),path=require('node:path'),vm=require('node:vm');
+const root=path.resolve(__dirname,'..'),world=path.join(root,'assets/world');
+const ctx=vm.createContext({URL});ctx.window=ctx;
+for(const f of ['collision.js','map-adapter.js'])vm.runInContext(fs.readFileSync(path.join(root,f),'utf8'),ctx);
+const maps=ctx.BlackoutMaps,base='http://localhost/';
+const read=n=>JSON.parse(fs.readFileSync(path.join(world,n),'utf8'));
+const names=['lumen_artistic.tmj','lumen_map.json','lumen.tsj','collision.tsj','tilesets/lumen/lumen_terrain_01.tsj','tilesets/lumen/lumen_terrain_02.tsj','tilesets/lumen/lumen_terrain_02_completion.tsj'];
+function setup(edit=()=>{}){
+ const files=Object.fromEntries(names.map(n=>[n,read(n)])),requests=[];edit(files);
+ const fetcher=async url=>{const p=new URL(url).pathname, prefix='/assets/world/';assert(p.startsWith(prefix),'URL inesperada');const n=p.slice(prefix.length);requests.push(n);return files[n]===undefined?{ok:false,status:404}:{ok:true,json:async()=>files[n]}};
+ return {files,requests,fetcher};
+}
+test('entrada artística usa somente mapa e cinco descritores fixos com física histórica',async()=>{
+ const f=setup(),w=await maps.loadArtistic({baseUrl:base,fetcher:f.fetcher});
+ assert.equal(w.experimental,true);assert.equal(w.map.collision.flat().length,2816);assert.equal(w.map.collision.flat().filter(Boolean).length,1107);
+ assert.equal(w.tilesets.length,5);assert.equal(w.tilesets.filter(t=>t.type==='graphic').length,4);
+ assert.deepEqual(f.requests.sort(),names.slice().sort());assert(w.tilesets.every(maps.isValidatedImageDescriptor));
+ assert.equal(w.map.props.npc.join(','),'18,13');assert.equal(w.map.props.exit.join(','),'59,35');
+});
+test('arquivo ausente não provoca fallback',async()=>{
+ for(const name of names){const f=setup(files=>delete files[name]);await assert.rejects(maps.loadArtistic({baseUrl:base,fetcher:f.fetcher}),/HTTP 404/);assert(!f.requests.includes('lumen.tmj'));}
+});
+test('referências, descritores, GIDs e física inválidos são rejeitados',async()=>{
+ const cases=[
+  f=>f['lumen_artistic.tmj'].tilesets[2].source='../x.tsj',
+  f=>f['lumen_artistic.tmj'].tilesets[2].source='tilesets/experimental_a.tsj',
+  f=>f['lumen_artistic.tmj'].tilesets[2].source=f['lumen_artistic.tmj'].tilesets[3].source,
+  f=>f['tilesets/lumen/lumen_terrain_01.tsj'].image='../x.png',
+  f=>f['tilesets/lumen/lumen_terrain_01.tsj'].imagewidth=96,
+  f=>f['lumen_artistic.tmj'].layers[0].data[0]=0x80000010,
+  f=>f['lumen_artistic.tmj'].layers[0].data[0]=56,
+  f=>f['lumen_artistic.tmj'].tilesets[3].firstgid=20,
+  f=>f['lumen_artistic.tmj'].layers.at(-1).data[0]=16,
+  f=>f['lumen_artistic.tmj'].layers.at(-1).data[0]=0
+ ];
+ for(const change of cases){const f=setup(change);await assert.rejects(maps.loadArtistic({baseUrl:base,fetcher:f.fetcher}));}
+});
+test('carregamento oficial continua recusando o mapa artístico',async()=>{
+ const f=setup(files=>{files['lumen.tmj']=files['lumen_artistic.tmj']});
+ await assert.rejects(maps.load('tiled',{baseUrl:base,fetcher:f.fetcher}),/tilesets experimentais/);
+});

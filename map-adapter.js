@@ -336,6 +336,33 @@
     return loadWorld('tiled', options, 'tiled-terrain');
   }
 
+  // Explicit, fixed scenario: no URL-supplied filenames or descriptor overrides.
+  async function loadArtistic(options = {}) {
+    const root = new URL('assets/world/', options.baseUrl || document.baseURI);
+    const fetcher = options.fetcher || fetch;
+    const map = await read(new URL('lumen_artistic.tmj', root).href, fetcher);
+    const sources = ['lumen.tsj', 'collision.tsj',
+      'tilesets/lumen/lumen_terrain_01.tsj', 'tilesets/lumen/lumen_terrain_02.tsj',
+      'tilesets/lumen/lumen_terrain_02_completion.tsj'];
+    check(Array.isArray(map.tilesets) && map.tilesets.length === sources.length &&
+      map.tilesets.every(ref => ref && sources.includes(ref.source)) &&
+      new Set(map.tilesets.map(ref => ref.source)).size === sources.length,
+      'tilesets do cenário artístico não autorizados.');
+    const [legacy, ...tilesets] = await Promise.all([
+      read(new URL('lumen_map.json', root).href, fetcher),
+      ...sources.map(source => read(new URL(source, root).href, fetcher))
+    ]);
+    const descriptors = Object.fromEntries(sources.map((source, i) => [source, tilesets[i]]));
+    const converted = convertExperimental(map, descriptors, legacy, options.baseUrl || document.baseURI);
+    const expected = physics.fromLegacy(legacy.tiles, legacy.width, legacy.height);
+    check(converted.collision.every((row, y) => row.every((cell, x) => cell === expected[y][x])),
+      'máscara artística divergente da referência física.');
+    const worldMap = { ...JSON.parse(JSON.stringify(legacy)), collision: converted.collision,
+      graphicLayers: converted.graphicLayers };
+    delete worldMap.tiles;
+    return { ...converted, map: worldMap, imageUrl: new URL('tileset.png', root).href };
+  }
+
   async function loadWorld(source, options, expected) {
     check(source === 'tiled' || source === 'legacy', 'fonte deve ser tiled ou legacy.');
     const root = new URL('assets/world/', options.baseUrl || document.baseURI);
@@ -378,6 +405,6 @@
     return convertLayers(map, ts, legacy, tsUrl, root, logicalTileset);
   }
 
-  window.BlackoutMaps = Object.freeze({ load, loadTerrain, validateLegacy, convertTiled, convertExperimental, inspectStructure,
+  window.BlackoutMaps = Object.freeze({ load, loadTerrain, loadArtistic, validateLegacy, convertTiled, convertExperimental, inspectStructure,
     isValidatedImageDescriptor: value => validImageDescriptors.has(value) });
 })();

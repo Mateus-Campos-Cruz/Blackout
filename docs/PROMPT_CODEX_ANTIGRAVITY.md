@@ -21,7 +21,7 @@ Atue como Lead Game Programmer + Pixel Artist + Level Designer para o projeto BL
 
 ## Restrições
 
-- O personagem principal se chama **Mateus**, não Matteo.
+- O personagem principal se chama **Matteo**; Bruny é sua esposa. Consulte [o cânone vigente](CANONE_BLACKOUT.md).
 - Íon é um falcão robótico funcional e controlável indiretamente.
 - Não alterar a história canônica do jogo BLACKOUT.
 - Não copiar personagens, mapas ou HUD de jogos comerciais usados como referência.
@@ -33,7 +33,7 @@ Atue como Lead Game Programmer + Pixel Artist + Level Designer para o projeto BL
 
 Apresente uma fase Lúmen **mais bonita e estável** mantendo o fluxo completo, com:
 
-- Mateus e Íon animados de forma consistente.
+- Matteo e Íon animados de forma consistente.
 - Pixel art de cenário conforme a referência, com piso, paredes, fachadas, portas, objetos e sprites extraídos em peças independentes.
 - Mapa em camadas com colisões precisas.
 - Puzzles com PEM + laser.

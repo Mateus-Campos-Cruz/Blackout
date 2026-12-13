@@ -20,13 +20,15 @@ Uma aventura de ação em pixel art sobre memória, controle e as pessoas que um
 
 ---
 
-## 18h43 · Rua 19
+## Prólogo: A Rua que Desapareceu
 
-Os postes se apagam. Um minuto depois, a Rua 19 desaparece do mapa oficial. Mas o bairro não está vazio — e o apagão não parece ter sido um acidente.
+### 18h43 · Rua 9
 
-**Mateus**, autor do primeiro protocolo de emergência, volta às ruas de **Lúmen** acompanhado de **Íon**, seu falcão robótico. Para descobrir o que aconteceu, os dois precisarão atravessar uma cidade vigiada, enfrentar máquinas e recuperar um registro que aponta para as Docas de Ferrugem.
+Os postes se apagam. Um minuto depois, a Rua 9 desaparece do mapa oficial. Mas o bairro não está vazio — e o apagão não parece ter sido um acidente.
 
-> A Rua 19 era só o começo.
+**Matteo**, autor do primeiro protocolo de emergência, volta às ruas de **Lúmen** acompanhado de **Íon**, seu falcão robótico. Para descobrir o que aconteceu, os dois precisarão atravessar uma cidade vigiada, enfrentar máquinas e recuperar um registro que aponta para as Docas de Ferrugem. Bruny é esposa de Matteo; sua participação na história ainda não está representada nesta versão jogável.
+
+> A Rua 9 era só o começo.
 
 ## Sobre o jogo
 
@@ -50,6 +52,8 @@ python -m http.server 8000
 
 Abra **[localhost:8000](http://localhost:8000/)** no navegador. Se o comando `python` não funcionar no seu sistema, tente `python3` ou `py`.
 
+Para explorar o cenário composto, abra **[localhost:8000/artistic.html](http://localhost:8000/artistic.html)**: **BLACKOUT — Lúmen: Rua 9 e Arredores — Protótipo Experimental**. Ele cobre a Rua 9 e seus arredores, não toda Lúmen, e compartilha o motor e os controles com a entrada oficial, usando salvamento independente. O criador aprovou os terrenos e o teste jogável do protótipo; os resultados e limitações estão em [Implementação 005-F4](docs/IMPLEMENTACAO_005F4.md). A missão disponível é um recorte experimental da campanha, não seu desfecho narrativo definitivo.
+
 O servidor local é necessário porque o jogo carrega o mapa JSON via `fetch`. Abrir o arquivo HTML diretamente pelo explorador de arquivos não é suficiente.
 
 Também é possível usar um servidor local como a extensão Live Server do VS Code. Em dispositivos móveis, há joystick e botões na tela; a orientação horizontal é recomendada.
@@ -58,7 +62,7 @@ Também é possível usar um servidor local como a extensão Live Server do VS C
 
 | Tecla | Ação |
 | :--- | :--- |
-| **WASD / setas** | Mover Mateus |
+| **WASD / setas** | Mover Matteo |
 | **J** | Ataque corpo a corpo |
 | **K** | Pulso eletromagnético (PEM) |
 | **L** | Laser de Íon com mira automática |
@@ -73,7 +77,7 @@ O progresso é guardado no `localStorage` do navegador, no próprio dispositivo.
 
 ## Sua missão em Lúmen
 
-1. Encontre **Maia** perto da oficina na Rua 19.
+1. Encontre **Maia** perto da oficina na Rua 9.
 2. Siga até a barreira a leste e use o **PEM** para interrompê-la.
 3. Enquanto a barreira estiver instável, use o **laser de Íon** para ativar o interruptor.
 4. Recupere o registro do desligamento e encontre a passagem para as **Docas de Ferrugem**.
@@ -88,7 +92,7 @@ O jogo usa **JavaScript e Canvas 2D**, sem framework ou etapa de build. As image
 ### Em desenvolvimento
 
 - As animações e os recortes de arte ainda precisam de revisão e acabamento quadro a quadro.
-- O cenário jogável usa um tileset procedural inicial; as pranchas de Lúmen são referências para sua evolução visual.
+- O cenário oficial usa o tileset procedural inicial; a entrada artística experimental usa os atlas de terrenos aprovados para teste.
 - A inteligência dos inimigos é básica, os efeitos sonoros são sintetizados e ainda não há trilha musical.
 - As Docas e as demais regiões, chefes e finais ainda não estão implementados.
 
@@ -105,7 +109,7 @@ Blackout/
 │   └── world/                  # mapa, tileset e colisões
 ├── reference/                  # referências visuais do projeto
 ├── docs/                       # pipeline de arte e próximos passos
-├── rebuild_characters.py       # gera sprites de Mateus e Íon
+├── rebuild_characters.py       # gera sprites de Matteo e Íon
 ├── rebuild_enemies.py          # gera sprites do cão e do humanoide
 ├── rebuild_drone.py            # gera os cinco sprites do drone
 ├── pack_atlases.py             # recompõe os atlases

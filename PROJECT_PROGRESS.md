@@ -200,3 +200,30 @@ O desenvolvedor informou a execução externa de **274 testes aprovados e zero r
 Na conferência deste encerramento, o Codex comparou as 2.816 células físicas com o mapa oficial e encontrou zero divergências, com 1.709 livres e 1.107 bloqueadas. Foram conferidas 1.598 células de terrain alteradas, 1.218 históricas preservadas, 33 detalhes e 32 tipos artísticos. Os 91 hashes listados na ART-002 e o hash registrado do próprio relatório coincidiram. Mapas oficiais e legados, recursos históricos e artísticos versionados e código de física e jogo não diferem do commit 5670d86. As alterações pessoais permaneceram fora do escopo.
 
 Os bloqueios anteriores de subprocessos e Chrome pertencem às execuções anteriores no ambiente do Codex; os resultados da auditoria externa foram relatados pelo desenvolvedor sem desativação de proteções. Permanecem as ressalvas técnicas sobre normalização de tilecount no caso sintético e instabilidade inicial de Chrome, bem como DEF-001, DEF-002, DEF-003, VIS-001 e PERF-001; DEF-004 permanece corrigido. A repetição de calçadas, construções e objetos provisórios, futura ordenação por Y, iluminação provisória e recursos históricos do canal e ponte continuam limitações conhecidas. Capturas estáticas não substituem campanha experimental completa. A 005-F4 não foi iniciada.
+
+## Implementação 005-F4 — entrada artística experimental
+
+A entrada `artistic.html` foi implementada usando o motor existente, carregador de cenário e descritores autorizados e chave própria de salvamento. A entrada oficial mantém seu carregador e chave. A campanha artística passou em ensaio determinístico do motor com APIs e imagens simuladas, em 833 quadros; isolamento de saves e estados do portão também passaram nesse ambiente. Validação com Chrome real, comparação dos quadros oficiais e avaliação jogável continuam pendentes por bloqueio de inicialização do navegador. Resultados, limitações e comandos estão em [Implementação 005-F4](docs/IMPLEMENTACAO_005F4.md). A 005-F5 não foi iniciada.
+
+## Atualização narrativa 001 — complemento canônico
+
+O criador definiu Matteo como protagonista, Rua 9 como local inicial e Bruny como esposa de Matteo, substituindo o vínculo anterior de irmã. O prólogo é **A Rua que Desapareceu**. Os textos ativos do protótipo e a documentação canônica foram atualizados sem alterar recursos ou identificadores técnicos. Não foi localizado roteiro de Lia ou de sua participação na Mata de Vidro no material disponível; eventos e desfechos não foram inventados. Os registros e fixtures históricos permanecem preservados. Detalhes em [Cânone BLACKOUT](docs/CANONE_BLACKOUT.md).
+
+O criador posteriormente recuperou os trechos narrativos: a vela vista da oficina no prólogo, o reencontro com Bruny e a rede comunitária na Mata de Vidro, sua coordenação em terra no Complexo Orbital, os arquivos que podem desbloquear conversas e os elementos comuns aos dois epílogos. O cânone foi complementado e G16 passou a ser “Bruny participa da narrativa”. A representação desses eventos no jogo permanece futura; as condições dos finais não foram alteradas.
+
+## Retomada 005-F4 — Rua 9 e arredores
+
+O desenvolvedor informou 260 testes aprovados na auditoria externa posterior à atualização narrativa, mais 12 inicializações, campanha oficial em 833 quadros e oito quadros visuais aprovados com adaptação textual. Esses resultados foram informados, não reexecutados nesta retomada. A nova tentativa de `tests/rehearse_artistic_playable.py` ficou bloqueada porque o Chrome não abriu DevTools; não houve novas capturas. A validação da missão artística em navegador e o teste manual seguem pendentes. O cenário experimental cobre a Rua 9 e arredores, não toda Lúmen. Procedimento e limites estão em [005-F4](docs/IMPLEMENTACAO_005F4.md).
+
+
+## Encerramento da implementação 005 — protótipo e narrativa
+
+O criador aprovou os novos terrenos para o protótipo após testar a entrada artística no navegador, além de aprovar movimentação, combate, utilidade de Íon, intuitividade dos poderes e interesse pela exploração. Essa aprovação não encerra a direção artística definitiva da Rua 9. O cânone vigente preserva Matteo, sua esposa Bruny, Íon, Rua 9, Lúmen e Registro 19-A.
+
+Na auditoria externa mais recente, o desenvolvedor informou sete testes aprovados e zero reprovados em tests/rehearse_artistic_playable.py: páginas e física, falha sem fallback, isolamento e validação de saves, campanha artística com combate, PEM, laser, save e continuação, restauração ao reabrir, mapa ampliado e medição do renderizador. A campanha experimental durou 833 quadros de caminhada. Houve aviso WinError 10053 durante uma conexão de style.css, sem impedir a aprovação informada. Evidências: diretório temporário blackout-f4-play-84b2e4b75b554463a10b50c98bf4211d. Esses resultados foram informados pelo desenvolvedor, não executados pelo Codex neste encerramento.
+
+O inventário consolidado informado reúne 292 testes: 119 JavaScript, 40 Python, 91 Chrome oficial, dez de gerenciamento de imagens, oito de atlas artísticos, cinco de round trip artístico, cinco multiatlas sintético, sete de composição artística e sete do protótipo jogável. Os sete últimos são a auditoria externa mais recente; os demais são resultados registrados anteriormente. Mantêm-se 12 verificações complementares de inicialização. As suítes não foram repetidas neste encerramento.
+
+Na medição preliminar informada, o oficial teve 2,4916666667 ms e 578 chamadas de desenho; o experimental teve 3,3233333339 ms e 589 chamadas. Não são garantias de desempenho: PERF-001 permanece aberto para avaliação em dispositivos reais. Permanecem as demais pendências técnicas já registradas e as limitações visuais das construções e objetos provisórios, iluminação e ordenação por Y futuras. A 006 não foi iniciada.
+
+A inspeção de integridade deste encerramento confirmou zero diferenças nas 2.816 células de Collision entre os mapas oficial e artístico, além de 91 hashes da biblioteca ART-002 coincidentes e o hash registrado do relatório. Os recursos de mundo, sprites e collision.js versionados permanecem iguais ao commit de referência.
