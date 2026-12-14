@@ -149,28 +149,64 @@ function drawGraphicLayer(layer,x0,x1,y0,y1){
     }
   }finally{ctx.restore();}
 }
+// Reused queue entries avoid per-frame allocations. World-space anchors do not depend on camera or animation.
+const depthEntries=[],depthPool=[];
+function addDepth(type,x,y,anchor,rank,ref,camx,camy){
+  if(x<camx-128||x>camx+W+128||y<camy-128||y>camy+H+128)return;
+  const i=depthEntries.length,item=depthPool[i]||(depthPool[i]={});
+  item.type=type;item.x=x;item.y=y;item.anchor=anchor;item.rank=rank;item.order=i;item.ref=ref;
+  depthEntries.push(item);
+}
+function compareDepth(a,b){return a.anchor-b.anchor||a.rank-b.rank||a.order-b.order;}
 function drawWorld(){let p=game.player,camx=clamp(p.x-W/2,0,map.width*T-W),camy=clamp(p.y-H/2,0,map.height*T-H);if(shake>0){camx+=Math.sin(game.time*80)*3;camy+=Math.cos(game.time*70)*2;shake=Math.max(0,shake-.01);}game.camx=camx;game.camy=camy;ctx.save();ctx.translate(-Math.round(camx),-Math.round(camy));
 let viewX=Math.round(camx),viewY=Math.round(camy);
 let x0=Math.max(0,Math.floor(viewX/T)),x1=Math.min(map.width,Math.ceil((viewX+W)/T)),y0=Math.max(0,Math.floor(viewY/T)),y1=Math.min(map.height,Math.ceil((viewY+H)/T));
 for(const layer of map.graphicLayers)if(layer.name==='terrain'||layer.name==='details'||layer.name==='structures')drawGraphicLayer(layer,x0,x1,y0,y1);
 // Large building signage / rooftop textures.
 ctx.font='bold 18px monospace';ctx.fillStyle='#63d7e9';ctx.fillText('OFICINA 9',6*T,3*T+24);ctx.fillStyle='#d75ca5';ctx.fillText('REGENTE // ZONA LÚMEN',24*T,3*T+22);ctx.fillStyle='#70b9da';ctx.fillText('ACESSO CONTROLADO',45*T,3*T+22);
-// Decorative objects do not affect the physical mask.
-for(let [x,y] of map.props.trees)propTree((x+.5)*T,(y+.65)*T);
-for(let [x,y] of map.props.crates)propBox((x+.5)*T,(y+.5)*T);
-for(let [x,y] of map.props.lamps)propLamp((x+.5)*T,(y+.65)*T);
-for(let [x,y] of map.props.panels)propConsole((x+.5)*T,(y+.7)*T);
-const npc=xy(...map.props.npc);px(npc.x-14,npc.y-38,28,30,'#673d6c');px(npc.x-11,npc.y-37,22,10,'#df9c79');px(npc.x-15,npc.y-42,30,9,'#2b1c3d');px(npc.x-6,npc.y-22,12,19,'#8e64b8');ctx.fillStyle='#fff';ctx.font='10px monospace';ctx.fillText('MAIA',npc.x-13,npc.y-52);
-const bar=xy(34,18),sw=xy(37,18),ar=xy(...map.props.archive),ex=xy(...map.props.exit),cell=xy(...map.props.cell);
-if(!game.gateOpen){ctx.globalAlpha=.45+.25*Math.sin(game.time*8);px(bar.x-13,bar.y-22,26,44,game.gateStun>game.time?'#81ecff':'#e54cbb');ctx.globalAlpha=1;px(bar.x-14,bar.y-23,28,6,'#3a183b');}
-propConsole(sw.x,sw.y+7);if(game.gateStun>game.time&&!game.gateOpen){ctx.strokeStyle='#7aeefc';ctx.lineWidth=3;ctx.strokeRect(sw.x-17,sw.y-28,34,38);}
-if(!game.archive){px(ar.x-14,ar.y-12,28,20,'#173750');px(ar.x-11,ar.y-10,22,14,'#88dbec');px(ar.x-5,ar.y-7,15,3,'#223f53');}
-px(ex.x-26,ex.y-35,52,52,game.phase>=3?'#1b6c7c':'#64324e');px(ex.x-21,ex.y-31,42,44,'#12263a');px(ex.x-17,ex.y-30,34,5,game.phase>=3?'#69e8f4':'#e26cb5');ctx.fillStyle='#c8eef2';ctx.font='bold 14px monospace';ctx.fillText('DOCAS',ex.x-24,ex.y-44);
-if(!game.upgrades){px(cell.x-10,cell.y-17,20,23,'#2a5478');px(cell.x-7,cell.y-15,14,17,'#76e6fb');ctx.fillStyle='#fff2aa';ctx.font='bold 14px monospace';ctx.fillText('⚡',cell.x-7,cell.y-1);}
-for(let e of game.enemies){if(e.dead)continue;if(e.stun>game.time){ctx.fillStyle='#67ebf5';ctx.beginPath();ctx.arc(e.x,e.y-15,28,0,Math.PI*2);ctx.strokeStyle='#42d8ec';ctx.lineWidth=2;ctx.stroke();}ctx.globalAlpha=e.hitUntil>game.time?.75:1;let pose=e.type==='drone'?(e.pose??0):e.hitUntil>game.time?4:e.type==='dog'&&e.actionUntil>game.time?3:e.moving?[1,2,1,0][Math.floor(e.frame)%4]:0;let name=`assets/sprites/${e.type}_${pose}.png`;ctx.save();if(e.type!=='drone'&&e.facing<0){ctx.translate(e.x,0);ctx.scale(-1,1);drawImage(name,0,e.y+18,80,90);}else drawImage(name,e.x,e.y+18+(e.type==='drone'?Math.sin(game.time*3+e.phase)*2:0),80,90);ctx.restore();ctx.globalAlpha=1;if(e.hp<e.maxhp){px(e.x-15,e.y-35,30,4,'#1e1630');px(e.x-14,e.y-34,28*e.hp/e.maxhp,2,'#fa5b82');}}
-for(let b of game.bullets){ctx.fillStyle='#ff6a93';ctx.beginPath();ctx.arc(b.x,b.y,5,0,Math.PI*2);ctx.fill();}
-const pl=game.player,anim=(game.time-pl.empAt<.45?'pem':game.time-pl.dodgeAt<.25?'dodge':game.time-pl.attackAt<.28?'attack':pl.walkTimer>0?'walk':'idle'),duration={pem:.45,dodge:.25,attack:.28},fi=anim==='idle'?undefined:anim==='walk'?Math.floor(pl.walkTimer)%4:Math.min(3,Math.floor(Math.max(0,game.time-({pem:pl.empAt,dodge:pl.dodgeAt,attack:pl.attackAt}[anim]))/duration[anim]*4));
+// Sort grounded entities at their fixed ground contact point; fixed Tiled layers stay outside the queue.
+const npc=xy(...map.props.npc),bar=xy(34,18),sw=xy(37,18),ar=xy(...map.props.archive),ex=xy(...map.props.exit),cell=xy(...map.props.cell),pl=game.player;
+depthEntries.length=0;
+function add(type,x,y,anchor,rank,ref){addDepth(type,x,y,anchor,rank,ref,viewX,viewY);}
+for(const [x,y] of map.props.trees){const xx=(x+.5)*T,yy=(y+.65)*T;add('tree',xx,yy,yy+12,0,null);}
+for(const [x,y] of map.props.crates){const xx=(x+.5)*T,yy=(y+.5)*T;add('crate',xx,yy,yy+6,0,null);}
+for(const [x,y] of map.props.lamps){const xx=(x+.5)*T,yy=(y+.65)*T;add('lamp',xx,yy,yy+2,0,null);}
+for(const [x,y] of map.props.panels){const xx=(x+.5)*T,yy=(y+.7)*T;add('panel',xx,yy,yy+9,0,null);}
+add('npc',npc.x,npc.y,npc.y-3,1,null);
+if(!game.gateOpen)add('gate',bar.x,bar.y,bar.y+22,0,null);
+add('switch',sw.x,sw.y,sw.y+16,0,null);
+if(!game.archive)add('archive',ar.x,ar.y,ar.y+8,0,null);
+add('exit',ex.x,ex.y,ex.y+17,0,null);
+if(!game.upgrades)add('cell',cell.x,cell.y,cell.y+6,0,null);
+for(const e of game.enemies)if(!e.dead)add('enemy',e.x,e.y,e.y+18,2,e);
+add('player',pl.x,pl.y,pl.y+22,3,pl);
+depthEntries.sort(compareDepth);
+for(const item of depthEntries){
+  const x=item.x,y=item.y;
+  switch(item.type){
+    case 'tree':propTree(x,y);break;
+    case 'crate':propBox(x,y);break;
+    case 'lamp':propLamp(x,y);break;
+    case 'panel':propConsole(x,y);break;
+    case 'npc':{px(npc.x-14,npc.y-38,28,30,'#673d6c');px(npc.x-11,npc.y-37,22,10,'#df9c79');px(npc.x-15,npc.y-42,30,9,'#2b1c3d');px(npc.x-6,npc.y-22,12,19,'#8e64b8');ctx.fillStyle='#fff';ctx.font='10px monospace';ctx.fillText('MAIA',npc.x-13,npc.y-52);
+break;}
+    case 'gate':{if(!game.gateOpen){ctx.globalAlpha=.45+.25*Math.sin(game.time*8);px(bar.x-13,bar.y-22,26,44,game.gateStun>game.time?'#81ecff':'#e54cbb');ctx.globalAlpha=1;px(bar.x-14,bar.y-23,28,6,'#3a183b');}
+break;}
+    case 'switch':{propConsole(sw.x,sw.y+7);if(game.gateStun>game.time&&!game.gateOpen){ctx.strokeStyle='#7aeefc';ctx.lineWidth=3;ctx.strokeRect(sw.x-17,sw.y-28,34,38);}
+break;}
+    case 'archive':{if(!game.archive){px(ar.x-14,ar.y-12,28,20,'#173750');px(ar.x-11,ar.y-10,22,14,'#88dbec');px(ar.x-5,ar.y-7,15,3,'#223f53');}
+break;}
+    case 'exit':{px(ex.x-26,ex.y-35,52,52,game.phase>=3?'#1b6c7c':'#64324e');px(ex.x-21,ex.y-31,42,44,'#12263a');px(ex.x-17,ex.y-30,34,5,game.phase>=3?'#69e8f4':'#e26cb5');ctx.fillStyle='#c8eef2';ctx.font='bold 14px monospace';ctx.fillText('DOCAS',ex.x-24,ex.y-44);
+break;}
+    case 'cell':{if(!game.upgrades){px(cell.x-10,cell.y-17,20,23,'#2a5478');px(cell.x-7,cell.y-15,14,17,'#76e6fb');ctx.fillStyle='#fff2aa';ctx.font='bold 14px monospace';ctx.fillText('⚡',cell.x-7,cell.y-1);}
+break;}
+    case 'enemy':{let e=item.ref;if(e.stun>game.time){ctx.fillStyle='#67ebf5';ctx.beginPath();ctx.arc(e.x,e.y-15,28,0,Math.PI*2);ctx.strokeStyle='#42d8ec';ctx.lineWidth=2;ctx.stroke();}ctx.globalAlpha=e.hitUntil>game.time?.75:1;let pose=e.type==='drone'?(e.pose??0):e.hitUntil>game.time?4:e.type==='dog'&&e.actionUntil>game.time?3:e.moving?[1,2,1,0][Math.floor(e.frame)%4]:0;let name=`assets/sprites/${e.type}_${pose}.png`;ctx.save();if(e.type!=='drone'&&e.facing<0){ctx.translate(e.x,0);ctx.scale(-1,1);drawImage(name,0,e.y+18,80,90);}else drawImage(name,e.x,e.y+18+(e.type==='drone'?Math.sin(game.time*3+e.phase)*2:0),80,90);ctx.restore();ctx.globalAlpha=1;if(e.hp<e.maxhp){px(e.x-15,e.y-35,30,4,'#1e1630');px(e.x-14,e.y-34,28*e.hp/e.maxhp,2,'#fa5b82');}break;}
+    case 'player':{const anim=(game.time-pl.empAt<.45?'pem':game.time-pl.dodgeAt<.25?'dodge':game.time-pl.attackAt<.28?'attack':pl.walkTimer>0?'walk':'idle'),duration={pem:.45,dodge:.25,attack:.28},fi=anim==='idle'?undefined:anim==='walk'?Math.floor(pl.walkTimer)%4:Math.min(3,Math.floor(Math.max(0,game.time-({pem:pl.empAt,dodge:pl.dodgeAt,attack:pl.attackAt}[anim]))/duration[anim]*4));
 let n=spriteKey('mateus',pl.dir,anim,fi);ctx.globalAlpha=game.time<pl.invuln&&Math.floor(game.time*13)%2===0?.55:1;drawImage(n,pl.x,pl.y+22,anim==='attack'?96:64,80);ctx.globalAlpha=1;
+break;}
+  }
+}
+for(let b of game.bullets){ctx.fillStyle='#ff6a93';ctx.beginPath();ctx.arc(b.x,b.y,5,0,Math.PI*2);ctx.fill();}
 const ion=game.ion;let a=ion.laserUntil>game.time?'laser':game.time<ion.scanUntil?'scan':'hover';let bird=`assets/sprites/ion_${a}_${Math.floor(game.time*(a==='hover'?10:17))%8}.png`;drawImage(bird,ion.x,ion.y+11,a==='laser'?72:65,58);
 if(ion.laserUntil>game.time){let k=(ion.laserUntil-game.time)/.2;ctx.strokeStyle='#47e8ff';ctx.lineWidth=2+4*k;ctx.beginPath();ctx.moveTo(ion.laserFrom.x,ion.laserFrom.y-10);ctx.lineTo(ion.laserTo.x,ion.laserTo.y-8);ctx.stroke();}
 for(let fx of game.fx){ctx.globalAlpha=Math.max(0,fx.t/fx.max);if(fx.kind==='ring'){ctx.strokeStyle=fx.type==='emp'?'#73f4fd':fx.type==='stun'?'#b1faff':'#f7c770';ctx.lineWidth=fx.type==='emp'?4:3;ctx.beginPath();ctx.arc(fx.x,fx.y,fx.radius*(1-fx.t/fx.max)+8,0,Math.PI*2);ctx.stroke();}else px(fx.x,fx.y,3,3,fx.color);ctx.globalAlpha=1;}

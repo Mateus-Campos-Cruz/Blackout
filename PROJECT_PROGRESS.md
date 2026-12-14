@@ -227,3 +227,15 @@ O inventário consolidado informado reúne 292 testes: 119 JavaScript, 40 Python
 Na medição preliminar informada, o oficial teve 2,4916666667 ms e 578 chamadas de desenho; o experimental teve 3,3233333339 ms e 589 chamadas. Não são garantias de desempenho: PERF-001 permanece aberto para avaliação em dispositivos reais. Permanecem as demais pendências técnicas já registradas e as limitações visuais das construções e objetos provisórios, iluminação e ordenação por Y futuras. A 006 não foi iniciada.
 
 A inspeção de integridade deste encerramento confirmou zero diferenças nas 2.816 células de Collision entre os mapas oficial e artístico, além de 91 hashes da biblioteca ART-002 coincidentes e o hash registrado do relatório. Os recursos de mundo, sprites e collision.js versionados permanecem iguais ao commit de referência.
+
+
+## Implementação 006 — ordenação dinâmica
+
+Fila por apoio em coordenadas do mundo integrada ao renderizador compartilhado; objetos e personagens são ordenados antes de Íon e efeitos, preservando as camadas fixas. A suíte JavaScript teve 128 aprovações, incluindo nove testes novos com Canvas simulado. Na execução interna anterior, Chrome, Python, capturas e desempenho ficaram pendentes; a validação externa posterior está registrada abaixo. A avaliação manual de profundidade ainda é necessária. Detalhes e comandos externos em [Implementação 006](docs/IMPLEMENTACAO_006.md). A 007 não foi iniciada.
+
+
+## Encerramento automatizado — validação externa
+
+Conforme resultados fornecidos pelo desenvolvedor, a validação externa da 006 aprovou 284 testes: 128 JavaScript, 40 Python, 91 Chrome oficial, 10 de imagens, oito de atlas e sete do protótipo jogável, com zero reprovações. O inventário consolidado do projeto é de 301 testes e 12 verificações complementares. Esses resultados externos não foram reexecutados nesta atualização documental. As campanhas oficial e experimental tiveram 833 quadros de caminhada; os oito quadros históricos foram idênticos à referência 300f9b2 com adaptação dos textos canônicos em memória. Foram relatados 159 arquivos com hashes preservados. As capturas informadas estão no diretório temporário blackout-006-038b29c0d1744a689f5d84d071089ff5.
+
+Medições preliminares informadas: na 005, oficial 2,492 ms e 578 chamadas e artística 3,323 ms e 589 chamadas; na 006, oficial 2,110 ms e 574 chamadas e artística 2,563 ms e 585 chamadas. São medições pontuais, sem garantia de ganho permanente. PERF-001 permanece aberto. A aprovação automatizada foi informada; a avaliação manual específica de profundidade ainda depende da confirmação do desenvolvedor. Os snapshots históricos devem ser preservados. A 007 não foi iniciada.
