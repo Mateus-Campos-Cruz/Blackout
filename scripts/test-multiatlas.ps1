@@ -13,6 +13,7 @@ $Tiled=Join-Path $env:ProgramFiles 'Tiled\tiled.exe'
 $MapName=if($Artistic){'lumen_artistic.tmj'}else{'lumen.tmj'}
 $TileNames=if($Artistic){@('lumen','collision','tilesets/lumen/lumen_terrain_01','tilesets/lumen/lumen_terrain_02','tilesets/lumen/lumen_terrain_02_completion')}else{@('lumen','collision','tilesets/experimental_a','tilesets/experimental_b')}
 $Images=if($Artistic){@('tileset.png','collision.png','tilesets/lumen/lumen_terrain_01.png','tilesets/lumen/lumen_terrain_02.png','tilesets/lumen/lumen_terrain_02_completion.png')}else{@('tileset.png','collision.png','tilesets/experimental_a.png','tilesets/experimental_b.png')}
+if($Artistic){$json=Get-Content -Raw -Encoding UTF8 -LiteralPath (Join-Path $World $MapName) | ConvertFrom-Json;if(@($json.tilesets | Where-Object source -eq 'tilesets/lumen/lumen_facades_03.tsj').Count -eq 1){$TileNames+=@('tilesets/lumen/lumen_facades_03');$Images+=@('tilesets/lumen/lumen_facades_03.png')}}
 $files=@($MapName,'lumen_map.json')+@($TileNames | ForEach-Object {"$_.tsj"})+$Images
 $before=@($files | ForEach-Object {(Get-FileHash -LiteralPath (Join-Path $World $_) -Algorithm SHA256).Hash})
 & $Python -X utf8 -B $Validator --experimental (Join-Path $World $MapName)

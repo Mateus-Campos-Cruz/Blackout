@@ -260,3 +260,17 @@ Na 007, foram executados anteriormente 140 testes JavaScript, 91 testes Chrome o
 A revisão de collision.js constatou a seleção da célula do portão pela entidade e validação de célula bloqueada, com posição histórica para mapas legados. Limites sólidos, máscara, abertura e exceção temporária do laser permanecem. Os testes existentes foram preservados, com adaptações de fixture e dependências e novos casos; as ferramentas passaram a comparar Entities. Em tools/read-map.js, a verificação antecipada de múltiplos tilesets foi restringida aos mapas com Entities, preservando a ordem e a mensagem históricas do validador oficial. A suíte Python externa informou 40 aprovações após a correção.
 
 Objetos gráficos com GID seguem rejeitados: ainda não há contrato de recurso, geometria ou âncora compartilhada para fachadas. PERF-001 e as demais pendências técnicas permanecem abertas. A 008 não foi iniciada e LUM-T03 não foi integrado.
+
+
+## Implementação 007-A — fachadas LUM-T03
+
+O atlas T03 foi integrado à entrada artística, com três fachadas agrupadas em 12 células já bloqueadas e âncoras por objeto Tiled. A máscara e as entidades anteriores foram preservadas. Passaram 148 testes JavaScript e a campanha artística no Chrome, em 833 quadros; o Tiled exportou e reabriu cópias sem divergências normalizadas. Capturas antes/depois e detalhes estão em [Implementação 007-A](docs/IMPLEMENTACAO_007A.md). A validação Python foi informada posteriormente como aprovada; a avaliação estética e manual no Tiled permanece pendente. A 008 não foi iniciada.
+
+
+## Encerramento técnico — validação externa
+
+O desenvolvedor informou 148 testes JavaScript aprovados, incluindo oito testes novos de fachada, e 40 testes Python aprovados em 14,989 segundos. Informou também validação operacional aprovada e duas exportações reais pelo Tiled sem divergências, com seis tilesets, mapa 64 × 44, 2.816 células físicas (1.709 livres e 1.107 bloqueadas) e SHA-256 de origem preservado. A campanha experimental foi preservada em 833 quadros. A existência do diretório de exportação informado foi conferida; as suítes não foram repetidas neste encerramento.
+
+Os oito testes novos são casos distintos. O inventário numérico passa de 313 a 321 casos considerando-os, mas a equivalência integral da cobertura anterior não foi comprovada: a comparação direta de todos os metadados da camada structures foi removida do teste histórico ao adaptá-lo para as 12 células novas. Em verificação independente de leitura neste encerramento, os metadados atuais de structures coincidiram com o commit 485edd6. A restauração dessa verificação automatizada permanece pendente; o total de 321 não deve ser interpretado como prova de cobertura integral inalterada. Os resultados históricos e atuais pertencem a execuções distintas.
+
+O atlas possui 16 tiles cadastrados, com oito tipos utilizados em três fachadas e 12 células previamente bloqueadas. A aprovação estética do desenvolvedor, a inspeção manual da interface do Tiled e a validação de passagem atrás das fachadas em gameplay real permanecem pendentes; a física atual limita essa passagem. PERF-001 e as demais pendências anteriores permanecem abertos. Não foram iniciadas as implementações 007-B ou 008.

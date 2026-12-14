@@ -29,7 +29,7 @@ test('inventário permanente por identidade e índice local',async()=>{
   terrain:{lumen_terrain_01:{0:300,1:15,2:46,3:20,4:805,5:98,6:93,7:40,8:3,10:6,11:2},lumen_terrain_02:{0:92,1:43,2:4,3:4,4:3,8:4,9:4,10:2,11:2,12:4,13:4},lumen_terrain_02_completion:{0:1,1:1,2:1,3:1}},
   details:{lumen_terrain_01:{12:5,13:8,14:2,15:4},lumen_terrain_02_completion:{6:8,7:6}}
  };
- const art=Object.fromEntries(Object.entries(inventory).filter(([k])=>!k.includes('/lumen/')));
+ const art=Object.fromEntries(Object.entries(inventory).filter(([k])=>!k.includes('/lumen/')&&!k.startsWith('structures/lumen_facades_03/')));
  const flat={};for(const [l,tilesets] of Object.entries(expected))for(const [id,entries] of Object.entries(tilesets))for(const [i,n] of Object.entries(entries))flat[`${l}/${id}/${i}`]=n;
  assert.deepEqual(art,flat);assert.equal(Object.values(flat).reduce((a,b)=>a+b,0),1631);
  assert.equal(layer(raw,'terrain').data.filter((g,i)=>g!==layer(original,'terrain').data[i]).length,1598);
@@ -53,9 +53,11 @@ test('física e elementos históricos fora de rua e pavimento permanecem intacto
  assert.deepEqual(layer(raw,'Collision'),layer(original,'Collision'));
  assert.deepEqual(counts(layer(raw,'Collision').data),{'0':1709,'15':1107});
  for(let i=0;i<b.length;i++)if(![1,2,13].includes(b[i]))assert.equal(a[i],b[i],`célula ${i%64},${Math.floor(i/64)}`);
- for(const name of ['structures','foreground'])assert.deepEqual(layer(raw,name),layer(original,name));
+ assert.deepEqual(layer(raw,'foreground'),layer(original,'foreground'));
+ const structures=layer(raw,'structures').data, originalStructures=layer(original,'structures').data;
+ for(let i=0;i<structures.length;i++)if(!(Math.floor(i/64)===8&&[3,4,5,6,8,9,10,11,13,14,15,16].includes(i%64)))assert.equal(structures[i],originalStructures[i]);
  for(const [x,y] of [[34,18],[37,18],[45,30],[59,35],[25,27]]){
   const i=y*64+x;assert.equal(layer(raw,'Collision').data[i],layer(original,'Collision').data[i]);
  }
- assert.deepEqual(raw.properties,original.properties);assert.deepEqual(raw.tilesets,original.tilesets);
+ assert.deepEqual(raw.properties,original.properties);assert.deepEqual(raw.tilesets.slice(0,5),original.tilesets);assert.equal(raw.tilesets[5].source,'tilesets/lumen/lumen_facades_03.tsj');
 });

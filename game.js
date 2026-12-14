@@ -142,7 +142,7 @@ function drawGraphicLayer(layer,x0,x1,y0,y1){
     ctx.globalAlpha*=layer.opacity;
     for(let y=y0;y<Math.min(y1,layer.height);y++)for(let x=x0;x<Math.min(x1,layer.width);x++){
       const id=layer.tiles[y][x];
-      if(id===null)continue;
+      if(id===null || (layer.name==='structures' && map.facadeCells?.has(y*map.width+x)))continue;
       let tile=graphics.catalog[id];
       if(layer.name==='terrain'&&game.gateOpen&&x===Math.floor(map.props.gate[0]+.5)&&y===Math.floor(map.props.gate[1]+.5)&&tile.id==='lumen')tile=graphics.gateFloor;
       ctx.drawImage(tile.image,tile.sx,tile.sy,tile.tw,tile.th,x*T,y*T,T,T);
@@ -178,12 +178,14 @@ add('switch',sw.x,sw.y,sw.y+16,0,null);
 if(!game.archive)add('archive',ar.x,ar.y,ar.y+8,0,null);
 add('exit',ex.x,ex.y,ex.y+17,0,null);
 if(!game.upgrades)add('cell',cell.x,cell.y,cell.y+6,0,null);
+for(const e of (map.entities||[]))if(e.type==='facade')add('facade',e.x,e.y,e.y,0,e);
 for(const e of game.enemies)if(!e.dead)add('enemy',e.x,e.y,e.y+18,2,e);
 add('player',pl.x,pl.y,pl.y+22,3,pl);
 depthEntries.sort(compareDepth);
 for(const item of depthEntries){
   const x=item.x,y=item.y;
   switch(item.type){
+    case 'facade':{const e=item.ref,layer=map.graphicLayers.find(l=>l.name==='structures'),left=(e.x-e.width/2)/T,row=(e.y-e.height)/T;ctx.save();ctx.globalAlpha*=layer.opacity;for(let n=0;n<e.width/T;n++){const tile=graphics.catalog[layer.tiles[row][left+n]];ctx.drawImage(tile.image,tile.sx,tile.sy,tile.tw,tile.th,(left+n)*T,row*T,T,T);}ctx.restore();break;}
     case 'tree':propTree(x,y);break;
     case 'crate':propBox(x,y);break;
     case 'lamp':propLamp(x,y);break;
@@ -243,7 +245,7 @@ async function boot(){
     const [imageRegistry,...loaded]=await Promise.all([manager.load(world.experimental===true?world.tilesets:world.imageTilesets),...allSpritePaths.map(loadImg)]);
     const preparedGraphics=prepareGraphics(world,imageRegistry);
     collision=preparedCollision;map=world.map;graphics=preparedGraphics;
-    if(map.entities){map.depthOffsets=Object.create(null);for(const e of map.entities){const kind=e.type==='spawn'?'player':e.type;map.depthOffsets[kind+'|'+e.x.toFixed(5)+'|'+e.y.toFixed(5)]=e.depthOffset;}}
+    if(map.entities){map.facadeCells=new Set();for(const e of map.entities.filter(e=>e.type==='facade')){const row=(e.y-e.height)/T,left=(e.x-e.width/2)/T;for(let n=0;n<e.width/T;n++)map.facadeCells.add(row*map.width+left+n);}map.depthOffsets=Object.create(null);for(const e of map.entities){const kind=e.type==='spawn'?'player':e.type;map.depthOffsets[kind+'|'+e.x.toFixed(5)+'|'+e.y.toFixed(5)]=e.depthOffset;}}
     for(const [src,im] of loaded)assets[src]=im;
     tilesImage=imageRegistry.get('lumen');
     assets[world.imageUrl]=tilesImage;

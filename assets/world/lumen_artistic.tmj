@@ -9,7 +9,7 @@
   "tilewidth": 32,
   "tileheight": 32,
   "nextlayerid": 7,
-  "nextobjectid": 40,
+  "nextobjectid": 43,
   "properties": [
     {
       "name": "blackoutLegacy",
@@ -37,6 +37,10 @@
     {
       "firstgid": 48,
       "source": "tilesets/lumen/lumen_terrain_02_completion.tsj"
+    },
+    {
+      "firstgid": 56,
+      "source": "tilesets/lumen/lumen_facades_03.tsj"
     }
   ],
   "layers": [
@@ -6224,20 +6228,20 @@
         0,
         0,
         0,
+        62,
+        56,
+        57,
+        63,
         0,
+        62,
+        58,
+        69,
+        63,
         0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
+        62,
+        60,
+        67,
+        63,
         0,
         0,
         0,
@@ -11911,6 +11915,42 @@
           "point": true,
           "width": 0,
           "height": 0,
+          "rotation": 0,
+          "visible": true,
+          "properties": []
+        },
+        {
+          "id": 40,
+          "name": "facade_residential",
+          "type": "facade",
+          "x": 96,
+          "y": 256,
+          "width": 128,
+          "height": 32,
+          "rotation": 0,
+          "visible": true,
+          "properties": []
+        },
+        {
+          "id": 41,
+          "name": "facade_commercial",
+          "type": "facade",
+          "x": 256,
+          "y": 256,
+          "width": 128,
+          "height": 32,
+          "rotation": 0,
+          "visible": true,
+          "properties": []
+        },
+        {
+          "id": 42,
+          "name": "facade_industrial",
+          "type": "facade",
+          "x": 416,
+          "y": 256,
+          "width": 128,
+          "height": 32,
           "rotation": 0,
           "visible": true,
           "properties": []

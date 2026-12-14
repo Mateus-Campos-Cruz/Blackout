@@ -1,7 +1,7 @@
 /* Contrato isolado para entidades Tiled; ainda não ligado ao carregamento. */
 (function(root){
 'use strict';
-const kinds=new Set(['spawn','checkpoint','npc','drone','dog','humanoid','tree','lamp','crate','panel','gate','switch','archive','exit','cell']);
+const kinds=new Set(['spawn','checkpoint','npc','drone','dog','humanoid','tree','lamp','crate','panel','facade','gate','switch','archive','exit','cell']);
 const singles=['spawn','checkpoint','npc','gate','switch','archive','exit','cell'];
 const enemies=new Set(['drone','dog','humanoid']);
 function fail(message){throw new Error('Entidades Tiled: '+message)}
@@ -40,6 +40,7 @@ function parse(map){
   else if(o.gid!==undefined)fail('objetos gráficos ainda não autorizados');
   else {if(w<=0||h<=0)fail('retângulo requer dimensões');x=o.x+w/2;y=o.y+h}
   if(x<0||y<0||x>=map.width*map.tilewidth||y>=map.height*map.tileheight)fail('posição fora do mapa');
+  if(type==='facade'&&(o.point===true||o.x%32!==0||o.y%32!==0||w%32!==0||w<64||w>256||h!==32))fail('fachada exige retângulo alinhado de 2 a 8 tiles');
   const p=properties(o);
   if(enemies.has(type)){
    if(!Object.hasOwn(p,'saveId')||saveIds.has(p.saveId))fail('saveId de inimigo ausente ou duplicado');
@@ -47,7 +48,7 @@ function parse(map){
   }else if(Object.hasOwn(p,'saveId'))fail('saveId reservado a inimigos');
   if(type!=='switch'&&Object.hasOwn(p,'target'))fail('target reservado ao interruptor');
   if(type==='switch'&&!Object.hasOwn(p,'target'))fail('interruptor sem target');
-  result.push(Object.freeze({id:o.name,type,x,y,depthOffset:p.depthOffset??0,saveId:p.saveId,target:p.target}));
+  result.push(Object.freeze({id:o.name,type,x,y,depthOffset:p.depthOffset??0,saveId:p.saveId,target:p.target,...(type==='facade'?{width:w,height:h}: {})}));
  }
  for(const type of singles)if(result.filter(o=>o.type===type).length!==1)fail('entidade obrigatória ausente ou duplicada: '+type);
  for(const o of result)if(o.type==='switch'&&!result.some(t=>t.id===o.target&&t.type==='gate'))fail('referência de portão inválida');

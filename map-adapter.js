@@ -202,7 +202,8 @@
     'tilesets/experimental_b.tsj': Object.freeze({ id: 'experimental_b', name: 'experimental_b', image: 'experimental_b.png', shared: 'shared.png' }),
     'tilesets/lumen/lumen_terrain_01.tsj': Object.freeze({ id: 'lumen_terrain_01', name: 'lumen_terrain_01', image: 'lumen_terrain_01.png', count: 16 }),
     'tilesets/lumen/lumen_terrain_02.tsj': Object.freeze({ id: 'lumen_terrain_02', name: 'lumen_terrain_02', image: 'lumen_terrain_02.png', count: 16 }),
-    'tilesets/lumen/lumen_terrain_02_completion.tsj': Object.freeze({ id: 'lumen_terrain_02_completion', name: 'lumen_terrain_02_completion', image: 'lumen_terrain_02_completion.png', count: 8 })
+    'tilesets/lumen/lumen_terrain_02_completion.tsj': Object.freeze({ id: 'lumen_terrain_02_completion', name: 'lumen_terrain_02_completion', image: 'lumen_terrain_02_completion.png', count: 8 }),
+    'tilesets/lumen/lumen_facades_03.tsj': Object.freeze({ id: 'lumen_facades_03', name: 'lumen_facades_03', image: 'lumen_facades_03.png', count: 16 })
   });
 
   function freezeJSON(value) {
@@ -218,7 +219,7 @@
       'tilesets experimentais inválidos.');
     const root = new URL('assets/world/', baseUrl);
     const refs = map.tilesets;
-    check(refs.length >= 2 && refs.length <= 5, 'quantidade de tilesets experimentais inválida.');
+    check(refs.length >= 2 && refs.length <= 6, 'quantidade de tilesets experimentais inválida.');
     const seen = new Set(), registry = [];
     for (const ref of refs) {
       check(ref && typeof ref.source === 'string' &&
@@ -282,7 +283,7 @@
     // Reuse the full production map and layer structural checks.
     const entityLayers=map.layers.filter(layer=>layer.name==='Entities');
     check(entityLayers.length<=1, 'camada Entities duplicada.');
-    if(entityLayers.length){check(window.BlackoutTiledEntities, 'validador de entidades ausente.');window.BlackoutTiledEntities.parse(map);}
+    let mapEntities=[];if(entityLayers.length){check(window.BlackoutTiledEntities, 'validador de entidades ausente.');mapEntities=window.BlackoutTiledEntities.parse(map);}
     const graphicsOnly=map.layers.filter(layer=>layer.name!=='Entities');
     check(!entityLayers.length || map.layers.indexOf(entityLayers[0])===map.layers.length-2, 'Entities deve anteceder Collision.');
     const structure = inspectStructure({ ...map, layers:graphicsOnly, tilesets: [
@@ -322,6 +323,15 @@
     }));
     const physical = map.layers.find(layer => layer.name === 'Collision');
     const mask = decodeLayer(physical, gid => gid === 0 ? false : (resolve(gid, 'logical'), true));
+    const claimed=new Set(),structures=graphicLayers.find(l=>l.name==='structures');
+    for(const facade of mapEntities.filter(e=>e.type==='facade')){
+      check(structures && structures.visible && structures.opacity===1, 'fachada requer structures visível e opaca.');
+      const left=(facade.x-facade.width/2)/32,row=(facade.y-facade.height)/32;
+      for(let col=0;col<facade.width/32;col++){const x=left+col,key=row*map.width+x,index=structures.tiles[row]?.[x];
+        check(!claimed.has(key) && mask[row]?.[x] && index!==null && index!==undefined && catalog[index]?.tilesetId==='lumen_facades_03', 'fachada fora da máscara bloqueada, sobreposta ou sem tile T03.');
+        const local=catalog[index].localId;check(col===0?local===6:col===facade.width/32-1?local===7:local!==6&&local!==7, 'orientação de extremidade T03 inválida.');claimed.add(key);}
+    }
+    for(const layer of graphicLayers)for(let y=0;y<layer.height;y++)for(let x=0;x<layer.width;x++){const i=layer.tiles[y][x];if(i!==null && catalog[i]?.tilesetId==='lumen_facades_03')check(layer.name==='structures' && claimed.has(y*map.width+x), 'tile T03 sem fachada correspondente.');}
     return Object.freeze({ experimental: true, tilesets: Object.freeze(registry),
       tileCatalog: Object.freeze(catalog), graphicLayers,
       collision: physics.copyMask(mask, map.width, map.height) });
@@ -348,7 +358,7 @@
     const map = await read(new URL('lumen_artistic.tmj', root).href, fetcher);
     const sources = ['lumen.tsj', 'collision.tsj',
       'tilesets/lumen/lumen_terrain_01.tsj', 'tilesets/lumen/lumen_terrain_02.tsj',
-      'tilesets/lumen/lumen_terrain_02_completion.tsj'];
+      'tilesets/lumen/lumen_terrain_02_completion.tsj', 'tilesets/lumen/lumen_facades_03.tsj'];
     check(Array.isArray(map.tilesets) && map.tilesets.length === sources.length &&
       map.tilesets.every(ref => ref && sources.includes(ref.source)) &&
       new Set(map.tilesets.map(ref => ref.source)).size === sources.length,
