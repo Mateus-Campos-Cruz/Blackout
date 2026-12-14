@@ -20,8 +20,8 @@ const clamp=(v,a,b)=>Math.max(a,Math.min(b,v)),dist=(a,b)=>Math.hypot(a.x-b.x,a.
 // They suggest movement; the references do not contain actual back/side views.
 function dronePose(dx,dy){if(Math.hypot(dx,dy)<.05)return 0;return Math.abs(dx)>Math.abs(dy)?(dx<0?1:2):(dy<0?3:4);}
 const rgba=(c,a)=>{ctx.globalAlpha=a;ctx.fillStyle=c};
-function generateEnemies(){let list=[['drone',26,15],['drone',29,22],['drone',40,18],['drone',47,30],['dog',49,32],['humanoid',53,33]];return list.map(([type,x,y],i)=>({id:i,type,...xy(x,y),x0:(x+.5)*T,y0:(y+.5)*T,hp:type==='humanoid'?5:type==='dog'?3:2,maxhp:type==='humanoid'?5:type==='dog'?3:2,phase:i*1.44,stun:0,hitUntil:0,attackAt:0,frame:0,dead:false}));}
-function newState(){return{player:{...xy(10,12),hp:6,maxhp:6,dir:'down',attackAt:-10,empAt:-10,laserAt:-10,dodgeAt:-10,dodgeUntil:0,invuln:0,walkTimer:0,mode:0},phase:0,gateOpen:false,gateStun:0,upgrades:0,archive:false,complete:false,dead:[],enemies:generateEnemies(),time:0,playing:false,paused:false,mapOpen:false,flash:0,ion:{x:360,y:360,t:0,laserUntil:0,scanUntil:0},bullets:[],fx:[],checkpoint:xy(10,12),message:'',messageAt:0,saveText:'',saveTextUntil:0};}
+function generateEnemies(){if(map?.entities){return map.entities.filter(e=>['drone','dog','humanoid'].includes(e.type)).sort((a,b)=>a.saveId-b.saveId).map(e=>({id:e.saveId,type:e.type,x:e.x,y:e.y,x0:e.x,y0:e.y,depthOffset:e.depthOffset,hp:e.type==='humanoid'?5:e.type==='dog'?3:2,maxhp:e.type==='humanoid'?5:e.type==='dog'?3:2,phase:e.saveId*1.44,stun:0,hitUntil:0,attackAt:0,frame:0,dead:false}));}let list=[['drone',26,15],['drone',29,22],['drone',40,18],['drone',47,30],['dog',49,32],['humanoid',53,33]];return list.map(([type,x,y],i)=>({id:i,type,...xy(x,y),x0:(x+.5)*T,y0:(y+.5)*T,hp:type==='humanoid'?5:type==='dog'?3:2,maxhp:type==='humanoid'?5:type==='dog'?3:2,phase:i*1.44,stun:0,hitUntil:0,attackAt:0,frame:0,dead:false}));}
+function newState(){return{player:{...xy(...(map?.props?.start||[10,12])),hp:6,maxhp:6,dir:'down',attackAt:-10,empAt:-10,laserAt:-10,dodgeAt:-10,dodgeUntil:0,invuln:0,walkTimer:0,mode:0},phase:0,gateOpen:false,gateStun:0,upgrades:0,archive:false,complete:false,dead:[],enemies:generateEnemies(),time:0,playing:false,paused:false,mapOpen:false,flash:0,ion:{x:xy(...(map?.props?.start||[10,12])).x+24,y:xy(...(map?.props?.start||[10,12])).y-40,t:0,laserUntil:0,scanUntil:0},bullets:[],fx:[],checkpoint:xy(...(map?.props?.checkpoint||[10,12])),message:'',messageAt:0,saveText:'',saveTextUntil:0};}
 function restore(){try{let raw=localStorage.getItem(SAVE);if(!raw)return null;let s=JSON.parse(raw);if(s.version!==1)return null;let g=newState();Object.assign(g.player,s.player||{});g.phase=clamp(s.phase|0,0,4);g.gateOpen=!!s.gateOpen;g.archive=!!s.archive;g.upgrades=s.upgrades|0;g.complete=!!s.complete;g.dead=Array.isArray(s.dead)?s.dead:[];g.enemies.forEach(e=>{if(g.dead.includes(e.id))e.dead=true});g.ion.x=g.player.x+36;g.ion.y=g.player.y-35;return g;}catch(e){console.warn('Save inválido',e);return null;}}
 function save(silent=false){if(!game)return;try{const {player,phase,gateOpen,archive,upgrades,complete,dead}=game;const storedPlayer={x:player.x,y:player.y,hp:player.hp,maxhp:player.maxhp,dir:player.dir,mode:player.mode};localStorage.setItem(SAVE,JSON.stringify({version:1,player:storedPlayer,phase,gateOpen,archive,upgrades,complete,dead,stamp:Date.now()}));$('#save-state').textContent='● PROGRESSO SALVO';if(!silent)toast('Progresso salvo neste navegador');}catch(e){toast('Não foi possível salvar neste navegador');console.warn(e)}}
 function toast(text){const t=$('#toast');t.textContent=text;t.classList.add('shown');toaster=now()+2.8;}
@@ -41,11 +41,11 @@ function beep(f=330,l=.09,type='triangle'){try{window.actx=window.actx||new(wind
 function attack(){if(!game||!game.playing||game.paused||isSpeaking()||game.complete)return;const p=game.player,n=game.time;if(n-p.attackAt<.35)return;p.attackAt=n;let da={down:[0,1],up:[0,-1],right:[1,0],left:[-1,0]}[p.dir];let killed=0;for(const e of game.enemies){if(e.dead||dist(e,p)>71)continue;let dir=(e.x-p.x)*da[0]+(e.y-p.y)*da[1];if(dir < -10)continue;e.hp-=1;e.hitUntil=n+.18;particle(e.x,e.y,'#f6a665',7,45);if(e.hp<=0){defeat(e);killed++}}effect(p.x+da[0]*24,p.y+da[1]*24,'melee',43);beep(160,.065);}
 function defeat(e){e.dead=true;game.dead.push(e.id);particle(e.x,e.y,'#fc9b50',20,130);beep(75,.19);toast('Unidade hostil neutralizada');save(true);}
 function emp(){if(!game||!game.playing||game.paused||isSpeaking()||game.complete)return;let p=game.player,n=game.time,cd=game.upgrades?3.25:4.5;if(n-p.empAt<cd)return;p.empAt=n;const wide=!p.mode,r=wide?108:216,dir={down:[0,1],up:[0,-1],right:[1,0],left:[-1,0]}[p.dir];let hits=0;for(let e of game.enemies){if(e.dead)continue;let d=dist(e,p),dot=((e.x-p.x)*dir[0]+(e.y-p.y)*dir[1])/Math.max(1,d);if(d<=r&&(wide||dot>.78)){e.stun=n+2.7;e.hitUntil=n+.5;effect(e.x,e.y,'stun',33);hits++}}
-let barrier=xy(34,18);let d=dist(p,barrier),dot=((barrier.x-p.x)*dir[0]+(barrier.y-p.y)*dir[1])/Math.max(1,d);
+let barrier=xy(...map.props.gate);let d=dist(p,barrier),dot=((barrier.x-p.x)*dir[0]+(barrier.y-p.y)*dir[1])/Math.max(1,d);
 if(!game.gateOpen&&game.phase>=1&&d<=r&&(wide||dot>.65)){game.gateStun=n+5;toast('Barreira interrompida! Laser de Íon no núcleo à direita.');}
 effect(p.x,p.y,'emp',r);particle(p.x,p.y,'#56edfb',22,140);beep(115,.24,'sawtooth');if(hits&&game.gateStun<n)toast(`PEM: ${hits} unidade(s) interrompida(s)`);}
 function isLineBlocked(ax,ay,bx,by){let steps=Math.max(2,Math.ceil(Math.hypot(bx-ax,by-ay)/13));for(let i=1;i<steps;i++){let x=ax+(bx-ax)*i/steps,y=ay+(by-ay)*i/steps;let tx=Math.floor(x/T),ty=Math.floor(y/T);if(solidTile(tx,ty,true))return true;}return false;}
-function laser(){if(!game||!game.playing||game.paused||isSpeaking()||game.complete)return;const n=game.time,p=game.player,ion=game.ion;if(n-p.laserAt<1.5)return;let target=null,type='enemy',sw=xy(37,18);const nearSwitch=dist(p,sw)<290&&(!game.gateOpen);if(nearSwitch){target=sw;type='switch';}
+function laser(){if(!game||!game.playing||game.paused||isSpeaking()||game.complete)return;const n=game.time,p=game.player,ion=game.ion;if(n-p.laserAt<1.5)return;let target=null,type='enemy',sw=xy(...map.props.switch);const nearSwitch=dist(p,sw)<290&&(!game.gateOpen);if(nearSwitch){target=sw;type='switch';}
 if(!target){let possibilities=game.enemies.filter(e=>!e.dead&&dist(p,e)<275&&!isLineBlocked(ion.x,ion.y,e.x,e.y)).sort((a,b)=>dist(a,p)-dist(b,p));if(possibilities.length)target=possibilities[0];}
 if(!target){toast('Íon: nenhum alvo ao alcance');return;}if(isLineBlocked(ion.x,ion.y,target.x,target.y)&&!(type==='switch'&&game.gateStun>n)){toast('Íon: linha de tiro bloqueada');return;}p.laserAt=n;ion.laserUntil=n+.2;ion.laserFrom={x:ion.x,y:ion.y};ion.laserTo={x:target.x,y:target.y};particle(target.x,target.y,'#65edff',13,90);beep(750,.14);
 if(type==='switch'){if(game.gateStun>n){game.gateOpen=true;game.phase=Math.max(2,game.phase);effect(sw.x,sw.y,'emp',65);toast('ACESSO LIBERADO! Registro de desligamento localizado a leste.');save(true);}else{toast('Núcleo protegido. Desative primeiro com o PEM.');}}
@@ -144,7 +144,7 @@ function drawGraphicLayer(layer,x0,x1,y0,y1){
       const id=layer.tiles[y][x];
       if(id===null)continue;
       let tile=graphics.catalog[id];
-      if(layer.name==='terrain'&&game.gateOpen&&x===34&&y===18&&tile.id==='lumen')tile=graphics.gateFloor;
+      if(layer.name==='terrain'&&game.gateOpen&&x===Math.floor(map.props.gate[0]+.5)&&y===Math.floor(map.props.gate[1]+.5)&&tile.id==='lumen')tile=graphics.gateFloor;
       ctx.drawImage(tile.image,tile.sx,tile.sy,tile.tw,tile.th,x*T,y*T,T,T);
     }
   }finally{ctx.restore();}
@@ -165,9 +165,9 @@ for(const layer of map.graphicLayers)if(layer.name==='terrain'||layer.name==='de
 // Large building signage / rooftop textures.
 ctx.font='bold 18px monospace';ctx.fillStyle='#63d7e9';ctx.fillText('OFICINA 9',6*T,3*T+24);ctx.fillStyle='#d75ca5';ctx.fillText('REGENTE // ZONA LÚMEN',24*T,3*T+22);ctx.fillStyle='#70b9da';ctx.fillText('ACESSO CONTROLADO',45*T,3*T+22);
 // Sort grounded entities at their fixed ground contact point; fixed Tiled layers stay outside the queue.
-const npc=xy(...map.props.npc),bar=xy(34,18),sw=xy(37,18),ar=xy(...map.props.archive),ex=xy(...map.props.exit),cell=xy(...map.props.cell),pl=game.player;
+const npc=xy(...map.props.npc),bar=xy(...map.props.gate),sw=xy(...map.props.switch),ar=xy(...map.props.archive),ex=xy(...map.props.exit),cell=xy(...map.props.cell),pl=game.player;
 depthEntries.length=0;
-function add(type,x,y,anchor,rank,ref){addDepth(type,x,y,anchor,rank,ref,viewX,viewY);}
+function add(type,x,y,anchor,rank,ref){const extra=(type==='player'?map.entities?.find(e=>e.type==='spawn')?.depthOffset:undefined)??ref?.depthOffset??map.depthOffsets?.[type+'|'+x.toFixed(5)+'|'+y.toFixed(5)]??0;addDepth(type,x,y,anchor+extra,rank,ref,viewX,viewY);}
 for(const [x,y] of map.props.trees){const xx=(x+.5)*T,yy=(y+.65)*T;add('tree',xx,yy,yy+12,0,null);}
 for(const [x,y] of map.props.crates){const xx=(x+.5)*T,yy=(y+.5)*T;add('crate',xx,yy,yy+6,0,null);}
 for(const [x,y] of map.props.lamps){const xx=(x+.5)*T,yy=(y+.65)*T;add('lamp',xx,yy,yy+2,0,null);}
@@ -243,6 +243,7 @@ async function boot(){
     const [imageRegistry,...loaded]=await Promise.all([manager.load(world.experimental===true?world.tilesets:world.imageTilesets),...allSpritePaths.map(loadImg)]);
     const preparedGraphics=prepareGraphics(world,imageRegistry);
     collision=preparedCollision;map=world.map;graphics=preparedGraphics;
+    if(map.entities){map.depthOffsets=Object.create(null);for(const e of map.entities){const kind=e.type==='spawn'?'player':e.type;map.depthOffsets[kind+'|'+e.x.toFixed(5)+'|'+e.y.toFixed(5)]=e.depthOffset;}}
     for(const [src,im] of loaded)assets[src]=im;
     tilesImage=imageRegistry.get('lumen');
     assets[world.imageUrl]=tilesImage;

@@ -25,7 +25,7 @@ WORLD = Path("assets/world")
 OFFICIAL = "lumen.tmj"
 TERRAIN = "lumen_terrain.tmj"
 FIXTURE = ROOT / "tests/fixtures" / TERRAIN
-RUNTIME = ("game.js", "collision.js", "map-adapter.js", "index.html", "style.css", "tileset-images.js")
+RUNTIME = ("game.js", "collision.js", "tiled-entities.js", "map-adapter.js", "index.html", "style.css", "tileset-images.js")
 CHROME = Path(os.environ["ProgramFiles"]) / "Google/Chrome/Application/chrome.exe"
 
 

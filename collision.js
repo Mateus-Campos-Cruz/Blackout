@@ -53,6 +53,10 @@
       ? fromLegacy(map.tiles, width, height)
       : copyMask(map.collision, width, height);
 
+    const gate = map.entities?.find(e => e.type === 'gate');
+    const gateX = gate ? Math.floor(gate.x / 32) : 34, gateY = gate ? Math.floor(gate.y / 32) : 18;
+    if (gate && (!Number.isFinite(gate.x) || !Number.isFinite(gate.y) || gateX < 0 || gateY < 0 || gateX >= width || gateY >= height || !mask[gateY][gateX])) throw new TypeError('Invalid gate position');
+
     // Only the laser can cross a temporarily stunned gate; ordinary movement
     // and projectiles still collide until the gate is actually opened.
     function isSolid(x, y, options = {}) {
@@ -64,7 +68,7 @@
           (options.forLaser !== undefined && typeof options.forLaser !== 'boolean'))
         throw new TypeError('Invalid collision options');
       if (x < 0 || y < 0 || x >= width || y >= height) return true;
-      if (x === 34 && y === 18 &&
+      if (x === gateX && y === gateY &&
           (options.gateOpen || (options.forLaser && options.gateStunned))) return false;
       return mask[y][x];
     }

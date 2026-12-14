@@ -22,6 +22,9 @@ async function readMap(input, generated, terrain = false, experimental = false) 
   }
   const name = path.basename(input);
   const raw = generated ?? JSON.parse((archived ? fs.readFileSync(fixture) : local(name)).toString('utf8'));
+  if (Array.isArray(raw.layers) && raw.layers.some(layer => layer?.name === 'Entities') &&
+      Array.isArray(raw.tilesets) && raw.tilesets.length > 2)
+    throw Error('múltiplos tilesets experimentais não estão habilitados na produção.');
   const { format } = inspectStructure(raw);
   const legacy = format === 'legacy';
   const key = name.toLowerCase();

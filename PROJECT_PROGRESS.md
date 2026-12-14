@@ -239,3 +239,24 @@ Fila por apoio em coordenadas do mundo integrada ao renderizador compartilhado; 
 Conforme resultados fornecidos pelo desenvolvedor, a validação externa da 006 aprovou 284 testes: 128 JavaScript, 40 Python, 91 Chrome oficial, 10 de imagens, oito de atlas e sete do protótipo jogável, com zero reprovações. O inventário consolidado do projeto é de 301 testes e 12 verificações complementares. Esses resultados externos não foram reexecutados nesta atualização documental. As campanhas oficial e experimental tiveram 833 quadros de caminhada; os oito quadros históricos foram idênticos à referência 300f9b2 com adaptação dos textos canônicos em memória. Foram relatados 159 arquivos com hashes preservados. As capturas informadas estão no diretório temporário blackout-006-038b29c0d1744a689f5d84d071089ff5.
 
 Medições preliminares informadas: na 005, oficial 2,492 ms e 578 chamadas e artística 3,323 ms e 589 chamadas; na 006, oficial 2,110 ms e 574 chamadas e artística 2,563 ms e 585 chamadas. São medições pontuais, sem garantia de ganho permanente. PERF-001 permanece aberto. A aprovação automatizada foi informada; a avaliação manual específica de profundidade ainda depende da confirmação do desenvolvedor. Os snapshots históricos devem ser preservados. A 007 não foi iniciada.
+
+
+## Implementação 007 — trabalho iniciado, não concluído
+
+Foi criado um validador isolado de object layer e seis testes de unidade; o adaptador, os mapas e o jogo ainda não usam esse módulo. A integração, a migração do cenário e a validação completa permanecem pendentes. Detalhes em [Implementação 007](docs/IMPLEMENTACAO_007.md).
+
+
+## Implementação 007 — integração de entidades
+
+A entrada artística utiliza 39 entidades validadas da camada Tiled Entities, com IDs de save estáveis e portão dinâmico vinculado à máscara física. A entrada oficial permanece legada. Passaram 140 testes JavaScript, 91 testes oficiais no Chrome e sete do protótipo no Chrome; a demonstração de Maia reposicionada também passou em Chrome real. O Tiled exportou e reabriu o mapa temporário duas vezes sem divergências normalizadas. As suítes Python e os scripts dependentes ficaram pendentes na sessão interna; o desenvolvedor informou posteriormente a aprovação externa abaixo. Detalhes e comandos em [Implementação 007](docs/IMPLEMENTACAO_007.md). A 008 não foi iniciada.
+
+
+## Encerramento da 007 — validação externa
+
+O desenvolvedor informou aprovação externa de 40/40 testes Python após a correção de tools/read-map.js, validação operacional do mapa artístico e dois ciclos Tiled sem divergências, preservando 39 entidades, cinco tilesets, 2.816 células físicas, 1.709 livres e 1.107 bloqueadas e os hashes de origem. Diretório informado: C:\\Users\\lilmu\\AppData\\Local\\Temp\\blackout-007-roundtrip-bae3496b1df342348f3d02a011e9c08e. A existência do diretório foi conferida; os testes não foram repetidos neste encerramento.
+
+Na 007, foram executados anteriormente 140 testes JavaScript, 91 testes Chrome oficiais e sete do protótipo em Chrome, todos aprovados; uma demonstração independente no Chrome real carregou Maia reposicionada em cópia temporária e abriu seu diálogo. O inventário consolidado é de 313 testes: aos 301 registrados na 006 acrescentam-se os 12 testes JavaScript da 007; as 12 verificações complementares históricas permanecem separadas. Esse inventário combina execuções de etapas diferentes, não uma única execução nova.
+
+A revisão de collision.js constatou a seleção da célula do portão pela entidade e validação de célula bloqueada, com posição histórica para mapas legados. Limites sólidos, máscara, abertura e exceção temporária do laser permanecem. Os testes existentes foram preservados, com adaptações de fixture e dependências e novos casos; as ferramentas passaram a comparar Entities. Em tools/read-map.js, a verificação antecipada de múltiplos tilesets foi restringida aos mapas com Entities, preservando a ordem e a mensagem históricas do validador oficial. A suíte Python externa informou 40 aprovações após a correção.
+
+Objetos gráficos com GID seguem rejeitados: ainda não há contrato de recurso, geometria ou âncora compartilhada para fachadas. PERF-001 e as demais pendências técnicas permanecem abertas. A 008 não foi iniciada e LUM-T03 não foi integrado.

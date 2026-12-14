@@ -162,7 +162,7 @@
       check(id >= 0 && id < tileset.tilecount, 'GID vazio ou fora do tileset visual.');
       return id;
     });
-    const graphicLayers = Object.freeze(map.layers.filter(layer => layer.name !== 'Collision').map(layer => {
+    const graphicLayers = Object.freeze(map.layers.filter(layer => layer.type === 'tilelayer' && layer.name !== 'Collision').map(layer => {
       const matrix = layer === terrain ? tiles : decodeLayer(layer, gid => {
         if (gid === 0) return null;
         const id = gid - visual.firstgid;
@@ -280,7 +280,12 @@
     const visual = registry.find(t => t.id === 'lumen');
     const logical = registry.find(t => t.id === 'collision');
     // Reuse the full production map and layer structural checks.
-    const structure = inspectStructure({ ...map, tilesets: [
+    const entityLayers=map.layers.filter(layer=>layer.name==='Entities');
+    check(entityLayers.length<=1, 'camada Entities duplicada.');
+    if(entityLayers.length){check(window.BlackoutTiledEntities, 'validador de entidades ausente.');window.BlackoutTiledEntities.parse(map);}
+    const graphicsOnly=map.layers.filter(layer=>layer.name!=='Entities');
+    check(!entityLayers.length || map.layers.indexOf(entityLayers[0])===map.layers.length-2, 'Entities deve anteceder Collision.');
+    const structure = inspectStructure({ ...map, layers:graphicsOnly, tilesets: [
       { firstgid: visual.firstgid, source: 'lumen.tsj' },
       { firstgid: logical.firstgid, source: 'collision.tsj' }
     ] });
@@ -306,7 +311,7 @@
       const localId = gid - tile.firstgid;
       return type === 'graphic' ? offsets.get(tile.id) + localId : localId;
     }
-    const graphicLayers = Object.freeze(map.layers.filter(layer => layer.name !== 'Collision').map(layer => {
+    const graphicLayers = Object.freeze(map.layers.filter(layer => layer.type === 'tilelayer' && layer.name !== 'Collision').map(layer => {
       const tiles = decodeLayer(layer, gid => {
         if (gid === 0 && layer.name !== 'terrain') return null;
         return resolve(gid, 'graphic');
@@ -353,11 +358,22 @@
       ...sources.map(source => read(new URL(source, root).href, fetcher))
     ]);
     const descriptors = Object.fromEntries(sources.map((source, i) => [source, tilesets[i]]));
+    check(window.BlackoutTiledEntities, 'validador de entidades ausente.');
+    const entities=window.BlackoutTiledEntities.parse(map);
     const converted = convertExperimental(map, descriptors, legacy, options.baseUrl || document.baseURI);
     const expected = physics.fromLegacy(legacy.tiles, legacy.width, legacy.height);
     check(converted.collision.every((row, y) => row.every((cell, x) => cell === expected[y][x])),
       'máscara artística divergente da referência física.');
-    const worldMap = { ...JSON.parse(JSON.stringify(legacy)), collision: converted.collision,
+    const entity = type => entities.find(e=>e.type===type);
+    const gate=entity('gate'), gx=Math.floor(gate.x/32), gy=Math.floor(gate.y/32);
+    check(converted.collision[gy][gx], 'portão deve estar em célula física bloqueada.');
+    for(const e of entities.filter(e=>['spawn','checkpoint','npc','switch','archive','exit','cell','drone','dog','humanoid'].includes(e.type))){const x=Math.floor(e.x/32),y=Math.floor(e.y/32);check(!converted.collision[y][x], 'entidade deve estar em célula física livre: '+e.id);}
+    const oldEnemyTypes=['drone','drone','drone','drone','dog','humanoid'];
+    check(oldEnemyTypes.every((type,id)=>entities.some(e=>e.id==='enemy_'+id && e.saveId===id && e.type===type)), 'IDs históricos de inimigos inválidos.');
+    const entityProps=JSON.parse(JSON.stringify(legacy.props));
+    for(const [key,type] of [['start','spawn'],['checkpoint','checkpoint'],['npc','npc'],['gate','gate'],['switch','switch'],['archive','archive'],['exit','exit'],['cell','cell']]){const e=entity(type);entityProps[key]=[e.x/32-.5,e.y/32-.5];}
+    for(const [key,type,offset] of [['trees','tree',.65],['crates','crate',.5],['lamps','lamp',.65],['panels','panel',.7]])entityProps[key]=entities.filter(e=>e.type===type).map(e=>[e.x/32-.5,e.y/32-offset]);
+    const worldMap = { ...JSON.parse(JSON.stringify(legacy)), props:entityProps, entities, collision: converted.collision,
       graphicLayers: converted.graphicLayers };
     delete worldMap.tiles;
     return { ...converted, map: worldMap, imageUrl: new URL('tileset.png', root).href };

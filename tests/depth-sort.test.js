@@ -16,7 +16,7 @@ function renderer(){
  const events=[],noop=()=>{},ctx=new Proxy({}, {get:(o,k)=>o[k]??noop,set:(o,k,v)=>(o[k]=v,true)});
  const player={x:320,y:300,dir:'down',empAt:-10,dodgeAt:-10,attackAt:-10,walkTimer:0,invuln:0};
  const game={player,time:1,enemies:[],gateOpen:false,gateStun:0,archive:true,upgrades:1,phase:0,bullets:[],fx:[],ion:{x:330,y:270,laserUntil:0,scanUntil:0}};
- const map={width:64,height:44,graphicLayers:[{name:'terrain'},{name:'details'},{name:'structures'},{name:'foreground'}],props:{trees:[[10,10]],crates:[],lamps:[],panels:[],npc:[8,8],archive:[2,2],exit:[60,40],cell:[1,1]}};
+ const map={width:64,height:44,graphicLayers:[{name:'terrain'},{name:'details'},{name:'structures'},{name:'foreground'}],props:{trees:[[10,10]],crates:[],lamps:[],panels:[],npc:[8,8],gate:[34,18],switch:[37,18],archive:[2,2],exit:[60,40],cell:[1,1]}};
  const env={W:960,H:576,T:32,Math,ctx,game,map,shake:0,clamp:(v,a,b)=>Math.max(a,Math.min(b,v)),xy:(x,y)=>({x:(x+.5)*32,y:(y+.5)*32}),dist:(a,b)=>Math.hypot(a.x-b.x,a.y-b.y),px:noop,drawGraphicLayer:l=>events.push(l.name),propTree:()=>events.push('tree'),propBox:noop,propLamp:noop,propConsole:noop,drawImage:n=>events.push(n.includes('mateus')?'player':n.includes('ion')?'ion':'enemy'),spriteKey:()=> 'mateus'};
  const code=source.slice(start,source.indexOf('function uiBar',end));vm.runInNewContext(code+';this.drawWorld=drawWorld',env);
  return {draw(){events.length=0;env.drawWorld();return events.slice()},game};

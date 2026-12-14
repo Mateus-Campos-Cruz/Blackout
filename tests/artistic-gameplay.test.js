@@ -4,17 +4,17 @@ const {test}=require('node:test'),assert=require('node:assert/strict'),fs=requir
 const root=path.resolve(__dirname,'..'),base='http://localhost/';
 const memory=new Map();
 function element(){const classes=new Set(['hidden']);return {classList:{add:x=>classes.add(x),remove:x=>classes.delete(x),contains:x=>classes.has(x),toggle:(x,v)=>v?classes.add(x):classes.delete(x)},style:{},addEventListener(){},getContext(){return {}},textContent:'',disabled:false};}
-async function runtime(artistic,failure=''){
+async function runtime(artistic,failure='',editMap=()=>{}){
  const elements=new Map(),doc={baseURI:base,documentElement:{dataset:artistic?{blackoutMode:'artistic'}:{}},querySelector(s){if(!elements.has(s))elements.set(s,element());return elements.get(s)},getElementById(id){return this.querySelector('#'+id)},querySelectorAll(){return []}};
  const storage={getItem:k=>memory.get(k)??null,setItem:(k,v)=>memory.set(k,String(v))};
  class Image{set src(v){this._src=v;queueMicrotask(()=>this.onload())}get src(){return this._src}}
  const ctx=vm.createContext({URL,URLSearchParams,document:doc,location:{search:''},localStorage:storage,Image,performance,requestAnimationFrame(){},confirm:()=>true,queueMicrotask,console,Math});
  ctx.window=ctx;ctx.globalThis=ctx;ctx.addEventListener=()=>{};
- for(const f of ['collision.js','map-adapter.js'])vm.runInContext(fs.readFileSync(path.join(root,f),'utf8'),ctx);
- const maps=ctx.BlackoutMaps,fetcher=async url=>{const n=new URL(url).pathname.replace('/assets/world/','');const p=path.join(root,'assets/world',n);return fs.existsSync(p)?{ok:true,json:async()=>JSON.parse(fs.readFileSync(p,'utf8'))}:{ok:false,status:404}};
+ for(const f of ['collision.js','tiled-entities.js','map-adapter.js'])vm.runInContext(fs.readFileSync(path.join(root,f),'utf8'),ctx);
+ const maps=ctx.BlackoutMaps,fetcher=async url=>{const n=new URL(url).pathname.replace('/assets/world/','');const p=path.join(root,'assets/world',n);return fs.existsSync(p)?{ok:true,json:async()=>{const data=JSON.parse(fs.readFileSync(p,'utf8'));if(n==='lumen_artistic.tmj')editMap(data);return data}}:{ok:false,status:404}};
  ctx.BlackoutMaps={...maps,load:s=>maps.load(s,{baseUrl:base,fetcher}),loadArtistic:()=>failure==='map'?Promise.reject(Error('mapa indisponível')):maps.loadArtistic({baseUrl:base,fetcher})};
  ctx.BlackoutTilesetImages={create:()=>({load:async()=>{if(failure==='image')throw Error('imagem inválida');return {get:()=>({})}}})};
- const code=fs.readFileSync(path.join(root,'game.js'),'utf8').replace('\nboot();','\nreturn {boot,start,step,interact,nextDialogue,emp,laser,attack,save,solidTile,collides,pressed,get game(){return game}};');
+ const code=fs.readFileSync(path.join(root,'game.js'),'utf8').replace('\nboot();','\nreturn {boot,start,step,interact,nextDialogue,emp,laser,attack,save,solidTile,collides,pressed,get game(){return game},get map(){return map}};');
  const api=vm.runInContext(code,ctx);await api.boot();assert.equal(doc.querySelector('#save-state').textContent,failure?'ERRO NO CARREGAMENTO':'SISTEMA PRONTO');return {api,doc};
 }
 function fresh(a){a.start(true);for(let i=0;i<5;i++)a.nextDialogue();return a.game}
@@ -46,4 +46,26 @@ test('portão preserva movimento, laser e janela temporária do PEM',async()=>{
  assert(g.gateStun>g.time);assert(a.solidTile(34,18));assert(!a.solidTile(34,18,true));
  g.time=g.gateStun;assert(a.solidTile(34,18,true));g.time+=1;a.emp();a.laser();
  assert(g.gateOpen);assert(!a.solidTile(34,18));assert.equal(g.phase,2);
+});
+
+test('Maia reposicionada em dados temporários é usada pelo motor',async()=>{
+ memory.clear();const os=require('node:os'),temp=fs.mkdtempSync(path.join(os.tmpdir(),'blackout-007-demo-')),file=path.join(temp,'lumen_artistic.tmj');
+ try{fs.copyFileSync(path.join(root,'assets/world/lumen_artistic.tmj'),file);const m=JSON.parse(fs.readFileSync(file));const o=m.layers.find(l=>l.name==='Entities').objects.find(o=>o.name==='npc');o.x=24.5*32;o.y=13.5*32;fs.writeFileSync(file,JSON.stringify(m));
+  const {api:a,doc}=await runtime(true,'',data=>Object.assign(data,JSON.parse(fs.readFileSync(file))));const g=fresh(a);assert.equal(a.map.props.npc[0],24);g.player.x=24.5*32;g.player.y=13.5*32;a.interact();assert.equal(doc.querySelector('#speaker').textContent,'MAIA');
+ }finally{fs.unlinkSync(file);fs.rmdirSync(temp)}
+});
+test('reordenação preserva IDs e save artístico antigo',async()=>{
+ memory.clear();memory.set('blackout_lumen_artistic_v1',JSON.stringify({version:1,player:{x:336,y:400},phase:2,gateOpen:true,archive:false,upgrades:0,complete:false,dead:[0,4]}));
+ const {api:a}=await runtime(true,'',m=>m.layers.find(l=>l.name==='Entities').objects.reverse());a.start(false);
+ assert.deepEqual(Array.from(a.game.enemies.filter(e=>e.dead),e=>e.id),[0,4]);assert.equal(a.game.phase,2);assert.equal(a.game.gateOpen,true);
+});
+test('portão configurado em célula física bloqueada governa colisão e laser',async()=>{
+ memory.clear();const {api:a}=await runtime(true,'',m=>{const objects=m.layers.find(l=>l.name==='Entities').objects;const g=objects.find(o=>o.class==='gate'||o.type==='gate');g.x=2.5*32;g.y=2.5*32;const sw=objects.find(o=>o.name==='switch');sw.x=1.5*32;sw.y=2.5*32});
+ const g=fresh(a);g.phase=1;g.time=10;g.player.x=2.5*32;g.player.y=2.5*32;g.ion.x=g.player.x;g.ion.y=g.player.y;
+ assert(a.solidTile(2,2));a.emp();assert(g.gateStun>g.time);assert(!a.solidTile(2,2,true));a.laser();assert(g.gateOpen);assert(!a.solidTile(2,2));
+});
+
+test('spawn e checkpoint configuráveis preservam Íon como companheiro',async()=>{
+ memory.clear();const {api:a}=await runtime(true,'',m=>{const objects=m.layers.find(l=>l.name==='Entities').objects;const spawn=objects.find(o=>o.name==='spawn');spawn.x=12.5*32;spawn.y=12.5*32;const checkpoint=objects.find(o=>o.name==='checkpoint');checkpoint.x=13.5*32;checkpoint.y=12.5*32});
+ const g=fresh(a);assert.equal(g.player.x,12.5*32);assert.equal(g.ion.x,g.player.x+24);assert.equal(g.ion.y,g.player.y-40);assert.equal(g.checkpoint.x,13.5*32);
 });

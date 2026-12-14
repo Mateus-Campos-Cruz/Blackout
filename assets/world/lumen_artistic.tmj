@@ -8,8 +8,8 @@
   "height": 44,
   "tilewidth": 32,
   "tileheight": 32,
-  "nextlayerid": 6,
-  "nextobjectid": 1,
+  "nextlayerid": 7,
+  "nextobjectid": 40,
   "properties": [
     {
       "name": "blackoutLegacy",
@@ -11354,6 +11354,567 @@
         0,
         0,
         0
+      ]
+    },
+    {
+      "id": 6,
+      "name": "Entities",
+      "type": "objectgroup",
+      "draworder": "topdown",
+      "opacity": 1,
+      "visible": true,
+      "x": 0,
+      "y": 0,
+      "objects": [
+        {
+          "id": 1,
+          "name": "spawn",
+          "type": "spawn",
+          "x": 336,
+          "y": 400,
+          "point": true,
+          "width": 0,
+          "height": 0,
+          "rotation": 0,
+          "visible": true,
+          "properties": []
+        },
+        {
+          "id": 2,
+          "name": "checkpoint",
+          "type": "checkpoint",
+          "x": 336,
+          "y": 400,
+          "point": true,
+          "width": 0,
+          "height": 0,
+          "rotation": 0,
+          "visible": true,
+          "properties": []
+        },
+        {
+          "id": 3,
+          "name": "npc",
+          "type": "npc",
+          "x": 592,
+          "y": 432,
+          "point": true,
+          "width": 0,
+          "height": 0,
+          "rotation": 0,
+          "visible": true,
+          "properties": []
+        },
+        {
+          "id": 4,
+          "name": "gate",
+          "type": "gate",
+          "x": 1104,
+          "y": 592,
+          "point": true,
+          "width": 0,
+          "height": 0,
+          "rotation": 0,
+          "visible": true,
+          "properties": []
+        },
+        {
+          "id": 5,
+          "name": "switch",
+          "type": "switch",
+          "x": 1200,
+          "y": 592,
+          "point": true,
+          "width": 0,
+          "height": 0,
+          "rotation": 0,
+          "visible": true,
+          "properties": [
+            {
+              "name": "target",
+              "type": "string",
+              "value": "gate"
+            }
+          ]
+        },
+        {
+          "id": 6,
+          "name": "archive",
+          "type": "archive",
+          "x": 1456,
+          "y": 976,
+          "point": true,
+          "width": 0,
+          "height": 0,
+          "rotation": 0,
+          "visible": true,
+          "properties": []
+        },
+        {
+          "id": 7,
+          "name": "exit",
+          "type": "exit",
+          "x": 1904,
+          "y": 1136,
+          "point": true,
+          "width": 0,
+          "height": 0,
+          "rotation": 0,
+          "visible": true,
+          "properties": []
+        },
+        {
+          "id": 8,
+          "name": "cell",
+          "type": "cell",
+          "x": 816,
+          "y": 880,
+          "point": true,
+          "width": 0,
+          "height": 0,
+          "rotation": 0,
+          "visible": true,
+          "properties": []
+        },
+        {
+          "id": 9,
+          "name": "enemy_0",
+          "type": "drone",
+          "x": 848,
+          "y": 496,
+          "point": true,
+          "width": 0,
+          "height": 0,
+          "rotation": 0,
+          "visible": true,
+          "properties": [
+            {
+              "name": "saveId",
+              "type": "int",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "id": 10,
+          "name": "enemy_1",
+          "type": "drone",
+          "x": 944,
+          "y": 720,
+          "point": true,
+          "width": 0,
+          "height": 0,
+          "rotation": 0,
+          "visible": true,
+          "properties": [
+            {
+              "name": "saveId",
+              "type": "int",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "id": 11,
+          "name": "enemy_2",
+          "type": "drone",
+          "x": 1296,
+          "y": 592,
+          "point": true,
+          "width": 0,
+          "height": 0,
+          "rotation": 0,
+          "visible": true,
+          "properties": [
+            {
+              "name": "saveId",
+              "type": "int",
+              "value": 2
+            }
+          ]
+        },
+        {
+          "id": 12,
+          "name": "enemy_3",
+          "type": "drone",
+          "x": 1520,
+          "y": 976,
+          "point": true,
+          "width": 0,
+          "height": 0,
+          "rotation": 0,
+          "visible": true,
+          "properties": [
+            {
+              "name": "saveId",
+              "type": "int",
+              "value": 3
+            }
+          ]
+        },
+        {
+          "id": 13,
+          "name": "enemy_4",
+          "type": "dog",
+          "x": 1584,
+          "y": 1040,
+          "point": true,
+          "width": 0,
+          "height": 0,
+          "rotation": 0,
+          "visible": true,
+          "properties": [
+            {
+              "name": "saveId",
+              "type": "int",
+              "value": 4
+            }
+          ]
+        },
+        {
+          "id": 14,
+          "name": "enemy_5",
+          "type": "humanoid",
+          "x": 1712,
+          "y": 1072,
+          "point": true,
+          "width": 0,
+          "height": 0,
+          "rotation": 0,
+          "visible": true,
+          "properties": [
+            {
+              "name": "saveId",
+              "type": "int",
+              "value": 5
+            }
+          ]
+        },
+        {
+          "id": 15,
+          "name": "tree_0",
+          "type": "tree",
+          "x": 816,
+          "y": 788.8,
+          "point": true,
+          "width": 0,
+          "height": 0,
+          "rotation": 0,
+          "visible": true,
+          "properties": []
+        },
+        {
+          "id": 16,
+          "name": "tree_1",
+          "type": "tree",
+          "x": 944,
+          "y": 724.8,
+          "point": true,
+          "width": 0,
+          "height": 0,
+          "rotation": 0,
+          "visible": true,
+          "properties": []
+        },
+        {
+          "id": 17,
+          "name": "tree_2",
+          "type": "tree",
+          "x": 880,
+          "y": 884.8,
+          "point": true,
+          "width": 0,
+          "height": 0,
+          "rotation": 0,
+          "visible": true,
+          "properties": []
+        },
+        {
+          "id": 18,
+          "name": "tree_3",
+          "type": "tree",
+          "x": 720,
+          "y": 820.8,
+          "point": true,
+          "width": 0,
+          "height": 0,
+          "rotation": 0,
+          "visible": true,
+          "properties": []
+        },
+        {
+          "id": 19,
+          "name": "crate_0",
+          "type": "crate",
+          "x": 720,
+          "y": 368,
+          "point": true,
+          "width": 0,
+          "height": 0,
+          "rotation": 0,
+          "visible": true,
+          "properties": []
+        },
+        {
+          "id": 20,
+          "name": "crate_1",
+          "type": "crate",
+          "x": 784,
+          "y": 368,
+          "point": true,
+          "width": 0,
+          "height": 0,
+          "rotation": 0,
+          "visible": true,
+          "properties": []
+        },
+        {
+          "id": 21,
+          "name": "crate_2",
+          "type": "crate",
+          "x": 1616,
+          "y": 912,
+          "point": true,
+          "width": 0,
+          "height": 0,
+          "rotation": 0,
+          "visible": true,
+          "properties": []
+        },
+        {
+          "id": 22,
+          "name": "crate_3",
+          "type": "crate",
+          "x": 1648,
+          "y": 912,
+          "point": true,
+          "width": 0,
+          "height": 0,
+          "rotation": 0,
+          "visible": true,
+          "properties": []
+        },
+        {
+          "id": 23,
+          "name": "crate_4",
+          "type": "crate",
+          "x": 1680,
+          "y": 912,
+          "point": true,
+          "width": 0,
+          "height": 0,
+          "rotation": 0,
+          "visible": true,
+          "properties": []
+        },
+        {
+          "id": 24,
+          "name": "crate_5",
+          "type": "crate",
+          "x": 1520,
+          "y": 400,
+          "point": true,
+          "width": 0,
+          "height": 0,
+          "rotation": 0,
+          "visible": true,
+          "properties": []
+        },
+        {
+          "id": 25,
+          "name": "lamp_0",
+          "type": "lamp",
+          "x": 240,
+          "y": 404.8,
+          "point": true,
+          "width": 0,
+          "height": 0,
+          "rotation": 0,
+          "visible": true,
+          "properties": []
+        },
+        {
+          "id": 26,
+          "name": "lamp_1",
+          "type": "lamp",
+          "x": 528,
+          "y": 500.8,
+          "point": true,
+          "width": 0,
+          "height": 0,
+          "rotation": 0,
+          "visible": true,
+          "properties": []
+        },
+        {
+          "id": 27,
+          "name": "lamp_2",
+          "type": "lamp",
+          "x": 816,
+          "y": 372.8,
+          "point": true,
+          "width": 0,
+          "height": 0,
+          "rotation": 0,
+          "visible": true,
+          "properties": []
+        },
+        {
+          "id": 28,
+          "name": "lamp_3",
+          "type": "lamp",
+          "x": 976,
+          "y": 596.8,
+          "point": true,
+          "width": 0,
+          "height": 0,
+          "rotation": 0,
+          "visible": true,
+          "properties": []
+        },
+        {
+          "id": 29,
+          "name": "lamp_4",
+          "type": "lamp",
+          "x": 1296,
+          "y": 404.8,
+          "point": true,
+          "width": 0,
+          "height": 0,
+          "rotation": 0,
+          "visible": true,
+          "properties": []
+        },
+        {
+          "id": 30,
+          "name": "lamp_5",
+          "type": "lamp",
+          "x": 1456,
+          "y": 436.8,
+          "point": true,
+          "width": 0,
+          "height": 0,
+          "rotation": 0,
+          "visible": true,
+          "properties": []
+        },
+        {
+          "id": 31,
+          "name": "lamp_6",
+          "type": "lamp",
+          "x": 1616,
+          "y": 980.8,
+          "point": true,
+          "width": 0,
+          "height": 0,
+          "rotation": 0,
+          "visible": true,
+          "properties": []
+        },
+        {
+          "id": 32,
+          "name": "lamp_7",
+          "type": "lamp",
+          "x": 752,
+          "y": 1044.8,
+          "point": true,
+          "width": 0,
+          "height": 0,
+          "rotation": 0,
+          "visible": true,
+          "properties": []
+        },
+        {
+          "id": 33,
+          "name": "lamp_8",
+          "type": "lamp",
+          "x": 1776,
+          "y": 1172.8,
+          "point": true,
+          "width": 0,
+          "height": 0,
+          "rotation": 0,
+          "visible": true,
+          "properties": []
+        },
+        {
+          "id": 34,
+          "name": "lamp_9",
+          "type": "lamp",
+          "x": 400,
+          "y": 1076.8,
+          "point": true,
+          "width": 0,
+          "height": 0,
+          "rotation": 0,
+          "visible": true,
+          "properties": []
+        },
+        {
+          "id": 35,
+          "name": "lamp_10",
+          "type": "lamp",
+          "x": 976,
+          "y": 980.8,
+          "point": true,
+          "width": 0,
+          "height": 0,
+          "rotation": 0,
+          "visible": true,
+          "properties": []
+        },
+        {
+          "id": 36,
+          "name": "panel_0",
+          "type": "panel",
+          "x": 656,
+          "y": 406.4,
+          "point": true,
+          "width": 0,
+          "height": 0,
+          "rotation": 0,
+          "visible": true,
+          "properties": []
+        },
+        {
+          "id": 37,
+          "name": "panel_1",
+          "type": "panel",
+          "x": 1040,
+          "y": 598.4,
+          "point": true,
+          "width": 0,
+          "height": 0,
+          "rotation": 0,
+          "visible": true,
+          "properties": []
+        },
+        {
+          "id": 38,
+          "name": "panel_2",
+          "type": "panel",
+          "x": 1392,
+          "y": 566.4,
+          "point": true,
+          "width": 0,
+          "height": 0,
+          "rotation": 0,
+          "visible": true,
+          "properties": []
+        },
+        {
+          "id": 39,
+          "name": "panel_3",
+          "type": "panel",
+          "x": 1616,
+          "y": 1142.4,
+          "point": true,
+          "width": 0,
+          "height": 0,
+          "rotation": 0,
+          "visible": true,
+          "properties": []
+        }
       ]
     },
     {

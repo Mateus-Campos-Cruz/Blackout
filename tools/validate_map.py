@@ -109,6 +109,9 @@ def compare_full(reference: dict, current: dict, *, limit: int = 10) -> tuple[li
             a_res, b_res = a_resources.get(ident), b_resources.get(ident)
             report("tileset " + ident, "descritor e imagem", [] if canonical(a_res) == canonical(b_res) else
                    [f"esperado={canonical(a_res)}; encontrado={canonical(b_res)}"])
+    a, b = reference.get("entities"), current.get("entities")
+    report("Entities", "entidades", [] if canonical(a) == canonical(b) else
+           [f"esperado={canonical(a)}; encontrado={canonical(b)}"])
     left, right = reference["graphicLayers"], current["graphicLayers"]
     a, b = reference.get("mapProperties", []), current.get("mapProperties", [])
     report("mapa", "propriedades", [] if canonical(a) == canonical(b) else

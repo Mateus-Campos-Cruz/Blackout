@@ -1,7 +1,7 @@
 // Restricted local transport for BlackoutMaps.convertExperimental.
 'use strict';
 const fs=require('node:fs'),path=require('node:path'),vm=require('node:vm'),zlib=require('node:zlib'),crypto=require('node:crypto');
-const window={BlackoutCollision:require('../collision.js')};
+const window={BlackoutCollision:require('../collision.js'),BlackoutTiledEntities:require('../tiled-entities.js')};
 const adapter=path.join(__dirname,'../map-adapter.js');
 vm.runInNewContext(fs.readFileSync(adapter,'utf8'),{window,URL},{filename:adapter});
 const allowed=new Set(['lumen.tsj','collision.tsj','tilesets/experimental_a.tsj','tilesets/experimental_b.tsj',
@@ -80,6 +80,7 @@ async function readMultiMap(input,generated){
  const physical=raw.layers.find(v=>v.name==='Collision');
  return {timings:{readMs:parsed-started,convertMs:converted-parsed,imageValidationMs:validated-converted},format:'tiled-multi',width:raw.width,height:raw.height,tilewidth:raw.tilewidth,tileheight:raw.tileheight,
   orientation:raw.orientation,tilesets:resources,collision:result.collision,graphicLayers:layers,
+  entities:raw.layers.some(l=>l.name==='Entities')?window.BlackoutTiledEntities.parse(raw):null,
   mapProperties:properties(raw),collisionLayer:{name:'Collision',id:physical.id,properties:properties(physical),
    width:physical.width,height:physical.height,visible:physical.visible??true,opacity:physical.opacity??1,tileset:'collision'},
   logicalGid:resources.find(d=>d.type==='logical').firstgid};

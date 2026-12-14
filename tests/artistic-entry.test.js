@@ -3,7 +3,7 @@ const {test}=require('node:test'),assert=require('node:assert/strict');
 const fs=require('node:fs'),path=require('node:path'),vm=require('node:vm');
 const root=path.resolve(__dirname,'..'),world=path.join(root,'assets/world');
 const ctx=vm.createContext({URL});ctx.window=ctx;
-for(const f of ['collision.js','map-adapter.js'])vm.runInContext(fs.readFileSync(path.join(root,f),'utf8'),ctx);
+for(const f of ['collision.js','tiled-entities.js','map-adapter.js'])vm.runInContext(fs.readFileSync(path.join(root,f),'utf8'),ctx);
 const maps=ctx.BlackoutMaps,base='http://localhost/';
 const read=n=>JSON.parse(fs.readFileSync(path.join(world,n),'utf8'));
 const names=['lumen_artistic.tmj','lumen_map.json','lumen.tsj','collision.tsj','tilesets/lumen/lumen_terrain_01.tsj','tilesets/lumen/lumen_terrain_02.tsj','tilesets/lumen/lumen_terrain_02_completion.tsj'];
@@ -40,4 +40,19 @@ test('referências, descritores, GIDs e física inválidos são rejeitados',asyn
 test('carregamento oficial continua recusando o mapa artístico',async()=>{
  const f=setup(files=>{files['lumen.tmj']=files['lumen_artistic.tmj']});
  await assert.rejects(maps.load('tiled',{baseUrl:base,fetcher:f.fetcher}),/tilesets experimentais/);
+});
+
+test('Entities ausente, inválida ou portão em piso livre são rejeitados',async()=>{
+ for(const change of [
+  m=>m.layers=m.layers.filter(l=>l.name!=='Entities'),
+  m=>m.layers.find(l=>l.name==='Entities').objects.find(o=>o.name==='npc').type='invalido',
+  m=>{const g=m.layers.find(l=>l.name==='Entities').objects.find(o=>o.name==='gate');g.x=10.5*32;g.y=12.5*32}
+ ]){const f=setup(files=>change(files['lumen_artistic.tmj']));await assert.rejects(maps.loadArtistic({baseUrl:base,fetcher:f.fetcher}));}
+});
+
+test('migração mantém todos os pontos e posições procedurais do legado',async()=>{
+ const f=setup(),w=await maps.loadArtistic({baseUrl:base,fetcher:f.fetcher}),legacy=f.files['lumen_map.json'].props;
+ for(const key of ['npc','gate','switch','archive','exit','cell','start','checkpoint'])for(let i=0;i<2;i++)assert(Math.abs(w.map.props[key][i]-legacy[key][i])<1e-9,key);
+ for(const key of ['trees','crates','lamps','panels']){const a=w.map.props[key],b=legacy[key];assert.equal(a.length,b.length,key);for(const point of b)assert(a.some(p=>Math.abs(p[0]-point[0])<1e-9&&Math.abs(p[1]-point[1])<1e-9),key);}
+ assert.equal(w.map.entities.length,39);
 });
