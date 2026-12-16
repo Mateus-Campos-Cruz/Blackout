@@ -1,0 +1,29 @@
+{
+  "id": "collectible_indicator",
+  "resourceId": "LUM-T11-C-14",
+  "frameSize": [
+    32,
+    32
+  ],
+  "frameCount": 4,
+  "frameOrder": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "frameDurationMsSuggested": 140,
+  "loop": true,
+  "anchor": [
+    16,
+    27
+  ],
+  "sheet": "animations/collectible_indicator/spritesheet.png",
+  "frames": [
+    "animations/collectible_indicator/frame_00.png",
+    "animations/collectible_indicator/frame_01.png",
+    "animations/collectible_indicator/frame_02.png",
+    "animations/collectible_indicator/frame_03.png"
+  ],
+  "notes": "Pulso de cor local no módulo; silhueta fixa."
+}

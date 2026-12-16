@@ -1,0 +1,33 @@
+{
+  "id": "gate_opening",
+  "resourceId": "LUM-INT-01",
+  "frameSize": [
+    96,
+    64
+  ],
+  "frameCount": 6,
+  "frameOrder": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "frameDurationMsSuggested": 95,
+  "loop": false,
+  "anchor": [
+    48,
+    59
+  ],
+  "sheet": "animations/gate_opening/spritesheet.png",
+  "frames": [
+    "animations/gate_opening/frame_00.png",
+    "animations/gate_opening/frame_01.png",
+    "animations/gate_opening/frame_02.png",
+    "animations/gate_opening/frame_03.png",
+    "animations/gate_opening/frame_04.png",
+    "animations/gate_opening/frame_05.png"
+  ],
+  "notes": "Folhas deslizam para trás dos pilares; colisão não definida pela animação."
+}

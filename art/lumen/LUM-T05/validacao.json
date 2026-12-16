@@ -1,0 +1,914 @@
+{
+  "atlas": {
+    "size": [
+      128,
+      128
+    ],
+    "mode": "RGBA",
+    "tile_size": [
+      32,
+      32
+    ],
+    "columns": 4,
+    "rows": 4,
+    "margin": 0,
+    "spacing": 0,
+    "sha256": "a3d7c2fc8988fc0d4e8b64df2ae334f3051cfba187c67a566327c6aad986f14d",
+    "opaque_colors": 16
+  },
+  "tiles": [
+    {
+      "index": 0,
+      "dimensions": [
+        32,
+        32
+      ],
+      "mode": "RGBA",
+      "format": "PNG",
+      "alpha": [
+        255
+      ],
+      "crop_exact": true,
+      "palette_subset": true,
+      "sha256": "7c53c790de92e801d05f9032700c223a0e211639ae7ce72b8d29f7ae8188006b"
+    },
+    {
+      "index": 1,
+      "dimensions": [
+        32,
+        32
+      ],
+      "mode": "RGBA",
+      "format": "PNG",
+      "alpha": [
+        255
+      ],
+      "crop_exact": true,
+      "palette_subset": true,
+      "sha256": "24a637ee2a12b148c0446801bf7df5d5f801b2d8b972492869e6d0a94a7f4961"
+    },
+    {
+      "index": 2,
+      "dimensions": [
+        32,
+        32
+      ],
+      "mode": "RGBA",
+      "format": "PNG",
+      "alpha": [
+        255
+      ],
+      "crop_exact": true,
+      "palette_subset": true,
+      "sha256": "9042b3626ba005f6a136de16b5997015cb62539346cd5ef99cfede594ffc0502"
+    },
+    {
+      "index": 3,
+      "dimensions": [
+        32,
+        32
+      ],
+      "mode": "RGBA",
+      "format": "PNG",
+      "alpha": [
+        255
+      ],
+      "crop_exact": true,
+      "palette_subset": true,
+      "sha256": "3c1f988b1b528a04b54368e4d74f0cb806be6d7511ad7af716959e3210ca7f91"
+    },
+    {
+      "index": 4,
+      "dimensions": [
+        32,
+        32
+      ],
+      "mode": "RGBA",
+      "format": "PNG",
+      "alpha": [
+        255
+      ],
+      "crop_exact": true,
+      "palette_subset": true,
+      "sha256": "acd3927bf0a4564985d2221c06d06c823573ffc892f994e16282200bcb5709db"
+    },
+    {
+      "index": 5,
+      "dimensions": [
+        32,
+        32
+      ],
+      "mode": "RGBA",
+      "format": "PNG",
+      "alpha": [
+        255
+      ],
+      "crop_exact": true,
+      "palette_subset": true,
+      "sha256": "d05e3f3233f221f1268ce02dc0f61f4e293a0742339490fb96fac6b9edb781b4"
+    },
+    {
+      "index": 6,
+      "dimensions": [
+        32,
+        32
+      ],
+      "mode": "RGBA",
+      "format": "PNG",
+      "alpha": [
+        255
+      ],
+      "crop_exact": true,
+      "palette_subset": true,
+      "sha256": "0f9360b70976381c59423b46f3d00adc6d3c373e9f81e57f0bd00ec3466fc2ff"
+    },
+    {
+      "index": 7,
+      "dimensions": [
+        32,
+        32
+      ],
+      "mode": "RGBA",
+      "format": "PNG",
+      "alpha": [
+        255
+      ],
+      "crop_exact": true,
+      "palette_subset": true,
+      "sha256": "bc0b2319956a968cc97d3905dc21630fec09fc088a233eb64c0dd8f6bd0d0a8f"
+    },
+    {
+      "index": 8,
+      "dimensions": [
+        32,
+        32
+      ],
+      "mode": "RGBA",
+      "format": "PNG",
+      "alpha": [
+        255
+      ],
+      "crop_exact": true,
+      "palette_subset": true,
+      "sha256": "4e4e98a3938b0e35274155500800a745b02ac301d1e3ca4d0d3d569c4e90e24a"
+    },
+    {
+      "index": 9,
+      "dimensions": [
+        32,
+        32
+      ],
+      "mode": "RGBA",
+      "format": "PNG",
+      "alpha": [
+        255
+      ],
+      "crop_exact": true,
+      "palette_subset": true,
+      "sha256": "78d48d67df91464aa783efd4b23318bd90c5773502a1f42d8f22799835ac7671"
+    },
+    {
+      "index": 10,
+      "dimensions": [
+        32,
+        32
+      ],
+      "mode": "RGBA",
+      "format": "PNG",
+      "alpha": [
+        255
+      ],
+      "crop_exact": true,
+      "palette_subset": true,
+      "sha256": "de918422ee3e7d8bc9a749497e8c920cb7286c373b9e7af5e34c6b155ef5d19f"
+    },
+    {
+      "index": 11,
+      "dimensions": [
+        32,
+        32
+      ],
+      "mode": "RGBA",
+      "format": "PNG",
+      "alpha": [
+        255
+      ],
+      "crop_exact": true,
+      "palette_subset": true,
+      "sha256": "28ada6bd11bd7214b1b2d54fa1148d59bb110c7cce23c4434b9ca8de28a136c0"
+    },
+    {
+      "index": 12,
+      "dimensions": [
+        32,
+        32
+      ],
+      "mode": "RGBA",
+      "format": "PNG",
+      "alpha": [
+        0,
+        255
+      ],
+      "crop_exact": true,
+      "palette_subset": true,
+      "sha256": "b441339a1e4ef490dc25e8ead66865804c864b9030c541989f312acffecf9620"
+    },
+    {
+      "index": 13,
+      "dimensions": [
+        32,
+        32
+      ],
+      "mode": "RGBA",
+      "format": "PNG",
+      "alpha": [
+        0,
+        255
+      ],
+      "crop_exact": true,
+      "palette_subset": true,
+      "sha256": "952e1605f1f733ff5e5d86b6e5cf7982cc40b14cdc9e77666665131e625815d3"
+    },
+    {
+      "index": 14,
+      "dimensions": [
+        32,
+        32
+      ],
+      "mode": "RGBA",
+      "format": "PNG",
+      "alpha": [
+        0,
+        255
+      ],
+      "crop_exact": true,
+      "palette_subset": true,
+      "sha256": "323796da4cccb701b8478aa7aa2c7109f57cd4a1c81f33af7d1529a74355ea31"
+    },
+    {
+      "index": 15,
+      "dimensions": [
+        32,
+        32
+      ],
+      "mode": "RGBA",
+      "format": "PNG",
+      "alpha": [
+        0,
+        255
+      ],
+      "crop_exact": true,
+      "palette_subset": true,
+      "sha256": "5288493be31787b7ba40b7bf9761268fa13db6a68414eb8de849c92a3aac5dae"
+    }
+  ],
+  "tests": {
+    "3x3": {
+      "ok": 12,
+      "total": 12,
+      "failures": [],
+      "grid": [
+        [
+          8,
+          4,
+          9
+        ],
+        [
+          6,
+          0,
+          7
+        ],
+        [
+          10,
+          5,
+          11
+        ]
+      ]
+    },
+    "4x3": {
+      "ok": 17,
+      "total": 17,
+      "failures": [],
+      "grid": [
+        [
+          8,
+          4,
+          4,
+          9
+        ],
+        [
+          6,
+          0,
+          0,
+          7
+        ],
+        [
+          10,
+          5,
+          5,
+          11
+        ]
+      ]
+    },
+    "5x4": {
+      "ok": 31,
+      "total": 31,
+      "failures": [],
+      "grid": [
+        [
+          8,
+          4,
+          4,
+          4,
+          9
+        ],
+        [
+          6,
+          0,
+          0,
+          1,
+          7
+        ],
+        [
+          6,
+          0,
+          0,
+          0,
+          7
+        ],
+        [
+          10,
+          5,
+          5,
+          5,
+          11
+        ]
+      ]
+    },
+    "6x5": {
+      "ok": 49,
+      "total": 49,
+      "failures": [],
+      "grid": [
+        [
+          8,
+          4,
+          4,
+          4,
+          4,
+          9
+        ],
+        [
+          6,
+          0,
+          0,
+          1,
+          0,
+          7
+        ],
+        [
+          6,
+          0,
+          0,
+          0,
+          0,
+          7
+        ],
+        [
+          6,
+          0,
+          1,
+          0,
+          0,
+          7
+        ],
+        [
+          10,
+          5,
+          5,
+          5,
+          5,
+          11
+        ]
+      ]
+    },
+    "metal_4x3": {
+      "ok": 17,
+      "total": 17,
+      "failures": [],
+      "grid": [
+        [
+          2,
+          3,
+          2,
+          2
+        ],
+        [
+          2,
+          2,
+          2,
+          3
+        ],
+        [
+          3,
+          2,
+          2,
+          2
+        ]
+      ]
+    }
+  },
+  "expected_pairs": [
+    {
+      "direction": "E",
+      "from": 0,
+      "to": 0,
+      "match": true
+    },
+    {
+      "direction": "E",
+      "from": 0,
+      "to": 1,
+      "match": true
+    },
+    {
+      "direction": "E",
+      "from": 0,
+      "to": 7,
+      "match": true
+    },
+    {
+      "direction": "E",
+      "from": 1,
+      "to": 0,
+      "match": true
+    },
+    {
+      "direction": "E",
+      "from": 1,
+      "to": 1,
+      "match": true
+    },
+    {
+      "direction": "E",
+      "from": 1,
+      "to": 7,
+      "match": true
+    },
+    {
+      "direction": "E",
+      "from": 2,
+      "to": 2,
+      "match": true
+    },
+    {
+      "direction": "E",
+      "from": 2,
+      "to": 3,
+      "match": true
+    },
+    {
+      "direction": "E",
+      "from": 3,
+      "to": 2,
+      "match": true
+    },
+    {
+      "direction": "E",
+      "from": 3,
+      "to": 3,
+      "match": true
+    },
+    {
+      "direction": "E",
+      "from": 4,
+      "to": 4,
+      "match": true
+    },
+    {
+      "direction": "E",
+      "from": 4,
+      "to": 9,
+      "match": true
+    },
+    {
+      "direction": "E",
+      "from": 5,
+      "to": 5,
+      "match": true
+    },
+    {
+      "direction": "E",
+      "from": 5,
+      "to": 11,
+      "match": true
+    },
+    {
+      "direction": "E",
+      "from": 6,
+      "to": 0,
+      "match": true
+    },
+    {
+      "direction": "E",
+      "from": 6,
+      "to": 1,
+      "match": true
+    },
+    {
+      "direction": "E",
+      "from": 8,
+      "to": 4,
+      "match": true
+    },
+    {
+      "direction": "E",
+      "from": 10,
+      "to": 5,
+      "match": true
+    },
+    {
+      "direction": "S",
+      "from": 0,
+      "to": 0,
+      "match": true
+    },
+    {
+      "direction": "S",
+      "from": 0,
+      "to": 1,
+      "match": true
+    },
+    {
+      "direction": "S",
+      "from": 0,
+      "to": 5,
+      "match": true
+    },
+    {
+      "direction": "S",
+      "from": 1,
+      "to": 0,
+      "match": true
+    },
+    {
+      "direction": "S",
+      "from": 1,
+      "to": 1,
+      "match": true
+    },
+    {
+      "direction": "S",
+      "from": 1,
+      "to": 5,
+      "match": true
+    },
+    {
+      "direction": "S",
+      "from": 2,
+      "to": 2,
+      "match": true
+    },
+    {
+      "direction": "S",
+      "from": 2,
+      "to": 3,
+      "match": true
+    },
+    {
+      "direction": "S",
+      "from": 3,
+      "to": 2,
+      "match": true
+    },
+    {
+      "direction": "S",
+      "from": 3,
+      "to": 3,
+      "match": true
+    },
+    {
+      "direction": "S",
+      "from": 4,
+      "to": 0,
+      "match": true
+    },
+    {
+      "direction": "S",
+      "from": 4,
+      "to": 1,
+      "match": true
+    },
+    {
+      "direction": "S",
+      "from": 6,
+      "to": 6,
+      "match": true
+    },
+    {
+      "direction": "S",
+      "from": 6,
+      "to": 10,
+      "match": true
+    },
+    {
+      "direction": "S",
+      "from": 7,
+      "to": 7,
+      "match": true
+    },
+    {
+      "direction": "S",
+      "from": 7,
+      "to": 11,
+      "match": true
+    },
+    {
+      "direction": "S",
+      "from": 8,
+      "to": 6,
+      "match": true
+    },
+    {
+      "direction": "S",
+      "from": 9,
+      "to": 7,
+      "match": true
+    }
+  ],
+  "matrix_exact_edges": {
+    "E": {
+      "0": [
+        0,
+        1,
+        7
+      ],
+      "1": [
+        0,
+        1,
+        7
+      ],
+      "2": [
+        2,
+        3
+      ],
+      "3": [
+        2,
+        3
+      ],
+      "4": [
+        4,
+        9
+      ],
+      "5": [
+        5,
+        11
+      ],
+      "6": [
+        0,
+        1,
+        7
+      ],
+      "7": [
+        6,
+        8,
+        10
+      ],
+      "8": [
+        4,
+        9
+      ],
+      "9": [
+        6,
+        8,
+        10
+      ],
+      "10": [
+        5,
+        11
+      ],
+      "11": [
+        6,
+        8,
+        10
+      ]
+    },
+    "S": {
+      "0": [
+        0,
+        1,
+        5
+      ],
+      "1": [
+        0,
+        1,
+        5
+      ],
+      "2": [
+        2,
+        3
+      ],
+      "3": [
+        2,
+        3
+      ],
+      "4": [
+        0,
+        1,
+        5
+      ],
+      "5": [
+        4,
+        8,
+        9
+      ],
+      "6": [
+        6,
+        10
+      ],
+      "7": [
+        7,
+        11
+      ],
+      "8": [
+        6,
+        10
+      ],
+      "9": [
+        7,
+        11
+      ],
+      "10": [
+        4,
+        8,
+        9
+      ],
+      "11": [
+        4,
+        8,
+        9
+      ]
+    },
+    "W": {
+      "0": [
+        0,
+        1,
+        6
+      ],
+      "1": [
+        0,
+        1,
+        6
+      ],
+      "2": [
+        2,
+        3
+      ],
+      "3": [
+        2,
+        3
+      ],
+      "4": [
+        4,
+        8
+      ],
+      "5": [
+        5,
+        10
+      ],
+      "6": [
+        7,
+        9,
+        11
+      ],
+      "7": [
+        0,
+        1,
+        6
+      ],
+      "8": [
+        7,
+        9,
+        11
+      ],
+      "9": [
+        4,
+        8
+      ],
+      "10": [
+        7,
+        9,
+        11
+      ],
+      "11": [
+        5,
+        10
+      ]
+    },
+    "N": {
+      "0": [
+        0,
+        1,
+        4
+      ],
+      "1": [
+        0,
+        1,
+        4
+      ],
+      "2": [
+        2,
+        3
+      ],
+      "3": [
+        2,
+        3
+      ],
+      "4": [
+        5,
+        10,
+        11
+      ],
+      "5": [
+        0,
+        1,
+        4
+      ],
+      "6": [
+        6,
+        8
+      ],
+      "7": [
+        7,
+        9
+      ],
+      "8": [
+        5,
+        10,
+        11
+      ],
+      "9": [
+        5,
+        10,
+        11
+      ],
+      "10": [
+        6,
+        8
+      ],
+      "11": [
+        7,
+        9
+      ]
+    }
+  },
+  "south_to_facade": [
+    {
+      "roof": 5,
+      "facade": 0,
+      "match": true
+    },
+    {
+      "roof": 5,
+      "facade": 1,
+      "match": true
+    },
+    {
+      "roof": 5,
+      "facade": 2,
+      "match": true
+    },
+    {
+      "roof": 5,
+      "facade": 3,
+      "match": true
+    },
+    {
+      "roof": 5,
+      "facade": 4,
+      "match": true
+    },
+    {
+      "roof": 5,
+      "facade": 5,
+      "match": true
+    }
+  ],
+  "references_sha256_before": {
+    "LUM-T01/lumen_terrain_01.png": "7967396b2e6ba1aced5d44e1c1286f8c1a63049273a322af6a241a96dc166cf2",
+    "LUM-T02/lumen_terrain_02.png": "e7d2f243177333355d661bd4c14420f56efa044f279c0a9b845e25a53c846dad",
+    "LUM-T02-C01/lumen_terrain_02_completion.png": "7f1e126e87a5e0dda4d0ef6d8c95fbe77afe61d6d93b31cf0261db318b212d1a",
+    "LUM-T03/lumen_facades_03.png": "c59c926ea8c4640f2f9d0df0a17396bd609a2509bf3539a76a01877eddd778cf",
+    "LUM-T04/art/lumen/LUM-T04/atlas/lumen_doors_windows_04_atlas.png": "6c2725ebf71c94aeeedbc82906a72705e0e8588d09a01d788614528a94d9c4b4"
+  },
+  "references_sha256_after": {
+    "LUM-T01/lumen_terrain_01.png": "7967396b2e6ba1aced5d44e1c1286f8c1a63049273a322af6a241a96dc166cf2",
+    "LUM-T02/lumen_terrain_02.png": "e7d2f243177333355d661bd4c14420f56efa044f279c0a9b845e25a53c846dad",
+    "LUM-T02-C01/lumen_terrain_02_completion.png": "7f1e126e87a5e0dda4d0ef6d8c95fbe77afe61d6d93b31cf0261db318b212d1a",
+    "LUM-T03/lumen_facades_03.png": "c59c926ea8c4640f2f9d0df0a17396bd609a2509bf3539a76a01877eddd778cf",
+    "LUM-T04/art/lumen/LUM-T04/atlas/lumen_doors_windows_04_atlas.png": "6c2725ebf71c94aeeedbc82906a72705e0e8588d09a01d788614528a94d9c4b4"
+  },
+  "visual_approval": "pending",
+  "tiled_canvas": "not tested",
+  "metal_perimeter": "not supplied; metal surfaces repeat without dedicated borders"
+}

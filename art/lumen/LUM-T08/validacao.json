@@ -1,0 +1,889 @@
+{
+  "groups": {
+    "A": {
+      "count": 16,
+      "sprite_size": [
+        64,
+        32
+      ],
+      "atlas_size": [
+        256,
+        128
+      ],
+      "recuts_exact": 48,
+      "all_alpha_equal": true,
+      "exact_emissive_recomposition": 16,
+      "binary_alpha": true
+    },
+    "B": {
+      "count": 16,
+      "sprite_size": [
+        32,
+        32
+      ],
+      "atlas_size": [
+        128,
+        128
+      ],
+      "recuts_exact": 48,
+      "all_alpha_equal": true,
+      "exact_emissive_recomposition": 16,
+      "binary_alpha": true
+    },
+    "C": {
+      "count": 16,
+      "sprite_size": [
+        32,
+        32
+      ],
+      "atlas_size": [
+        128,
+        128
+      ],
+      "recuts_exact": 48,
+      "all_alpha_equal": true,
+      "exact_emissive_recomposition": 16,
+      "binary_alpha": true
+    },
+    "D": {
+      "count": 8,
+      "sprite_size": [
+        64,
+        64
+      ],
+      "atlas_size": [
+        256,
+        128
+      ],
+      "recuts_exact": 24,
+      "all_alpha_equal": true,
+      "exact_emissive_recomposition": 8,
+      "binary_alpha": true
+    }
+  },
+  "total_main": 56,
+  "emitting": 48,
+  "static": 8,
+  "neon_tests": [
+    {
+      "a": 0,
+      "b": 0,
+      "direction": "E",
+      "state": "unpowered",
+      "equal": true
+    },
+    {
+      "a": 0,
+      "b": 0,
+      "direction": "E",
+      "state": "powered",
+      "equal": true
+    },
+    {
+      "a": 0,
+      "b": 0,
+      "direction": "E",
+      "state": "emissive",
+      "equal": true
+    },
+    {
+      "a": 0,
+      "b": 3,
+      "direction": "E",
+      "state": "unpowered",
+      "equal": true
+    },
+    {
+      "a": 0,
+      "b": 3,
+      "direction": "E",
+      "state": "powered",
+      "equal": true
+    },
+    {
+      "a": 0,
+      "b": 3,
+      "direction": "E",
+      "state": "emissive",
+      "equal": true
+    },
+    {
+      "a": 0,
+      "b": 7,
+      "direction": "E",
+      "state": "unpowered",
+      "equal": true
+    },
+    {
+      "a": 0,
+      "b": 7,
+      "direction": "E",
+      "state": "powered",
+      "equal": true
+    },
+    {
+      "a": 0,
+      "b": 7,
+      "direction": "E",
+      "state": "emissive",
+      "equal": true
+    },
+    {
+      "a": 0,
+      "b": 9,
+      "direction": "E",
+      "state": "unpowered",
+      "equal": true
+    },
+    {
+      "a": 0,
+      "b": 9,
+      "direction": "E",
+      "state": "powered",
+      "equal": true
+    },
+    {
+      "a": 0,
+      "b": 9,
+      "direction": "E",
+      "state": "emissive",
+      "equal": true
+    },
+    {
+      "a": 1,
+      "b": 1,
+      "direction": "S",
+      "state": "unpowered",
+      "equal": true
+    },
+    {
+      "a": 1,
+      "b": 1,
+      "direction": "S",
+      "state": "powered",
+      "equal": true
+    },
+    {
+      "a": 1,
+      "b": 1,
+      "direction": "S",
+      "state": "emissive",
+      "equal": true
+    },
+    {
+      "a": 1,
+      "b": 5,
+      "direction": "S",
+      "state": "unpowered",
+      "equal": true
+    },
+    {
+      "a": 1,
+      "b": 5,
+      "direction": "S",
+      "state": "powered",
+      "equal": true
+    },
+    {
+      "a": 1,
+      "b": 5,
+      "direction": "S",
+      "state": "emissive",
+      "equal": true
+    },
+    {
+      "a": 1,
+      "b": 8,
+      "direction": "S",
+      "state": "unpowered",
+      "equal": true
+    },
+    {
+      "a": 1,
+      "b": 8,
+      "direction": "S",
+      "state": "powered",
+      "equal": true
+    },
+    {
+      "a": 1,
+      "b": 8,
+      "direction": "S",
+      "state": "emissive",
+      "equal": true
+    },
+    {
+      "a": 1,
+      "b": 9,
+      "direction": "S",
+      "state": "unpowered",
+      "equal": true
+    },
+    {
+      "a": 1,
+      "b": 9,
+      "direction": "S",
+      "state": "powered",
+      "equal": true
+    },
+    {
+      "a": 1,
+      "b": 9,
+      "direction": "S",
+      "state": "emissive",
+      "equal": true
+    },
+    {
+      "a": 2,
+      "b": 0,
+      "direction": "E",
+      "state": "unpowered",
+      "equal": true
+    },
+    {
+      "a": 2,
+      "b": 0,
+      "direction": "E",
+      "state": "powered",
+      "equal": true
+    },
+    {
+      "a": 2,
+      "b": 0,
+      "direction": "E",
+      "state": "emissive",
+      "equal": true
+    },
+    {
+      "a": 2,
+      "b": 3,
+      "direction": "E",
+      "state": "unpowered",
+      "equal": true
+    },
+    {
+      "a": 2,
+      "b": 3,
+      "direction": "E",
+      "state": "powered",
+      "equal": true
+    },
+    {
+      "a": 2,
+      "b": 3,
+      "direction": "E",
+      "state": "emissive",
+      "equal": true
+    },
+    {
+      "a": 2,
+      "b": 7,
+      "direction": "E",
+      "state": "unpowered",
+      "equal": true
+    },
+    {
+      "a": 2,
+      "b": 7,
+      "direction": "E",
+      "state": "powered",
+      "equal": true
+    },
+    {
+      "a": 2,
+      "b": 7,
+      "direction": "E",
+      "state": "emissive",
+      "equal": true
+    },
+    {
+      "a": 2,
+      "b": 9,
+      "direction": "E",
+      "state": "unpowered",
+      "equal": true
+    },
+    {
+      "a": 2,
+      "b": 9,
+      "direction": "E",
+      "state": "powered",
+      "equal": true
+    },
+    {
+      "a": 2,
+      "b": 9,
+      "direction": "E",
+      "state": "emissive",
+      "equal": true
+    },
+    {
+      "a": 4,
+      "b": 1,
+      "direction": "S",
+      "state": "unpowered",
+      "equal": true
+    },
+    {
+      "a": 4,
+      "b": 1,
+      "direction": "S",
+      "state": "powered",
+      "equal": true
+    },
+    {
+      "a": 4,
+      "b": 1,
+      "direction": "S",
+      "state": "emissive",
+      "equal": true
+    },
+    {
+      "a": 4,
+      "b": 5,
+      "direction": "S",
+      "state": "unpowered",
+      "equal": true
+    },
+    {
+      "a": 4,
+      "b": 5,
+      "direction": "S",
+      "state": "powered",
+      "equal": true
+    },
+    {
+      "a": 4,
+      "b": 5,
+      "direction": "S",
+      "state": "emissive",
+      "equal": true
+    },
+    {
+      "a": 4,
+      "b": 8,
+      "direction": "S",
+      "state": "unpowered",
+      "equal": true
+    },
+    {
+      "a": 4,
+      "b": 8,
+      "direction": "S",
+      "state": "powered",
+      "equal": true
+    },
+    {
+      "a": 4,
+      "b": 8,
+      "direction": "S",
+      "state": "emissive",
+      "equal": true
+    },
+    {
+      "a": 4,
+      "b": 9,
+      "direction": "S",
+      "state": "unpowered",
+      "equal": true
+    },
+    {
+      "a": 4,
+      "b": 9,
+      "direction": "S",
+      "state": "powered",
+      "equal": true
+    },
+    {
+      "a": 4,
+      "b": 9,
+      "direction": "S",
+      "state": "emissive",
+      "equal": true
+    },
+    {
+      "a": 6,
+      "b": 0,
+      "direction": "E",
+      "state": "unpowered",
+      "equal": true
+    },
+    {
+      "a": 6,
+      "b": 0,
+      "direction": "E",
+      "state": "powered",
+      "equal": true
+    },
+    {
+      "a": 6,
+      "b": 0,
+      "direction": "E",
+      "state": "emissive",
+      "equal": true
+    },
+    {
+      "a": 6,
+      "b": 1,
+      "direction": "S",
+      "state": "unpowered",
+      "equal": true
+    },
+    {
+      "a": 6,
+      "b": 1,
+      "direction": "S",
+      "state": "powered",
+      "equal": true
+    },
+    {
+      "a": 6,
+      "b": 1,
+      "direction": "S",
+      "state": "emissive",
+      "equal": true
+    },
+    {
+      "a": 6,
+      "b": 3,
+      "direction": "E",
+      "state": "unpowered",
+      "equal": true
+    },
+    {
+      "a": 6,
+      "b": 3,
+      "direction": "E",
+      "state": "powered",
+      "equal": true
+    },
+    {
+      "a": 6,
+      "b": 3,
+      "direction": "E",
+      "state": "emissive",
+      "equal": true
+    },
+    {
+      "a": 6,
+      "b": 5,
+      "direction": "S",
+      "state": "unpowered",
+      "equal": true
+    },
+    {
+      "a": 6,
+      "b": 5,
+      "direction": "S",
+      "state": "powered",
+      "equal": true
+    },
+    {
+      "a": 6,
+      "b": 5,
+      "direction": "S",
+      "state": "emissive",
+      "equal": true
+    },
+    {
+      "a": 6,
+      "b": 7,
+      "direction": "E",
+      "state": "unpowered",
+      "equal": true
+    },
+    {
+      "a": 6,
+      "b": 7,
+      "direction": "E",
+      "state": "powered",
+      "equal": true
+    },
+    {
+      "a": 6,
+      "b": 7,
+      "direction": "E",
+      "state": "emissive",
+      "equal": true
+    },
+    {
+      "a": 6,
+      "b": 8,
+      "direction": "S",
+      "state": "unpowered",
+      "equal": true
+    },
+    {
+      "a": 6,
+      "b": 8,
+      "direction": "S",
+      "state": "powered",
+      "equal": true
+    },
+    {
+      "a": 6,
+      "b": 8,
+      "direction": "S",
+      "state": "emissive",
+      "equal": true
+    },
+    {
+      "a": 6,
+      "b": 9,
+      "direction": "E",
+      "state": "unpowered",
+      "equal": true
+    },
+    {
+      "a": 6,
+      "b": 9,
+      "direction": "E",
+      "state": "powered",
+      "equal": true
+    },
+    {
+      "a": 6,
+      "b": 9,
+      "direction": "E",
+      "state": "emissive",
+      "equal": true
+    },
+    {
+      "a": 6,
+      "b": 9,
+      "direction": "S",
+      "state": "unpowered",
+      "equal": true
+    },
+    {
+      "a": 6,
+      "b": 9,
+      "direction": "S",
+      "state": "powered",
+      "equal": true
+    },
+    {
+      "a": 6,
+      "b": 9,
+      "direction": "S",
+      "state": "emissive",
+      "equal": true
+    },
+    {
+      "a": 7,
+      "b": 1,
+      "direction": "S",
+      "state": "unpowered",
+      "equal": true
+    },
+    {
+      "a": 7,
+      "b": 1,
+      "direction": "S",
+      "state": "powered",
+      "equal": true
+    },
+    {
+      "a": 7,
+      "b": 1,
+      "direction": "S",
+      "state": "emissive",
+      "equal": true
+    },
+    {
+      "a": 7,
+      "b": 5,
+      "direction": "S",
+      "state": "unpowered",
+      "equal": true
+    },
+    {
+      "a": 7,
+      "b": 5,
+      "direction": "S",
+      "state": "powered",
+      "equal": true
+    },
+    {
+      "a": 7,
+      "b": 5,
+      "direction": "S",
+      "state": "emissive",
+      "equal": true
+    },
+    {
+      "a": 7,
+      "b": 8,
+      "direction": "S",
+      "state": "unpowered",
+      "equal": true
+    },
+    {
+      "a": 7,
+      "b": 8,
+      "direction": "S",
+      "state": "powered",
+      "equal": true
+    },
+    {
+      "a": 7,
+      "b": 8,
+      "direction": "S",
+      "state": "emissive",
+      "equal": true
+    },
+    {
+      "a": 7,
+      "b": 9,
+      "direction": "S",
+      "state": "unpowered",
+      "equal": true
+    },
+    {
+      "a": 7,
+      "b": 9,
+      "direction": "S",
+      "state": "powered",
+      "equal": true
+    },
+    {
+      "a": 7,
+      "b": 9,
+      "direction": "S",
+      "state": "emissive",
+      "equal": true
+    },
+    {
+      "a": 8,
+      "b": 0,
+      "direction": "E",
+      "state": "unpowered",
+      "equal": true
+    },
+    {
+      "a": 8,
+      "b": 0,
+      "direction": "E",
+      "state": "powered",
+      "equal": true
+    },
+    {
+      "a": 8,
+      "b": 0,
+      "direction": "E",
+      "state": "emissive",
+      "equal": true
+    },
+    {
+      "a": 8,
+      "b": 3,
+      "direction": "E",
+      "state": "unpowered",
+      "equal": true
+    },
+    {
+      "a": 8,
+      "b": 3,
+      "direction": "E",
+      "state": "powered",
+      "equal": true
+    },
+    {
+      "a": 8,
+      "b": 3,
+      "direction": "E",
+      "state": "emissive",
+      "equal": true
+    },
+    {
+      "a": 8,
+      "b": 7,
+      "direction": "E",
+      "state": "unpowered",
+      "equal": true
+    },
+    {
+      "a": 8,
+      "b": 7,
+      "direction": "E",
+      "state": "powered",
+      "equal": true
+    },
+    {
+      "a": 8,
+      "b": 7,
+      "direction": "E",
+      "state": "emissive",
+      "equal": true
+    },
+    {
+      "a": 8,
+      "b": 9,
+      "direction": "E",
+      "state": "unpowered",
+      "equal": true
+    },
+    {
+      "a": 8,
+      "b": 9,
+      "direction": "E",
+      "state": "powered",
+      "equal": true
+    },
+    {
+      "a": 8,
+      "b": 9,
+      "direction": "E",
+      "state": "emissive",
+      "equal": true
+    }
+  ],
+  "neon_variant_edges": {
+    "magenta": {
+      "pass": 96,
+      "total": 96
+    },
+    "amber": {
+      "pass": 96,
+      "total": 96
+    }
+  },
+  "neon_pass": 96,
+  "neon_total": 96,
+  "prior_atlas_sha256_unchanged": {
+    "LUM-T01/lumen_terrain_01.png": "7967396b2e6ba1aced5d44e1c1286f8c1a63049273a322af6a241a96dc166cf2",
+    "LUM-T02/lumen_terrain_02.png": "e7d2f243177333355d661bd4c14420f56efa044f279c0a9b845e25a53c846dad",
+    "LUM-T02-C01/lumen_terrain_02_completion.png": "7f1e126e87a5e0dda4d0ef6d8c95fbe77afe61d6d93b31cf0261db318b212d1a",
+    "LUM-T03/lumen_facades_03.png": "c59c926ea8c4640f2f9d0df0a17396bd609a2509bf3539a76a01877eddd778cf",
+    "LUM-T04/art/lumen/LUM-T04/atlas/lumen_doors_windows_04_atlas.png": "6c2725ebf71c94aeeedbc82906a72705e0e8588d09a01d788614528a94d9c4b4",
+    "LUM-T05/art/lumen/LUM-T05/atlas/lumen_roofs_05_atlas.png": "a3d7c2fc8988fc0d4e8b64df2ae334f3051cfba187c67a566327c6aad986f14d",
+    "LUM-T06/art/lumen/LUM-T06/atlas/lumen_t06_extras_atlas.png": "0e4c18922e88e65119b8401d3af18602a9ca202a91a68197943b4168c582bf23",
+    "LUM-T07/art/lumen/LUM-T07/atlas/lumen_urban_equipment_07b_atlas.png": "f691be1524e3855992bb93b71cd522873768b8b5fe2381a82ee1216c49e9529e",
+    "LUM-T07/art/lumen/LUM-T07/atlas/lumen_urban_props_07a_atlas.png": "4f2b00c495ceca02a85aa1cbc923919ad7a0c63d07d1f669af9cb6628629e619",
+    "LUM-T07/art/lumen/LUM-T07/atlas/lumen_urban_tall_07c_atlas.png": "b5dd1bc10dc0833885fbbcd7871f2fd9a1852af7ce63e00a3586ff080fc03bdc"
+  },
+  "new_palette_colors": [
+    "#294F5C",
+    "#36D7DA",
+    "#518BD0",
+    "#59334F",
+    "#65333F",
+    "#84BA83",
+    "#A0C4ED",
+    "#B8EFF0",
+    "#C1E0B1",
+    "#C95966",
+    "#E1DCE2",
+    "#E44D9B",
+    "#EF9A94",
+    "#F4B4D4",
+    "#F4D35E"
+  ],
+  "demo_placements": [
+    [
+      "A",
+      0,
+      160,
+      194
+    ],
+    [
+      "A",
+      1,
+      560,
+      194
+    ],
+    [
+      "A",
+      2,
+      128,
+      513
+    ],
+    [
+      "A",
+      3,
+      576,
+      513
+    ],
+    [
+      "B",
+      0,
+      336,
+      194
+    ],
+    [
+      "B",
+      8,
+      412,
+      511
+    ],
+    [
+      "B",
+      10,
+      320,
+      510
+    ],
+    [
+      "B",
+      12,
+      638,
+      174
+    ],
+    [
+      "B",
+      9,
+      352,
+      512
+    ],
+    [
+      "C",
+      12,
+      100,
+      191
+    ],
+    [
+      "C",
+      12,
+      256,
+      191
+    ],
+    [
+      "C",
+      13,
+      516,
+      191
+    ],
+    [
+      "C",
+      14,
+      288,
+      511
+    ],
+    [
+      "C",
+      15,
+      664,
+      512
+    ],
+    [
+      "D",
+      2,
+      352,
+      452
+    ],
+    [
+      "D",
+      0,
+      576,
+      133
+    ],
+    [
+      "D",
+      5,
+      660,
+      451
+    ]
+  ],
+  "png_count": 208,
+  "tiled_tested": false,
+  "engine_tested": false
+}

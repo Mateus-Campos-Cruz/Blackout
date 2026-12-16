@@ -4,10 +4,10 @@
 
 - O Tiled é o editor oficial de cenários; o mapa de referência é `assets/world/lumen.tmj`.
 - Preserve a narrativa, a escala dos personagens e os assets oficiais existentes.
-- O único cenário editável é `assets/world/lumen.tmj`, ortogonal finito 64 × 44, grade 32 × 32. Mantenha `terrain` com `lumen.tsj` e `Collision` obrigatória com `collision.tsj`, oculta por padrão. A arte e a física são independentes. Preserve `tests/fixtures/lumen_terrain.tmj` como referência histórica congelada.
-- As camadas gráficas opcionais `details`, `structures` e `foreground` usam `lumen.tsj` nessa ordem entre `terrain` e `Collision`. Valide o round trip com `scripts/test-integration.ps1`.
+- `assets/world/lumen.tmj` é o cenário oficial estável; alterações nele exigem autorização específica. `assets/world/lumen_artistic.tmj` é o cenário experimental de evolução artística. Ambos são ortogonais finitos 64 × 44, com grade 32 × 32 e `Collision` obrigatória, oculta por padrão. A arte e a física são independentes; preserve a máscara física e `tests/fixtures/lumen_terrain.tmj` como referência histórica congelada.
+- No mapa oficial, `terrain` e as camadas gráficas opcionais `details`, `structures` e `foreground` usam `lumen.tsj`, nessa ordem antes de `Collision`; a camada física usa `collision.tsj`. O mapa experimental admite os atlas autorizados pelo adaptador e suas entidades Tiled. Valide o round trip do oficial com `scripts/test-integration.ps1` e o experimental com `scripts/test-multiatlas.ps1 -Artistic`.
 - Preserve os IDs persistentes de entidades e propriedades de gameplay no arquivo legado `assets/world/lumen_map.json`.
-- Valide mapas com `scripts/validate-lumen.ps1` antes de integrá-los ao jogo.
+- Valide o mapa oficial com `scripts/validate-lumen.ps1` e o experimental com o validador operacional em modo experimental antes de integrá-los ao jogo.
 - Não altere combate, movimentação, missões ou salvamento sem autorização explícita.
 - Não sobrescreva alterações abertas ou não salvas no Tiled; evite editar simultaneamente o mesmo arquivo em duas ferramentas.
 - Prefira caminhos relativos e portáveis. Não introduza caminhos absolutos nos arquivos do projeto.

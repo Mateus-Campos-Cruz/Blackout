@@ -1,0 +1,1462 @@
+[
+  {
+    "id": "LUM-T07-A-00",
+    "name": "Lixeira metálica urbana",
+    "file": "tiles/LUM-T07-A/lumen_urban_props_07a_00.png",
+    "size": [
+      32,
+      32
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "anchor": [
+      16,
+      28
+    ],
+    "ground_support": [
+      16,
+      28
+    ],
+    "visual_bbox_xyxy": [
+      7,
+      9,
+      25,
+      29
+    ],
+    "contact_rect_xywh": [
+      8,
+      23,
+      16,
+      6
+    ],
+    "category": "solid-prop",
+    "energy_state": null,
+    "can_overlap_visually": true,
+    "collision": "suggested only; not implemented"
+  },
+  {
+    "id": "LUM-T07-A-01",
+    "name": "Lixeira de coleta seletiva",
+    "file": "tiles/LUM-T07-A/lumen_urban_props_07a_01.png",
+    "size": [
+      32,
+      32
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "anchor": [
+      16,
+      28
+    ],
+    "ground_support": [
+      16,
+      28
+    ],
+    "visual_bbox_xyxy": [
+      7,
+      9,
+      25,
+      29
+    ],
+    "contact_rect_xywh": [
+      8,
+      23,
+      16,
+      6
+    ],
+    "category": "solid-prop",
+    "energy_state": null,
+    "can_overlap_visually": true,
+    "collision": "suggested only; not implemented"
+  },
+  {
+    "id": "LUM-T07-A-02",
+    "name": "Saco de lixo fechado",
+    "file": "tiles/LUM-T07-A/lumen_urban_props_07a_02.png",
+    "size": [
+      32,
+      32
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "anchor": [
+      16,
+      28
+    ],
+    "ground_support": [
+      16,
+      28
+    ],
+    "visual_bbox_xyxy": [
+      7,
+      10,
+      27,
+      29
+    ],
+    "contact_rect_xywh": null,
+    "category": "decorative",
+    "energy_state": null,
+    "can_overlap_visually": true,
+    "collision": "suggested only; not implemented"
+  },
+  {
+    "id": "LUM-T07-A-03",
+    "name": "Conjunto de lixo urbano",
+    "file": "tiles/LUM-T07-A/lumen_urban_props_07a_03.png",
+    "size": [
+      32,
+      32
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "anchor": [
+      16,
+      29
+    ],
+    "ground_support": [
+      16,
+      29
+    ],
+    "visual_bbox_xyxy": [
+      3,
+      20,
+      27,
+      30
+    ],
+    "contact_rect_xywh": null,
+    "category": "decorative",
+    "energy_state": null,
+    "can_overlap_visually": true,
+    "collision": "suggested only; not implemented"
+  },
+  {
+    "id": "LUM-T07-A-04",
+    "name": "Banco horizontal",
+    "file": "tiles/LUM-T07-A/lumen_urban_props_07a_04.png",
+    "size": [
+      32,
+      32
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "anchor": [
+      16,
+      28
+    ],
+    "ground_support": [
+      16,
+      28
+    ],
+    "visual_bbox_xyxy": [
+      3,
+      9,
+      29,
+      29
+    ],
+    "contact_rect_xywh": [
+      5,
+      23,
+      22,
+      6
+    ],
+    "category": "solid-prop",
+    "energy_state": null,
+    "can_overlap_visually": true,
+    "collision": "suggested only; not implemented"
+  },
+  {
+    "id": "LUM-T07-A-05",
+    "name": "Banco vertical",
+    "file": "tiles/LUM-T07-A/lumen_urban_props_07a_05.png",
+    "size": [
+      32,
+      32
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "anchor": [
+      16,
+      28
+    ],
+    "ground_support": [
+      16,
+      28
+    ],
+    "visual_bbox_xyxy": [
+      8,
+      3,
+      26,
+      29
+    ],
+    "contact_rect_xywh": [
+      9,
+      23,
+      17,
+      6
+    ],
+    "category": "solid-prop",
+    "energy_state": null,
+    "can_overlap_visually": true,
+    "collision": "suggested only; not implemented"
+  },
+  {
+    "id": "LUM-T07-A-06",
+    "name": "Hidrante",
+    "file": "tiles/LUM-T07-A/lumen_urban_props_07a_06.png",
+    "size": [
+      32,
+      32
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "anchor": [
+      16,
+      28
+    ],
+    "ground_support": [
+      16,
+      28
+    ],
+    "visual_bbox_xyxy": [
+      8,
+      8,
+      24,
+      29
+    ],
+    "contact_rect_xywh": [
+      9,
+      26,
+      14,
+      3
+    ],
+    "category": "solid-prop",
+    "energy_state": null,
+    "can_overlap_visually": true,
+    "collision": "suggested only; not implemented"
+  },
+  {
+    "id": "LUM-T07-A-07",
+    "name": "Balizador",
+    "file": "tiles/LUM-T07-A/lumen_urban_props_07a_07.png",
+    "size": [
+      32,
+      32
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "anchor": [
+      16,
+      28
+    ],
+    "ground_support": [
+      16,
+      28
+    ],
+    "visual_bbox_xyxy": [
+      10,
+      8,
+      22,
+      29
+    ],
+    "contact_rect_xywh": [
+      10,
+      26,
+      12,
+      3
+    ],
+    "category": "solid-prop",
+    "energy_state": null,
+    "can_overlap_visually": true,
+    "collision": "suggested only; not implemented"
+  },
+  {
+    "id": "LUM-T07-A-08",
+    "name": "Caixa de madeira",
+    "file": "tiles/LUM-T07-A/lumen_urban_props_07a_08.png",
+    "size": [
+      32,
+      32
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "anchor": [
+      16,
+      28
+    ],
+    "ground_support": [
+      16,
+      28
+    ],
+    "visual_bbox_xyxy": [
+      5,
+      9,
+      27,
+      29
+    ],
+    "contact_rect_xywh": [
+      5,
+      23,
+      22,
+      6
+    ],
+    "category": "solid-prop",
+    "energy_state": null,
+    "can_overlap_visually": true,
+    "collision": "suggested only; not implemented"
+  },
+  {
+    "id": "LUM-T07-A-09",
+    "name": "Caixa metálica",
+    "file": "tiles/LUM-T07-A/lumen_urban_props_07a_09.png",
+    "size": [
+      32,
+      32
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "anchor": [
+      16,
+      28
+    ],
+    "ground_support": [
+      16,
+      28
+    ],
+    "visual_bbox_xyxy": [
+      5,
+      9,
+      27,
+      29
+    ],
+    "contact_rect_xywh": [
+      5,
+      23,
+      22,
+      6
+    ],
+    "category": "solid-prop",
+    "energy_state": null,
+    "can_overlap_visually": true,
+    "collision": "suggested only; not implemented"
+  },
+  {
+    "id": "LUM-T07-A-10",
+    "name": "Caixas empilhadas",
+    "file": "tiles/LUM-T07-A/lumen_urban_props_07a_10.png",
+    "size": [
+      32,
+      32
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "anchor": [
+      16,
+      28
+    ],
+    "ground_support": [
+      16,
+      28
+    ],
+    "visual_bbox_xyxy": [
+      3,
+      5,
+      29,
+      29
+    ],
+    "contact_rect_xywh": [
+      3,
+      23,
+      26,
+      6
+    ],
+    "category": "solid-prop",
+    "energy_state": null,
+    "can_overlap_visually": true,
+    "collision": "suggested only; not implemented"
+  },
+  {
+    "id": "LUM-T07-A-11",
+    "name": "Palete vazio",
+    "file": "tiles/LUM-T07-A/lumen_urban_props_07a_11.png",
+    "size": [
+      32,
+      32
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "anchor": [
+      16,
+      28
+    ],
+    "ground_support": [
+      16,
+      28
+    ],
+    "visual_bbox_xyxy": [
+      4,
+      12,
+      29,
+      29
+    ],
+    "contact_rect_xywh": null,
+    "category": "decorative",
+    "energy_state": null,
+    "can_overlap_visually": true,
+    "collision": "suggested only; not implemented"
+  },
+  {
+    "id": "LUM-T07-A-12",
+    "name": "Cone de sinalização",
+    "file": "tiles/LUM-T07-A/lumen_urban_props_07a_12.png",
+    "size": [
+      32,
+      32
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "anchor": [
+      16,
+      29
+    ],
+    "ground_support": [
+      16,
+      29
+    ],
+    "visual_bbox_xyxy": [
+      8,
+      9,
+      24,
+      30
+    ],
+    "contact_rect_xywh": null,
+    "category": "decorative",
+    "energy_state": null,
+    "can_overlap_visually": true,
+    "collision": "suggested only; not implemented"
+  },
+  {
+    "id": "LUM-T07-A-13",
+    "name": "Barreira de manutenção",
+    "file": "tiles/LUM-T07-A/lumen_urban_props_07a_13.png",
+    "size": [
+      32,
+      32
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "anchor": [
+      16,
+      28
+    ],
+    "ground_support": [
+      16,
+      28
+    ],
+    "visual_bbox_xyxy": [
+      3,
+      11,
+      29,
+      29
+    ],
+    "contact_rect_xywh": [
+      3,
+      25,
+      26,
+      4
+    ],
+    "category": "solid-prop",
+    "energy_state": null,
+    "can_overlap_visually": true,
+    "collision": "suggested only; not implemented"
+  },
+  {
+    "id": "LUM-T07-A-14",
+    "name": "Vaso urbano com planta",
+    "file": "tiles/LUM-T07-A/lumen_urban_props_07a_14.png",
+    "size": [
+      32,
+      32
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "anchor": [
+      16,
+      28
+    ],
+    "ground_support": [
+      16,
+      28
+    ],
+    "visual_bbox_xyxy": [
+      6,
+      5,
+      28,
+      29
+    ],
+    "contact_rect_xywh": [
+      8,
+      24,
+      16,
+      5
+    ],
+    "category": "solid-prop",
+    "energy_state": null,
+    "can_overlap_visually": true,
+    "collision": "suggested only; not implemented"
+  },
+  {
+    "id": "LUM-T07-A-15",
+    "name": "Carrinho manual",
+    "file": "tiles/LUM-T07-A/lumen_urban_props_07a_15.png",
+    "size": [
+      32,
+      32
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "anchor": [
+      16,
+      30
+    ],
+    "ground_support": [
+      16,
+      30
+    ],
+    "visual_bbox_xyxy": [
+      5,
+      7,
+      28,
+      31
+    ],
+    "contact_rect_xywh": [
+      6,
+      25,
+      22,
+      6
+    ],
+    "category": "solid-prop",
+    "energy_state": null,
+    "can_overlap_visually": true,
+    "collision": "suggested only; not implemented"
+  },
+  {
+    "id": "LUM-T07-B-00",
+    "name": "Caixa de distribuição elétrica",
+    "file": "tiles/LUM-T07-B/lumen_urban_equipment_07b_00.png",
+    "size": [
+      32,
+      32
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "anchor": [
+      16,
+      28
+    ],
+    "ground_support": [
+      16,
+      28
+    ],
+    "visual_bbox_xyxy": [
+      5,
+      5,
+      27,
+      29
+    ],
+    "contact_rect_xywh": [
+      5,
+      23,
+      22,
+      6
+    ],
+    "category": "urban-equipment",
+    "energy_state": null,
+    "can_overlap_visually": true,
+    "collision": "suggested only; not implemented"
+  },
+  {
+    "id": "LUM-T07-B-01",
+    "name": "Caixa de manutenção energética",
+    "file": "tiles/LUM-T07-B/lumen_urban_equipment_07b_01.png",
+    "size": [
+      32,
+      32
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "anchor": [
+      16,
+      28
+    ],
+    "ground_support": [
+      16,
+      28
+    ],
+    "visual_bbox_xyxy": [
+      4,
+      10,
+      29,
+      31
+    ],
+    "contact_rect_xywh": [
+      4,
+      23,
+      24,
+      6
+    ],
+    "category": "maintenance-prop",
+    "energy_state": null,
+    "can_overlap_visually": true,
+    "collision": "suggested only; not implemented"
+  },
+  {
+    "id": "LUM-T07-B-02",
+    "name": "Módulo energético ativo",
+    "file": "tiles/LUM-T07-B/lumen_urban_equipment_07b_02.png",
+    "size": [
+      32,
+      32
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "anchor": [
+      16,
+      28
+    ],
+    "ground_support": [
+      16,
+      28
+    ],
+    "visual_bbox_xyxy": [
+      6,
+      7,
+      26,
+      29
+    ],
+    "contact_rect_xywh": [
+      6,
+      23,
+      20,
+      6
+    ],
+    "category": "energy-prop",
+    "energy_state": "active",
+    "can_overlap_visually": true,
+    "collision": "suggested only; not implemented"
+  },
+  {
+    "id": "LUM-T07-B-03",
+    "name": "Módulo energético desativado",
+    "file": "tiles/LUM-T07-B/lumen_urban_equipment_07b_03.png",
+    "size": [
+      32,
+      32
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "anchor": [
+      16,
+      28
+    ],
+    "ground_support": [
+      16,
+      28
+    ],
+    "visual_bbox_xyxy": [
+      6,
+      7,
+      26,
+      29
+    ],
+    "contact_rect_xywh": [
+      6,
+      23,
+      20,
+      6
+    ],
+    "category": "energy-prop",
+    "energy_state": "inactive",
+    "can_overlap_visually": true,
+    "collision": "suggested only; not implemented"
+  },
+  {
+    "id": "LUM-T07-B-04",
+    "name": "Terminal público ativo",
+    "file": "tiles/LUM-T07-B/lumen_urban_equipment_07b_04.png",
+    "size": [
+      32,
+      32
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "anchor": [
+      16,
+      28
+    ],
+    "ground_support": [
+      16,
+      28
+    ],
+    "visual_bbox_xyxy": [
+      7,
+      5,
+      25,
+      29
+    ],
+    "contact_rect_xywh": [
+      10,
+      26,
+      12,
+      3
+    ],
+    "category": "energy-prop",
+    "energy_state": "active",
+    "can_overlap_visually": true,
+    "collision": "suggested only; not implemented"
+  },
+  {
+    "id": "LUM-T07-B-05",
+    "name": "Terminal público desativado",
+    "file": "tiles/LUM-T07-B/lumen_urban_equipment_07b_05.png",
+    "size": [
+      32,
+      32
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "anchor": [
+      16,
+      28
+    ],
+    "ground_support": [
+      16,
+      28
+    ],
+    "visual_bbox_xyxy": [
+      7,
+      5,
+      25,
+      29
+    ],
+    "contact_rect_xywh": [
+      10,
+      26,
+      12,
+      3
+    ],
+    "category": "energy-prop",
+    "energy_state": "inactive",
+    "can_overlap_visually": true,
+    "collision": "suggested only; not implemented"
+  },
+  {
+    "id": "LUM-T07-B-06",
+    "name": "Equipamento de comunicação",
+    "file": "tiles/LUM-T07-B/lumen_urban_equipment_07b_06.png",
+    "size": [
+      32,
+      32
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "anchor": [
+      16,
+      28
+    ],
+    "ground_support": [
+      16,
+      28
+    ],
+    "visual_bbox_xyxy": [
+      7,
+      4,
+      29,
+      29
+    ],
+    "contact_rect_xywh": [
+      7,
+      24,
+      18,
+      5
+    ],
+    "category": "urban-equipment",
+    "energy_state": null,
+    "can_overlap_visually": true,
+    "collision": "suggested only; not implemented"
+  },
+  {
+    "id": "LUM-T07-B-07",
+    "name": "Painel eletrônico de manutenção",
+    "file": "tiles/LUM-T07-B/lumen_urban_equipment_07b_07.png",
+    "size": [
+      32,
+      32
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "anchor": [
+      16,
+      27
+    ],
+    "ground_support": [
+      16,
+      27
+    ],
+    "visual_bbox_xyxy": [
+      4,
+      7,
+      28,
+      28
+    ],
+    "contact_rect_xywh": [
+      4,
+      23,
+      24,
+      5
+    ],
+    "category": "maintenance-prop",
+    "energy_state": null,
+    "can_overlap_visually": true,
+    "collision": "suggested only; not implemented"
+  },
+  {
+    "id": "LUM-T07-B-08",
+    "name": "Gerador portátil",
+    "file": "tiles/LUM-T07-B/lumen_urban_equipment_07b_08.png",
+    "size": [
+      32,
+      32
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "anchor": [
+      16,
+      29
+    ],
+    "ground_support": [
+      16,
+      29
+    ],
+    "visual_bbox_xyxy": [
+      4,
+      8,
+      28,
+      30
+    ],
+    "contact_rect_xywh": [
+      4,
+      24,
+      24,
+      6
+    ],
+    "category": "maintenance-prop",
+    "energy_state": null,
+    "can_overlap_visually": true,
+    "collision": "suggested only; not implemented"
+  },
+  {
+    "id": "LUM-T07-B-09",
+    "name": "Bateria industrial",
+    "file": "tiles/LUM-T07-B/lumen_urban_equipment_07b_09.png",
+    "size": [
+      32,
+      32
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "anchor": [
+      16,
+      28
+    ],
+    "ground_support": [
+      16,
+      28
+    ],
+    "visual_bbox_xyxy": [
+      7,
+      8,
+      25,
+      29
+    ],
+    "contact_rect_xywh": [
+      7,
+      24,
+      18,
+      5
+    ],
+    "category": "maintenance-prop",
+    "energy_state": null,
+    "can_overlap_visually": true,
+    "collision": "suggested only; not implemented"
+  },
+  {
+    "id": "LUM-T07-B-10",
+    "name": "Caixa de ferramentas",
+    "file": "tiles/LUM-T07-B/lumen_urban_equipment_07b_10.png",
+    "size": [
+      32,
+      32
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "anchor": [
+      16,
+      27
+    ],
+    "ground_support": [
+      16,
+      27
+    ],
+    "visual_bbox_xyxy": [
+      5,
+      12,
+      27,
+      28
+    ],
+    "contact_rect_xywh": [
+      5,
+      23,
+      22,
+      5
+    ],
+    "category": "maintenance-prop",
+    "energy_state": null,
+    "can_overlap_visually": true,
+    "collision": "suggested only; not implemented"
+  },
+  {
+    "id": "LUM-T07-B-11",
+    "name": "Carretel de cabos",
+    "file": "tiles/LUM-T07-B/lumen_urban_equipment_07b_11.png",
+    "size": [
+      32,
+      32
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "anchor": [
+      16,
+      29
+    ],
+    "ground_support": [
+      16,
+      29
+    ],
+    "visual_bbox_xyxy": [
+      5,
+      7,
+      29,
+      30
+    ],
+    "contact_rect_xywh": [
+      5,
+      25,
+      22,
+      5
+    ],
+    "category": "maintenance-prop",
+    "energy_state": null,
+    "can_overlap_visually": true,
+    "collision": "suggested only; not implemented"
+  },
+  {
+    "id": "LUM-T07-B-12",
+    "name": "Máquina de pagamento",
+    "file": "tiles/LUM-T07-B/lumen_urban_equipment_07b_12.png",
+    "size": [
+      32,
+      32
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "anchor": [
+      16,
+      29
+    ],
+    "ground_support": [
+      16,
+      29
+    ],
+    "visual_bbox_xyxy": [
+      8,
+      7,
+      24,
+      30
+    ],
+    "contact_rect_xywh": [
+      11,
+      27,
+      10,
+      3
+    ],
+    "category": "commercial-prop",
+    "energy_state": null,
+    "can_overlap_visually": true,
+    "collision": "suggested only; not implemented"
+  },
+  {
+    "id": "LUM-T07-B-13",
+    "name": "Unidade de refrigeração",
+    "file": "tiles/LUM-T07-B/lumen_urban_equipment_07b_13.png",
+    "size": [
+      32,
+      32
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "anchor": [
+      16,
+      28
+    ],
+    "ground_support": [
+      16,
+      28
+    ],
+    "visual_bbox_xyxy": [
+      4,
+      10,
+      28,
+      29
+    ],
+    "contact_rect_xywh": [
+      4,
+      24,
+      24,
+      5
+    ],
+    "category": "maintenance-prop",
+    "energy_state": null,
+    "can_overlap_visually": true,
+    "collision": "suggested only; not implemented"
+  },
+  {
+    "id": "LUM-T07-B-14",
+    "name": "Recipiente tecnológico",
+    "file": "tiles/LUM-T07-B/lumen_urban_equipment_07b_14.png",
+    "size": [
+      32,
+      32
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "anchor": [
+      16,
+      28
+    ],
+    "ground_support": [
+      16,
+      28
+    ],
+    "visual_bbox_xyxy": [
+      4,
+      8,
+      28,
+      29
+    ],
+    "contact_rect_xywh": [
+      4,
+      24,
+      24,
+      5
+    ],
+    "category": "urban-equipment",
+    "energy_state": null,
+    "can_overlap_visually": true,
+    "collision": "suggested only; not implemented"
+  },
+  {
+    "id": "LUM-T07-B-15",
+    "name": "Unidade de manutenção danificada",
+    "file": "tiles/LUM-T07-B/lumen_urban_equipment_07b_15.png",
+    "size": [
+      32,
+      32
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "anchor": [
+      16,
+      28
+    ],
+    "ground_support": [
+      16,
+      28
+    ],
+    "visual_bbox_xyxy": [
+      4,
+      8,
+      27,
+      29
+    ],
+    "contact_rect_xywh": [
+      5,
+      24,
+      22,
+      5
+    ],
+    "category": "maintenance-prop",
+    "energy_state": null,
+    "can_overlap_visually": true,
+    "collision": "suggested only; not implemented"
+  },
+  {
+    "id": "LUM-T07-C-00",
+    "name": "Poste de iluminação ativo",
+    "file": "tiles/LUM-T07-C/lumen_urban_tall_07c_00.png",
+    "size": [
+      32,
+      64
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "anchor": [
+      16,
+      61
+    ],
+    "ground_support": [
+      16,
+      61
+    ],
+    "visual_bbox_xyxy": [
+      7,
+      4,
+      26,
+      62
+    ],
+    "contact_rect_xywh": [
+      10,
+      53,
+      12,
+      9
+    ],
+    "category": "tall-prop",
+    "energy_state": "active",
+    "can_overlap_visually": true,
+    "collision": "suggested only; not implemented"
+  },
+  {
+    "id": "LUM-T07-C-01",
+    "name": "Poste de iluminação desativado",
+    "file": "tiles/LUM-T07-C/lumen_urban_tall_07c_01.png",
+    "size": [
+      32,
+      64
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "anchor": [
+      16,
+      61
+    ],
+    "ground_support": [
+      16,
+      61
+    ],
+    "visual_bbox_xyxy": [
+      7,
+      4,
+      26,
+      62
+    ],
+    "contact_rect_xywh": [
+      10,
+      53,
+      12,
+      9
+    ],
+    "category": "tall-prop",
+    "energy_state": "inactive",
+    "can_overlap_visually": true,
+    "collision": "suggested only; not implemented"
+  },
+  {
+    "id": "LUM-T07-C-02",
+    "name": "Poste de vigilância",
+    "file": "tiles/LUM-T07-C/lumen_urban_tall_07c_02.png",
+    "size": [
+      32,
+      64
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "anchor": [
+      16,
+      61
+    ],
+    "ground_support": [
+      16,
+      61
+    ],
+    "visual_bbox_xyxy": [
+      8,
+      5,
+      29,
+      62
+    ],
+    "contact_rect_xywh": [
+      10,
+      53,
+      12,
+      9
+    ],
+    "category": "tall-prop",
+    "energy_state": null,
+    "can_overlap_visually": true,
+    "collision": "suggested only; not implemented"
+  },
+  {
+    "id": "LUM-T07-C-03",
+    "name": "Poste de comunicação",
+    "file": "tiles/LUM-T07-C/lumen_urban_tall_07c_03.png",
+    "size": [
+      32,
+      64
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "anchor": [
+      16,
+      61
+    ],
+    "ground_support": [
+      16,
+      61
+    ],
+    "visual_bbox_xyxy": [
+      6,
+      3,
+      27,
+      62
+    ],
+    "contact_rect_xywh": [
+      10,
+      53,
+      12,
+      9
+    ],
+    "category": "tall-prop",
+    "energy_state": null,
+    "can_overlap_visually": true,
+    "collision": "suggested only; not implemented"
+  },
+  {
+    "id": "LUM-T07-C-04",
+    "name": "Máquina de venda ativa",
+    "file": "tiles/LUM-T07-C/lumen_urban_tall_07c_04.png",
+    "size": [
+      32,
+      64
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "anchor": [
+      16,
+      60
+    ],
+    "ground_support": [
+      16,
+      60
+    ],
+    "visual_bbox_xyxy": [
+      4,
+      5,
+      28,
+      61
+    ],
+    "contact_rect_xywh": [
+      4,
+      53,
+      24,
+      8
+    ],
+    "category": "tall-prop",
+    "energy_state": "active",
+    "can_overlap_visually": true,
+    "collision": "suggested only; not implemented"
+  },
+  {
+    "id": "LUM-T07-C-05",
+    "name": "Máquina de venda desativada",
+    "file": "tiles/LUM-T07-C/lumen_urban_tall_07c_05.png",
+    "size": [
+      32,
+      64
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "anchor": [
+      16,
+      60
+    ],
+    "ground_support": [
+      16,
+      60
+    ],
+    "visual_bbox_xyxy": [
+      4,
+      5,
+      28,
+      61
+    ],
+    "contact_rect_xywh": [
+      4,
+      53,
+      24,
+      8
+    ],
+    "category": "tall-prop",
+    "energy_state": "inactive",
+    "can_overlap_visually": true,
+    "collision": "suggested only; not implemented"
+  },
+  {
+    "id": "LUM-T07-C-06",
+    "name": "Totem de informação",
+    "file": "tiles/LUM-T07-C/lumen_urban_tall_07c_06.png",
+    "size": [
+      32,
+      64
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "anchor": [
+      16,
+      61
+    ],
+    "ground_support": [
+      16,
+      61
+    ],
+    "visual_bbox_xyxy": [
+      5,
+      7,
+      27,
+      62
+    ],
+    "contact_rect_xywh": [
+      8,
+      52,
+      16,
+      10
+    ],
+    "category": "tall-prop",
+    "energy_state": null,
+    "can_overlap_visually": true,
+    "collision": "suggested only; not implemented"
+  },
+  {
+    "id": "LUM-T07-C-07",
+    "name": "Armário técnico energético",
+    "file": "tiles/LUM-T07-C/lumen_urban_tall_07c_07.png",
+    "size": [
+      32,
+      64
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "anchor": [
+      16,
+      61
+    ],
+    "ground_support": [
+      16,
+      61
+    ],
+    "visual_bbox_xyxy": [
+      5,
+      8,
+      27,
+      62
+    ],
+    "contact_rect_xywh": [
+      5,
+      54,
+      22,
+      8
+    ],
+    "category": "tall-prop",
+    "energy_state": null,
+    "can_overlap_visually": true,
+    "collision": "suggested only; not implemented"
+  }
+]

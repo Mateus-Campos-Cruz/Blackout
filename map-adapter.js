@@ -203,7 +203,13 @@
     'tilesets/lumen/lumen_terrain_01.tsj': Object.freeze({ id: 'lumen_terrain_01', name: 'lumen_terrain_01', image: 'lumen_terrain_01.png', count: 16 }),
     'tilesets/lumen/lumen_terrain_02.tsj': Object.freeze({ id: 'lumen_terrain_02', name: 'lumen_terrain_02', image: 'lumen_terrain_02.png', count: 16 }),
     'tilesets/lumen/lumen_terrain_02_completion.tsj': Object.freeze({ id: 'lumen_terrain_02_completion', name: 'lumen_terrain_02_completion', image: 'lumen_terrain_02_completion.png', count: 8 }),
-    'tilesets/lumen/lumen_facades_03.tsj': Object.freeze({ id: 'lumen_facades_03', name: 'lumen_facades_03', image: 'lumen_facades_03.png', count: 16 })
+    'tilesets/lumen/lumen_facades_03.tsj': Object.freeze({ id: 'lumen_facades_03', name: 'lumen_facades_03', image: 'lumen_facades_03.png', count: 16 }),
+    'tilesets/lumen/lumen_openings_04.tsj': Object.freeze({ id: 'lumen_openings_04', name: 'lumen_openings_04', image: 'lumen_openings_04.png', count: 16 }),
+    'tilesets/lumen/lumen_roofs_05.tsj': Object.freeze({ id: 'lumen_roofs_05', name: 'lumen_roofs_05', image: 'lumen_roofs_05.png', count: 16 }),
+    'tilesets/lumen/lumen_building_extras_06.tsj': Object.freeze({ id: 'lumen_building_extras_06', name: 'lumen_building_extras_06', image: 'lumen_building_extras_06.png', count: 8 }),
+    'tilesets/lumen/lumen_urban_props_07a.tsj': Object.freeze({ id: 'lumen_urban_props_07a', name: 'lumen_urban_props_07a', image: 'lumen_urban_props_07a.png', count: 16 }),
+    'tilesets/lumen/lumen_urban_equipment_07b.tsj': Object.freeze({ id: 'lumen_urban_equipment_07b', name: 'lumen_urban_equipment_07b', image: 'lumen_urban_equipment_07b.png', count: 16 }),
+    'tilesets/lumen/lumen_urban_tall_07c.tsj': Object.freeze({ id: 'lumen_urban_tall_07c', name: 'lumen_urban_tall_07c', image: 'lumen_urban_tall_07c.png', count: 8, height: 64 })
   });
 
   function freezeJSON(value) {
@@ -219,7 +225,7 @@
       'tilesets experimentais inválidos.');
     const root = new URL('assets/world/', baseUrl);
     const refs = map.tilesets;
-    check(refs.length >= 2 && refs.length <= 6, 'quantidade de tilesets experimentais inválida.');
+    check(refs.length >= 2 && refs.length <= 12, 'quantidade de tilesets experimentais inválida.');
     const seen = new Set(), registry = [];
     for (const ref of refs) {
       check(ref && typeof ref.source === 'string' &&
@@ -238,12 +244,12 @@
       const ts = descriptors[source];
       check(ts && typeof ts === 'object' && ts.type === 'tileset' &&
         ts.name === (physical ? 'collision' : known.name) &&
-        ts.tilewidth === 32 && ts.tileheight === 32 &&
+        ts.tilewidth === 32 && ts.tileheight === (known?.height || 32) &&
         Number.isSafeInteger(ts.tilecount) && ts.tilecount > 0 && ts.tilecount <= 4096 &&
         Number.isSafeInteger(ts.columns) && ts.columns > 0 && ts.columns <= ts.tilecount && ts.columns <= 256 &&
         Number.isSafeInteger(ts.imagewidth) && Number.isSafeInteger(ts.imageheight) &&
         ts.imagewidth === ts.columns * 32 &&
-        ts.imageheight === Math.ceil(ts.tilecount / ts.columns) * 32 &&
+        ts.imageheight === Math.ceil(ts.tilecount / ts.columns) * ts.tileheight &&
         (ts.margin ?? 0) === 0 && (ts.spacing ?? 0) === 0 &&
         !ts.tileoffset && !ts.tiles && !ts.transformations &&
         (ts.properties === undefined || Array.isArray(ts.properties)),
@@ -252,7 +258,7 @@
         validateTileset(ts, new URL(source, root).href, root, true);
         check(ts.tilecount === 1 && ts.columns === 1, 'tileset Collision inválido.');
       } else if (known.count !== undefined) {
-        check(ts.tilecount === known.count && ts.columns === 4 && ts.imagewidth === 128 && ts.imageheight === (known.count / 4) * 32,
+        check(ts.tilecount === known.count && ts.columns === 4 && ts.imagewidth === 128 && ts.imageheight === (known.count / 4) * (known.height || 32),
           'dimensões ou contagem inválidas no atlas artístico: ' + identity);
       } else if (identity === 'lumen') {
         check(ts.tilecount === VISUAL_COUNT && ts.columns === VISUAL_COUNT, 'tileset terrain inválido.');
@@ -268,7 +274,7 @@
       registry.push(imageDescriptor({
         id: identity, name: ts.name, type: physical ? 'logical' : 'graphic',
         source, imageUrl: image, firstgid: ref.firstgid, tilecount: ts.tilecount,
-        columns: ts.columns, tilewidth: 32, tileheight: 32,
+        columns: ts.columns, tilewidth: 32, tileheight: ts.tileheight,
         imagewidth: ts.imagewidth, imageheight: ts.imageheight, margin: 0, spacing: 0,
         properties: freezeJSON(JSON.parse(JSON.stringify(ts.properties ?? [])))
       }));
@@ -310,6 +316,7 @@
       const tile = ranges.find(t => gid >= t.firstgid && gid < t.firstgid + t.tilecount);
       check(tile && tile.type === type, 'GID fora do intervalo autorizado: ' + gid);
       const localId = gid - tile.firstgid;
+      check(type !== 'graphic' || tile.tileheight === 32, 'sprite vertical não pode ocupar camada de tiles.');
       return type === 'graphic' ? offsets.get(tile.id) + localId : localId;
     }
     const graphicLayers = Object.freeze(map.layers.filter(layer => layer.type === 'tilelayer' && layer.name !== 'Collision').map(layer => {
@@ -331,7 +338,28 @@
         check(!claimed.has(key) && mask[row]?.[x] && index!==null && index!==undefined && catalog[index]?.tilesetId==='lumen_facades_03', 'fachada fora da máscara bloqueada, sobreposta ou sem tile T03.');
         const local=catalog[index].localId;check(col===0?local===6:col===facade.width/32-1?local===7:local!==6&&local!==7, 'orientação de extremidade T03 inválida.');claimed.add(key);}
     }
-    for(const layer of graphicLayers)for(let y=0;y<layer.height;y++)for(let x=0;x<layer.width;x++){const i=layer.tiles[y][x];if(i!==null && catalog[i]?.tilesetId==='lumen_facades_03')check(layer.name==='structures' && claimed.has(y*map.width+x), 'tile T03 sem fachada correspondente.');}
+    const details=graphicLayers.find(l=>l.name==='details'),buildingClaims=new Set();
+    for(const building of mapEntities.filter(e=>e.type==='building')){
+      check(structures&&structures.visible&&structures.opacity===1&&details&&details.visible&&details.opacity===1,'construção requer camadas visíveis.');
+      const left=(building.x-building.width/2)/32,top=(building.y-building.height)/32,w=building.width/32,h=building.height/32;
+      for(let dy=0;dy<h;dy++)for(let dx=0;dx<w;dx++){
+        const x=left+dx,y=top+dy,key=y*map.width+x,index=structures.tiles[y]?.[x],t=catalog[index];
+        check(!claimed.has(key)&&mask[y]?.[x]&&t&&(dy===h-1?t.tilesetId==='lumen_facades_03':t.tilesetId==='lumen_roofs_05'&&t.localId<12),'construção incompatível com a física ou tiles.');
+        if(dy===h-1)check(dx===0?t.localId===6:dx===w-1?t.localId===7:t.localId!==6&&t.localId!==7,'extremidade de construção inválida.');
+        const di=details.tiles[y][x],overlay=di===null?null:catalog[di];
+        if(overlay)check(overlay.tilesetId==='lumen_building_extras_06'||(dy===h-1&&overlay.tilesetId==='lumen_openings_04')||(dy<h-1&&overlay.tilesetId==='lumen_roofs_05'&&overlay.localId>=12),'sobreposição de construção inválida.');
+        claimed.add(key);buildingClaims.add(key);
+      }
+    }
+    for(const e of mapEntities.filter(e=>e.type==='urban')){
+      const decorative=e.atlasId==='lumen_urban_props_07a'&&[2,3,11,12].includes(e.localId),x=Math.floor(e.x/32),y=Math.floor((e.y-1)/32);
+      check(decorative||mask[y]?.[x],'objeto urbano sólido requer célula bloqueada.');
+    }
+    for(const layer of graphicLayers)for(let y=0;y<layer.height;y++)for(let x=0;x<layer.width;x++){const i=layer.tiles[y][x],t=i===null?null:catalog[i],key=y*map.width+x;if(!t)continue;
+      if(t.tilesetId==='lumen_facades_03')check(layer.name==='structures'&&claimed.has(key),'tile T03 sem fachada correspondente.');
+      if(['lumen_openings_04','lumen_roofs_05','lumen_building_extras_06'].includes(t.tilesetId))check(buildingClaims.has(key)&&(layer.name==='structures'||layer.name==='details'),'tile arquitetônico fora de construção.');
+      if(t.tilesetId.startsWith('lumen_urban_'))check(false,'objeto urbano deve usar entidade gráfica.');
+    }
     return Object.freeze({ experimental: true, tilesets: Object.freeze(registry),
       tileCatalog: Object.freeze(catalog), graphicLayers,
       collision: physics.copyMask(mask, map.width, map.height) });
@@ -358,16 +386,19 @@
     const map = await read(new URL('lumen_artistic.tmj', root).href, fetcher);
     const sources = ['lumen.tsj', 'collision.tsj',
       'tilesets/lumen/lumen_terrain_01.tsj', 'tilesets/lumen/lumen_terrain_02.tsj',
-      'tilesets/lumen/lumen_terrain_02_completion.tsj', 'tilesets/lumen/lumen_facades_03.tsj'];
-    check(Array.isArray(map.tilesets) && map.tilesets.length === sources.length &&
-      map.tilesets.every(ref => ref && sources.includes(ref.source)) &&
-      new Set(map.tilesets.map(ref => ref.source)).size === sources.length,
+      'tilesets/lumen/lumen_terrain_02_completion.tsj', 'tilesets/lumen/lumen_facades_03.tsj',
+      'tilesets/lumen/lumen_openings_04.tsj', 'tilesets/lumen/lumen_roofs_05.tsj', 'tilesets/lumen/lumen_building_extras_06.tsj', 'tilesets/lumen/lumen_urban_props_07a.tsj', 'tilesets/lumen/lumen_urban_equipment_07b.tsj', 'tilesets/lumen/lumen_urban_tall_07c.tsj'];
+    // Both published catalog versions are exact allowlists; neither falls back on error.
+    const activeSources = Array.isArray(map.tilesets) && map.tilesets.length === 6 ? sources.slice(0,6) : sources;
+    check(Array.isArray(map.tilesets) && map.tilesets.length === activeSources.length &&
+      map.tilesets.every(ref => ref && activeSources.includes(ref.source)) &&
+      new Set(map.tilesets.map(ref => ref.source)).size === activeSources.length,
       'tilesets do cenário artístico não autorizados.');
     const [legacy, ...tilesets] = await Promise.all([
       read(new URL('lumen_map.json', root).href, fetcher),
-      ...sources.map(source => read(new URL(source, root).href, fetcher))
+      ...activeSources.map(source => read(new URL(source, root).href, fetcher))
     ]);
-    const descriptors = Object.fromEntries(sources.map((source, i) => [source, tilesets[i]]));
+    const descriptors = Object.fromEntries(activeSources.map((source, i) => [source, tilesets[i]]));
     check(window.BlackoutTiledEntities, 'validador de entidades ausente.');
     const entities=window.BlackoutTiledEntities.parse(map);
     const converted = convertExperimental(map, descriptors, legacy, options.baseUrl || document.baseURI);

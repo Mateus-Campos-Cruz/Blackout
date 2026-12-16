@@ -1,0 +1,2347 @@
+{
+  "resource_count": 62,
+  "atlas_checks": {
+    "A": {
+      "size": [
+        128,
+        128
+      ],
+      "expected": [
+        128,
+        128
+      ],
+      "dimensions_ok": true,
+      "exact_crops": 16,
+      "total": 16,
+      "margin": 0,
+      "spacing": 0
+    },
+    "B": {
+      "size": [
+        128,
+        256
+      ],
+      "expected": [
+        128,
+        256
+      ],
+      "dimensions_ok": true,
+      "exact_crops": 16,
+      "total": 16,
+      "margin": 0,
+      "spacing": 0
+    },
+    "C": {
+      "size": [
+        128,
+        128
+      ],
+      "expected": [
+        128,
+        128
+      ],
+      "dimensions_ok": true,
+      "exact_crops": 16,
+      "total": 16,
+      "margin": 0,
+      "spacing": 0
+    },
+    "D": {
+      "size": [
+        256,
+        128
+      ],
+      "expected": [
+        256,
+        128
+      ],
+      "dimensions_ok": true,
+      "exact_crops": 8,
+      "total": 8,
+      "margin": 0,
+      "spacing": 0
+    }
+  },
+  "asset_checks": {
+    "LUM-T11-A-00": {
+      "dimensions": [
+        32,
+        32
+      ],
+      "rgba_binary": true,
+      "all_edges_clear": true,
+      "anchor_in_canvas": true,
+      "anchor_on_opaque_pixel": true,
+      "visual_bounds": [
+        7,
+        5,
+        25,
+        29
+      ],
+      "refs_ok": true
+    },
+    "LUM-T11-A-01": {
+      "dimensions": [
+        32,
+        32
+      ],
+      "rgba_binary": true,
+      "all_edges_clear": true,
+      "anchor_in_canvas": true,
+      "anchor_on_opaque_pixel": true,
+      "visual_bounds": [
+        4,
+        4,
+        28,
+        29
+      ],
+      "refs_ok": true
+    },
+    "LUM-T11-A-02": {
+      "dimensions": [
+        32,
+        32
+      ],
+      "rgba_binary": true,
+      "all_edges_clear": true,
+      "anchor_in_canvas": true,
+      "anchor_on_opaque_pixel": true,
+      "visual_bounds": [
+        4,
+        1,
+        28,
+        29
+      ],
+      "refs_ok": true
+    },
+    "LUM-T11-A-03": {
+      "dimensions": [
+        32,
+        32
+      ],
+      "rgba_binary": true,
+      "all_edges_clear": true,
+      "anchor_in_canvas": true,
+      "anchor_on_opaque_pixel": true,
+      "visual_bounds": [
+        1,
+        4,
+        28,
+        29
+      ],
+      "refs_ok": true
+    },
+    "LUM-T11-A-04": {
+      "dimensions": [
+        32,
+        32
+      ],
+      "rgba_binary": true,
+      "all_edges_clear": true,
+      "anchor_in_canvas": true,
+      "anchor_on_opaque_pixel": true,
+      "visual_bounds": [
+        7,
+        4,
+        25,
+        29
+      ],
+      "refs_ok": true
+    },
+    "LUM-T11-A-05": {
+      "dimensions": [
+        32,
+        32
+      ],
+      "rgba_binary": true,
+      "all_edges_clear": true,
+      "anchor_in_canvas": true,
+      "anchor_on_opaque_pixel": true,
+      "visual_bounds": [
+        4,
+        6,
+        28,
+        30
+      ],
+      "refs_ok": true
+    },
+    "LUM-T11-A-06": {
+      "dimensions": [
+        32,
+        32
+      ],
+      "rgba_binary": true,
+      "all_edges_clear": true,
+      "anchor_in_canvas": true,
+      "anchor_on_opaque_pixel": true,
+      "visual_bounds": [
+        5,
+        5,
+        27,
+        29
+      ],
+      "refs_ok": true
+    },
+    "LUM-T11-A-07": {
+      "dimensions": [
+        32,
+        32
+      ],
+      "rgba_binary": true,
+      "all_edges_clear": true,
+      "anchor_in_canvas": true,
+      "anchor_on_opaque_pixel": true,
+      "visual_bounds": [
+        4,
+        4,
+        28,
+        29
+      ],
+      "refs_ok": true
+    },
+    "LUM-T11-A-08": {
+      "dimensions": [
+        32,
+        32
+      ],
+      "rgba_binary": true,
+      "all_edges_clear": true,
+      "anchor_in_canvas": true,
+      "anchor_on_opaque_pixel": true,
+      "visual_bounds": [
+        5,
+        7,
+        27,
+        28
+      ],
+      "refs_ok": true
+    },
+    "LUM-T11-A-09": {
+      "dimensions": [
+        32,
+        32
+      ],
+      "rgba_binary": true,
+      "all_edges_clear": true,
+      "anchor_in_canvas": true,
+      "anchor_on_opaque_pixel": true,
+      "visual_bounds": [
+        5,
+        7,
+        27,
+        28
+      ],
+      "refs_ok": true
+    },
+    "LUM-T11-A-10": {
+      "dimensions": [
+        32,
+        32
+      ],
+      "rgba_binary": true,
+      "all_edges_clear": true,
+      "anchor_in_canvas": true,
+      "anchor_on_opaque_pixel": true,
+      "visual_bounds": [
+        5,
+        5,
+        27,
+        29
+      ],
+      "refs_ok": true
+    },
+    "LUM-T11-A-11": {
+      "dimensions": [
+        32,
+        32
+      ],
+      "rgba_binary": true,
+      "all_edges_clear": true,
+      "anchor_in_canvas": true,
+      "anchor_on_opaque_pixel": true,
+      "visual_bounds": [
+        5,
+        5,
+        27,
+        29
+      ],
+      "refs_ok": true
+    },
+    "LUM-T11-A-12": {
+      "dimensions": [
+        32,
+        32
+      ],
+      "rgba_binary": true,
+      "all_edges_clear": true,
+      "anchor_in_canvas": true,
+      "anchor_on_opaque_pixel": true,
+      "visual_bounds": [
+        5,
+        3,
+        27,
+        29
+      ],
+      "refs_ok": true
+    },
+    "LUM-T11-A-13": {
+      "dimensions": [
+        32,
+        32
+      ],
+      "rgba_binary": true,
+      "all_edges_clear": true,
+      "anchor_in_canvas": true,
+      "anchor_on_opaque_pixel": true,
+      "visual_bounds": [
+        5,
+        7,
+        27,
+        28
+      ],
+      "refs_ok": true
+    },
+    "LUM-T11-A-14": {
+      "dimensions": [
+        32,
+        32
+      ],
+      "rgba_binary": true,
+      "all_edges_clear": true,
+      "anchor_in_canvas": true,
+      "anchor_on_opaque_pixel": true,
+      "visual_bounds": [
+        5,
+        3,
+        27,
+        29
+      ],
+      "refs_ok": true
+    },
+    "LUM-T11-A-15": {
+      "dimensions": [
+        32,
+        32
+      ],
+      "rgba_binary": true,
+      "all_edges_clear": true,
+      "anchor_in_canvas": true,
+      "anchor_on_opaque_pixel": true,
+      "visual_bounds": [
+        4,
+        4,
+        28,
+        29
+      ],
+      "refs_ok": true
+    },
+    "LUM-T11-B-00": {
+      "dimensions": [
+        32,
+        64
+      ],
+      "rgba_binary": true,
+      "all_edges_clear": true,
+      "anchor_in_canvas": true,
+      "anchor_on_opaque_pixel": true,
+      "visual_bounds": [
+        2,
+        3,
+        30,
+        61
+      ],
+      "refs_ok": true
+    },
+    "LUM-T11-B-01": {
+      "dimensions": [
+        32,
+        64
+      ],
+      "rgba_binary": true,
+      "all_edges_clear": true,
+      "anchor_in_canvas": true,
+      "anchor_on_opaque_pixel": true,
+      "visual_bounds": [
+        2,
+        3,
+        30,
+        61
+      ],
+      "refs_ok": true
+    },
+    "LUM-T11-B-02": {
+      "dimensions": [
+        32,
+        64
+      ],
+      "rgba_binary": true,
+      "all_edges_clear": true,
+      "anchor_in_canvas": true,
+      "anchor_on_opaque_pixel": true,
+      "visual_bounds": [
+        2,
+        3,
+        30,
+        61
+      ],
+      "refs_ok": true
+    },
+    "LUM-T11-B-03": {
+      "dimensions": [
+        32,
+        64
+      ],
+      "rgba_binary": true,
+      "all_edges_clear": true,
+      "anchor_in_canvas": true,
+      "anchor_on_opaque_pixel": true,
+      "visual_bounds": [
+        2,
+        3,
+        30,
+        61
+      ],
+      "refs_ok": true
+    },
+    "LUM-T11-B-04": {
+      "dimensions": [
+        32,
+        64
+      ],
+      "rgba_binary": true,
+      "all_edges_clear": true,
+      "anchor_in_canvas": true,
+      "anchor_on_opaque_pixel": true,
+      "visual_bounds": [
+        5,
+        5,
+        27,
+        61
+      ],
+      "refs_ok": true
+    },
+    "LUM-T11-B-05": {
+      "dimensions": [
+        32,
+        64
+      ],
+      "rgba_binary": true,
+      "all_edges_clear": true,
+      "anchor_in_canvas": true,
+      "anchor_on_opaque_pixel": true,
+      "visual_bounds": [
+        5,
+        23,
+        27,
+        61
+      ],
+      "refs_ok": true
+    },
+    "LUM-T11-B-06": {
+      "dimensions": [
+        32,
+        64
+      ],
+      "rgba_binary": true,
+      "all_edges_clear": true,
+      "anchor_in_canvas": true,
+      "anchor_on_opaque_pixel": true,
+      "visual_bounds": [
+        5,
+        5,
+        27,
+        61
+      ],
+      "refs_ok": true
+    },
+    "LUM-T11-B-07": {
+      "dimensions": [
+        32,
+        64
+      ],
+      "rgba_binary": true,
+      "all_edges_clear": true,
+      "anchor_in_canvas": true,
+      "anchor_on_opaque_pixel": true,
+      "visual_bounds": [
+        5,
+        5,
+        27,
+        61
+      ],
+      "refs_ok": true
+    },
+    "LUM-T11-B-08": {
+      "dimensions": [
+        32,
+        64
+      ],
+      "rgba_binary": true,
+      "all_edges_clear": true,
+      "anchor_in_canvas": true,
+      "anchor_on_opaque_pixel": true,
+      "visual_bounds": [
+        5,
+        5,
+        27,
+        61
+      ],
+      "refs_ok": true
+    },
+    "LUM-T11-B-09": {
+      "dimensions": [
+        32,
+        64
+      ],
+      "rgba_binary": true,
+      "all_edges_clear": true,
+      "anchor_in_canvas": true,
+      "anchor_on_opaque_pixel": true,
+      "visual_bounds": [
+        5,
+        5,
+        27,
+        61
+      ],
+      "refs_ok": true
+    },
+    "LUM-T11-B-10": {
+      "dimensions": [
+        32,
+        64
+      ],
+      "rgba_binary": true,
+      "all_edges_clear": true,
+      "anchor_in_canvas": true,
+      "anchor_on_opaque_pixel": true,
+      "visual_bounds": [
+        5,
+        12,
+        27,
+        61
+      ],
+      "refs_ok": true
+    },
+    "LUM-T11-B-11": {
+      "dimensions": [
+        32,
+        64
+      ],
+      "rgba_binary": true,
+      "all_edges_clear": true,
+      "anchor_in_canvas": true,
+      "anchor_on_opaque_pixel": true,
+      "visual_bounds": [
+        5,
+        5,
+        27,
+        61
+      ],
+      "refs_ok": true
+    },
+    "LUM-T11-B-12": {
+      "dimensions": [
+        32,
+        64
+      ],
+      "rgba_binary": true,
+      "all_edges_clear": true,
+      "anchor_in_canvas": true,
+      "anchor_on_opaque_pixel": true,
+      "visual_bounds": [
+        5,
+        12,
+        27,
+        61
+      ],
+      "refs_ok": true
+    },
+    "LUM-T11-B-13": {
+      "dimensions": [
+        32,
+        64
+      ],
+      "rgba_binary": true,
+      "all_edges_clear": true,
+      "anchor_in_canvas": true,
+      "anchor_on_opaque_pixel": true,
+      "visual_bounds": [
+        5,
+        3,
+        28,
+        61
+      ],
+      "refs_ok": true
+    },
+    "LUM-T11-B-14": {
+      "dimensions": [
+        32,
+        64
+      ],
+      "rgba_binary": true,
+      "all_edges_clear": true,
+      "anchor_in_canvas": true,
+      "anchor_on_opaque_pixel": true,
+      "visual_bounds": [
+        5,
+        12,
+        27,
+        61
+      ],
+      "refs_ok": true
+    },
+    "LUM-T11-B-15": {
+      "dimensions": [
+        32,
+        64
+      ],
+      "rgba_binary": true,
+      "all_edges_clear": true,
+      "anchor_in_canvas": true,
+      "anchor_on_opaque_pixel": true,
+      "visual_bounds": [
+        5,
+        12,
+        27,
+        61
+      ],
+      "refs_ok": true
+    },
+    "LUM-T11-C-00": {
+      "dimensions": [
+        32,
+        32
+      ],
+      "rgba_binary": true,
+      "all_edges_clear": true,
+      "anchor_in_canvas": true,
+      "anchor_on_opaque_pixel": true,
+      "visual_bounds": [
+        5,
+        10,
+        28,
+        24
+      ],
+      "refs_ok": true
+    },
+    "LUM-T11-C-01": {
+      "dimensions": [
+        32,
+        32
+      ],
+      "rgba_binary": true,
+      "all_edges_clear": true,
+      "anchor_in_canvas": true,
+      "anchor_on_opaque_pixel": true,
+      "visual_bounds": [
+        8,
+        3,
+        24,
+        27
+      ],
+      "refs_ok": true
+    },
+    "LUM-T11-C-02": {
+      "dimensions": [
+        32,
+        32
+      ],
+      "rgba_binary": true,
+      "all_edges_clear": true,
+      "anchor_in_canvas": true,
+      "anchor_on_opaque_pixel": true,
+      "visual_bounds": [
+        5,
+        10,
+        28,
+        24
+      ],
+      "refs_ok": true
+    },
+    "LUM-T11-C-03": {
+      "dimensions": [
+        32,
+        32
+      ],
+      "rgba_binary": true,
+      "all_edges_clear": true,
+      "anchor_in_canvas": true,
+      "anchor_on_opaque_pixel": true,
+      "visual_bounds": [
+        8,
+        3,
+        24,
+        27
+      ],
+      "refs_ok": true
+    },
+    "LUM-T11-C-04": {
+      "dimensions": [
+        32,
+        32
+      ],
+      "rgba_binary": true,
+      "all_edges_clear": true,
+      "anchor_in_canvas": true,
+      "anchor_on_opaque_pixel": true,
+      "visual_bounds": [
+        4,
+        5,
+        28,
+        27
+      ],
+      "refs_ok": true
+    },
+    "LUM-T11-C-05": {
+      "dimensions": [
+        32,
+        32
+      ],
+      "rgba_binary": true,
+      "all_edges_clear": true,
+      "anchor_in_canvas": true,
+      "anchor_on_opaque_pixel": true,
+      "visual_bounds": [
+        4,
+        5,
+        28,
+        27
+      ],
+      "refs_ok": true
+    },
+    "LUM-T11-C-06": {
+      "dimensions": [
+        32,
+        32
+      ],
+      "rgba_binary": true,
+      "all_edges_clear": true,
+      "anchor_in_canvas": true,
+      "anchor_on_opaque_pixel": true,
+      "visual_bounds": [
+        4,
+        5,
+        28,
+        27
+      ],
+      "refs_ok": true
+    },
+    "LUM-T11-C-07": {
+      "dimensions": [
+        32,
+        32
+      ],
+      "rgba_binary": true,
+      "all_edges_clear": true,
+      "anchor_in_canvas": true,
+      "anchor_on_opaque_pixel": true,
+      "visual_bounds": [
+        7,
+        3,
+        26,
+        29
+      ],
+      "refs_ok": true
+    },
+    "LUM-T11-C-08": {
+      "dimensions": [
+        32,
+        32
+      ],
+      "rgba_binary": true,
+      "all_edges_clear": true,
+      "anchor_in_canvas": true,
+      "anchor_on_opaque_pixel": true,
+      "visual_bounds": [
+        10,
+        2,
+        22,
+        28
+      ],
+      "refs_ok": true
+    },
+    "LUM-T11-C-09": {
+      "dimensions": [
+        32,
+        32
+      ],
+      "rgba_binary": true,
+      "all_edges_clear": true,
+      "anchor_in_canvas": true,
+      "anchor_on_opaque_pixel": true,
+      "visual_bounds": [
+        8,
+        3,
+        24,
+        27
+      ],
+      "refs_ok": true
+    },
+    "LUM-T11-C-10": {
+      "dimensions": [
+        32,
+        32
+      ],
+      "rgba_binary": true,
+      "all_edges_clear": true,
+      "anchor_in_canvas": true,
+      "anchor_on_opaque_pixel": true,
+      "visual_bounds": [
+        4,
+        5,
+        28,
+        28
+      ],
+      "refs_ok": true
+    },
+    "LUM-T11-C-11": {
+      "dimensions": [
+        32,
+        32
+      ],
+      "rgba_binary": true,
+      "all_edges_clear": true,
+      "anchor_in_canvas": true,
+      "anchor_on_opaque_pixel": true,
+      "visual_bounds": [
+        5,
+        3,
+        27,
+        27
+      ],
+      "refs_ok": true
+    },
+    "LUM-T11-C-12": {
+      "dimensions": [
+        32,
+        32
+      ],
+      "rgba_binary": true,
+      "all_edges_clear": true,
+      "anchor_in_canvas": true,
+      "anchor_on_opaque_pixel": true,
+      "visual_bounds": [
+        5,
+        10,
+        28,
+        24
+      ],
+      "refs_ok": true
+    },
+    "LUM-T11-C-13": {
+      "dimensions": [
+        32,
+        32
+      ],
+      "rgba_binary": true,
+      "all_edges_clear": true,
+      "anchor_in_canvas": true,
+      "anchor_on_opaque_pixel": true,
+      "visual_bounds": [
+        5,
+        6,
+        27,
+        26
+      ],
+      "refs_ok": true
+    },
+    "LUM-T11-C-14": {
+      "dimensions": [
+        32,
+        32
+      ],
+      "rgba_binary": true,
+      "all_edges_clear": true,
+      "anchor_in_canvas": true,
+      "anchor_on_opaque_pixel": true,
+      "visual_bounds": [
+        4,
+        6,
+        28,
+        28
+      ],
+      "refs_ok": true
+    },
+    "LUM-T11-C-15": {
+      "dimensions": [
+        32,
+        32
+      ],
+      "rgba_binary": true,
+      "all_edges_clear": true,
+      "anchor_in_canvas": true,
+      "anchor_on_opaque_pixel": true,
+      "visual_bounds": [
+        5,
+        4,
+        28,
+        28
+      ],
+      "refs_ok": true
+    },
+    "LUM-T11-D-00": {
+      "dimensions": [
+        64,
+        64
+      ],
+      "rgba_binary": true,
+      "all_edges_clear": true,
+      "anchor_in_canvas": true,
+      "anchor_on_opaque_pixel": true,
+      "visual_bounds": [
+        4,
+        4,
+        60,
+        62
+      ],
+      "refs_ok": true
+    },
+    "LUM-T11-D-01": {
+      "dimensions": [
+        64,
+        64
+      ],
+      "rgba_binary": true,
+      "all_edges_clear": true,
+      "anchor_in_canvas": true,
+      "anchor_on_opaque_pixel": true,
+      "visual_bounds": [
+        2,
+        15,
+        56,
+        56
+      ],
+      "refs_ok": true
+    },
+    "LUM-T11-D-02": {
+      "dimensions": [
+        64,
+        64
+      ],
+      "rgba_binary": true,
+      "all_edges_clear": true,
+      "anchor_in_canvas": true,
+      "anchor_on_opaque_pixel": true,
+      "visual_bounds": [
+        6,
+        5,
+        58,
+        61
+      ],
+      "refs_ok": true
+    },
+    "LUM-T11-D-03": {
+      "dimensions": [
+        64,
+        64
+      ],
+      "rgba_binary": true,
+      "all_edges_clear": true,
+      "anchor_in_canvas": true,
+      "anchor_on_opaque_pixel": true,
+      "visual_bounds": [
+        7,
+        14,
+        57,
+        57
+      ],
+      "refs_ok": true
+    },
+    "LUM-T11-D-04": {
+      "dimensions": [
+        64,
+        64
+      ],
+      "rgba_binary": true,
+      "all_edges_clear": true,
+      "anchor_in_canvas": true,
+      "anchor_on_opaque_pixel": true,
+      "visual_bounds": [
+        7,
+        8,
+        57,
+        61
+      ],
+      "refs_ok": true
+    },
+    "LUM-T11-D-05": {
+      "dimensions": [
+        64,
+        64
+      ],
+      "rgba_binary": true,
+      "all_edges_clear": true,
+      "anchor_in_canvas": true,
+      "anchor_on_opaque_pixel": true,
+      "visual_bounds": [
+        6,
+        5,
+        58,
+        61
+      ],
+      "refs_ok": true
+    },
+    "LUM-T11-D-06": {
+      "dimensions": [
+        64,
+        64
+      ],
+      "rgba_binary": true,
+      "all_edges_clear": true,
+      "anchor_in_canvas": true,
+      "anchor_on_opaque_pixel": true,
+      "visual_bounds": [
+        7,
+        2,
+        57,
+        61
+      ],
+      "refs_ok": true
+    },
+    "LUM-T11-D-07": {
+      "dimensions": [
+        64,
+        64
+      ],
+      "rgba_binary": true,
+      "all_edges_clear": true,
+      "anchor_in_canvas": true,
+      "anchor_on_opaque_pixel": true,
+      "visual_bounds": [
+        7,
+        15,
+        57,
+        61
+      ],
+      "refs_ok": true
+    },
+    "LUM-INT-01": {
+      "dimensions": [
+        96,
+        64
+      ],
+      "rgba_binary": true,
+      "all_edges_clear": true,
+      "anchor_in_canvas": true,
+      "anchor_on_opaque_pixel": false,
+      "visual_bounds": [
+        3,
+        7,
+        93,
+        60
+      ],
+      "refs_ok": true
+    },
+    "LUM-INT-02": {
+      "dimensions": [
+        96,
+        64
+      ],
+      "rgba_binary": true,
+      "all_edges_clear": true,
+      "anchor_in_canvas": true,
+      "anchor_on_opaque_pixel": false,
+      "visual_bounds": [
+        5,
+        5,
+        91,
+        61
+      ],
+      "refs_ok": true
+    },
+    "LUM-INT-03": {
+      "dimensions": [
+        64,
+        96
+      ],
+      "rgba_binary": true,
+      "all_edges_clear": true,
+      "anchor_in_canvas": true,
+      "anchor_on_opaque_pixel": true,
+      "visual_bounds": [
+        6,
+        5,
+        58,
+        93
+      ],
+      "refs_ok": true
+    },
+    "LUM-INT-04": {
+      "dimensions": [
+        96,
+        96
+      ],
+      "rgba_binary": true,
+      "all_edges_clear": true,
+      "anchor_in_canvas": true,
+      "anchor_on_opaque_pixel": true,
+      "visual_bounds": [
+        4,
+        3,
+        92,
+        93
+      ],
+      "refs_ok": true
+    },
+    "LUM-INT-05": {
+      "dimensions": [
+        96,
+        96
+      ],
+      "rgba_binary": true,
+      "all_edges_clear": true,
+      "anchor_in_canvas": true,
+      "anchor_on_opaque_pixel": true,
+      "visual_bounds": [
+        8,
+        8,
+        88,
+        92
+      ],
+      "refs_ok": true
+    },
+    "LUM-INT-06": {
+      "dimensions": [
+        64,
+        64
+      ],
+      "rgba_binary": true,
+      "all_edges_clear": true,
+      "anchor_in_canvas": true,
+      "anchor_on_opaque_pixel": true,
+      "visual_bounds": [
+        7,
+        16,
+        57,
+        61
+      ],
+      "refs_ok": true
+    }
+  },
+  "energy_pairs": [
+    {
+      "id": "LUM-T11-A-00",
+      "geometry": true,
+      "reconstruction_exact": true,
+      "mask_inside_unpowered": true,
+      "mask_equals_changed_pixels": true,
+      "changed_pixels": 60
+    },
+    {
+      "id": "LUM-T11-A-01",
+      "geometry": true,
+      "reconstruction_exact": true,
+      "mask_inside_unpowered": true,
+      "mask_equals_changed_pixels": true,
+      "changed_pixels": 14
+    },
+    {
+      "id": "LUM-T11-A-02",
+      "geometry": true,
+      "reconstruction_exact": true,
+      "mask_inside_unpowered": true,
+      "mask_equals_changed_pixels": true,
+      "changed_pixels": 16
+    },
+    {
+      "id": "LUM-T11-A-03",
+      "geometry": true,
+      "reconstruction_exact": true,
+      "mask_inside_unpowered": true,
+      "mask_equals_changed_pixels": true,
+      "changed_pixels": 17
+    },
+    {
+      "id": "LUM-T11-A-04",
+      "geometry": true,
+      "reconstruction_exact": true,
+      "mask_inside_unpowered": true,
+      "mask_equals_changed_pixels": true,
+      "changed_pixels": 20
+    },
+    {
+      "id": "LUM-T11-A-05",
+      "geometry": true,
+      "reconstruction_exact": true,
+      "mask_inside_unpowered": true,
+      "mask_equals_changed_pixels": true,
+      "changed_pixels": 24
+    },
+    {
+      "id": "LUM-T11-A-06",
+      "geometry": true,
+      "reconstruction_exact": true,
+      "mask_inside_unpowered": true,
+      "mask_equals_changed_pixels": true,
+      "changed_pixels": 88
+    },
+    {
+      "id": "LUM-T11-A-07",
+      "geometry": true,
+      "reconstruction_exact": true,
+      "mask_inside_unpowered": true,
+      "mask_equals_changed_pixels": true,
+      "changed_pixels": 17
+    },
+    {
+      "id": "LUM-T11-A-08",
+      "geometry": true,
+      "reconstruction_exact": true,
+      "mask_inside_unpowered": true,
+      "mask_equals_changed_pixels": true,
+      "changed_pixels": 24
+    },
+    {
+      "id": "LUM-T11-A-09",
+      "geometry": true,
+      "reconstruction_exact": true,
+      "mask_inside_unpowered": true,
+      "mask_equals_changed_pixels": true,
+      "changed_pixels": 32
+    },
+    {
+      "id": "LUM-T11-A-10",
+      "geometry": true,
+      "reconstruction_exact": true,
+      "mask_inside_unpowered": true,
+      "mask_equals_changed_pixels": true,
+      "changed_pixels": 68
+    },
+    {
+      "id": "LUM-T11-A-11",
+      "geometry": true,
+      "reconstruction_exact": true,
+      "mask_inside_unpowered": true,
+      "mask_equals_changed_pixels": true,
+      "changed_pixels": 40
+    },
+    {
+      "id": "LUM-T11-A-12",
+      "geometry": true,
+      "reconstruction_exact": true,
+      "mask_inside_unpowered": true,
+      "mask_equals_changed_pixels": true,
+      "changed_pixels": 32
+    },
+    {
+      "id": "LUM-T11-A-13",
+      "geometry": true,
+      "reconstruction_exact": true,
+      "mask_inside_unpowered": true,
+      "mask_equals_changed_pixels": true,
+      "changed_pixels": 24
+    },
+    {
+      "id": "LUM-T11-A-14",
+      "geometry": true,
+      "reconstruction_exact": true,
+      "mask_inside_unpowered": true,
+      "mask_equals_changed_pixels": true,
+      "changed_pixels": 24
+    },
+    {
+      "id": "LUM-T11-A-15",
+      "geometry": true,
+      "reconstruction_exact": true,
+      "mask_inside_unpowered": true,
+      "mask_equals_changed_pixels": true,
+      "changed_pixels": 4
+    },
+    {
+      "id": "LUM-T11-B-00",
+      "geometry": true,
+      "reconstruction_exact": true,
+      "mask_inside_unpowered": true,
+      "mask_equals_changed_pixels": true,
+      "changed_pixels": 16
+    },
+    {
+      "id": "LUM-T11-B-01",
+      "geometry": true,
+      "reconstruction_exact": true,
+      "mask_inside_unpowered": true,
+      "mask_equals_changed_pixels": true,
+      "changed_pixels": 16
+    },
+    {
+      "id": "LUM-T11-B-02",
+      "geometry": true,
+      "reconstruction_exact": true,
+      "mask_inside_unpowered": true,
+      "mask_equals_changed_pixels": true,
+      "changed_pixels": 16
+    },
+    {
+      "id": "LUM-T11-B-03",
+      "geometry": true,
+      "reconstruction_exact": true,
+      "mask_inside_unpowered": true,
+      "mask_equals_changed_pixels": true,
+      "changed_pixels": 16
+    },
+    {
+      "id": "LUM-T11-B-04",
+      "geometry": true,
+      "reconstruction_exact": true,
+      "mask_inside_unpowered": true,
+      "mask_equals_changed_pixels": true,
+      "changed_pixels": 49
+    },
+    {
+      "id": "LUM-T11-B-05",
+      "geometry": true,
+      "reconstruction_exact": true,
+      "mask_inside_unpowered": true,
+      "mask_equals_changed_pixels": true,
+      "changed_pixels": 24
+    },
+    {
+      "id": "LUM-T11-B-06",
+      "geometry": true,
+      "reconstruction_exact": true,
+      "mask_inside_unpowered": true,
+      "mask_equals_changed_pixels": true,
+      "changed_pixels": 29
+    },
+    {
+      "id": "LUM-T11-B-07",
+      "geometry": true,
+      "reconstruction_exact": true,
+      "mask_inside_unpowered": true,
+      "mask_equals_changed_pixels": true,
+      "changed_pixels": 24
+    },
+    {
+      "id": "LUM-T11-B-08",
+      "geometry": true,
+      "reconstruction_exact": true,
+      "mask_inside_unpowered": true,
+      "mask_equals_changed_pixels": true,
+      "changed_pixels": 40
+    },
+    {
+      "id": "LUM-T11-B-09",
+      "geometry": true,
+      "reconstruction_exact": true,
+      "mask_inside_unpowered": true,
+      "mask_equals_changed_pixels": true,
+      "changed_pixels": 40
+    },
+    {
+      "id": "LUM-T11-B-10",
+      "geometry": true,
+      "reconstruction_exact": true,
+      "mask_inside_unpowered": true,
+      "mask_equals_changed_pixels": true,
+      "changed_pixels": 24
+    },
+    {
+      "id": "LUM-T11-B-11",
+      "geometry": true,
+      "reconstruction_exact": true,
+      "mask_inside_unpowered": true,
+      "mask_equals_changed_pixels": true,
+      "changed_pixels": 49
+    },
+    {
+      "id": "LUM-T11-B-12",
+      "geometry": true,
+      "reconstruction_exact": true,
+      "mask_inside_unpowered": true,
+      "mask_equals_changed_pixels": true,
+      "changed_pixels": 24
+    },
+    {
+      "id": "LUM-T11-B-13",
+      "geometry": true,
+      "reconstruction_exact": true,
+      "mask_inside_unpowered": true,
+      "mask_equals_changed_pixels": true,
+      "changed_pixels": 24
+    },
+    {
+      "id": "LUM-T11-B-14",
+      "geometry": true,
+      "reconstruction_exact": true,
+      "mask_inside_unpowered": true,
+      "mask_equals_changed_pixels": true,
+      "changed_pixels": 24
+    },
+    {
+      "id": "LUM-T11-B-15",
+      "geometry": true,
+      "reconstruction_exact": true,
+      "mask_inside_unpowered": true,
+      "mask_equals_changed_pixels": true,
+      "changed_pixels": 24
+    },
+    {
+      "id": "LUM-T11-C-00",
+      "geometry": true,
+      "reconstruction_exact": true,
+      "mask_inside_unpowered": true,
+      "mask_equals_changed_pixels": true,
+      "changed_pixels": 4
+    },
+    {
+      "id": "LUM-T11-C-01",
+      "geometry": true,
+      "reconstruction_exact": true,
+      "mask_inside_unpowered": true,
+      "mask_equals_changed_pixels": true,
+      "changed_pixels": 16
+    },
+    {
+      "id": "LUM-T11-C-02",
+      "geometry": true,
+      "reconstruction_exact": true,
+      "mask_inside_unpowered": true,
+      "mask_equals_changed_pixels": true,
+      "changed_pixels": 4
+    },
+    {
+      "id": "LUM-T11-C-03",
+      "geometry": true,
+      "reconstruction_exact": true,
+      "mask_inside_unpowered": true,
+      "mask_equals_changed_pixels": true,
+      "changed_pixels": 16
+    },
+    {
+      "id": "LUM-T11-C-04",
+      "geometry": true,
+      "reconstruction_exact": true,
+      "mask_inside_unpowered": true,
+      "mask_equals_changed_pixels": true,
+      "changed_pixels": 6
+    },
+    {
+      "id": "LUM-T11-C-05",
+      "geometry": true,
+      "reconstruction_exact": true,
+      "mask_inside_unpowered": true,
+      "mask_equals_changed_pixels": true,
+      "changed_pixels": 6
+    },
+    {
+      "id": "LUM-T11-C-06",
+      "geometry": true,
+      "reconstruction_exact": true,
+      "mask_inside_unpowered": true,
+      "mask_equals_changed_pixels": true,
+      "changed_pixels": 6
+    },
+    {
+      "id": "LUM-T11-C-07",
+      "geometry": true,
+      "reconstruction_exact": true,
+      "mask_inside_unpowered": true,
+      "mask_equals_changed_pixels": true,
+      "changed_pixels": 16
+    },
+    {
+      "id": "LUM-T11-C-08",
+      "geometry": true,
+      "reconstruction_exact": true,
+      "mask_inside_unpowered": true,
+      "mask_equals_changed_pixels": true,
+      "changed_pixels": 44
+    },
+    {
+      "id": "LUM-T11-C-09",
+      "geometry": true,
+      "reconstruction_exact": true,
+      "mask_inside_unpowered": true,
+      "mask_equals_changed_pixels": true,
+      "changed_pixels": 16
+    },
+    {
+      "id": "LUM-T11-C-10",
+      "geometry": true,
+      "reconstruction_exact": true,
+      "mask_inside_unpowered": true,
+      "mask_equals_changed_pixels": true,
+      "changed_pixels": 16
+    },
+    {
+      "id": "LUM-T11-C-11",
+      "geometry": true,
+      "reconstruction_exact": true,
+      "mask_inside_unpowered": true,
+      "mask_equals_changed_pixels": true,
+      "changed_pixels": 16
+    },
+    {
+      "id": "LUM-T11-C-12",
+      "geometry": true,
+      "reconstruction_exact": true,
+      "mask_inside_unpowered": true,
+      "mask_equals_changed_pixels": true,
+      "changed_pixels": 4
+    },
+    {
+      "id": "LUM-T11-C-13",
+      "geometry": true,
+      "reconstruction_exact": true,
+      "mask_inside_unpowered": true,
+      "mask_equals_changed_pixels": true,
+      "changed_pixels": 8
+    },
+    {
+      "id": "LUM-T11-C-14",
+      "geometry": true,
+      "reconstruction_exact": true,
+      "mask_inside_unpowered": true,
+      "mask_equals_changed_pixels": true,
+      "changed_pixels": 13
+    },
+    {
+      "id": "LUM-T11-C-15",
+      "geometry": true,
+      "reconstruction_exact": true,
+      "mask_inside_unpowered": true,
+      "mask_equals_changed_pixels": true,
+      "changed_pixels": 16
+    },
+    {
+      "id": "LUM-T11-D-00",
+      "geometry": true,
+      "reconstruction_exact": true,
+      "mask_inside_unpowered": true,
+      "mask_equals_changed_pixels": true,
+      "changed_pixels": 64
+    },
+    {
+      "id": "LUM-T11-D-01",
+      "geometry": true,
+      "reconstruction_exact": true,
+      "mask_inside_unpowered": true,
+      "mask_equals_changed_pixels": true,
+      "changed_pixels": 52
+    },
+    {
+      "id": "LUM-T11-D-02",
+      "geometry": true,
+      "reconstruction_exact": true,
+      "mask_inside_unpowered": true,
+      "mask_equals_changed_pixels": true,
+      "changed_pixels": 94
+    },
+    {
+      "id": "LUM-T11-D-03",
+      "geometry": true,
+      "reconstruction_exact": true,
+      "mask_inside_unpowered": true,
+      "mask_equals_changed_pixels": true,
+      "changed_pixels": 118
+    },
+    {
+      "id": "LUM-T11-D-04",
+      "geometry": true,
+      "reconstruction_exact": true,
+      "mask_inside_unpowered": true,
+      "mask_equals_changed_pixels": true,
+      "changed_pixels": 35
+    },
+    {
+      "id": "LUM-T11-D-05",
+      "geometry": true,
+      "reconstruction_exact": true,
+      "mask_inside_unpowered": true,
+      "mask_equals_changed_pixels": true,
+      "changed_pixels": 97
+    },
+    {
+      "id": "LUM-T11-D-06",
+      "geometry": true,
+      "reconstruction_exact": true,
+      "mask_inside_unpowered": true,
+      "mask_equals_changed_pixels": true,
+      "changed_pixels": 28
+    },
+    {
+      "id": "LUM-T11-D-07",
+      "geometry": true,
+      "reconstruction_exact": true,
+      "mask_inside_unpowered": true,
+      "mask_equals_changed_pixels": true,
+      "changed_pixels": 18
+    },
+    {
+      "id": "LUM-INT-01",
+      "geometry": true,
+      "reconstruction_exact": true,
+      "mask_inside_unpowered": true,
+      "mask_equals_changed_pixels": true,
+      "changed_pixels": 32
+    },
+    {
+      "id": "LUM-INT-02",
+      "geometry": true,
+      "reconstruction_exact": true,
+      "mask_inside_unpowered": true,
+      "mask_equals_changed_pixels": true,
+      "changed_pixels": 80
+    },
+    {
+      "id": "LUM-INT-03",
+      "geometry": true,
+      "reconstruction_exact": true,
+      "mask_inside_unpowered": true,
+      "mask_equals_changed_pixels": true,
+      "changed_pixels": 73
+    },
+    {
+      "id": "LUM-INT-04",
+      "geometry": true,
+      "reconstruction_exact": true,
+      "mask_inside_unpowered": true,
+      "mask_equals_changed_pixels": true,
+      "changed_pixels": 292
+    },
+    {
+      "id": "LUM-INT-05",
+      "geometry": true,
+      "reconstruction_exact": true,
+      "mask_inside_unpowered": true,
+      "mask_equals_changed_pixels": true,
+      "changed_pixels": 61
+    },
+    {
+      "id": "LUM-INT-06",
+      "geometry": true,
+      "reconstruction_exact": true,
+      "mask_inside_unpowered": true,
+      "mask_equals_changed_pixels": true,
+      "changed_pixels": 85
+    }
+  ],
+  "emissive_states": [
+    {
+      "id": "LUM-T11-A-00",
+      "state": "powered",
+      "inside": true,
+      "matches_state": true,
+      "pixels": 60
+    },
+    {
+      "id": "LUM-T11-A-01",
+      "state": "powered",
+      "inside": true,
+      "matches_state": true,
+      "pixels": 14
+    },
+    {
+      "id": "LUM-T11-A-02",
+      "state": "powered",
+      "inside": true,
+      "matches_state": true,
+      "pixels": 16
+    },
+    {
+      "id": "LUM-T11-A-03",
+      "state": "powered",
+      "inside": true,
+      "matches_state": true,
+      "pixels": 17
+    },
+    {
+      "id": "LUM-T11-A-04",
+      "state": "powered",
+      "inside": true,
+      "matches_state": true,
+      "pixels": 20
+    },
+    {
+      "id": "LUM-T11-A-04",
+      "state": "activated",
+      "inside": true,
+      "matches_state": true,
+      "pixels": 20
+    },
+    {
+      "id": "LUM-T11-A-05",
+      "state": "powered",
+      "inside": true,
+      "matches_state": true,
+      "pixels": 24
+    },
+    {
+      "id": "LUM-T11-A-05",
+      "state": "activated",
+      "inside": true,
+      "matches_state": true,
+      "pixels": 24
+    },
+    {
+      "id": "LUM-T11-A-06",
+      "state": "powered",
+      "inside": true,
+      "matches_state": true,
+      "pixels": 88
+    },
+    {
+      "id": "LUM-T11-A-07",
+      "state": "powered",
+      "inside": true,
+      "matches_state": true,
+      "pixels": 17
+    },
+    {
+      "id": "LUM-T11-A-08",
+      "state": "powered",
+      "inside": true,
+      "matches_state": true,
+      "pixels": 24
+    },
+    {
+      "id": "LUM-T11-A-09",
+      "state": "powered",
+      "inside": true,
+      "matches_state": true,
+      "pixels": 32
+    },
+    {
+      "id": "LUM-T11-A-10",
+      "state": "powered",
+      "inside": true,
+      "matches_state": true,
+      "pixels": 68
+    },
+    {
+      "id": "LUM-T11-A-11",
+      "state": "powered",
+      "inside": true,
+      "matches_state": true,
+      "pixels": 40
+    },
+    {
+      "id": "LUM-T11-A-12",
+      "state": "powered",
+      "inside": true,
+      "matches_state": true,
+      "pixels": 32
+    },
+    {
+      "id": "LUM-T11-A-13",
+      "state": "powered",
+      "inside": true,
+      "matches_state": true,
+      "pixels": 24
+    },
+    {
+      "id": "LUM-T11-A-14",
+      "state": "powered",
+      "inside": true,
+      "matches_state": true,
+      "pixels": 24
+    },
+    {
+      "id": "LUM-T11-A-15",
+      "state": "powered",
+      "inside": true,
+      "matches_state": true,
+      "pixels": 4
+    },
+    {
+      "id": "LUM-T11-B-00",
+      "state": "powered",
+      "inside": true,
+      "matches_state": true,
+      "pixels": 16
+    },
+    {
+      "id": "LUM-T11-B-01",
+      "state": "powered",
+      "inside": true,
+      "matches_state": true,
+      "pixels": 16
+    },
+    {
+      "id": "LUM-T11-B-02",
+      "state": "powered",
+      "inside": true,
+      "matches_state": true,
+      "pixels": 16
+    },
+    {
+      "id": "LUM-T11-B-03",
+      "state": "powered",
+      "inside": true,
+      "matches_state": true,
+      "pixels": 16
+    },
+    {
+      "id": "LUM-T11-B-04",
+      "state": "powered",
+      "inside": true,
+      "matches_state": true,
+      "pixels": 49
+    },
+    {
+      "id": "LUM-T11-B-05",
+      "state": "powered",
+      "inside": true,
+      "matches_state": true,
+      "pixels": 24
+    },
+    {
+      "id": "LUM-T11-B-06",
+      "state": "powered",
+      "inside": true,
+      "matches_state": true,
+      "pixels": 29
+    },
+    {
+      "id": "LUM-T11-B-07",
+      "state": "powered",
+      "inside": true,
+      "matches_state": true,
+      "pixels": 24
+    },
+    {
+      "id": "LUM-T11-B-08",
+      "state": "powered",
+      "inside": true,
+      "matches_state": true,
+      "pixels": 40
+    },
+    {
+      "id": "LUM-T11-B-09",
+      "state": "powered",
+      "inside": true,
+      "matches_state": true,
+      "pixels": 40
+    },
+    {
+      "id": "LUM-T11-B-10",
+      "state": "powered",
+      "inside": true,
+      "matches_state": true,
+      "pixels": 24
+    },
+    {
+      "id": "LUM-T11-B-11",
+      "state": "powered",
+      "inside": true,
+      "matches_state": true,
+      "pixels": 49
+    },
+    {
+      "id": "LUM-T11-B-12",
+      "state": "powered",
+      "inside": true,
+      "matches_state": true,
+      "pixels": 24
+    },
+    {
+      "id": "LUM-T11-B-13",
+      "state": "powered",
+      "inside": true,
+      "matches_state": true,
+      "pixels": 24
+    },
+    {
+      "id": "LUM-T11-B-14",
+      "state": "powered",
+      "inside": true,
+      "matches_state": true,
+      "pixels": 24
+    },
+    {
+      "id": "LUM-T11-B-15",
+      "state": "powered",
+      "inside": true,
+      "matches_state": true,
+      "pixels": 24
+    },
+    {
+      "id": "LUM-T11-C-00",
+      "state": "powered",
+      "inside": true,
+      "matches_state": true,
+      "pixels": 4
+    },
+    {
+      "id": "LUM-T11-C-01",
+      "state": "powered",
+      "inside": true,
+      "matches_state": true,
+      "pixels": 16
+    },
+    {
+      "id": "LUM-T11-C-02",
+      "state": "powered",
+      "inside": true,
+      "matches_state": true,
+      "pixels": 4
+    },
+    {
+      "id": "LUM-T11-C-03",
+      "state": "powered",
+      "inside": true,
+      "matches_state": true,
+      "pixels": 16
+    },
+    {
+      "id": "LUM-T11-C-04",
+      "state": "powered",
+      "inside": true,
+      "matches_state": true,
+      "pixels": 6
+    },
+    {
+      "id": "LUM-T11-C-05",
+      "state": "powered",
+      "inside": true,
+      "matches_state": true,
+      "pixels": 6
+    },
+    {
+      "id": "LUM-T11-C-06",
+      "state": "powered",
+      "inside": true,
+      "matches_state": true,
+      "pixels": 6
+    },
+    {
+      "id": "LUM-T11-C-07",
+      "state": "powered",
+      "inside": true,
+      "matches_state": true,
+      "pixels": 16
+    },
+    {
+      "id": "LUM-T11-C-08",
+      "state": "powered",
+      "inside": true,
+      "matches_state": true,
+      "pixels": 44
+    },
+    {
+      "id": "LUM-T11-C-09",
+      "state": "powered",
+      "inside": true,
+      "matches_state": true,
+      "pixels": 16
+    },
+    {
+      "id": "LUM-T11-C-10",
+      "state": "powered",
+      "inside": true,
+      "matches_state": true,
+      "pixels": 16
+    },
+    {
+      "id": "LUM-T11-C-11",
+      "state": "powered",
+      "inside": true,
+      "matches_state": true,
+      "pixels": 16
+    },
+    {
+      "id": "LUM-T11-C-12",
+      "state": "powered",
+      "inside": true,
+      "matches_state": true,
+      "pixels": 4
+    },
+    {
+      "id": "LUM-T11-C-13",
+      "state": "powered",
+      "inside": true,
+      "matches_state": true,
+      "pixels": 8
+    },
+    {
+      "id": "LUM-T11-C-14",
+      "state": "powered",
+      "inside": true,
+      "matches_state": true,
+      "pixels": 13
+    },
+    {
+      "id": "LUM-T11-C-15",
+      "state": "powered",
+      "inside": true,
+      "matches_state": true,
+      "pixels": 16
+    },
+    {
+      "id": "LUM-T11-D-00",
+      "state": "powered",
+      "inside": true,
+      "matches_state": true,
+      "pixels": 64
+    },
+    {
+      "id": "LUM-T11-D-00",
+      "state": "activated",
+      "inside": true,
+      "matches_state": true,
+      "pixels": 56
+    },
+    {
+      "id": "LUM-T11-D-01",
+      "state": "powered",
+      "inside": true,
+      "matches_state": true,
+      "pixels": 52
+    },
+    {
+      "id": "LUM-T11-D-02",
+      "state": "powered",
+      "inside": true,
+      "matches_state": true,
+      "pixels": 94
+    },
+    {
+      "id": "LUM-T11-D-03",
+      "state": "powered",
+      "inside": true,
+      "matches_state": true,
+      "pixels": 118
+    },
+    {
+      "id": "LUM-T11-D-04",
+      "state": "powered",
+      "inside": true,
+      "matches_state": true,
+      "pixels": 35
+    },
+    {
+      "id": "LUM-T11-D-05",
+      "state": "powered",
+      "inside": true,
+      "matches_state": true,
+      "pixels": 97
+    },
+    {
+      "id": "LUM-T11-D-06",
+      "state": "powered",
+      "inside": true,
+      "matches_state": true,
+      "pixels": 28
+    },
+    {
+      "id": "LUM-T11-D-07",
+      "state": "powered",
+      "inside": true,
+      "matches_state": true,
+      "pixels": 18
+    },
+    {
+      "id": "LUM-INT-01",
+      "state": "powered",
+      "inside": true,
+      "matches_state": true,
+      "pixels": 32
+    },
+    {
+      "id": "LUM-INT-01",
+      "state": "emp-affected",
+      "inside": true,
+      "matches_state": true,
+      "pixels": 24
+    },
+    {
+      "id": "LUM-INT-01",
+      "state": "open",
+      "inside": true,
+      "matches_state": true,
+      "pixels": 32
+    },
+    {
+      "id": "LUM-INT-02",
+      "state": "powered",
+      "inside": true,
+      "matches_state": true,
+      "pixels": 80
+    },
+    {
+      "id": "LUM-INT-02",
+      "state": "interrupted",
+      "inside": true,
+      "matches_state": true,
+      "pixels": 32
+    },
+    {
+      "id": "LUM-INT-02",
+      "state": "active",
+      "inside": true,
+      "matches_state": true,
+      "pixels": 260
+    },
+    {
+      "id": "LUM-INT-03",
+      "state": "powered",
+      "inside": true,
+      "matches_state": true,
+      "pixels": 73
+    },
+    {
+      "id": "LUM-INT-03",
+      "state": "processing",
+      "inside": true,
+      "matches_state": true,
+      "pixels": 58
+    },
+    {
+      "id": "LUM-INT-03",
+      "state": "success",
+      "inside": true,
+      "matches_state": true,
+      "pixels": 62
+    },
+    {
+      "id": "LUM-INT-03",
+      "state": "failure",
+      "inside": true,
+      "matches_state": true,
+      "pixels": 67
+    },
+    {
+      "id": "LUM-INT-04",
+      "state": "powered",
+      "inside": true,
+      "matches_state": true,
+      "pixels": 292
+    },
+    {
+      "id": "LUM-INT-05",
+      "state": "powered",
+      "inside": true,
+      "matches_state": true,
+      "pixels": 61
+    },
+    {
+      "id": "LUM-INT-05",
+      "state": "locked",
+      "inside": true,
+      "matches_state": true,
+      "pixels": 83
+    },
+    {
+      "id": "LUM-INT-05",
+      "state": "active",
+      "inside": true,
+      "matches_state": true,
+      "pixels": 61
+    },
+    {
+      "id": "LUM-INT-06",
+      "state": "powered",
+      "inside": true,
+      "matches_state": true,
+      "pixels": 85
+    },
+    {
+      "id": "LUM-INT-06",
+      "state": "used",
+      "inside": true,
+      "matches_state": true,
+      "pixels": 72
+    }
+  ],
+  "animation_checks": [
+    {
+      "id": "checkpoint_activation",
+      "frames": 5,
+      "size": [
+        64,
+        64
+      ],
+      "sheet_size": [
+        320,
+        64
+      ],
+      "exact_crops": true,
+      "alpha_equal": true,
+      "anchor": [
+        32,
+        61
+      ],
+      "order_verified": true
+    },
+    {
+      "id": "terminal_processing",
+      "frames": 4,
+      "size": [
+        64,
+        96
+      ],
+      "sheet_size": [
+        256,
+        96
+      ],
+      "exact_crops": true,
+      "alpha_equal": true,
+      "anchor": [
+        32,
+        92
+      ],
+      "order_verified": true
+    },
+    {
+      "id": "gate_opening",
+      "frames": 6,
+      "size": [
+        96,
+        64
+      ],
+      "sheet_size": [
+        576,
+        64
+      ],
+      "exact_crops": true,
+      "alpha_equal": false,
+      "anchor": [
+        48,
+        59
+      ],
+      "order_verified": true
+    },
+    {
+      "id": "emp_disruption",
+      "frames": 5,
+      "size": [
+        96,
+        64
+      ],
+      "sheet_size": [
+        480,
+        64
+      ],
+      "exact_crops": true,
+      "alpha_equal": true,
+      "anchor": [
+        48,
+        59
+      ],
+      "order_verified": true
+    },
+    {
+      "id": "collectible_indicator",
+      "frames": 4,
+      "size": [
+        32,
+        32
+      ],
+      "sheet_size": [
+        128,
+        32
+      ],
+      "exact_crops": true,
+      "alpha_equal": true,
+      "anchor": [
+        16,
+        27
+      ],
+      "order_verified": true
+    }
+  ],
+  "reuse": [
+    {
+      "resource": "A-00",
+      "source": "LUM-T07-B05/B04",
+      "method": "reutilização integral do terminal público como candidato de acesso"
+    },
+    {
+      "resource": "D-01",
+      "source": "LUM-T09-C12",
+      "method": "reutilização integral de equipamento compatível; função de interação proposta"
+    },
+    {
+      "resource": "D-03",
+      "source": "LUM-T09-C04",
+      "method": "reutilização integral de equipamento compatível; função de interação proposta"
+    },
+    {
+      "resource": "LUM-INT-02",
+      "source": "LUM-T11-B08/B09",
+      "method": "emissor/receptor nativos; campo separado"
+    },
+    {
+      "resource": "LUM-INT-06",
+      "source": "LUM-T11-C14",
+      "method": "módulo de melhoria reutilizado"
+    }
+  ],
+  "prior_zips_before": {
+    "BLACKOUT_LUM-T07_v1.0.zip": "0584143903ff7a5c61cd015a60d0b388572b1adc752e816ae634beab70251635",
+    "BLACKOUT_LUM-T08_v1.0.zip": "07c109fba8d989fdfba431d1e1cba8f248d4a15723f8a7d4d6e99d125baec967",
+    "BLACKOUT_LUM-T03_v1.0.zip": "f32ea8ea79e164f27d50057de5d71c58c5d73c4713a9ec5aa25e54ac8b44e843",
+    "BLACKOUT_LUM-T09_v1.0.zip": "b86161b63e2e6ded3a6fb735f7256d9cf9b66b066a8e9152ab3b41ecc80bca76",
+    "BLACKOUT_LUM-T01_v1.0.zip": "9fd8c36b4610dfb433c9eb15242aaac837682bdd2df824f8fba55afcd49c7a54",
+    "BLACKOUT_LUM-T02_v1.0.zip": "fe73feeb2fdeef75cf643b4e255a5eed5b12fa627fa03a29f9f3b2343fe213dc",
+    "BLACKOUT_LUM-T04_v1.0.zip": "3bc3240977fa09bf54f5f0bf9d341564fbe11eb5a28db337936ae7399f36f268",
+    "BLACKOUT_LUM-T05_v1.0.zip": "2369371ee7ed345578366fa19aea31f5dbbaada13365bb1278af13839ce87f7f",
+    "BLACKOUT_LUM-T10_v1.0.zip": "1006d093dc5b3f414ddc1cebba5ed3725dd33b38272631f6a5cc8f5d89f48f7d",
+    "BLACKOUT_LUM-T02-C01_v1.0.zip": "6573b19af1021001a829d143ff7ee2a7f5b6735a61e166cc0b31d36767dcd6f9",
+    "BLACKOUT_LUM-T06_v1.0.zip": "0e5ea062de4a36a2358e66eeec20339f3ce32b0b6a232fcac0d5760c89801586"
+  },
+  "prior_atlases_before": {
+    "LUM-T06/art/lumen/LUM-T06/atlas/lumen_t06_extras_atlas.png": "0e4c18922e88e65119b8401d3af18602a9ca202a91a68197943b4168c582bf23",
+    "LUM-T09/art/lumen/LUM-T09/atlas/lumen_industrial_pipes_09a_atlas.png": "1042c10fb66527c363b2456a7a8f68c47707a9f230dc1d49385b448768b69393",
+    "LUM-T09/art/lumen/LUM-T09/atlas/lumen_industrial_fences_09b_atlas.png": "6548d520b7ba77a827c06bee53cc839624f3bd71212d9aff1cb05ebf50b672b1",
+    "LUM-T09/art/lumen/LUM-T09/atlas/lumen_energy_equipment_09c_atlas.png": "134fdd3cbab13c41a6e3aa7416edce42330f5eeaf3e10ea3ee45aaec9f7a37b7",
+    "LUM-T09/art/lumen/LUM-T09/atlas/lumen_logistics_09d_atlas.png": "936c7b2d20802be78d8b8a0565af14141cca646ed812f150061a64acf10294c1",
+    "LUM-T04/art/lumen/LUM-T04/atlas/lumen_doors_windows_04_atlas.png": "6c2725ebf71c94aeeedbc82906a72705e0e8588d09a01d788614528a94d9c4b4",
+    "LUM-T05/art/lumen/LUM-T05/atlas/lumen_roofs_05_atlas.png": "a3d7c2fc8988fc0d4e8b64df2ae334f3051cfba187c67a566327c6aad986f14d",
+    "LUM-T10/art/lumen/LUM-T10/atlas/lumen_ground_vegetation_10a_atlas.png": "7b1d5f4362357d6a0d61e7b24d2d6e4555e7817db8e7b1f624e8d8d3afdff50d",
+    "LUM-T10/art/lumen/LUM-T10/atlas/lumen_invasive_vegetation_10d_atlas.png": "57273e867e64acd6ba236be9f865ff9aa9a4a5896d77c274129c2a72744699ce",
+    "LUM-T10/art/lumen/LUM-T10/atlas/lumen_urban_plants_10b_atlas.png": "0a1fba7df939b702202139be2981c3623579ab5a64269b24c6e64962d9122b09",
+    "LUM-T10/art/lumen/LUM-T10/atlas/lumen_urban_trees_10c_atlas.png": "1cc9df0d82434ea33091e5c6bb8a3944976c321401fc62940039abefcc0d1a08",
+    "LUM-T08/art/lumen/LUM-T08/atlas/lumen_signs_08a_atlas.png": "8a975b7f09b7379a0bf86f495db885b346e53dcbe974ac981702b5114f0305a5",
+    "LUM-T08/art/lumen/LUM-T08/atlas/lumen_signage_08b_atlas.png": "37919da228b8d241e26b35e4fb4b4c6756a507bc4564cb24423ceefa740138eb",
+    "LUM-T08/art/lumen/LUM-T08/atlas/lumen_billboards_08d_atlas.png": "7b412c8a5261a781a67449fc40ad6fe23f9f0fa0840f03c6b96b119bb9562976",
+    "LUM-T08/art/lumen/LUM-T08/atlas/lumen_neon_08c_atlas.png": "abb565c91ef14bff77fedcdc4ad8a331d3f409190a14aadd3ba21a12e6a5ddd2",
+    "LUM-T07/art/lumen/LUM-T07/atlas/lumen_urban_props_07a_atlas.png": "4f2b00c495ceca02a85aa1cbc923919ad7a0c63d07d1f669af9cb6628629e619",
+    "LUM-T07/art/lumen/LUM-T07/atlas/lumen_urban_equipment_07b_atlas.png": "f691be1524e3855992bb93b71cd522873768b8b5fe2381a82ee1216c49e9529e",
+    "LUM-T07/art/lumen/LUM-T07/atlas/lumen_urban_tall_07c_atlas.png": "b5dd1bc10dc0833885fbbcd7871f2fd9a1852af7ce63e00a3586ff080fc03bdc"
+  },
+  "gate_emp_leaf_identical": true,
+  "barrier_field_segment_edges_exact": true,
+  "previous_zips_unchanged": true,
+  "previous_atlases_unchanged": true,
+  "png_count": 435,
+  "point_sources_count": 75,
+  "animation_frame_count": 24,
+  "main_palette": [
+    "#151522",
+    "#282335",
+    "#2b4b6b",
+    "#362e42",
+    "#36d7da",
+    "#43584d",
+    "#51445d",
+    "#5499a3",
+    "#76607d",
+    "#84ba83",
+    "#856941",
+    "#8c624b",
+    "#998ea2",
+    "#b8eff0",
+    "#c1e0b1",
+    "#c5bbc0",
+    "#c95966",
+    "#ddae44",
+    "#e44d9b",
+    "#ef9a94",
+    "#f4b4d4",
+    "#f4d35e"
+  ],
+  "new_colors": [],
+  "limitations": [
+    "Não houve acesso aos sprites/mapas do protótipo em execução; candidatos precisam de conferência de escala, regras e colisões.",
+    "Fachadas e terrenos anteriores disponíveis; cenas compostas offline, sem auditoria nova de encaixe do piso.",
+    "Animações locais, duração gráfica sugerida, sem teste de execução no motor.",
+    "Âncoras e footprints são sugestões; alguns centros de portões são transparentes.",
+    "Máscaras binárias são overlays de pixels luminosos, não mapas fotométricos.",
+    "Não foi avaliada legibilidade com personagem/HUD real.",
+    "As duas âncoras centrais do portão e da barreira ficam entre os pilares (transparência intencional); os apoios físicos são separados."
+  ],
+  "metadata_refs_verified": true,
+  "state_count": 205,
+  "anchors_opaque": 60
+}

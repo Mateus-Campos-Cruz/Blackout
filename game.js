@@ -142,7 +142,7 @@ function drawGraphicLayer(layer,x0,x1,y0,y1){
     ctx.globalAlpha*=layer.opacity;
     for(let y=y0;y<Math.min(y1,layer.height);y++)for(let x=x0;x<Math.min(x1,layer.width);x++){
       const id=layer.tiles[y][x];
-      if(id===null || (layer.name==='structures' && map.facadeCells?.has(y*map.width+x)))continue;
+      if(id===null || (layer.name==='structures' && map.facadeCells?.has(y*map.width+x)) || (layer.name==='details' && map.buildingCells?.has(y*map.width+x)))continue;
       let tile=graphics.catalog[id];
       if(layer.name==='terrain'&&game.gateOpen&&x===Math.floor(map.props.gate[0]+.5)&&y===Math.floor(map.props.gate[1]+.5)&&tile.id==='lumen')tile=graphics.gateFloor;
       ctx.drawImage(tile.image,tile.sx,tile.sy,tile.tw,tile.th,x*T,y*T,T,T);
@@ -152,7 +152,8 @@ function drawGraphicLayer(layer,x0,x1,y0,y1){
 // Reused queue entries avoid per-frame allocations. World-space anchors do not depend on camera or animation.
 const depthEntries=[],depthPool=[];
 function addDepth(type,x,y,anchor,rank,ref,camx,camy){
-  if(x<camx-128||x>camx+W+128||y<camy-128||y>camy+H+128)return;
+  if(ref&&['facade','building','urban'].includes(type)){if(x+ref.width/2<camx||x-ref.width/2>camx+W||y<camy||y-ref.height>camy+H)return;}
+  else if(x<camx-128||x>camx+W+128||y<camy-128||y>camy+H+128)return;
   const i=depthEntries.length,item=depthPool[i]||(depthPool[i]={});
   item.type=type;item.x=x;item.y=y;item.anchor=anchor;item.rank=rank;item.order=i;item.ref=ref;
   depthEntries.push(item);
@@ -178,13 +179,15 @@ add('switch',sw.x,sw.y,sw.y+16,0,null);
 if(!game.archive)add('archive',ar.x,ar.y,ar.y+8,0,null);
 add('exit',ex.x,ex.y,ex.y+17,0,null);
 if(!game.upgrades)add('cell',cell.x,cell.y,cell.y+6,0,null);
-for(const e of (map.entities||[]))if(e.type==='facade')add('facade',e.x,e.y,e.y,0,e);
+for(const e of (map.entities||[]))if(['facade','building','urban'].includes(e.type))add(e.type,e.x,e.y,e.y-(e.type==='urban'?e.groundOffset:0),0,e);
 for(const e of game.enemies)if(!e.dead)add('enemy',e.x,e.y,e.y+18,2,e);
 add('player',pl.x,pl.y,pl.y+22,3,pl);
 depthEntries.sort(compareDepth);
 for(const item of depthEntries){
   const x=item.x,y=item.y;
   switch(item.type){
+    case 'building':{const e=item.ref,left=(e.x-e.width/2)/T,top=(e.y-e.height)/T;for(const name of ['structures','details']){const layer=map.graphicLayers.find(l=>l.name===name);ctx.save();ctx.globalAlpha*=layer.opacity;for(let dy=0;dy<e.height/T;dy++)for(let dx=0;dx<e.width/T;dx++){const index=layer.tiles[top+dy][left+dx];if(index===null)continue;let tile=graphics.catalog[index];if(e.state==='on'&&tile.id==='lumen_openings_04'){const pair={4:5,9:11,14:3}[tile.localId];if(pair!==undefined&&!(e.preset==='LUM-BLD-02'&&dx===0&&dy===3))tile=graphics.catalog[map.urbanRefs.get(tile.id+':'+pair)];}ctx.drawImage(tile.image,tile.sx,tile.sy,tile.tw,tile.th,(left+dx)*T,(top+dy)*T,T,T);}ctx.restore();}const details=map.graphicLayers.find(l=>l.name==='details');const fix=(px,py,expectedId,expectedLocal,sourceId,sourceLocal,sx,sy)=>{const index=details.tiles[top+Math.floor(py/T)][left+Math.floor(px/T)];const original=graphics.catalog[index];if(!original||original.id!==expectedId||original.localId!==expectedLocal)return;const source=graphics.catalog[map.urbanRefs.get(sourceId+':'+sourceLocal)];ctx.save();ctx.globalAlpha*=details.opacity;ctx.drawImage(source.image,source.sx+sx,source.sy+sy,1,1,left*T+px,top*T+py,1,1);ctx.restore();};if(e.state==='off'){const patch={'LUM-BLD-01':[36,'lumen_building_extras_06',0],'LUM-BLD-05':[45,'lumen_roofs_05',15],'LUM-BLD-06':[77,'lumen_roofs_05',15]}[e.preset];if(patch)fix(111,patch[0],patch[1],patch[2],'lumen_facades_03',0,0,4);}if(e.state==='on'){const patches={'LUM-BLD-01':[[152,151,1]],'LUM-BLD-05':[[74,51,2],[84,51,2]]}[e.preset];if(patches)for(const [px,py,id] of patches)fix(px,py,'lumen_building_extras_06',id,'lumen_building_extras_06',4,22,11);}if(e.preset==='LUM-BLD-01'){ctx.fillStyle='#63d7e9';ctx.font='bold 12px monospace';ctx.fillText('OFICINA 9',left*T+20,top*T+e.height-40);}break;}
+    case 'urban':{const e=item.ref;let id=e.localId;if(e.atlasId==='lumen_urban_equipment_07b'&&[2,3,4,5].includes(id))id=(id<4?2:4)+(e.state==='on'?0:1);if(e.atlasId==='lumen_urban_tall_07c'&&[0,1,4,5].includes(id))id=(id<2?0:4)+(e.state==='on'?0:1);const tile=graphics.catalog[map.urbanRefs.get(e.atlasId+':'+id)];ctx.drawImage(tile.image,tile.sx,tile.sy,tile.tw,tile.th,e.x-e.width/2,e.y-e.height,e.width,e.height);break;}
     case 'facade':{const e=item.ref,layer=map.graphicLayers.find(l=>l.name==='structures'),left=(e.x-e.width/2)/T,row=(e.y-e.height)/T;ctx.save();ctx.globalAlpha*=layer.opacity;for(let n=0;n<e.width/T;n++){const tile=graphics.catalog[layer.tiles[row][left+n]];ctx.drawImage(tile.image,tile.sx,tile.sy,tile.tw,tile.th,(left+n)*T,row*T,T,T);}ctx.restore();break;}
     case 'tree':propTree(x,y);break;
     case 'crate':propBox(x,y);break;
@@ -245,7 +248,7 @@ async function boot(){
     const [imageRegistry,...loaded]=await Promise.all([manager.load(world.experimental===true?world.tilesets:world.imageTilesets),...allSpritePaths.map(loadImg)]);
     const preparedGraphics=prepareGraphics(world,imageRegistry);
     collision=preparedCollision;map=world.map;graphics=preparedGraphics;
-    if(map.entities){map.facadeCells=new Set();for(const e of map.entities.filter(e=>e.type==='facade')){const row=(e.y-e.height)/T,left=(e.x-e.width/2)/T;for(let n=0;n<e.width/T;n++)map.facadeCells.add(row*map.width+left+n);}map.depthOffsets=Object.create(null);for(const e of map.entities){const kind=e.type==='spawn'?'player':e.type;map.depthOffsets[kind+'|'+e.x.toFixed(5)+'|'+e.y.toFixed(5)]=e.depthOffset;}}
+    if(map.entities){map.facadeCells=new Set();map.buildingCells=new Set();for(const e of map.entities.filter(e=>e.type==='facade'||e.type==='building')){const row=(e.y-e.height)/T,left=(e.x-e.width/2)/T;for(let dy=0;dy<e.height/T;dy++)for(let n=0;n<e.width/T;n++){const key=(row+dy)*map.width+left+n;map.facadeCells.add(key);if(e.type==='building')map.buildingCells.add(key);}}map.urbanRefs=new Map(graphics.catalog.map((t,i)=>[t.id+':'+t.localId,i]));map.depthOffsets=Object.create(null);for(const e of map.entities){const kind=e.type==='spawn'?'player':e.type;map.depthOffsets[kind+'|'+e.x.toFixed(5)+'|'+e.y.toFixed(5)]=e.depthOffset;}}
     for(const [src,im] of loaded)assets[src]=im;
     tilesImage=imageRegistry.get('lumen');
     assets[world.imageUrl]=tilesImage;

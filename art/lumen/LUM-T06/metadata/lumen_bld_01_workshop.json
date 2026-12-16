@@ -1,0 +1,168 @@
+{
+  "id": "LUM-BLD-01",
+  "name": "Oficina de Matteo",
+  "width_px": 192,
+  "height_px": 160,
+  "width_tiles": 6,
+  "height_tiles": 5,
+  "origin_px": [
+    0,
+    0
+  ],
+  "anchor_suggested_px": [
+    96,
+    159
+  ],
+  "anchor_normalized": [
+    0.5,
+    0.99375
+  ],
+  "ground_footprint_suggested_px": {
+    "x": 0,
+    "y": 0,
+    "width": 192,
+    "height": 160
+  },
+  "ground_contact_front_y": 159,
+  "occlusion_visual_bounds_px": [
+    0,
+    0,
+    192,
+    160
+  ],
+  "collision_defined": false,
+  "components": [
+    "facade_base",
+    "openings",
+    "facade",
+    "roof",
+    "roof_details",
+    "emissive",
+    "powered",
+    "unpowered"
+  ],
+  "energy_states": [
+    "powered",
+    "unpowered"
+  ],
+  "composition_order": [
+    "roof",
+    "roof_details",
+    "facade",
+    "emissive (somente energizado)"
+  ],
+  "facade_alternative": [
+    "facade_base",
+    "openings"
+  ],
+  "source_roof_grid_T05": [
+    [
+      8,
+      4,
+      4,
+      4,
+      4,
+      9
+    ],
+    [
+      6,
+      0,
+      1,
+      0,
+      0,
+      7
+    ],
+    [
+      6,
+      0,
+      0,
+      0,
+      0,
+      7
+    ],
+    [
+      10,
+      5,
+      5,
+      5,
+      5,
+      11
+    ]
+  ],
+  "source_facade_T03": [
+    6,
+    1,
+    11,
+    1,
+    15,
+    7
+  ],
+  "source_openings_powered_T04": [
+    [
+      1,
+      4,
+      5
+    ],
+    [
+      2,
+      4,
+      3
+    ],
+    [
+      3,
+      4,
+      5
+    ]
+  ],
+  "source_openings_unpowered_T04": [
+    [
+      1,
+      4,
+      4
+    ],
+    [
+      2,
+      4,
+      14
+    ],
+    [
+      3,
+      4,
+      4
+    ]
+  ],
+  "source_roof_equipment_T05": [
+    [
+      1,
+      1,
+      12
+    ],
+    [
+      4,
+      2,
+      14
+    ]
+  ],
+  "exclusive_facade": [
+    [
+      4,
+      4,
+      "workshop_cables"
+    ],
+    [
+      0,
+      4,
+      "repair_panel"
+    ]
+  ],
+  "exclusive_roof": [
+    [
+      3,
+      1,
+      "antenna"
+    ]
+  ],
+  "energy_pixel_changes": 241,
+  "base_layer": "omitida: cobertura + fachada representam estrutura visual; área física apenas sugerida",
+  "notes": "Âncora e ocupação em planta propostas, não dados de colisão. Metal sem parapeitos próprios; fachada frontal de uma célula."
+}

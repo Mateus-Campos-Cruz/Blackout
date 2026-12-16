@@ -1,0 +1,29 @@
+{
+  "id": "terminal_processing",
+  "resourceId": "LUM-INT-03",
+  "frameSize": [
+    64,
+    96
+  ],
+  "frameCount": 4,
+  "frameOrder": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "frameDurationMsSuggested": 120,
+  "loop": true,
+  "anchor": [
+    32,
+    92
+  ],
+  "sheet": "animations/terminal_processing/spritesheet.png",
+  "frames": [
+    "animations/terminal_processing/frame_00.png",
+    "animations/terminal_processing/frame_01.png",
+    "animations/terminal_processing/frame_02.png",
+    "animations/terminal_processing/frame_03.png"
+  ],
+  "notes": "Ciclo de pontos; estrutura fixa. Estado processing estático é uma referência, não primeiro quadro obrigatório."
+}

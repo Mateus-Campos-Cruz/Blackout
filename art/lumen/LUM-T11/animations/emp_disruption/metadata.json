@@ -1,0 +1,31 @@
+{
+  "id": "emp_disruption",
+  "resourceId": "LUM-INT-01",
+  "frameSize": [
+    96,
+    64
+  ],
+  "frameCount": 5,
+  "frameOrder": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "frameDurationMsSuggested": 100,
+  "loop": false,
+  "anchor": [
+    48,
+    59
+  ],
+  "sheet": "animations/emp_disruption/spritesheet.png",
+  "frames": [
+    "animations/emp_disruption/frame_00.png",
+    "animations/emp_disruption/frame_01.png",
+    "animations/emp_disruption/frame_02.png",
+    "animations/emp_disruption/frame_03.png",
+    "animations/emp_disruption/frame_04.png"
+  ],
+  "notes": "Retorno visual ao estado fechado normal, sem alterar as folhas. Não define a duração do PEM."
+}

@@ -1,0 +1,31 @@
+{
+  "id": "checkpoint_activation",
+  "resourceId": "LUM-T11-D-00",
+  "frameSize": [
+    64,
+    64
+  ],
+  "frameCount": 5,
+  "frameOrder": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "frameDurationMsSuggested": 120,
+  "loop": false,
+  "anchor": [
+    32,
+    61
+  ],
+  "sheet": "animations/checkpoint_activation/spritesheet.png",
+  "frames": [
+    "animations/checkpoint_activation/frame_00.png",
+    "animations/checkpoint_activation/frame_01.png",
+    "animations/checkpoint_activation/frame_02.png",
+    "animations/checkpoint_activation/frame_03.png",
+    "animations/checkpoint_activation/frame_04.png"
+  ],
+  "notes": "Inativo → indicadores progressivos → ativado. Tempo gráfico apenas."
+}

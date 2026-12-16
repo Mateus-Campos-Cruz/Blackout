@@ -1,0 +1,155 @@
+[
+  {
+    "id": "checkpoint_activation",
+    "resourceId": "LUM-T11-D-00",
+    "frameSize": [
+      64,
+      64
+    ],
+    "frameCount": 5,
+    "frameOrder": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "frameDurationMsSuggested": 120,
+    "loop": false,
+    "anchor": [
+      32,
+      61
+    ],
+    "sheet": "animations/checkpoint_activation/spritesheet.png",
+    "frames": [
+      "animations/checkpoint_activation/frame_00.png",
+      "animations/checkpoint_activation/frame_01.png",
+      "animations/checkpoint_activation/frame_02.png",
+      "animations/checkpoint_activation/frame_03.png",
+      "animations/checkpoint_activation/frame_04.png"
+    ],
+    "notes": "Inativo → indicadores progressivos → ativado. Tempo gráfico apenas."
+  },
+  {
+    "id": "terminal_processing",
+    "resourceId": "LUM-INT-03",
+    "frameSize": [
+      64,
+      96
+    ],
+    "frameCount": 4,
+    "frameOrder": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "frameDurationMsSuggested": 120,
+    "loop": true,
+    "anchor": [
+      32,
+      92
+    ],
+    "sheet": "animations/terminal_processing/spritesheet.png",
+    "frames": [
+      "animations/terminal_processing/frame_00.png",
+      "animations/terminal_processing/frame_01.png",
+      "animations/terminal_processing/frame_02.png",
+      "animations/terminal_processing/frame_03.png"
+    ],
+    "notes": "Ciclo de pontos; estrutura fixa. Estado processing estático é uma referência, não primeiro quadro obrigatório."
+  },
+  {
+    "id": "gate_opening",
+    "resourceId": "LUM-INT-01",
+    "frameSize": [
+      96,
+      64
+    ],
+    "frameCount": 6,
+    "frameOrder": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "frameDurationMsSuggested": 95,
+    "loop": false,
+    "anchor": [
+      48,
+      59
+    ],
+    "sheet": "animations/gate_opening/spritesheet.png",
+    "frames": [
+      "animations/gate_opening/frame_00.png",
+      "animations/gate_opening/frame_01.png",
+      "animations/gate_opening/frame_02.png",
+      "animations/gate_opening/frame_03.png",
+      "animations/gate_opening/frame_04.png",
+      "animations/gate_opening/frame_05.png"
+    ],
+    "notes": "Folhas deslizam para trás dos pilares; colisão não definida pela animação."
+  },
+  {
+    "id": "emp_disruption",
+    "resourceId": "LUM-INT-01",
+    "frameSize": [
+      96,
+      64
+    ],
+    "frameCount": 5,
+    "frameOrder": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "frameDurationMsSuggested": 100,
+    "loop": false,
+    "anchor": [
+      48,
+      59
+    ],
+    "sheet": "animations/emp_disruption/spritesheet.png",
+    "frames": [
+      "animations/emp_disruption/frame_00.png",
+      "animations/emp_disruption/frame_01.png",
+      "animations/emp_disruption/frame_02.png",
+      "animations/emp_disruption/frame_03.png",
+      "animations/emp_disruption/frame_04.png"
+    ],
+    "notes": "Retorno visual ao estado fechado normal, sem alterar as folhas. Não define a duração do PEM."
+  },
+  {
+    "id": "collectible_indicator",
+    "resourceId": "LUM-T11-C-14",
+    "frameSize": [
+      32,
+      32
+    ],
+    "frameCount": 4,
+    "frameOrder": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "frameDurationMsSuggested": 140,
+    "loop": true,
+    "anchor": [
+      16,
+      27
+    ],
+    "sheet": "animations/collectible_indicator/spritesheet.png",
+    "frames": [
+      "animations/collectible_indicator/frame_00.png",
+      "animations/collectible_indicator/frame_01.png",
+      "animations/collectible_indicator/frame_02.png",
+      "animations/collectible_indicator/frame_03.png"
+    ],
+    "notes": "Pulso de cor local no módulo; silhueta fixa."
+  }
+]

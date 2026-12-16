@@ -1,0 +1,130 @@
+{
+  "id": "LUM-BLD-02",
+  "name": "Residência urbana",
+  "width_px": 128,
+  "height_px": 128,
+  "width_tiles": 4,
+  "height_tiles": 4,
+  "origin_px": [
+    0,
+    0
+  ],
+  "anchor_suggested_px": [
+    64,
+    127
+  ],
+  "anchor_normalized": [
+    0.5,
+    0.9921875
+  ],
+  "ground_footprint_suggested_px": {
+    "x": 0,
+    "y": 0,
+    "width": 128,
+    "height": 128
+  },
+  "ground_contact_front_y": 127,
+  "occlusion_visual_bounds_px": [
+    0,
+    0,
+    128,
+    128
+  ],
+  "collision_defined": false,
+  "components": [
+    "facade_base",
+    "openings",
+    "facade",
+    "roof",
+    "roof_details",
+    "emissive",
+    "powered",
+    "unpowered"
+  ],
+  "energy_states": [
+    "powered",
+    "unpowered"
+  ],
+  "composition_order": [
+    "roof",
+    "roof_details",
+    "facade",
+    "emissive (somente energizado)"
+  ],
+  "facade_alternative": [
+    "facade_base",
+    "openings"
+  ],
+  "source_roof_grid_T05": [
+    [
+      8,
+      4,
+      4,
+      9
+    ],
+    [
+      6,
+      0,
+      0,
+      7
+    ],
+    [
+      10,
+      5,
+      5,
+      11
+    ]
+  ],
+  "source_facade_T03": [
+    6,
+    0,
+    1,
+    7
+  ],
+  "source_openings_powered_T04": [
+    [
+      0,
+      3,
+      4
+    ],
+    [
+      1,
+      3,
+      0
+    ],
+    [
+      2,
+      3,
+      5
+    ]
+  ],
+  "source_openings_unpowered_T04": [
+    [
+      0,
+      3,
+      4
+    ],
+    [
+      1,
+      3,
+      0
+    ],
+    [
+      2,
+      3,
+      4
+    ]
+  ],
+  "source_roof_equipment_T05": [
+    [
+      1,
+      1,
+      12
+    ]
+  ],
+  "exclusive_facade": [],
+  "exclusive_roof": [],
+  "energy_pixel_changes": 117,
+  "base_layer": "omitida: cobertura + fachada representam estrutura visual; área física apenas sugerida",
+  "notes": "Âncora e ocupação em planta propostas, não dados de colisão. Metal sem parapeitos próprios; fachada frontal de uma célula."
+}

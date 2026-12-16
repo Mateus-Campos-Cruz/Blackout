@@ -1,0 +1,37 @@
+BLACKOUT — LUM-T03 v1.0 | Paredes e Fachadas
+
+Atlas: lumen_facades_03.png; PNG RGBA, 128x128, 4x4, 32x32, margem 0, espaçamento 0.
+Produção raster nativa, sem interpolação. Paleta: cores opacas existentes nos três atlas anteriores.
+Orientação: fachada frontal ortogonal, faixa de 32 px com coroamento e rodapé.
+Camada sugerida: structures; colisão independente; não usar rotações GID.
+Conexão: qualquer borda direita fechada conecta à esquerda fechada, com 32/32 pixels RGBA iguais.
+06 tem lado esquerdo aberto e 07 lado direito aberto, com transparência binária; use nas extremidades da faixa.
+08/09 representam reentrâncias frontais, não cantos côncavos em planta; não são peças de autotile de edifícios completos.
+Não há telhados ou paredes laterais; empilhamento vertical não foi previsto.
+Demonstrações: montagem com os tiles anteriores e LUM-T03, sem objetos externos.
+Teste: 225/225 pares horizontais fechados; recortes e canal alfa conferidos.
+Tiled e Canvas 2D não executados. Aprovação artística pendente.
+Atlas anteriores lidos, não modificados. Nenhum código ou mapa oficial alterado.
+
+Inventário (índice local):
+00 — residential_a
+01 — residential_b
+02 — commercial_a
+03 — commercial_b
+04 — industrial_a
+05 — industrial_b
+06 — outer_left
+07 — outer_right
+08 — inner_left
+09 — inner_right
+10 — dark_window
+11 — technical_vent
+12 — closed_door
+13 — shop_window
+14 — damaged_wall
+15 — cyberpunk_accent
+
+Hashes de referência:
+7967396b2e6ba1aced5d44e1c1286f8c1a63049273a322af6a241a96dc166cf2  LUM-T01/lumen_terrain_01.png
+e7d2f243177333355d661bd4c14420f56efa044f279c0a9b845e25a53c846dad  LUM-T02/lumen_terrain_02.png
+7f1e126e87a5e0dda4d0ef6d8c95fbe77afe61d6d93b31cf0261db318b212d1a  LUM-T02-C01/lumen_terrain_02_completion.png

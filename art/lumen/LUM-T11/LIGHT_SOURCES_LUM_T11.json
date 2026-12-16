@@ -1,0 +1,902 @@
+[
+  {
+    "resourceId": "LUM-T11-A-00",
+    "state": "powered",
+    "point": [
+      15,
+      12
+    ],
+    "color": "#2b4b6b",
+    "relativeIntensitySuggested": 0.3,
+    "radiusPxSuggested": 24,
+    "mask": "emissive/LUM-T11-A/lumen_interactive_terminals_11a_00_emissive.png"
+  },
+  {
+    "resourceId": "LUM-T11-A-01",
+    "state": "powered",
+    "point": [
+      15,
+      15
+    ],
+    "color": "#36d7da",
+    "relativeIntensitySuggested": 0.3,
+    "radiusPxSuggested": 24,
+    "mask": "emissive/LUM-T11-A/lumen_interactive_terminals_11a_01_emissive.png"
+  },
+  {
+    "resourceId": "LUM-T11-A-02",
+    "state": "powered",
+    "point": [
+      16,
+      16
+    ],
+    "color": "#36d7da",
+    "relativeIntensitySuggested": 0.3,
+    "radiusPxSuggested": 24,
+    "mask": "emissive/LUM-T11-A/lumen_interactive_terminals_11a_02_emissive.png"
+  },
+  {
+    "resourceId": "LUM-T11-A-03",
+    "state": "powered",
+    "point": [
+      15,
+      15
+    ],
+    "color": "#36d7da",
+    "relativeIntensitySuggested": 0.3,
+    "radiusPxSuggested": 24,
+    "mask": "emissive/LUM-T11-A/lumen_interactive_terminals_11a_03_emissive.png"
+  },
+  {
+    "resourceId": "LUM-T11-A-04",
+    "state": "powered",
+    "point": [
+      15,
+      23
+    ],
+    "color": "#b8eff0",
+    "relativeIntensitySuggested": 0.3,
+    "radiusPxSuggested": 24,
+    "mask": "emissive/LUM-T11-A/lumen_interactive_terminals_11a_04_emissive.png"
+  },
+  {
+    "resourceId": "LUM-T11-A-04",
+    "state": "activated",
+    "point": [
+      15,
+      23
+    ],
+    "color": "#84ba83",
+    "relativeIntensitySuggested": 0.3,
+    "radiusPxSuggested": 24,
+    "mask": "emissive/LUM-T11-A/lumen_interactive_terminals_11a_04_activated_emissive.png"
+  },
+  {
+    "resourceId": "LUM-T11-A-05",
+    "state": "powered",
+    "point": [
+      15,
+      25
+    ],
+    "color": "#f4d35e",
+    "relativeIntensitySuggested": 0.3,
+    "radiusPxSuggested": 24,
+    "mask": "emissive/LUM-T11-A/lumen_interactive_terminals_11a_05_emissive.png"
+  },
+  {
+    "resourceId": "LUM-T11-A-05",
+    "state": "activated",
+    "point": [
+      15,
+      25
+    ],
+    "color": "#84ba83",
+    "relativeIntensitySuggested": 0.3,
+    "radiusPxSuggested": 24,
+    "mask": "emissive/LUM-T11-A/lumen_interactive_terminals_11a_05_activated_emissive.png"
+  },
+  {
+    "resourceId": "LUM-T11-A-06",
+    "state": "powered",
+    "point": [
+      15,
+      16
+    ],
+    "color": "#c95966",
+    "relativeIntensitySuggested": 0.3,
+    "radiusPxSuggested": 24,
+    "mask": "emissive/LUM-T11-A/lumen_interactive_terminals_11a_06_emissive.png"
+  },
+  {
+    "resourceId": "LUM-T11-A-07",
+    "state": "powered",
+    "point": [
+      17,
+      15
+    ],
+    "color": "#36d7da",
+    "relativeIntensitySuggested": 0.3,
+    "radiusPxSuggested": 24,
+    "mask": "emissive/LUM-T11-A/lumen_interactive_terminals_11a_07_emissive.png"
+  },
+  {
+    "resourceId": "LUM-T11-A-08",
+    "state": "powered",
+    "point": [
+      15,
+      23
+    ],
+    "color": "#b8eff0",
+    "relativeIntensitySuggested": 0.3,
+    "radiusPxSuggested": 24,
+    "mask": "emissive/LUM-T11-A/lumen_interactive_terminals_11a_08_emissive.png"
+  },
+  {
+    "resourceId": "LUM-T11-A-09",
+    "state": "powered",
+    "point": [
+      15,
+      23
+    ],
+    "color": "#c1e0b1",
+    "relativeIntensitySuggested": 0.3,
+    "radiusPxSuggested": 24,
+    "mask": "emissive/LUM-T11-A/lumen_interactive_terminals_11a_09_emissive.png"
+  },
+  {
+    "resourceId": "LUM-T11-A-10",
+    "state": "powered",
+    "point": [
+      15,
+      14
+    ],
+    "color": "#36d7da",
+    "relativeIntensitySuggested": 0.3,
+    "radiusPxSuggested": 24,
+    "mask": "emissive/LUM-T11-A/lumen_interactive_terminals_11a_10_emissive.png"
+  },
+  {
+    "resourceId": "LUM-T11-A-11",
+    "state": "powered",
+    "point": [
+      15,
+      14
+    ],
+    "color": "#e44d9b",
+    "relativeIntensitySuggested": 0.3,
+    "radiusPxSuggested": 24,
+    "mask": "emissive/LUM-T11-A/lumen_interactive_terminals_11a_11_emissive.png"
+  },
+  {
+    "resourceId": "LUM-T11-A-12",
+    "state": "powered",
+    "point": [
+      15,
+      13
+    ],
+    "color": "#ddae44",
+    "relativeIntensitySuggested": 0.3,
+    "radiusPxSuggested": 24,
+    "mask": "emissive/LUM-T11-A/lumen_interactive_terminals_11a_12_emissive.png"
+  },
+  {
+    "resourceId": "LUM-T11-A-13",
+    "state": "powered",
+    "point": [
+      15,
+      23
+    ],
+    "color": "#b8eff0",
+    "relativeIntensitySuggested": 0.3,
+    "radiusPxSuggested": 24,
+    "mask": "emissive/LUM-T11-A/lumen_interactive_terminals_11a_13_emissive.png"
+  },
+  {
+    "resourceId": "LUM-T11-A-14",
+    "state": "powered",
+    "point": [
+      17,
+      23
+    ],
+    "color": "#b8eff0",
+    "relativeIntensitySuggested": 0.3,
+    "radiusPxSuggested": 24,
+    "mask": "emissive/LUM-T11-A/lumen_interactive_terminals_11a_14_emissive.png"
+  },
+  {
+    "resourceId": "LUM-T11-A-15",
+    "state": "powered",
+    "point": [
+      22,
+      23
+    ],
+    "color": "#c95966",
+    "relativeIntensitySuggested": 0.3,
+    "radiusPxSuggested": 24,
+    "mask": "emissive/LUM-T11-A/lumen_interactive_terminals_11a_15_emissive.png"
+  },
+  {
+    "resourceId": "LUM-T11-B-00",
+    "state": "powered",
+    "point": [
+      15,
+      9
+    ],
+    "color": "#b8eff0",
+    "relativeIntensitySuggested": 0.3,
+    "radiusPxSuggested": 24,
+    "mask": "emissive/LUM-T11-B/lumen_access_mechanisms_11b_00_emissive.png"
+  },
+  {
+    "resourceId": "LUM-T11-B-01",
+    "state": "powered",
+    "point": [
+      15,
+      9
+    ],
+    "color": "#b8eff0",
+    "relativeIntensitySuggested": 0.3,
+    "radiusPxSuggested": 24,
+    "mask": "emissive/LUM-T11-B/lumen_access_mechanisms_11b_01_emissive.png"
+  },
+  {
+    "resourceId": "LUM-T11-B-02",
+    "state": "powered",
+    "point": [
+      15,
+      9
+    ],
+    "color": "#b8eff0",
+    "relativeIntensitySuggested": 0.3,
+    "radiusPxSuggested": 24,
+    "mask": "emissive/LUM-T11-B/lumen_access_mechanisms_11b_02_emissive.png"
+  },
+  {
+    "resourceId": "LUM-T11-B-03",
+    "state": "powered",
+    "point": [
+      15,
+      9
+    ],
+    "color": "#b8eff0",
+    "relativeIntensitySuggested": 0.3,
+    "radiusPxSuggested": 24,
+    "mask": "emissive/LUM-T11-B/lumen_access_mechanisms_11b_03_emissive.png"
+  },
+  {
+    "resourceId": "LUM-T11-B-04",
+    "state": "powered",
+    "point": [
+      15,
+      19
+    ],
+    "color": "#36d7da",
+    "relativeIntensitySuggested": 0.3,
+    "radiusPxSuggested": 24,
+    "mask": "emissive/LUM-T11-B/lumen_access_mechanisms_11b_04_emissive.png"
+  },
+  {
+    "resourceId": "LUM-T11-B-05",
+    "state": "powered",
+    "point": [
+      15,
+      46
+    ],
+    "color": "#ddae44",
+    "relativeIntensitySuggested": 0.3,
+    "radiusPxSuggested": 24,
+    "mask": "emissive/LUM-T11-B/lumen_access_mechanisms_11b_05_emissive.png"
+  },
+  {
+    "resourceId": "LUM-T11-B-06",
+    "state": "powered",
+    "point": [
+      18,
+      19
+    ],
+    "color": "#36d7da",
+    "relativeIntensitySuggested": 0.3,
+    "radiusPxSuggested": 24,
+    "mask": "emissive/LUM-T11-B/lumen_access_mechanisms_11b_06_emissive.png"
+  },
+  {
+    "resourceId": "LUM-T11-B-07",
+    "state": "powered",
+    "point": [
+      15,
+      26
+    ],
+    "color": "#b8eff0",
+    "relativeIntensitySuggested": 0.3,
+    "radiusPxSuggested": 24,
+    "mask": "emissive/LUM-T11-B/lumen_access_mechanisms_11b_07_emissive.png"
+  },
+  {
+    "resourceId": "LUM-T11-B-08",
+    "state": "powered",
+    "point": [
+      15,
+      19
+    ],
+    "color": "#36d7da",
+    "relativeIntensitySuggested": 0.3,
+    "radiusPxSuggested": 24,
+    "mask": "emissive/LUM-T11-B/lumen_access_mechanisms_11b_08_emissive.png"
+  },
+  {
+    "resourceId": "LUM-T11-B-09",
+    "state": "powered",
+    "point": [
+      15,
+      19
+    ],
+    "color": "#e44d9b",
+    "relativeIntensitySuggested": 0.3,
+    "radiusPxSuggested": 24,
+    "mask": "emissive/LUM-T11-B/lumen_access_mechanisms_11b_09_emissive.png"
+  },
+  {
+    "resourceId": "LUM-T11-B-10",
+    "state": "powered",
+    "point": [
+      15,
+      46
+    ],
+    "color": "#ddae44",
+    "relativeIntensitySuggested": 0.3,
+    "radiusPxSuggested": 24,
+    "mask": "emissive/LUM-T11-B/lumen_access_mechanisms_11b_10_emissive.png"
+  },
+  {
+    "resourceId": "LUM-T11-B-11",
+    "state": "powered",
+    "point": [
+      15,
+      19
+    ],
+    "color": "#36d7da",
+    "relativeIntensitySuggested": 0.3,
+    "radiusPxSuggested": 24,
+    "mask": "emissive/LUM-T11-B/lumen_access_mechanisms_11b_11_emissive.png"
+  },
+  {
+    "resourceId": "LUM-T11-B-12",
+    "state": "powered",
+    "point": [
+      15,
+      46
+    ],
+    "color": "#ddae44",
+    "relativeIntensitySuggested": 0.3,
+    "radiusPxSuggested": 24,
+    "mask": "emissive/LUM-T11-B/lumen_access_mechanisms_11b_12_emissive.png"
+  },
+  {
+    "resourceId": "LUM-T11-B-13",
+    "state": "powered",
+    "point": [
+      15,
+      46
+    ],
+    "color": "#ddae44",
+    "relativeIntensitySuggested": 0.3,
+    "radiusPxSuggested": 24,
+    "mask": "emissive/LUM-T11-B/lumen_access_mechanisms_11b_13_emissive.png"
+  },
+  {
+    "resourceId": "LUM-T11-B-14",
+    "state": "powered",
+    "point": [
+      15,
+      46
+    ],
+    "color": "#ddae44",
+    "relativeIntensitySuggested": 0.3,
+    "radiusPxSuggested": 24,
+    "mask": "emissive/LUM-T11-B/lumen_access_mechanisms_11b_14_emissive.png"
+  },
+  {
+    "resourceId": "LUM-T11-B-15",
+    "state": "powered",
+    "point": [
+      15,
+      46
+    ],
+    "color": "#c95966",
+    "relativeIntensitySuggested": 0.3,
+    "radiusPxSuggested": 24,
+    "mask": "emissive/LUM-T11-B/lumen_access_mechanisms_11b_15_emissive.png"
+  },
+  {
+    "resourceId": "LUM-T11-C-00",
+    "state": "powered",
+    "point": [
+      9,
+      15
+    ],
+    "color": "#36d7da",
+    "relativeIntensitySuggested": 0.3,
+    "radiusPxSuggested": 24,
+    "mask": "emissive/LUM-T11-C/lumen_collectibles_11c_00_emissive.png"
+  },
+  {
+    "resourceId": "LUM-T11-C-01",
+    "state": "powered",
+    "point": [
+      15,
+      22
+    ],
+    "color": "#b8eff0",
+    "relativeIntensitySuggested": 0.3,
+    "radiusPxSuggested": 24,
+    "mask": "emissive/LUM-T11-C/lumen_collectibles_11c_01_emissive.png"
+  },
+  {
+    "resourceId": "LUM-T11-C-02",
+    "state": "powered",
+    "point": [
+      9,
+      15
+    ],
+    "color": "#36d7da",
+    "relativeIntensitySuggested": 0.3,
+    "radiusPxSuggested": 24,
+    "mask": "emissive/LUM-T11-C/lumen_collectibles_11c_02_emissive.png"
+  },
+  {
+    "resourceId": "LUM-T11-C-03",
+    "state": "powered",
+    "point": [
+      15,
+      22
+    ],
+    "color": "#b8eff0",
+    "relativeIntensitySuggested": 0.3,
+    "radiusPxSuggested": 24,
+    "mask": "emissive/LUM-T11-C/lumen_collectibles_11c_03_emissive.png"
+  },
+  {
+    "resourceId": "LUM-T11-C-04",
+    "state": "powered",
+    "point": [
+      15,
+      20
+    ],
+    "color": "#b8eff0",
+    "relativeIntensitySuggested": 0.3,
+    "radiusPxSuggested": 24,
+    "mask": "emissive/LUM-T11-C/lumen_collectibles_11c_04_emissive.png"
+  },
+  {
+    "resourceId": "LUM-T11-C-05",
+    "state": "powered",
+    "point": [
+      15,
+      20
+    ],
+    "color": "#b8eff0",
+    "relativeIntensitySuggested": 0.3,
+    "radiusPxSuggested": 24,
+    "mask": "emissive/LUM-T11-C/lumen_collectibles_11c_05_emissive.png"
+  },
+  {
+    "resourceId": "LUM-T11-C-06",
+    "state": "powered",
+    "point": [
+      15,
+      20
+    ],
+    "color": "#b8eff0",
+    "relativeIntensitySuggested": 0.3,
+    "radiusPxSuggested": 24,
+    "mask": "emissive/LUM-T11-C/lumen_collectibles_11c_06_emissive.png"
+  },
+  {
+    "resourceId": "LUM-T11-C-07",
+    "state": "powered",
+    "point": [
+      13,
+      14
+    ],
+    "color": "#e44d9b",
+    "relativeIntensitySuggested": 0.3,
+    "radiusPxSuggested": 24,
+    "mask": "emissive/LUM-T11-C/lumen_collectibles_11c_07_emissive.png"
+  },
+  {
+    "resourceId": "LUM-T11-C-08",
+    "state": "powered",
+    "point": [
+      15,
+      16
+    ],
+    "color": "#b8eff0",
+    "relativeIntensitySuggested": 0.3,
+    "radiusPxSuggested": 24,
+    "mask": "emissive/LUM-T11-C/lumen_collectibles_11c_08_emissive.png"
+  },
+  {
+    "resourceId": "LUM-T11-C-09",
+    "state": "powered",
+    "point": [
+      15,
+      22
+    ],
+    "color": "#f4d35e",
+    "relativeIntensitySuggested": 0.3,
+    "radiusPxSuggested": 24,
+    "mask": "emissive/LUM-T11-C/lumen_collectibles_11c_09_emissive.png"
+  },
+  {
+    "resourceId": "LUM-T11-C-10",
+    "state": "powered",
+    "point": [
+      13,
+      14
+    ],
+    "color": "#36d7da",
+    "relativeIntensitySuggested": 0.3,
+    "radiusPxSuggested": 24,
+    "mask": "emissive/LUM-T11-C/lumen_collectibles_11c_10_emissive.png"
+  },
+  {
+    "resourceId": "LUM-T11-C-11",
+    "state": "powered",
+    "point": [
+      15,
+      22
+    ],
+    "color": "#b8eff0",
+    "relativeIntensitySuggested": 0.3,
+    "radiusPxSuggested": 24,
+    "mask": "emissive/LUM-T11-C/lumen_collectibles_11c_11_emissive.png"
+  },
+  {
+    "resourceId": "LUM-T11-C-12",
+    "state": "powered",
+    "point": [
+      9,
+      15
+    ],
+    "color": "#84ba83",
+    "relativeIntensitySuggested": 0.3,
+    "radiusPxSuggested": 24,
+    "mask": "emissive/LUM-T11-C/lumen_collectibles_11c_12_emissive.png"
+  },
+  {
+    "resourceId": "LUM-T11-C-13",
+    "state": "powered",
+    "point": [
+      9,
+      7
+    ],
+    "color": "#b8eff0",
+    "relativeIntensitySuggested": 0.3,
+    "radiusPxSuggested": 24,
+    "mask": "emissive/LUM-T11-C/lumen_collectibles_11c_13_emissive.png"
+  },
+  {
+    "resourceId": "LUM-T11-C-14",
+    "state": "powered",
+    "point": [
+      15,
+      16
+    ],
+    "color": "#36d7da",
+    "relativeIntensitySuggested": 0.3,
+    "radiusPxSuggested": 24,
+    "mask": "emissive/LUM-T11-C/lumen_collectibles_11c_14_emissive.png"
+  },
+  {
+    "resourceId": "LUM-T11-C-15",
+    "state": "powered",
+    "point": [
+      13,
+      14
+    ],
+    "color": "#e44d9b",
+    "relativeIntensitySuggested": 0.3,
+    "radiusPxSuggested": 24,
+    "mask": "emissive/LUM-T11-C/lumen_collectibles_11c_15_emissive.png"
+  },
+  {
+    "resourceId": "LUM-T11-D-00",
+    "state": "powered",
+    "point": [
+      26,
+      51
+    ],
+    "color": "#36d7da",
+    "relativeIntensitySuggested": 0.3,
+    "radiusPxSuggested": 40,
+    "mask": "emissive/LUM-T11-D/lumen_interactive_stations_11d_00_emissive.png"
+  },
+  {
+    "resourceId": "LUM-T11-D-00",
+    "state": "activated",
+    "point": [
+      26,
+      51
+    ],
+    "color": "#84ba83",
+    "relativeIntensitySuggested": 0.3,
+    "radiusPxSuggested": 40,
+    "mask": "emissive/LUM-T11-D/lumen_interactive_stations_11d_00_activated_emissive.png"
+  },
+  {
+    "resourceId": "LUM-T11-D-01",
+    "state": "powered",
+    "point": [
+      24,
+      22
+    ],
+    "color": "#36d7da",
+    "relativeIntensitySuggested": 0.3,
+    "radiusPxSuggested": 40,
+    "mask": "emissive/LUM-T11-D/lumen_interactive_stations_11d_01_emissive.png"
+  },
+  {
+    "resourceId": "LUM-T11-D-02",
+    "state": "powered",
+    "point": [
+      31,
+      50
+    ],
+    "color": "#b8eff0",
+    "relativeIntensitySuggested": 0.3,
+    "radiusPxSuggested": 40,
+    "mask": "emissive/LUM-T11-D/lumen_interactive_stations_11d_02_emissive.png"
+  },
+  {
+    "resourceId": "LUM-T11-D-03",
+    "state": "powered",
+    "point": [
+      30,
+      32
+    ],
+    "color": "#36d7da",
+    "relativeIntensitySuggested": 0.3,
+    "radiusPxSuggested": 40,
+    "mask": "emissive/LUM-T11-D/lumen_interactive_stations_11d_03_emissive.png"
+  },
+  {
+    "resourceId": "LUM-T11-D-04",
+    "state": "powered",
+    "point": [
+      32,
+      22
+    ],
+    "color": "#36d7da",
+    "relativeIntensitySuggested": 0.3,
+    "radiusPxSuggested": 40,
+    "mask": "emissive/LUM-T11-D/lumen_interactive_stations_11d_04_emissive.png"
+  },
+  {
+    "resourceId": "LUM-T11-D-05",
+    "state": "powered",
+    "point": [
+      31,
+      50
+    ],
+    "color": "#f4b4d4",
+    "relativeIntensitySuggested": 0.3,
+    "radiusPxSuggested": 40,
+    "mask": "emissive/LUM-T11-D/lumen_interactive_stations_11d_05_emissive.png"
+  },
+  {
+    "resourceId": "LUM-T11-D-06",
+    "state": "powered",
+    "point": [
+      39,
+      47
+    ],
+    "color": "#36d7da",
+    "relativeIntensitySuggested": 0.3,
+    "radiusPxSuggested": 40,
+    "mask": "emissive/LUM-T11-D/lumen_interactive_stations_11d_06_emissive.png"
+  },
+  {
+    "resourceId": "LUM-T11-D-07",
+    "state": "powered",
+    "point": [
+      45,
+      49
+    ],
+    "color": "#c95966",
+    "relativeIntensitySuggested": 0.3,
+    "radiusPxSuggested": 40,
+    "mask": "emissive/LUM-T11-D/lumen_interactive_stations_11d_07_emissive.png"
+  },
+  {
+    "resourceId": "LUM-INT-01",
+    "state": "powered",
+    "point": [
+      12,
+      18
+    ],
+    "color": "#c95966",
+    "relativeIntensitySuggested": 0.45,
+    "radiusPxSuggested": 40,
+    "mask": "emissive/LUM-T11-E/lumen_int_01_emissive.png"
+  },
+  {
+    "resourceId": "LUM-INT-01",
+    "state": "emp-affected",
+    "point": [
+      12,
+      18
+    ],
+    "color": "#ddae44",
+    "relativeIntensitySuggested": 0.3,
+    "radiusPxSuggested": 40,
+    "mask": "emissive/LUM-T11-E/lumen_int_01_emp-affected_emissive.png"
+  },
+  {
+    "resourceId": "LUM-INT-01",
+    "state": "open",
+    "point": [
+      12,
+      18
+    ],
+    "color": "#84ba83",
+    "relativeIntensitySuggested": 0.3,
+    "radiusPxSuggested": 40,
+    "mask": "emissive/LUM-T11-E/lumen_int_01_open_emissive.png"
+  },
+  {
+    "resourceId": "LUM-INT-02",
+    "state": "powered",
+    "point": [
+      19,
+      26
+    ],
+    "color": "#36d7da",
+    "relativeIntensitySuggested": 0.45,
+    "radiusPxSuggested": 40,
+    "mask": "emissive/LUM-T11-E/lumen_int_02_emissive.png"
+  },
+  {
+    "resourceId": "LUM-INT-02",
+    "state": "interrupted",
+    "point": [
+      19,
+      26
+    ],
+    "color": "#ddae44",
+    "relativeIntensitySuggested": 0.3,
+    "radiusPxSuggested": 40,
+    "mask": "emissive/LUM-T11-E/lumen_int_02_interrupted_emissive.png"
+  },
+  {
+    "resourceId": "LUM-INT-02",
+    "state": "active",
+    "point": [
+      47,
+      20
+    ],
+    "color": "#b8eff0",
+    "relativeIntensitySuggested": 0.3,
+    "radiusPxSuggested": 40,
+    "mask": "emissive/LUM-T11-E/lumen_int_02_active_emissive.png"
+  },
+  {
+    "resourceId": "LUM-INT-03",
+    "state": "powered",
+    "point": [
+      31,
+      67
+    ],
+    "color": "#b8eff0",
+    "relativeIntensitySuggested": 0.45,
+    "radiusPxSuggested": 40,
+    "mask": "emissive/LUM-T11-E/lumen_int_03_emissive.png"
+  },
+  {
+    "resourceId": "LUM-INT-03",
+    "state": "processing",
+    "point": [
+      31,
+      67
+    ],
+    "color": "#ddae44",
+    "relativeIntensitySuggested": 0.3,
+    "radiusPxSuggested": 40,
+    "mask": "emissive/LUM-T11-E/lumen_int_03_processing_emissive.png"
+  },
+  {
+    "resourceId": "LUM-INT-03",
+    "state": "success",
+    "point": [
+      31,
+      67
+    ],
+    "color": "#84ba83",
+    "relativeIntensitySuggested": 0.3,
+    "radiusPxSuggested": 40,
+    "mask": "emissive/LUM-T11-E/lumen_int_03_success_emissive.png"
+  },
+  {
+    "resourceId": "LUM-INT-03",
+    "state": "failure",
+    "point": [
+      31,
+      67
+    ],
+    "color": "#c95966",
+    "relativeIntensitySuggested": 0.3,
+    "radiusPxSuggested": 40,
+    "mask": "emissive/LUM-T11-E/lumen_int_03_failure_emissive.png"
+  },
+  {
+    "resourceId": "LUM-INT-04",
+    "state": "powered",
+    "point": [
+      47,
+      43
+    ],
+    "color": "#36d7da",
+    "relativeIntensitySuggested": 0.45,
+    "radiusPxSuggested": 40,
+    "mask": "emissive/LUM-T11-E/lumen_int_04_emissive.png"
+  },
+  {
+    "resourceId": "LUM-INT-05",
+    "state": "powered",
+    "point": [
+      18,
+      72
+    ],
+    "color": "#36d7da",
+    "relativeIntensitySuggested": 0.45,
+    "radiusPxSuggested": 40,
+    "mask": "emissive/LUM-T11-E/lumen_int_05_emissive.png"
+  },
+  {
+    "resourceId": "LUM-INT-05",
+    "state": "locked",
+    "point": [
+      47,
+      21
+    ],
+    "color": "#c95966",
+    "relativeIntensitySuggested": 0.3,
+    "radiusPxSuggested": 40,
+    "mask": "emissive/LUM-T11-E/lumen_int_05_locked_emissive.png"
+  },
+  {
+    "resourceId": "LUM-INT-05",
+    "state": "active",
+    "point": [
+      18,
+      72
+    ],
+    "color": "#84ba83",
+    "relativeIntensitySuggested": 0.3,
+    "radiusPxSuggested": 40,
+    "mask": "emissive/LUM-T11-E/lumen_int_05_active_emissive.png"
+  },
+  {
+    "resourceId": "LUM-INT-06",
+    "state": "powered",
+    "point": [
+      31,
+      51
+    ],
+    "color": "#b8eff0",
+    "relativeIntensitySuggested": 0.45,
+    "radiusPxSuggested": 40,
+    "mask": "emissive/LUM-T11-E/lumen_int_06_emissive.png"
+  },
+  {
+    "resourceId": "LUM-INT-06",
+    "state": "used",
+    "point": [
+      31,
+      52
+    ],
+    "color": "#84ba83",
+    "relativeIntensitySuggested": 0.3,
+    "radiusPxSuggested": 40,
+    "mask": "emissive/LUM-T11-E/lumen_int_06_used_emissive.png"
+  }
+]

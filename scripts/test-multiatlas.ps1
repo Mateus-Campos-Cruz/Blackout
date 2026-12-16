@@ -14,6 +14,7 @@ $MapName=if($Artistic){'lumen_artistic.tmj'}else{'lumen.tmj'}
 $TileNames=if($Artistic){@('lumen','collision','tilesets/lumen/lumen_terrain_01','tilesets/lumen/lumen_terrain_02','tilesets/lumen/lumen_terrain_02_completion')}else{@('lumen','collision','tilesets/experimental_a','tilesets/experimental_b')}
 $Images=if($Artistic){@('tileset.png','collision.png','tilesets/lumen/lumen_terrain_01.png','tilesets/lumen/lumen_terrain_02.png','tilesets/lumen/lumen_terrain_02_completion.png')}else{@('tileset.png','collision.png','tilesets/experimental_a.png','tilesets/experimental_b.png')}
 if($Artistic){$json=Get-Content -Raw -Encoding UTF8 -LiteralPath (Join-Path $World $MapName) | ConvertFrom-Json;if(@($json.tilesets | Where-Object source -eq 'tilesets/lumen/lumen_facades_03.tsj').Count -eq 1){$TileNames+=@('tilesets/lumen/lumen_facades_03');$Images+=@('tilesets/lumen/lumen_facades_03.png')}}
+if($Artistic){foreach($id in @('lumen_openings_04','lumen_roofs_05','lumen_building_extras_06','lumen_urban_props_07a','lumen_urban_equipment_07b','lumen_urban_tall_07c')){ $prefix='tilesets/lumen/'+$id; if(@($json.tilesets | Where-Object source -eq ($prefix+'.tsj')).Count -eq 1){$TileNames+=@($prefix);$Images+=@($prefix+'.png')} }}
 $files=@($MapName,'lumen_map.json')+@($TileNames | ForEach-Object {"$_.tsj"})+$Images
 $before=@($files | ForEach-Object {(Get-FileHash -LiteralPath (Join-Path $World $_) -Algorithm SHA256).Hash})
 & $Python -X utf8 -B $Validator --experimental (Join-Path $World $MapName)

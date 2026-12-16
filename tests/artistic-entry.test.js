@@ -6,7 +6,7 @@ const ctx=vm.createContext({URL});ctx.window=ctx;
 for(const f of ['collision.js','tiled-entities.js','map-adapter.js'])vm.runInContext(fs.readFileSync(path.join(root,f),'utf8'),ctx);
 const maps=ctx.BlackoutMaps,base='http://localhost/';
 const read=n=>JSON.parse(fs.readFileSync(path.join(world,n),'utf8'));
-const names=['lumen_artistic.tmj','lumen_map.json','lumen.tsj','collision.tsj','tilesets/lumen/lumen_terrain_01.tsj','tilesets/lumen/lumen_terrain_02.tsj','tilesets/lumen/lumen_terrain_02_completion.tsj','tilesets/lumen/lumen_facades_03.tsj'];
+const names=['lumen_artistic.tmj','lumen_map.json','lumen.tsj','collision.tsj','tilesets/lumen/lumen_terrain_01.tsj','tilesets/lumen/lumen_terrain_02.tsj','tilesets/lumen/lumen_terrain_02_completion.tsj','tilesets/lumen/lumen_facades_03.tsj','tilesets/lumen/lumen_openings_04.tsj','tilesets/lumen/lumen_roofs_05.tsj','tilesets/lumen/lumen_building_extras_06.tsj','tilesets/lumen/lumen_urban_props_07a.tsj','tilesets/lumen/lumen_urban_equipment_07b.tsj','tilesets/lumen/lumen_urban_tall_07c.tsj'];
 function setup(edit=()=>{}){
  const files=Object.fromEntries(names.map(n=>[n,read(n)])),requests=[];edit(files);
  const fetcher=async url=>{const p=new URL(url).pathname, prefix='/assets/world/';assert(p.startsWith(prefix),'URL inesperada');const n=p.slice(prefix.length);requests.push(n);return files[n]===undefined?{ok:false,status:404}:{ok:true,json:async()=>files[n]}};
@@ -15,7 +15,7 @@ function setup(edit=()=>{}){
 test('entrada artística usa somente mapa e cinco descritores fixos com física histórica',async()=>{
  const f=setup(),w=await maps.loadArtistic({baseUrl:base,fetcher:f.fetcher});
  assert.equal(w.experimental,true);assert.equal(w.map.collision.flat().length,2816);assert.equal(w.map.collision.flat().filter(Boolean).length,1107);
- assert.equal(w.tilesets.length,6);assert.equal(w.tilesets.filter(t=>t.type==='graphic').length,5);
+ assert.equal(w.tilesets.length,12);assert.equal(w.tilesets.filter(t=>t.type==='graphic').length,11);
  assert.deepEqual(f.requests.sort(),names.slice().sort());assert(w.tilesets.every(maps.isValidatedImageDescriptor));
  assert.equal(w.map.props.npc.join(','),'18,13');assert.equal(w.map.props.exit.join(','),'59,35');
 });
@@ -54,5 +54,5 @@ test('migração mantém todos os pontos e posições procedurais do legado',asy
  const f=setup(),w=await maps.loadArtistic({baseUrl:base,fetcher:f.fetcher}),legacy=f.files['lumen_map.json'].props;
  for(const key of ['npc','gate','switch','archive','exit','cell','start','checkpoint'])for(let i=0;i<2;i++)assert(Math.abs(w.map.props[key][i]-legacy[key][i])<1e-9,key);
  for(const key of ['trees','crates','lamps','panels']){const a=w.map.props[key],b=legacy[key];assert.equal(a.length,b.length,key);for(const point of b)assert(a.some(p=>Math.abs(p[0]-point[0])<1e-9&&Math.abs(p[1]-point[1])<1e-9),key);}
- assert.equal(w.map.entities.length,42);
+ assert.equal(w.map.entities.length,95);
 });

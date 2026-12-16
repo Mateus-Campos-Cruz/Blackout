@@ -5,7 +5,7 @@ const raw=JSON.parse(fs.readFileSync(file)),clone=()=>structuredClone(raw),layer
 test('T03 registra 16 índices e três fachadas sobre física bloqueada',async()=>{
  const m=await readMultiMap(file),t=m.tilesets.find(x=>x.id==='lumen_facades_03');assert.equal(t.tilecount,16);assert.equal(t.imageSha256,'c59c926ea8c4640f2f9d0df0a17396bd609a2509bf3539a76a01877eddd778cf');
  assert.equal(m.entities.filter(e=>e.type==='facade').length,3);assert.equal(m.collision.flat().filter(Boolean).length,1107);
- assert.equal(m.graphicLayers.find(l=>l.name==='structures').tiles.flat().filter(Boolean).length,12);
+ const s=m.graphicLayers.find(l=>l.name==='structures').tiles;for(const col of [3,4,5,6,8,9,10,11,13,14,15,16])assert.equal(s[8][col].tilesetId,'lumen_facades_03');
 });
 test('fachadas inválidas, sobrepostas ou fora da física são rejeitadas',async()=>{
  for(const edit of [

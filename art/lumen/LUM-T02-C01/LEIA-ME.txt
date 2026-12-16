@@ -1,0 +1,75 @@
+BLACKOUT | ART-002 — LUM-T02-C01 | Urban Terrain Completion | v1.0 (candidato à aprovação artística)
+
+ESPECIFICAÇÃO: PNG RGBA 128×64, oito tiles de 32×32, 4 colunas × 2 linhas, margem 0, espaçamento 0; sem interpolação durante a produção. Prévia 1024×512 por nearest neighbor 8×. Tiles 00–05 alfa 255; tiles 06–07 alfa binário (0,255). Todas as cores visíveis derivam dos atlas anteriores. Os arquivos individuais são recortes exatos do atlas.
+
+MÉTODO: combinação em meia-esquadria das transições industriais originais T02-08–11 usando os pixels da transição mais próxima da borda externa; acabamento original de 4 px preservado. Nos cantos diagonais foram compostos os dois cantos externos de calçada pertinentes, preservando orientação e textura. A junção central é de meio-fio, não uma passagem física. Faixa C01-06 = rotação horária exata de T01-13, gravada no PNG. C01-07 remove 30 pixels de pintura junto às bordas de desgaste internas, preservando todo o perímetro e as cores originais. Não são necessárias flags de GID.
+
+CONVENÇÕES: N/E/S/W = norte/leste/sul/oeste; A = asfalto, C = calçada, M = metal; perfis mistos lidos da esquerda para a direita nas bordas N/S e de cima para baixo nas bordas E/W. SE/SD/IE/ID referem-se à posição do canto no retângulo metálico. A diagonal A tem calçada no quadrante superior esquerdo e inferior direito; B no superior direito e inferior esquerdo. IDs internos de teste: 0–15 T01, 16–31 T02, 32–39 C01; não são GIDs.
+
+INVENTÁRIO E CONEXÕES EXATAS (matriz completa incluindo os três atlas em validacao.json):
+C01-00 — industrial_corner_top_left | N/E/S/W: A/AM/AM/A
+   N: T01-00, T01-01, T01-02, T01-03, T01-06, T01-09, T02-05, T02-08, T02-12, C01-02, C01-03
+   E: T02-09, C01-01
+   S: T02-10, C01-02
+   W: T01-00, T01-01, T01-02, T01-03, T01-07, T01-09, T02-07, T02-11, T02-15, C01-01, C01-03
+C01-01 — industrial_corner_top_right | N/E/S/W: A/A/MA/AM
+   N: T01-00, T01-01, T01-02, T01-03, T01-06, T01-09, T02-05, T02-08, T02-12, C01-02, C01-03
+   E: T01-00, T01-01, T01-02, T01-03, T02-01, T02-05, T02-06, T02-10, T02-14, C01-00, C01-02
+   S: T02-11, C01-03
+   W: T02-09, C01-00
+C01-02 — industrial_corner_bottom_left | N/E/S/W: AM/MA/A/A
+   N: T02-10, C01-00
+   E: T02-08, C01-03
+   S: T01-00, T01-01, T01-02, T01-03, T02-00, T02-06, T02-07, T02-09, T02-13, C01-00, C01-01
+   W: T01-00, T01-01, T01-02, T01-03, T01-07, T01-09, T02-07, T02-11, T02-15, C01-01, C01-03
+C01-03 — industrial_corner_bottom_right | N/E/S/W: MA/A/A/MA
+   N: T02-11, C01-01
+   E: T01-00, T01-01, T01-02, T01-03, T02-01, T02-05, T02-06, T02-10, T02-14, C01-00, C01-02
+   S: T01-00, T01-01, T01-02, T01-03, T02-00, T02-06, T02-07, T02-09, T02-13, C01-00, C01-01
+   W: T02-08, C01-02
+C01-04 — sidewalk_diagonal_a | N/E/S/W: CA/AC/AC/CA
+   N: T01-07, T01-08, T02-07, T02-15, C01-05
+   E: T02-00, T02-03, T02-07, T02-13, C01-05
+   S: T02-01, T02-03, T02-05, T02-14, C01-05
+   W: T01-06, T01-08, T02-05, T02-12, C01-05
+C01-05 — sidewalk_diagonal_b | N/E/S/W: AC/CA/CA/AC
+   N: T02-01, T02-02, T02-06, T02-14, C01-04
+   E: T01-06, T01-09, T02-02, T02-12, C01-04
+   S: T01-07, T01-09, T02-04, T02-15, C01-04
+   W: T02-00, T02-04, T02-06, T02-13, C01-04
+C01-06 — crosswalk_perpendicular | N/E/S/W: overlay transparente; não classificado como terreno
+C01-07 — crosswalk_perpendicular_worn | N/E/S/W: overlay transparente; não classificado como terreno
+
+TESTES: método original preservado. Comparação dos 32 pixels RGBA de cada fronteira horizontal e vertical das células de terreno, antes das sobreposições. Não testar bordas externas sem vizinho. Recuperação da matriz original e overlays a partir dos PNGs por correspondência exata; reconstrução reproduz todos os pixels e todos os resultados originais. Nos testes D/E apenas as quatro células de asfalto onde faltavam cantos foram trocadas; os demais pixels permanecem idênticos. A/B/C foram reexecutados sem alterações.
+block_test: 127/127 → 127/127; 0 células substituídas, 0 pixels alterados.
+inner_corner_test: 127/127 → 127/127; 0 células substituídas, 0 pixels alterados.
+intersection_test: 478/478 → 478/478; 0 células substituídas, 0 pixels alterados.
+industrial_test: 134/142 → 142/142; 4 células substituídas, 1296 pixels alterados.
+demo: 658/666 → 666/666; 4 células substituídas, 1296 pixels alterados.
+
+TESTES ADICIONAIS:
+isolated_corners: 40/40 fronteiras exatas.
+rectangular_metal_perimeter: 149/149 fronteiras exatas.
+diagonals: 67/67 fronteiras exatas.
+crosswalk_both_orientations: 478/478 fronteiras exatas.
+16/16 bordas isoladas dos 4 cantos industriais com os vizinhos previstos. Faixas: rotação pixel a pixel verificada, 500 pixels opacos na original/perpendicular e 470 na desgastada, alfa binário; bordas da desgastada idênticas às da perpendicular. As faixas são overlays e não entram no denominador da auditoria de terreno.
+
+CLASSIFICAÇÃO: 00–05 aprovados nos encaixes matemáticos testados; 06–07 aprovados em formato, transparência, rotação/variação e composição visual. Inspeção visual do atlas, área industrial, cena, diagonais e cruzamento realizada. Aprovação artística definitiva ainda depende do usuário. Importação real no Tiled e renderização no BLACKOUT não testadas. Não confundir coincidência de borda com qualidade artística universal.
+
+LIMITAÇÕES: os quatro cantos industriais são externos para perímetros retangulares; não cobrem cantos internos metálicos ou todas as geometrias industriais possíveis. As diagonais usam duas ilhas de concreto com meio-fios que se encontram no centro (convenção visual, sem definir acesso). Texturas repetitivas herdadas; colisões e iluminação dinâmica independentes. Os dois atlas anteriores, código, mapas e TSJ oficiais não foram alterados; nenhuma integração e nenhuma ART-003.
+
+TILED (futuro): tileset baseado em imagem, 32×32, 4 colunas, 8 tiles, margem e espaçamento 0. Camadas: terrain 00–05, details 06–07. GID = firstgid + índice local, sem transformações.
+
+SHA-256 DAS FONTES (antes e depois, idênticos):
+7967396b2e6ba1aced5d44e1c1286f8c1a63049273a322af6a241a96dc166cf2  LUM-T01/lumen_terrain_01.png
+e7d2f243177333355d661bd4c14420f56efa044f279c0a9b845e25a53c846dad  LUM-T02/lumen_terrain_02.png
+74d3bbed2f69b27cbe7156ea9bf0f23845feb8a6115f26ada018ac063a8d5584  LUM-T02/LEIA-ME.txt
+9f8a8006208133ea76575e0401ec32c60357b75c6b367f34a00cc410a67d2a3c  LUM-T02/validacao.json
+7e171df6ced4417e65f91cd345cf8d84426b049de88ae4b02c99c02b99b5bc98  LUM-T02/lumen_terrain_02_block_test.png
+00d475362289c0f60ce61bc392813bdbaefc1b516ce9c8bbadb174ce13856d04  LUM-T02/lumen_terrain_02_inner_corner_test.png
+b521280c76d3b11967eaeca1779e59d9249c2b7ac0a2667ed6a83a2169bda0e9  LUM-T02/lumen_terrain_02_intersection_test.png
+d5b7a61d6700d04b142d8be335b6ae930b2c1a69dd6feec544cacd49b61b7b34  LUM-T02/lumen_terrain_02_industrial_test.png
+ea9c57ae85ca9f1e76a11aceaea1263c061982631f27462b5cd10975d66839fd  LUM-T02/lumen_terrain_02_demo.png
+
+SHA-256 do atlas C01: 7f1e126e87a5e0dda4d0ef6d8c95fbe77afe61d6d93b31cf0261db318b212d1a
+Manifesto SHA256SUMS.txt: todos os arquivos entregues, exceto o próprio manifesto.

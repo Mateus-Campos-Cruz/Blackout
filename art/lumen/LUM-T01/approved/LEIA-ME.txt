@@ -1,0 +1,29 @@
+BLACKOUT | LUM-T01 — Urban Terrain Tileset | v1.0 técnica
+
+Produção baseada na versão conceitual aprovada. O atlas original de 1254 × 1254 RGBA foi amostrado por células, com reconstrução em grade nativa, quantização sem dithering, correção de bordas e reconstrução pixel a pixel dos meios-fios, cantos e elementos de sobreposição. Os reflexos foram atenuados e o metal recebeu juntas e rebites. Não foi um mero redimensionamento global.
+
+ATLAS: lumen_terrain_01.png — PNG RGBA 128 × 128; 4 colunas, 4 linhas, 16 células de 32 × 32; margem 0, espaçamento 0.
+PREVIEW: 1024 × 1024, nearest neighbor 8×, não usar como textura do jogo.
+TILES: 16 PNGs individuais, extraídos diretamente do atlas.
+DEMO: 384 × 288, exclusivamente tiles do atlas e sobreposições. Prévia 3× separada.
+TESTES: imagens de repetição (8 terrenos em blocos 3 × 3) e montagem dos dois cantos, ambas ampliadas 3×.
+
+ÍNDICES LOCAIS (base zero):
+00 asfalto normal | 01 rachado | 02 molhado | 03 desgastado
+04 calçada | 05 calçada danificada | 06 meio-fio horizontal | 07 meio-fio vertical
+08 canto interno | 09 canto externo | 10 piso metálico | 11 piso gradeado
+12 bueiro | 13 faixa de pedestres | 14 sinalização industrial | 15 grade de drenagem
+
+TILED (configuração futura, não executada): tileset baseado em imagem, tile width=32, tile height=32, margin=0, spacing=0, columns=4, tilecount=16. Índices locais não são GIDs globais: GID = firstgid + índice local, sem transformações. Camada terrain: 00–11; details: 12–15. Colisões independentes. Nenhum TSJ gerado.
+
+VALIDAÇÃO EXECUTADA:
+- Dimensões, modo RGBA, 16 recortes, correspondência pixel a pixel dos recortes com atlas: aprovados por asserções.
+- Alfa binário (0/255), 00–11 totalmente opacos, 12–15 contêm pixels transparentes e opacos: aprovado por asserções.
+- Correspondência exata de bordas opostas nos terrenos 00–05, 10–11; correspondência entre variantes de asfalto e entre variantes de calçada: aprovado por asserções.
+- Correspondência exata de cada fronteira adjacente nas duas montagens de cantos (5 × 5): aprovado por asserções.
+- Grade sem separadores artificiais; juntas de concreto e metal são parte da textura. Prévia e cena inspecionadas visualmente.
+- Aparência: adaptação técnica da direção visual aprovada; novos detalhes em resolução nativa precisam ser avaliados pelo usuário. Repetição de variantes marcantes ainda perceptível; recomenda-se espaçá-las no mapa.
+- Compatibilidade estrutural com tileset regular: aprovado. Importação real no Tiled e renderização Canvas 2D: não executadas.
+- Limitação: apenas orientações especificadas, calçada acima/esquerda. Para contornar quarteirões completos, o futuro LUM-T02 deverá incluir outros lados e orientações de cantos como tiles explícitos, sem depender de GIDs transformados. Transição metal/asfalto é direta, sem peça de acabamento neste pacote.
+
+Não houve alteração de código, mapas, repositório ou tileset provisório do BLACKOUT. Nenhum pacote adicional iniciado.

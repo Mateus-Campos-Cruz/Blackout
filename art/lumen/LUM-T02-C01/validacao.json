@@ -1,0 +1,3687 @@
+{
+  "source_sha256_before": {
+    "LUM-T01/lumen_terrain_01.png": "7967396b2e6ba1aced5d44e1c1286f8c1a63049273a322af6a241a96dc166cf2",
+    "LUM-T02/lumen_terrain_02.png": "e7d2f243177333355d661bd4c14420f56efa044f279c0a9b845e25a53c846dad",
+    "LUM-T02/LEIA-ME.txt": "74d3bbed2f69b27cbe7156ea9bf0f23845feb8a6115f26ada018ac063a8d5584",
+    "LUM-T02/validacao.json": "9f8a8006208133ea76575e0401ec32c60357b75c6b367f34a00cc410a67d2a3c",
+    "LUM-T02/lumen_terrain_02_block_test.png": "7e171df6ced4417e65f91cd345cf8d84426b049de88ae4b02c99c02b99b5bc98",
+    "LUM-T02/lumen_terrain_02_inner_corner_test.png": "00d475362289c0f60ce61bc392813bdbaefc1b516ce9c8bbadb174ce13856d04",
+    "LUM-T02/lumen_terrain_02_intersection_test.png": "b521280c76d3b11967eaeca1779e59d9249c2b7ac0a2667ed6a83a2169bda0e9",
+    "LUM-T02/lumen_terrain_02_industrial_test.png": "d5b7a61d6700d04b142d8be335b6ae930b2c1a69dd6feec544cacd49b61b7b34",
+    "LUM-T02/lumen_terrain_02_demo.png": "ea9c57ae85ca9f1e76a11aceaea1263c061982631f27462b5cd10975d66839fd"
+  },
+  "tests": {
+    "block_test": {
+      "before": {
+        "total": 127,
+        "exact": 127,
+        "mismatches": []
+      },
+      "after": {
+        "total": 127,
+        "exact": 127,
+        "mismatches": []
+      },
+      "changed_cells": [],
+      "terrain_grid": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          22,
+          16,
+          16,
+          16,
+          16,
+          16,
+          23,
+          0
+        ],
+        [
+          0,
+          17,
+          4,
+          4,
+          4,
+          4,
+          4,
+          7,
+          0
+        ],
+        [
+          0,
+          17,
+          4,
+          4,
+          4,
+          4,
+          4,
+          7,
+          0
+        ],
+        [
+          0,
+          17,
+          4,
+          4,
+          4,
+          4,
+          4,
+          7,
+          0
+        ],
+        [
+          0,
+          17,
+          4,
+          4,
+          4,
+          4,
+          4,
+          7,
+          0
+        ],
+        [
+          0,
+          21,
+          6,
+          6,
+          6,
+          6,
+          6,
+          9,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "overlay_grid": [
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      ],
+      "pixels_outside_changed_cells_identical": true,
+      "changed_pixel_count": 0
+    },
+    "inner_corner_test": {
+      "before": {
+        "total": 127,
+        "exact": 127,
+        "mismatches": []
+      },
+      "after": {
+        "total": 127,
+        "exact": 127,
+        "mismatches": []
+      },
+      "changed_cells": [],
+      "terrain_grid": [
+        [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          4,
+          8,
+          6,
+          6,
+          6,
+          6,
+          6,
+          18,
+          4
+        ],
+        [
+          4,
+          7,
+          0,
+          0,
+          0,
+          0,
+          0,
+          17,
+          4
+        ],
+        [
+          4,
+          7,
+          0,
+          0,
+          0,
+          0,
+          0,
+          17,
+          4
+        ],
+        [
+          4,
+          7,
+          0,
+          0,
+          0,
+          0,
+          0,
+          17,
+          4
+        ],
+        [
+          4,
+          7,
+          0,
+          0,
+          0,
+          0,
+          0,
+          17,
+          4
+        ],
+        [
+          4,
+          20,
+          16,
+          16,
+          16,
+          16,
+          16,
+          19,
+          4
+        ],
+        [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ]
+      ],
+      "overlay_grid": [
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      ],
+      "pixels_outside_changed_cells_identical": true,
+      "changed_pixel_count": 0
+    },
+    "intersection_test": {
+      "before": {
+        "total": 478,
+        "exact": 478,
+        "mismatches": []
+      },
+      "after": {
+        "total": 478,
+        "exact": 478,
+        "mismatches": []
+      },
+      "changed_cells": [],
+      "terrain_grid": [
+        [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          7,
+          0,
+          0,
+          0,
+          17,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          7,
+          0,
+          0,
+          0,
+          17,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          7,
+          0,
+          0,
+          0,
+          17,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          31,
+          0,
+          0,
+          0,
+          30,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          7,
+          0,
+          0,
+          0,
+          17,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          6,
+          6,
+          6,
+          28,
+          6,
+          6,
+          9,
+          0,
+          0,
+          0,
+          21,
+          6,
+          6,
+          28,
+          6,
+          6,
+          6
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          16,
+          16,
+          16,
+          29,
+          16,
+          16,
+          23,
+          0,
+          0,
+          0,
+          22,
+          16,
+          16,
+          29,
+          16,
+          16,
+          16
+        ],
+        [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          7,
+          0,
+          0,
+          0,
+          17,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          31,
+          0,
+          0,
+          0,
+          30,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          7,
+          0,
+          0,
+          0,
+          17,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          7,
+          0,
+          0,
+          0,
+          17,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          7,
+          0,
+          0,
+          0,
+          17,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ]
+      ],
+      "overlay_grid": [
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          13,
+          13,
+          13,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          13,
+          13,
+          13,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      ],
+      "pixels_outside_changed_cells_identical": true,
+      "changed_pixel_count": 0
+    },
+    "industrial_test": {
+      "before": {
+        "total": 142,
+        "exact": 134,
+        "mismatches": [
+          {
+            "row": 1,
+            "col": 1,
+            "side": "E",
+            "a": 0,
+            "b": 25,
+            "pixels": 18
+          },
+          {
+            "row": 1,
+            "col": 1,
+            "side": "S",
+            "a": 0,
+            "b": 26,
+            "pixels": 18
+          },
+          {
+            "row": 1,
+            "col": 7,
+            "side": "E",
+            "a": 25,
+            "b": 0,
+            "pixels": 18
+          },
+          {
+            "row": 1,
+            "col": 8,
+            "side": "S",
+            "a": 0,
+            "b": 27,
+            "pixels": 18
+          },
+          {
+            "row": 5,
+            "col": 1,
+            "side": "S",
+            "a": 26,
+            "b": 0,
+            "pixels": 18
+          },
+          {
+            "row": 5,
+            "col": 8,
+            "side": "S",
+            "a": 27,
+            "b": 0,
+            "pixels": 18
+          },
+          {
+            "row": 6,
+            "col": 1,
+            "side": "E",
+            "a": 0,
+            "b": 24,
+            "pixels": 18
+          },
+          {
+            "row": 6,
+            "col": 7,
+            "side": "E",
+            "a": 24,
+            "b": 0,
+            "pixels": 18
+          }
+        ]
+      },
+      "after": {
+        "total": 142,
+        "exact": 142,
+        "mismatches": []
+      },
+      "changed_cells": [
+        {
+          "row": 1,
+          "col": 1,
+          "old": 0,
+          "new": 32
+        },
+        {
+          "row": 1,
+          "col": 8,
+          "old": 0,
+          "new": 33
+        },
+        {
+          "row": 6,
+          "col": 1,
+          "old": 0,
+          "new": 34
+        },
+        {
+          "row": 6,
+          "col": 8,
+          "old": 0,
+          "new": 35
+        }
+      ],
+      "terrain_grid": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          32,
+          25,
+          25,
+          25,
+          25,
+          25,
+          25,
+          33,
+          0
+        ],
+        [
+          0,
+          26,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          27,
+          0
+        ],
+        [
+          0,
+          26,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          27,
+          0
+        ],
+        [
+          0,
+          26,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          27,
+          0
+        ],
+        [
+          0,
+          26,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          27,
+          0
+        ],
+        [
+          0,
+          34,
+          24,
+          24,
+          24,
+          24,
+          24,
+          24,
+          35,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "overlay_grid": [
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      ],
+      "pixels_outside_changed_cells_identical": true,
+      "changed_pixel_count": 1296
+    },
+    "demo": {
+      "before": {
+        "total": 666,
+        "exact": 658,
+        "mismatches": [
+          {
+            "row": 2,
+            "col": 13,
+            "side": "E",
+            "a": 0,
+            "b": 25,
+            "pixels": 18
+          },
+          {
+            "row": 2,
+            "col": 13,
+            "side": "S",
+            "a": 0,
+            "b": 26,
+            "pixels": 18
+          },
+          {
+            "row": 2,
+            "col": 19,
+            "side": "E",
+            "a": 25,
+            "b": 0,
+            "pixels": 18
+          },
+          {
+            "row": 2,
+            "col": 20,
+            "side": "S",
+            "a": 0,
+            "b": 27,
+            "pixels": 18
+          },
+          {
+            "row": 6,
+            "col": 13,
+            "side": "S",
+            "a": 26,
+            "b": 0,
+            "pixels": 18
+          },
+          {
+            "row": 6,
+            "col": 20,
+            "side": "S",
+            "a": 27,
+            "b": 0,
+            "pixels": 18
+          },
+          {
+            "row": 7,
+            "col": 13,
+            "side": "E",
+            "a": 0,
+            "b": 24,
+            "pixels": 18
+          },
+          {
+            "row": 7,
+            "col": 19,
+            "side": "E",
+            "a": 24,
+            "b": 0,
+            "pixels": 18
+          }
+        ]
+      },
+      "after": {
+        "total": 666,
+        "exact": 666,
+        "mismatches": []
+      },
+      "changed_cells": [
+        {
+          "row": 2,
+          "col": 13,
+          "old": 0,
+          "new": 32
+        },
+        {
+          "row": 2,
+          "col": 20,
+          "old": 0,
+          "new": 33
+        },
+        {
+          "row": 7,
+          "col": 13,
+          "old": 0,
+          "new": 34
+        },
+        {
+          "row": 7,
+          "col": 20,
+          "old": 0,
+          "new": 35
+        }
+      ],
+      "terrain_grid": [
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          22,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          23,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          17,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          7,
+          0,
+          0,
+          0,
+          0,
+          32,
+          25,
+          25,
+          25,
+          25,
+          25,
+          25,
+          33,
+          0
+        ],
+        [
+          0,
+          17,
+          4,
+          4,
+          5,
+          4,
+          4,
+          4,
+          7,
+          0,
+          0,
+          0,
+          0,
+          26,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          27,
+          0
+        ],
+        [
+          0,
+          17,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          31,
+          0,
+          0,
+          0,
+          0,
+          26,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          27,
+          0
+        ],
+        [
+          0,
+          17,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          7,
+          0,
+          0,
+          0,
+          0,
+          26,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          27,
+          0
+        ],
+        [
+          0,
+          21,
+          6,
+          6,
+          6,
+          28,
+          6,
+          6,
+          9,
+          0,
+          0,
+          0,
+          0,
+          26,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          27,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          34,
+          24,
+          24,
+          24,
+          24,
+          24,
+          24,
+          35,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          2,
+          0,
+          0,
+          3,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          3,
+          0,
+          0
+        ],
+        [
+          0,
+          22,
+          16,
+          16,
+          16,
+          29,
+          16,
+          16,
+          23,
+          0,
+          0,
+          0,
+          22,
+          16,
+          16,
+          16,
+          29,
+          16,
+          16,
+          16,
+          23,
+          0
+        ],
+        [
+          0,
+          17,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          7,
+          0,
+          0,
+          0,
+          17,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          7,
+          0
+        ],
+        [
+          0,
+          30,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          7,
+          0,
+          0,
+          0,
+          17,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          7,
+          0
+        ],
+        [
+          0,
+          17,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          7,
+          0,
+          0,
+          0,
+          17,
+          4,
+          4,
+          5,
+          4,
+          4,
+          4,
+          4,
+          7,
+          0
+        ],
+        [
+          0,
+          17,
+          4,
+          4,
+          5,
+          4,
+          4,
+          4,
+          7,
+          0,
+          0,
+          0,
+          17,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          7,
+          0
+        ],
+        [
+          0,
+          17,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          7,
+          0,
+          0,
+          0,
+          17,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          7,
+          0
+        ]
+      ],
+      "overlay_grid": [
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          12,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          13,
+          13,
+          13,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          14,
+          15,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          14,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          14,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          12,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          15,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          12,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          15,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      ],
+      "pixels_outside_changed_cells_identical": true,
+      "changed_pixel_count": 1296
+    }
+  },
+  "additional_tests": {
+    "isolated_corners": {
+      "total": 40,
+      "exact": 40,
+      "mismatches": []
+    },
+    "rectangular_metal_perimeter": {
+      "total": 149,
+      "exact": 149,
+      "mismatches": []
+    },
+    "diagonals": {
+      "total": 67,
+      "exact": 67,
+      "mismatches": []
+    },
+    "crosswalk_both_orientations": {
+      "total": 478,
+      "exact": 478,
+      "mismatches": []
+    }
+  },
+  "crosswalk": {
+    "rotation_clockwise_deg": 90,
+    "original_opaque_pixels": 500,
+    "rotated_opaque_pixels": 500,
+    "worn_opaque_pixels": 470,
+    "additional_removed_pixels": 30,
+    "worn_border_unchanged": true,
+    "rotation_exact": true
+  },
+  "compatible_neighbors": {
+    "T01-00": {
+      "N": [
+        "T01-00",
+        "T01-01",
+        "T01-02",
+        "T01-03",
+        "T01-06",
+        "T01-09",
+        "T02-05",
+        "T02-08",
+        "T02-12",
+        "C01-02",
+        "C01-03"
+      ],
+      "E": [
+        "T01-00",
+        "T01-01",
+        "T01-02",
+        "T01-03",
+        "T02-01",
+        "T02-05",
+        "T02-06",
+        "T02-10",
+        "T02-14",
+        "C01-00",
+        "C01-02"
+      ],
+      "S": [
+        "T01-00",
+        "T01-01",
+        "T01-02",
+        "T01-03",
+        "T02-00",
+        "T02-06",
+        "T02-07",
+        "T02-09",
+        "T02-13",
+        "C01-00",
+        "C01-01"
+      ],
+      "W": [
+        "T01-00",
+        "T01-01",
+        "T01-02",
+        "T01-03",
+        "T01-07",
+        "T01-09",
+        "T02-07",
+        "T02-11",
+        "T02-15",
+        "C01-01",
+        "C01-03"
+      ]
+    },
+    "T01-01": {
+      "N": [
+        "T01-00",
+        "T01-01",
+        "T01-02",
+        "T01-03",
+        "T01-06",
+        "T01-09",
+        "T02-05",
+        "T02-08",
+        "T02-12",
+        "C01-02",
+        "C01-03"
+      ],
+      "E": [
+        "T01-00",
+        "T01-01",
+        "T01-02",
+        "T01-03",
+        "T02-01",
+        "T02-05",
+        "T02-06",
+        "T02-10",
+        "T02-14",
+        "C01-00",
+        "C01-02"
+      ],
+      "S": [
+        "T01-00",
+        "T01-01",
+        "T01-02",
+        "T01-03",
+        "T02-00",
+        "T02-06",
+        "T02-07",
+        "T02-09",
+        "T02-13",
+        "C01-00",
+        "C01-01"
+      ],
+      "W": [
+        "T01-00",
+        "T01-01",
+        "T01-02",
+        "T01-03",
+        "T01-07",
+        "T01-09",
+        "T02-07",
+        "T02-11",
+        "T02-15",
+        "C01-01",
+        "C01-03"
+      ]
+    },
+    "T01-02": {
+      "N": [
+        "T01-00",
+        "T01-01",
+        "T01-02",
+        "T01-03",
+        "T01-06",
+        "T01-09",
+        "T02-05",
+        "T02-08",
+        "T02-12",
+        "C01-02",
+        "C01-03"
+      ],
+      "E": [
+        "T01-00",
+        "T01-01",
+        "T01-02",
+        "T01-03",
+        "T02-01",
+        "T02-05",
+        "T02-06",
+        "T02-10",
+        "T02-14",
+        "C01-00",
+        "C01-02"
+      ],
+      "S": [
+        "T01-00",
+        "T01-01",
+        "T01-02",
+        "T01-03",
+        "T02-00",
+        "T02-06",
+        "T02-07",
+        "T02-09",
+        "T02-13",
+        "C01-00",
+        "C01-01"
+      ],
+      "W": [
+        "T01-00",
+        "T01-01",
+        "T01-02",
+        "T01-03",
+        "T01-07",
+        "T01-09",
+        "T02-07",
+        "T02-11",
+        "T02-15",
+        "C01-01",
+        "C01-03"
+      ]
+    },
+    "T01-03": {
+      "N": [
+        "T01-00",
+        "T01-01",
+        "T01-02",
+        "T01-03",
+        "T01-06",
+        "T01-09",
+        "T02-05",
+        "T02-08",
+        "T02-12",
+        "C01-02",
+        "C01-03"
+      ],
+      "E": [
+        "T01-00",
+        "T01-01",
+        "T01-02",
+        "T01-03",
+        "T02-01",
+        "T02-05",
+        "T02-06",
+        "T02-10",
+        "T02-14",
+        "C01-00",
+        "C01-02"
+      ],
+      "S": [
+        "T01-00",
+        "T01-01",
+        "T01-02",
+        "T01-03",
+        "T02-00",
+        "T02-06",
+        "T02-07",
+        "T02-09",
+        "T02-13",
+        "C01-00",
+        "C01-01"
+      ],
+      "W": [
+        "T01-00",
+        "T01-01",
+        "T01-02",
+        "T01-03",
+        "T01-07",
+        "T01-09",
+        "T02-07",
+        "T02-11",
+        "T02-15",
+        "C01-01",
+        "C01-03"
+      ]
+    },
+    "T01-04": {
+      "N": [
+        "T01-04",
+        "T01-05",
+        "T02-00",
+        "T02-03",
+        "T02-04",
+        "T02-13"
+      ],
+      "E": [
+        "T01-04",
+        "T01-05",
+        "T01-07",
+        "T01-08",
+        "T02-04",
+        "T02-15"
+      ],
+      "S": [
+        "T01-04",
+        "T01-05",
+        "T01-06",
+        "T01-08",
+        "T02-02",
+        "T02-12"
+      ],
+      "W": [
+        "T01-04",
+        "T01-05",
+        "T02-01",
+        "T02-02",
+        "T02-03",
+        "T02-14"
+      ]
+    },
+    "T01-05": {
+      "N": [
+        "T01-04",
+        "T01-05",
+        "T02-00",
+        "T02-03",
+        "T02-04",
+        "T02-13"
+      ],
+      "E": [
+        "T01-04",
+        "T01-05",
+        "T01-07",
+        "T01-08",
+        "T02-04",
+        "T02-15"
+      ],
+      "S": [
+        "T01-04",
+        "T01-05",
+        "T01-06",
+        "T01-08",
+        "T02-02",
+        "T02-12"
+      ],
+      "W": [
+        "T01-04",
+        "T01-05",
+        "T02-01",
+        "T02-02",
+        "T02-03",
+        "T02-14"
+      ]
+    },
+    "T01-06": {
+      "N": [
+        "T01-04",
+        "T01-05",
+        "T02-00",
+        "T02-03",
+        "T02-04",
+        "T02-13"
+      ],
+      "E": [
+        "T01-06",
+        "T01-09",
+        "T02-02",
+        "T02-12",
+        "C01-04"
+      ],
+      "S": [
+        "T01-00",
+        "T01-01",
+        "T01-02",
+        "T01-03",
+        "T02-00",
+        "T02-06",
+        "T02-07",
+        "T02-09",
+        "T02-13",
+        "C01-00",
+        "C01-01"
+      ],
+      "W": [
+        "T01-06",
+        "T01-08",
+        "T02-05",
+        "T02-12",
+        "C01-05"
+      ]
+    },
+    "T01-07": {
+      "N": [
+        "T01-07",
+        "T01-08",
+        "T02-07",
+        "T02-15",
+        "C01-05"
+      ],
+      "E": [
+        "T01-00",
+        "T01-01",
+        "T01-02",
+        "T01-03",
+        "T02-01",
+        "T02-05",
+        "T02-06",
+        "T02-10",
+        "T02-14",
+        "C01-00",
+        "C01-02"
+      ],
+      "S": [
+        "T01-07",
+        "T01-09",
+        "T02-04",
+        "T02-15",
+        "C01-04"
+      ],
+      "W": [
+        "T01-04",
+        "T01-05",
+        "T02-01",
+        "T02-02",
+        "T02-03",
+        "T02-14"
+      ]
+    },
+    "T01-08": {
+      "N": [
+        "T01-04",
+        "T01-05",
+        "T02-00",
+        "T02-03",
+        "T02-04",
+        "T02-13"
+      ],
+      "E": [
+        "T01-06",
+        "T01-09",
+        "T02-02",
+        "T02-12",
+        "C01-04"
+      ],
+      "S": [
+        "T01-07",
+        "T01-09",
+        "T02-04",
+        "T02-15",
+        "C01-04"
+      ],
+      "W": [
+        "T01-04",
+        "T01-05",
+        "T02-01",
+        "T02-02",
+        "T02-03",
+        "T02-14"
+      ]
+    },
+    "T01-09": {
+      "N": [
+        "T01-07",
+        "T01-08",
+        "T02-07",
+        "T02-15",
+        "C01-05"
+      ],
+      "E": [
+        "T01-00",
+        "T01-01",
+        "T01-02",
+        "T01-03",
+        "T02-01",
+        "T02-05",
+        "T02-06",
+        "T02-10",
+        "T02-14",
+        "C01-00",
+        "C01-02"
+      ],
+      "S": [
+        "T01-00",
+        "T01-01",
+        "T01-02",
+        "T01-03",
+        "T02-00",
+        "T02-06",
+        "T02-07",
+        "T02-09",
+        "T02-13",
+        "C01-00",
+        "C01-01"
+      ],
+      "W": [
+        "T01-06",
+        "T01-08",
+        "T02-05",
+        "T02-12",
+        "C01-05"
+      ]
+    },
+    "T01-10": {
+      "N": [
+        "T01-10",
+        "T01-11",
+        "T02-09"
+      ],
+      "E": [
+        "T01-10",
+        "T01-11",
+        "T02-11"
+      ],
+      "S": [
+        "T01-10",
+        "T01-11",
+        "T02-08"
+      ],
+      "W": [
+        "T01-10",
+        "T01-11",
+        "T02-10"
+      ]
+    },
+    "T01-11": {
+      "N": [
+        "T01-10",
+        "T01-11",
+        "T02-09"
+      ],
+      "E": [
+        "T01-10",
+        "T01-11",
+        "T02-11"
+      ],
+      "S": [
+        "T01-10",
+        "T01-11",
+        "T02-08"
+      ],
+      "W": [
+        "T01-10",
+        "T01-11",
+        "T02-10"
+      ]
+    },
+    "T02-00": {
+      "N": [
+        "T01-00",
+        "T01-01",
+        "T01-02",
+        "T01-03",
+        "T01-06",
+        "T01-09",
+        "T02-05",
+        "T02-08",
+        "T02-12",
+        "C01-02",
+        "C01-03"
+      ],
+      "E": [
+        "T02-00",
+        "T02-03",
+        "T02-07",
+        "T02-13",
+        "C01-05"
+      ],
+      "S": [
+        "T01-04",
+        "T01-05",
+        "T01-06",
+        "T01-08",
+        "T02-02",
+        "T02-12"
+      ],
+      "W": [
+        "T02-00",
+        "T02-04",
+        "T02-06",
+        "T02-13",
+        "C01-04"
+      ]
+    },
+    "T02-01": {
+      "N": [
+        "T02-01",
+        "T02-02",
+        "T02-06",
+        "T02-14",
+        "C01-04"
+      ],
+      "E": [
+        "T01-04",
+        "T01-05",
+        "T01-07",
+        "T01-08",
+        "T02-04",
+        "T02-15"
+      ],
+      "S": [
+        "T02-01",
+        "T02-03",
+        "T02-05",
+        "T02-14",
+        "C01-05"
+      ],
+      "W": [
+        "T01-00",
+        "T01-01",
+        "T01-02",
+        "T01-03",
+        "T01-07",
+        "T01-09",
+        "T02-07",
+        "T02-11",
+        "T02-15",
+        "C01-01",
+        "C01-03"
+      ]
+    },
+    "T02-02": {
+      "N": [
+        "T01-04",
+        "T01-05",
+        "T02-00",
+        "T02-03",
+        "T02-04",
+        "T02-13"
+      ],
+      "E": [
+        "T01-04",
+        "T01-05",
+        "T01-07",
+        "T01-08",
+        "T02-04",
+        "T02-15"
+      ],
+      "S": [
+        "T02-01",
+        "T02-03",
+        "T02-05",
+        "T02-14",
+        "C01-05"
+      ],
+      "W": [
+        "T01-06",
+        "T01-08",
+        "T02-05",
+        "T02-12",
+        "C01-05"
+      ]
+    },
+    "T02-03": {
+      "N": [
+        "T02-01",
+        "T02-02",
+        "T02-06",
+        "T02-14",
+        "C01-04"
+      ],
+      "E": [
+        "T01-04",
+        "T01-05",
+        "T01-07",
+        "T01-08",
+        "T02-04",
+        "T02-15"
+      ],
+      "S": [
+        "T01-04",
+        "T01-05",
+        "T01-06",
+        "T01-08",
+        "T02-02",
+        "T02-12"
+      ],
+      "W": [
+        "T02-00",
+        "T02-04",
+        "T02-06",
+        "T02-13",
+        "C01-04"
+      ]
+    },
+    "T02-04": {
+      "N": [
+        "T01-07",
+        "T01-08",
+        "T02-07",
+        "T02-15",
+        "C01-05"
+      ],
+      "E": [
+        "T02-00",
+        "T02-03",
+        "T02-07",
+        "T02-13",
+        "C01-05"
+      ],
+      "S": [
+        "T01-04",
+        "T01-05",
+        "T01-06",
+        "T01-08",
+        "T02-02",
+        "T02-12"
+      ],
+      "W": [
+        "T01-04",
+        "T01-05",
+        "T02-01",
+        "T02-02",
+        "T02-03",
+        "T02-14"
+      ]
+    },
+    "T02-05": {
+      "N": [
+        "T02-01",
+        "T02-02",
+        "T02-06",
+        "T02-14",
+        "C01-04"
+      ],
+      "E": [
+        "T01-06",
+        "T01-09",
+        "T02-02",
+        "T02-12",
+        "C01-04"
+      ],
+      "S": [
+        "T01-00",
+        "T01-01",
+        "T01-02",
+        "T01-03",
+        "T02-00",
+        "T02-06",
+        "T02-07",
+        "T02-09",
+        "T02-13",
+        "C01-00",
+        "C01-01"
+      ],
+      "W": [
+        "T01-00",
+        "T01-01",
+        "T01-02",
+        "T01-03",
+        "T01-07",
+        "T01-09",
+        "T02-07",
+        "T02-11",
+        "T02-15",
+        "C01-01",
+        "C01-03"
+      ]
+    },
+    "T02-06": {
+      "N": [
+        "T01-00",
+        "T01-01",
+        "T01-02",
+        "T01-03",
+        "T01-06",
+        "T01-09",
+        "T02-05",
+        "T02-08",
+        "T02-12",
+        "C01-02",
+        "C01-03"
+      ],
+      "E": [
+        "T02-00",
+        "T02-03",
+        "T02-07",
+        "T02-13",
+        "C01-05"
+      ],
+      "S": [
+        "T02-01",
+        "T02-03",
+        "T02-05",
+        "T02-14",
+        "C01-05"
+      ],
+      "W": [
+        "T01-00",
+        "T01-01",
+        "T01-02",
+        "T01-03",
+        "T01-07",
+        "T01-09",
+        "T02-07",
+        "T02-11",
+        "T02-15",
+        "C01-01",
+        "C01-03"
+      ]
+    },
+    "T02-07": {
+      "N": [
+        "T01-00",
+        "T01-01",
+        "T01-02",
+        "T01-03",
+        "T01-06",
+        "T01-09",
+        "T02-05",
+        "T02-08",
+        "T02-12",
+        "C01-02",
+        "C01-03"
+      ],
+      "E": [
+        "T01-00",
+        "T01-01",
+        "T01-02",
+        "T01-03",
+        "T02-01",
+        "T02-05",
+        "T02-06",
+        "T02-10",
+        "T02-14",
+        "C01-00",
+        "C01-02"
+      ],
+      "S": [
+        "T01-07",
+        "T01-09",
+        "T02-04",
+        "T02-15",
+        "C01-04"
+      ],
+      "W": [
+        "T02-00",
+        "T02-04",
+        "T02-06",
+        "T02-13",
+        "C01-04"
+      ]
+    },
+    "T02-08": {
+      "N": [
+        "T01-10",
+        "T01-11",
+        "T02-09"
+      ],
+      "E": [
+        "T02-08",
+        "C01-03"
+      ],
+      "S": [
+        "T01-00",
+        "T01-01",
+        "T01-02",
+        "T01-03",
+        "T02-00",
+        "T02-06",
+        "T02-07",
+        "T02-09",
+        "T02-13",
+        "C01-00",
+        "C01-01"
+      ],
+      "W": [
+        "T02-08",
+        "C01-02"
+      ]
+    },
+    "T02-09": {
+      "N": [
+        "T01-00",
+        "T01-01",
+        "T01-02",
+        "T01-03",
+        "T01-06",
+        "T01-09",
+        "T02-05",
+        "T02-08",
+        "T02-12",
+        "C01-02",
+        "C01-03"
+      ],
+      "E": [
+        "T02-09",
+        "C01-01"
+      ],
+      "S": [
+        "T01-10",
+        "T01-11",
+        "T02-08"
+      ],
+      "W": [
+        "T02-09",
+        "C01-00"
+      ]
+    },
+    "T02-10": {
+      "N": [
+        "T02-10",
+        "C01-00"
+      ],
+      "E": [
+        "T01-10",
+        "T01-11",
+        "T02-11"
+      ],
+      "S": [
+        "T02-10",
+        "C01-02"
+      ],
+      "W": [
+        "T01-00",
+        "T01-01",
+        "T01-02",
+        "T01-03",
+        "T01-07",
+        "T01-09",
+        "T02-07",
+        "T02-11",
+        "T02-15",
+        "C01-01",
+        "C01-03"
+      ]
+    },
+    "T02-11": {
+      "N": [
+        "T02-11",
+        "C01-01"
+      ],
+      "E": [
+        "T01-00",
+        "T01-01",
+        "T01-02",
+        "T01-03",
+        "T02-01",
+        "T02-05",
+        "T02-06",
+        "T02-10",
+        "T02-14",
+        "C01-00",
+        "C01-02"
+      ],
+      "S": [
+        "T02-11",
+        "C01-03"
+      ],
+      "W": [
+        "T01-10",
+        "T01-11",
+        "T02-10"
+      ]
+    },
+    "T02-12": {
+      "N": [
+        "T01-04",
+        "T01-05",
+        "T02-00",
+        "T02-03",
+        "T02-04",
+        "T02-13"
+      ],
+      "E": [
+        "T01-06",
+        "T01-09",
+        "T02-02",
+        "T02-12",
+        "C01-04"
+      ],
+      "S": [
+        "T01-00",
+        "T01-01",
+        "T01-02",
+        "T01-03",
+        "T02-00",
+        "T02-06",
+        "T02-07",
+        "T02-09",
+        "T02-13",
+        "C01-00",
+        "C01-01"
+      ],
+      "W": [
+        "T01-06",
+        "T01-08",
+        "T02-05",
+        "T02-12",
+        "C01-05"
+      ]
+    },
+    "T02-13": {
+      "N": [
+        "T01-00",
+        "T01-01",
+        "T01-02",
+        "T01-03",
+        "T01-06",
+        "T01-09",
+        "T02-05",
+        "T02-08",
+        "T02-12",
+        "C01-02",
+        "C01-03"
+      ],
+      "E": [
+        "T02-00",
+        "T02-03",
+        "T02-07",
+        "T02-13",
+        "C01-05"
+      ],
+      "S": [
+        "T01-04",
+        "T01-05",
+        "T01-06",
+        "T01-08",
+        "T02-02",
+        "T02-12"
+      ],
+      "W": [
+        "T02-00",
+        "T02-04",
+        "T02-06",
+        "T02-13",
+        "C01-04"
+      ]
+    },
+    "T02-14": {
+      "N": [
+        "T02-01",
+        "T02-02",
+        "T02-06",
+        "T02-14",
+        "C01-04"
+      ],
+      "E": [
+        "T01-04",
+        "T01-05",
+        "T01-07",
+        "T01-08",
+        "T02-04",
+        "T02-15"
+      ],
+      "S": [
+        "T02-01",
+        "T02-03",
+        "T02-05",
+        "T02-14",
+        "C01-05"
+      ],
+      "W": [
+        "T01-00",
+        "T01-01",
+        "T01-02",
+        "T01-03",
+        "T01-07",
+        "T01-09",
+        "T02-07",
+        "T02-11",
+        "T02-15",
+        "C01-01",
+        "C01-03"
+      ]
+    },
+    "T02-15": {
+      "N": [
+        "T01-07",
+        "T01-08",
+        "T02-07",
+        "T02-15",
+        "C01-05"
+      ],
+      "E": [
+        "T01-00",
+        "T01-01",
+        "T01-02",
+        "T01-03",
+        "T02-01",
+        "T02-05",
+        "T02-06",
+        "T02-10",
+        "T02-14",
+        "C01-00",
+        "C01-02"
+      ],
+      "S": [
+        "T01-07",
+        "T01-09",
+        "T02-04",
+        "T02-15",
+        "C01-04"
+      ],
+      "W": [
+        "T01-04",
+        "T01-05",
+        "T02-01",
+        "T02-02",
+        "T02-03",
+        "T02-14"
+      ]
+    },
+    "C01-00": {
+      "N": [
+        "T01-00",
+        "T01-01",
+        "T01-02",
+        "T01-03",
+        "T01-06",
+        "T01-09",
+        "T02-05",
+        "T02-08",
+        "T02-12",
+        "C01-02",
+        "C01-03"
+      ],
+      "E": [
+        "T02-09",
+        "C01-01"
+      ],
+      "S": [
+        "T02-10",
+        "C01-02"
+      ],
+      "W": [
+        "T01-00",
+        "T01-01",
+        "T01-02",
+        "T01-03",
+        "T01-07",
+        "T01-09",
+        "T02-07",
+        "T02-11",
+        "T02-15",
+        "C01-01",
+        "C01-03"
+      ]
+    },
+    "C01-01": {
+      "N": [
+        "T01-00",
+        "T01-01",
+        "T01-02",
+        "T01-03",
+        "T01-06",
+        "T01-09",
+        "T02-05",
+        "T02-08",
+        "T02-12",
+        "C01-02",
+        "C01-03"
+      ],
+      "E": [
+        "T01-00",
+        "T01-01",
+        "T01-02",
+        "T01-03",
+        "T02-01",
+        "T02-05",
+        "T02-06",
+        "T02-10",
+        "T02-14",
+        "C01-00",
+        "C01-02"
+      ],
+      "S": [
+        "T02-11",
+        "C01-03"
+      ],
+      "W": [
+        "T02-09",
+        "C01-00"
+      ]
+    },
+    "C01-02": {
+      "N": [
+        "T02-10",
+        "C01-00"
+      ],
+      "E": [
+        "T02-08",
+        "C01-03"
+      ],
+      "S": [
+        "T01-00",
+        "T01-01",
+        "T01-02",
+        "T01-03",
+        "T02-00",
+        "T02-06",
+        "T02-07",
+        "T02-09",
+        "T02-13",
+        "C01-00",
+        "C01-01"
+      ],
+      "W": [
+        "T01-00",
+        "T01-01",
+        "T01-02",
+        "T01-03",
+        "T01-07",
+        "T01-09",
+        "T02-07",
+        "T02-11",
+        "T02-15",
+        "C01-01",
+        "C01-03"
+      ]
+    },
+    "C01-03": {
+      "N": [
+        "T02-11",
+        "C01-01"
+      ],
+      "E": [
+        "T01-00",
+        "T01-01",
+        "T01-02",
+        "T01-03",
+        "T02-01",
+        "T02-05",
+        "T02-06",
+        "T02-10",
+        "T02-14",
+        "C01-00",
+        "C01-02"
+      ],
+      "S": [
+        "T01-00",
+        "T01-01",
+        "T01-02",
+        "T01-03",
+        "T02-00",
+        "T02-06",
+        "T02-07",
+        "T02-09",
+        "T02-13",
+        "C01-00",
+        "C01-01"
+      ],
+      "W": [
+        "T02-08",
+        "C01-02"
+      ]
+    },
+    "C01-04": {
+      "N": [
+        "T01-07",
+        "T01-08",
+        "T02-07",
+        "T02-15",
+        "C01-05"
+      ],
+      "E": [
+        "T02-00",
+        "T02-03",
+        "T02-07",
+        "T02-13",
+        "C01-05"
+      ],
+      "S": [
+        "T02-01",
+        "T02-03",
+        "T02-05",
+        "T02-14",
+        "C01-05"
+      ],
+      "W": [
+        "T01-06",
+        "T01-08",
+        "T02-05",
+        "T02-12",
+        "C01-05"
+      ]
+    },
+    "C01-05": {
+      "N": [
+        "T02-01",
+        "T02-02",
+        "T02-06",
+        "T02-14",
+        "C01-04"
+      ],
+      "E": [
+        "T01-06",
+        "T01-09",
+        "T02-02",
+        "T02-12",
+        "C01-04"
+      ],
+      "S": [
+        "T01-07",
+        "T01-09",
+        "T02-04",
+        "T02-15",
+        "C01-04"
+      ],
+      "W": [
+        "T02-00",
+        "T02-04",
+        "T02-06",
+        "T02-13",
+        "C01-04"
+      ]
+    }
+  },
+  "new_tile_edges": {
+    "C01-00": {
+      "N": "506bef4a170e35482b735a7ac14ba3808d1e8d1aad8e8d291bbfcaeaae14efab",
+      "E": "c175c59d3167b072e2bf8af9361ccbbc73e23f028e80636ed294edf3513f6660",
+      "S": "529e9c01f6eb9b774b9b410808bfc093470b358f6d29277baa1d566a8b01b739",
+      "W": "e5ead1ddf7658535fd504807e723f2388f0f75cd408b9183ac1b4908f7bf5ff0"
+    },
+    "C01-01": {
+      "N": "506bef4a170e35482b735a7ac14ba3808d1e8d1aad8e8d291bbfcaeaae14efab",
+      "E": "e5ead1ddf7658535fd504807e723f2388f0f75cd408b9183ac1b4908f7bf5ff0",
+      "S": "eb8346dc9ae035703d6a1f64cce7e46e25961e0f5cadf3613a70ed04a3cd3613",
+      "W": "c175c59d3167b072e2bf8af9361ccbbc73e23f028e80636ed294edf3513f6660"
+    },
+    "C01-02": {
+      "N": "529e9c01f6eb9b774b9b410808bfc093470b358f6d29277baa1d566a8b01b739",
+      "E": "d8fcb4a1bf1b81b558a62ced2bbc22dcbdd1e137962c3702c3916ad61ffd94d3",
+      "S": "506bef4a170e35482b735a7ac14ba3808d1e8d1aad8e8d291bbfcaeaae14efab",
+      "W": "e5ead1ddf7658535fd504807e723f2388f0f75cd408b9183ac1b4908f7bf5ff0"
+    },
+    "C01-03": {
+      "N": "eb8346dc9ae035703d6a1f64cce7e46e25961e0f5cadf3613a70ed04a3cd3613",
+      "E": "e5ead1ddf7658535fd504807e723f2388f0f75cd408b9183ac1b4908f7bf5ff0",
+      "S": "506bef4a170e35482b735a7ac14ba3808d1e8d1aad8e8d291bbfcaeaae14efab",
+      "W": "d8fcb4a1bf1b81b558a62ced2bbc22dcbdd1e137962c3702c3916ad61ffd94d3"
+    },
+    "C01-04": {
+      "N": "46d15db2429d13557410144a70015b34ff5ddadb56e30f1beaf878de7fb81772",
+      "E": "48ec636bac4c8e17871373a5df9c6663b8ef9db2361f66cc94c2b69a5671291f",
+      "S": "bcde7b6a34f9bd44dbe3d54402e6cbbc25d56a7d63e8746c02fc11161cbe1d06",
+      "W": "8be47737e21f12a516cc39a17cc0db969a0959c99b4cd2e6364ed216cd3cc898"
+    },
+    "C01-05": {
+      "N": "bcde7b6a34f9bd44dbe3d54402e6cbbc25d56a7d63e8746c02fc11161cbe1d06",
+      "E": "8be47737e21f12a516cc39a17cc0db969a0959c99b4cd2e6364ed216cd3cc898",
+      "S": "46d15db2429d13557410144a70015b34ff5ddadb56e30f1beaf878de7fb81772",
+      "W": "48ec636bac4c8e17871373a5df9c6663b8ef9db2361f66cc94c2b69a5671291f"
+    }
+  },
+  "technical": {
+    "format": "PNG RGBA",
+    "atlas_px": [
+      128,
+      64
+    ],
+    "tile_px": [
+      32,
+      32
+    ],
+    "tiles": 8,
+    "margin": 0,
+    "spacing": 0,
+    "alpha_values_by_tile": [
+      [
+        255
+      ],
+      [
+        255
+      ],
+      [
+        255
+      ],
+      [
+        255
+      ],
+      [
+        255
+      ],
+      [
+        255
+      ],
+      [
+        0,
+        255
+      ],
+      [
+        0,
+        255
+      ]
+    ],
+    "individual_match": true,
+    "preview_nearest_8x_exact": true,
+    "all_visible_colors_from_sources": true,
+    "native_pixel_editing": true,
+    "source_unchanged": true,
+    "old_render_exact_reconstruction": true,
+    "old_test_results_reproduced_exactly": true,
+    "both_atlas_hashes_match_previous_documentation": true
+  },
+  "source_sha256_after": {
+    "LUM-T01/lumen_terrain_01.png": "7967396b2e6ba1aced5d44e1c1286f8c1a63049273a322af6a241a96dc166cf2",
+    "LUM-T02/lumen_terrain_02.png": "e7d2f243177333355d661bd4c14420f56efa044f279c0a9b845e25a53c846dad",
+    "LUM-T02/LEIA-ME.txt": "74d3bbed2f69b27cbe7156ea9bf0f23845feb8a6115f26ada018ac063a8d5584",
+    "LUM-T02/validacao.json": "9f8a8006208133ea76575e0401ec32c60357b75c6b367f34a00cc410a67d2a3c",
+    "LUM-T02/lumen_terrain_02_block_test.png": "7e171df6ced4417e65f91cd345cf8d84426b049de88ae4b02c99c02b99b5bc98",
+    "LUM-T02/lumen_terrain_02_inner_corner_test.png": "00d475362289c0f60ce61bc392813bdbaefc1b516ce9c8bbadb174ce13856d04",
+    "LUM-T02/lumen_terrain_02_intersection_test.png": "b521280c76d3b11967eaeca1779e59d9249c2b7ac0a2667ed6a83a2169bda0e9",
+    "LUM-T02/lumen_terrain_02_industrial_test.png": "d5b7a61d6700d04b142d8be335b6ae930b2c1a69dd6feec544cacd49b61b7b34",
+    "LUM-T02/lumen_terrain_02_demo.png": "ea9c57ae85ca9f1e76a11aceaea1263c061982631f27462b5cd10975d66839fd"
+  },
+  "index_convention": "IDs de teste 0–15 T01; 16–31 T02; 32–39 C01; não são GIDs. Bordas N/E/S/W, comparação de pixels RGBA antes dos overlays.",
+  "inventory": [
+    {
+      "id": 0,
+      "name": "industrial_corner_top_left",
+      "edge_materials_N_E_S_W": [
+        "A",
+        "AM",
+        "AM",
+        "A"
+      ]
+    },
+    {
+      "id": 1,
+      "name": "industrial_corner_top_right",
+      "edge_materials_N_E_S_W": [
+        "A",
+        "A",
+        "MA",
+        "AM"
+      ]
+    },
+    {
+      "id": 2,
+      "name": "industrial_corner_bottom_left",
+      "edge_materials_N_E_S_W": [
+        "AM",
+        "MA",
+        "A",
+        "A"
+      ]
+    },
+    {
+      "id": 3,
+      "name": "industrial_corner_bottom_right",
+      "edge_materials_N_E_S_W": [
+        "MA",
+        "A",
+        "A",
+        "MA"
+      ]
+    },
+    {
+      "id": 4,
+      "name": "sidewalk_diagonal_a",
+      "edge_materials_N_E_S_W": [
+        "CA",
+        "AC",
+        "AC",
+        "CA"
+      ]
+    },
+    {
+      "id": 5,
+      "name": "sidewalk_diagonal_b",
+      "edge_materials_N_E_S_W": [
+        "AC",
+        "CA",
+        "CA",
+        "AC"
+      ]
+    },
+    {
+      "id": 6,
+      "name": "crosswalk_perpendicular",
+      "edge_materials_N_E_S_W": null
+    },
+    {
+      "id": 7,
+      "name": "crosswalk_perpendicular_worn",
+      "edge_materials_N_E_S_W": null
+    }
+  ],
+  "individual_corner_checks": {
+    "C01-00": {
+      "N": {
+        "neighbor": "T01-00",
+        "exact": true
+      },
+      "E": {
+        "neighbor": "T02-09",
+        "exact": true
+      },
+      "S": {
+        "neighbor": "T02-10",
+        "exact": true
+      },
+      "W": {
+        "neighbor": "T01-00",
+        "exact": true
+      }
+    },
+    "C01-01": {
+      "N": {
+        "neighbor": "T01-00",
+        "exact": true
+      },
+      "E": {
+        "neighbor": "T01-00",
+        "exact": true
+      },
+      "S": {
+        "neighbor": "T02-11",
+        "exact": true
+      },
+      "W": {
+        "neighbor": "T02-09",
+        "exact": true
+      }
+    },
+    "C01-02": {
+      "N": {
+        "neighbor": "T02-10",
+        "exact": true
+      },
+      "E": {
+        "neighbor": "T02-08",
+        "exact": true
+      },
+      "S": {
+        "neighbor": "T01-00",
+        "exact": true
+      },
+      "W": {
+        "neighbor": "T01-00",
+        "exact": true
+      }
+    },
+    "C01-03": {
+      "N": {
+        "neighbor": "T02-11",
+        "exact": true
+      },
+      "E": {
+        "neighbor": "T01-00",
+        "exact": true
+      },
+      "S": {
+        "neighbor": "T01-00",
+        "exact": true
+      },
+      "W": {
+        "neighbor": "T02-08",
+        "exact": true
+      }
+    }
+  }
+}

@@ -1,0 +1,94 @@
+BLACKOUT | LUM-T02 — Urban Terrain Transitions & Connections | v1.0 (candidato à aprovação artística)
+
+ESPECIFICAÇÕES: PNG RGBA 128 × 128; 16 células 32 × 32; 4 colunas e 4 linhas; margem e espaçamento zero; alfa 255 em todos os pixels; edição nativa sem interpolação. Prévia 1024 × 1024 por nearest neighbor (8×).
+Fonte: LUM-T01 v1.0, atlas e prévia fornecidos. A prévia coincide pixel a pixel com a ampliação do atlas. Nenhum pixel do LUM-T02 possui uma cor RGBA ausente do LUM-T01. Os hashes das duas fontes foram conferidos antes/depois. Não houve alteração de código, mapas, LUM-T01 ou repositório. Nenhum TSJ criado.
+
+MÉTODO: espelhamento dos dois meios-fios; rotação horária controlada das seis peças de canto; reaplicação dos pixels de asfalto na orientação original quando identificados pela paleta; normalização dos perfis externos com bordas reais de T01. As transições industriais preservam as texturas A/M na orientação original; o acabamento de 4 px utiliza cores do piso metálico. Rampas rebaixam visualmente a faixa central do meio-fio, preservando as bordas originais e as marcas amarelas laterais. O relevo do meio-fio rotacionado acompanha a geometria, não representa iluminação dinâmica.
+
+ORIENTAÇÃO E CONEXÕES
+Convenção: N/E/S/W = norte/leste/sul/oeste; A = asfalto, C = calçada, M = metal. CA/AC = perfil misto com meio-fio, lido esquerda→direita (N/S) ou cima→baixo (E/W). MA/AM = transição metálica com acabamento, mesma ordem de leitura. Índices são locais, zero-based. Rotações horárias em relação à fonte. Nas rampas o nome indica a direção ascendente (lado da calçada); nas transições metálicas indica o lado ocupado pelo metal.
+T01-06: C/CA/A/CA; T01-07: CA/A/CA/C; T01-08 (interno): C/CA/CA/C, asfalto no quadrante SE; T01-09 (externo): CA/A/A/CA, calçada no quadrante NO.
+
+00 curb_horizontal_complement | N/E/S/W: A/AC/C/AC | T01-06 espelhamento vertical; calçada S
+   N: T01-00, T01-01, T01-02, T01-03, T01-06, T01-09, T02-05, T02-08, T02-12 | E: T02-00, T02-03, T02-07, T02-13 | S: T01-04, T01-05, T01-06, T01-08, T02-02, T02-12 | W: T02-00, T02-04, T02-06, T02-13
+01 curb_vertical_complement | N/E/S/W: AC/C/AC/A | T01-07 espelhamento horizontal; calçada E
+   N: T02-01, T02-02, T02-06, T02-14 | E: T01-04, T01-05, T01-07, T01-08, T02-04, T02-15 | S: T02-01, T02-03, T02-05, T02-14 | W: T01-00, T01-01, T01-02, T01-03, T01-07, T01-09, T02-07, T02-11, T02-15
+02 corner_inner_90 | N/E/S/W: C/C/AC/CA | T01-08 rotação horária 90°
+   N: T01-04, T01-05, T02-00, T02-03, T02-04, T02-13 | E: T01-04, T01-05, T01-07, T01-08, T02-04, T02-15 | S: T02-01, T02-03, T02-05, T02-14 | W: T01-06, T01-08, T02-05, T02-12
+03 corner_inner_180 | N/E/S/W: AC/C/C/AC | T01-08 rotação horária 180°
+   N: T02-01, T02-02, T02-06, T02-14 | E: T01-04, T01-05, T01-07, T01-08, T02-04, T02-15 | S: T01-04, T01-05, T01-06, T01-08, T02-02, T02-12 | W: T02-00, T02-04, T02-06, T02-13
+04 corner_inner_270 | N/E/S/W: CA/AC/C/C | T01-08 rotação horária 270°
+   N: T01-07, T01-08, T02-07, T02-15 | E: T02-00, T02-03, T02-07, T02-13 | S: T01-04, T01-05, T01-06, T01-08, T02-02, T02-12 | W: T01-04, T01-05, T02-01, T02-02, T02-03, T02-14
+05 corner_outer_90 | N/E/S/W: AC/CA/A/A | T01-09 rotação horária 90°
+   N: T02-01, T02-02, T02-06, T02-14 | E: T01-06, T01-09, T02-02, T02-12 | S: T01-00, T01-01, T01-02, T01-03, T02-00, T02-06, T02-07, T02-09, T02-13 | W: T01-00, T01-01, T01-02, T01-03, T01-07, T01-09, T02-07, T02-11, T02-15
+06 corner_outer_180 | N/E/S/W: A/AC/AC/A | T01-09 rotação horária 180°
+   N: T01-00, T01-01, T01-02, T01-03, T01-06, T01-09, T02-05, T02-08, T02-12 | E: T02-00, T02-03, T02-07, T02-13 | S: T02-01, T02-03, T02-05, T02-14 | W: T01-00, T01-01, T01-02, T01-03, T01-07, T01-09, T02-07, T02-11, T02-15
+07 corner_outer_270 | N/E/S/W: A/A/CA/AC | T01-09 rotação horária 270°
+   N: T01-00, T01-01, T01-02, T01-03, T01-06, T01-09, T02-05, T02-08, T02-12 | E: T01-00, T01-01, T01-02, T01-03, T02-01, T02-05, T02-06, T02-10, T02-14 | S: T01-07, T01-09, T02-04, T02-15 | W: T02-00, T02-04, T02-06, T02-13
+08 metal_transition_north | N/E/S/W: M/MA/A/MA | Metal no N; asfalto no lado oposto; acabamento de 4 px
+   N: T01-10, T01-11, T02-09 | E: T02-08 | S: T01-00, T01-01, T01-02, T01-03, T02-00, T02-06, T02-07, T02-09, T02-13 | W: T02-08
+09 metal_transition_south | N/E/S/W: A/AM/M/AM | Metal no S; asfalto no lado oposto; acabamento de 4 px
+   N: T01-00, T01-01, T01-02, T01-03, T01-06, T01-09, T02-05, T02-08, T02-12 | E: T02-09 | S: T01-10, T01-11, T02-08 | W: T02-09
+10 metal_transition_east | N/E/S/W: AM/M/AM/A | Metal no E; asfalto no lado oposto; acabamento de 4 px
+   N: T02-10 | E: T01-10, T01-11, T02-11 | S: T02-10 | W: T01-00, T01-01, T01-02, T01-03, T01-07, T01-09, T02-07, T02-11, T02-15
+11 metal_transition_west | N/E/S/W: MA/A/MA/M | Metal no W; asfalto no lado oposto; acabamento de 4 px
+   N: T02-11 | E: T01-00, T01-01, T01-02, T01-03, T02-01, T02-05, T02-06, T02-10, T02-14 | S: T02-11 | W: T01-10, T01-11, T02-10
+12 ramp_north | N/E/S/W: C/CA/A/CA | Rampa ascendente para N; perfil externo idêntico ao meio-fio correspondente
+   N: T01-04, T01-05, T02-00, T02-03, T02-04, T02-13 | E: T01-06, T01-09, T02-02, T02-12 | S: T01-00, T01-01, T01-02, T01-03, T02-00, T02-06, T02-07, T02-09, T02-13 | W: T01-06, T01-08, T02-05, T02-12
+13 ramp_south | N/E/S/W: A/AC/C/AC | Rampa ascendente para S; perfil externo idêntico ao meio-fio correspondente
+   N: T01-00, T01-01, T01-02, T01-03, T01-06, T01-09, T02-05, T02-08, T02-12 | E: T02-00, T02-03, T02-07, T02-13 | S: T01-04, T01-05, T01-06, T01-08, T02-02, T02-12 | W: T02-00, T02-04, T02-06, T02-13
+14 ramp_east | N/E/S/W: AC/C/AC/A | Rampa ascendente para E; perfil externo idêntico ao meio-fio correspondente
+   N: T02-01, T02-02, T02-06, T02-14 | E: T01-04, T01-05, T01-07, T01-08, T02-04, T02-15 | S: T02-01, T02-03, T02-05, T02-14 | W: T01-00, T01-01, T01-02, T01-03, T01-07, T01-09, T02-07, T02-11, T02-15
+15 ramp_west | N/E/S/W: CA/A/CA/C | Rampa ascendente para W; perfil externo idêntico ao meio-fio correspondente
+   N: T01-07, T01-08, T02-07, T02-15 | E: T01-00, T01-01, T01-02, T01-03, T02-01, T02-05, T02-06, T02-10, T02-14 | S: T01-07, T01-09, T02-04, T02-15 | W: T01-04, T01-05, T02-01, T02-02, T02-03, T02-14
+
+TESTES EXECUTADOS: comparação RGBA de cada pixel de borda entre células vizinhas antes das sobreposições. Bordas externas do mapa não são testadas contra células inexistentes. A matriz de vizinhança e as coordenadas das divergências estão em validacao.json. Os códigos numéricos nos testes do JSON são internos: 0–15 = T01, 16–31 = T02 (subtrair 16); não são GIDs.
+block_test: 127/127 fronteiras idênticas; 0 divergências.
+inner_corner_test: 127/127 fronteiras idênticas; 0 divergências.
+intersection_test: 478/478 fronteiras idênticas; 0 divergências.
+industrial_test: 134/142 fronteiras idênticas; 8 divergências.
+demo: 658/666 fronteiras idênticas; 8 divergências.
+Cada transição metálica foi testada em uma composição reta 3×3 (12/12 fronteiras por orientação), além das verificações isoladas contra asfalto, metal e repetição lateral. Cada uma das quatro rampas possui bordas idênticas ao meio-fio correspondente.
+
+CLASSIFICAÇÃO: tiles 00–07 e 12–15 aprovados tecnicamente para os encaixes testados. Tiles 08–11 aprovados para trechos retos; fechamento industrial completo necessita ajuste (peças de canto adicionais). Todos os 16 tiles passaram em formato, grade, canal alfa, recorte exato e paleta. Arte aguardando aprovação do usuário; importação real no Tiled e renderização no BLACKOUT não testadas.
+
+LIMITAÇÕES: os quatro cantos industriais de uma ilha retangular exigem peças de transição de canto (não incluídas no inventário solicitado); nas demonstrações industrial e combinada há oito fronteiras divergentes, 18 pixels por fronteira, nos encontros entre asfalto puro e perfis mistos de metal. Não mascaradas por arte externa. Os quatro trechos retos permanecem válidos. Para fechamento completo, produzir quatro cantos externos industriais em pacote posterior, sob autorização. Não alterar os índices existentes. Os cruzamentos têm faixa de pedestres apenas na orientação disponível em T01-13; a orientação ortogonal exigiria uma peça adicional exportada, pois o motor não aceita GIDs transformados. Não há suporte a máscaras diagonais de calçada tipo tabuleiro (duas peças não previstas). Rampas são somente visuais, colisões independentes. A repetição de concreto e metal pode ser visível em áreas grandes, característica herdada da fonte.
+
+TILED: configuração futura de tileset baseado em imagem: 32×32, margem 0, espaçamento 0, colunas 4, 16 tiles; todos na camada terrain; T01-12–15 permanecem na camada details. GID = firstgid do respectivo tileset + índice local; não utilizar flags de transformação. Nenhuma integração realizada.
+
+HASHES SHA-256 (fontes e entregas principais):
+7967396b2e6ba1aced5d44e1c1286f8c1a63049273a322af6a241a96dc166cf2  fonte/lumen_terrain_01.png
+91ec3819f4de7c957e0347cd87bde354fb0dc0f70ebb53364620b000a74168a3  fonte/lumen_terrain_01_preview.png
+e7d2f243177333355d661bd4c14420f56efa044f279c0a9b845e25a53c846dad  lumen_terrain_02.png
+7e171df6ced4417e65f91cd345cf8d84426b049de88ae4b02c99c02b99b5bc98  lumen_terrain_02_block_test.png
+96e6a49028fc78c88a2430ce66ab025d934a8a66f1ca83269a4fd258815e90a5  lumen_terrain_02_block_test_preview.png
+ea9c57ae85ca9f1e76a11aceaea1263c061982631f27462b5cd10975d66839fd  lumen_terrain_02_demo.png
+bd6cbe3355d3c5a8593bd24cf7cf2031ff8f5506b231cb887ce854146bb10fe3  lumen_terrain_02_demo_preview.png
+d5b7a61d6700d04b142d8be335b6ae930b2c1a69dd6feec544cacd49b61b7b34  lumen_terrain_02_industrial_test.png
+dc2cebb6123e7d3e90cfa5713c609013d9f9864721524a7068876a8c26e5905b  lumen_terrain_02_industrial_test_preview.png
+00d475362289c0f60ce61bc392813bdbaefc1b516ce9c8bbadb174ce13856d04  lumen_terrain_02_inner_corner_test.png
+9f8f8c0c03b1b5608225e6d78d08e82be01de29b3adb9fc5d5c55af5fee34bfe  lumen_terrain_02_inner_corner_test_preview.png
+b521280c76d3b11967eaeca1779e59d9249c2b7ac0a2667ed6a83a2169bda0e9  lumen_terrain_02_intersection_test.png
+aa0aefd367d5835f5a42040b217c768764655edc10a951efe0fcc4b74bad485e  lumen_terrain_02_intersection_test_preview.png
+97fc314e06122a4bb2b4be5c029378bb131186855e6a2cc61f8e56d27dde944c  lumen_terrain_02_metal_east_straight_test.png
+d840405ca119a53063d171799c12e243958b96c80e7fc35562cb7b6cf5f10910  lumen_terrain_02_metal_north_straight_test.png
+b9cd5d1ffafcf3c9170e77a9856c8bcfc780a65852fd1a8ba35a27204cc3a1b5  lumen_terrain_02_metal_south_straight_test.png
+0c429f138d786a05fc2ba568c9ebc7eb327845b343a1822a2c9ca854e1c1c5db  lumen_terrain_02_metal_west_straight_test.png
+df99a44959ceba13ae9aeffc787b8d3d56e9fec75abef308c069d4bc6f8245b7  lumen_terrain_02_preview.png
+00a128c2fd05ef27e229713dbc1ac1f954dfe57efdfcbb7e137ce73c6bd9ef32  tiles/lumen_t02_00_curb_horizontal_complement.png
+3243f5824979464101b2448a2a0ee34d055a619b56c6816f5b62d8b789962191  tiles/lumen_t02_01_curb_vertical_complement.png
+c9d01d1e00c378918ee3681c81ff811eb14b5ec4e6ec7e8e3558aba59ae46bc6  tiles/lumen_t02_02_corner_inner_90.png
+3d70b54c694dca2f42d1242f330d4b19ad6ce9812b1fa7daa0ce8de3ca5f91b4  tiles/lumen_t02_03_corner_inner_180.png
+44ce409a288ac618fd35b6c90993c11b12a272bb9fcd0603d26f7d15a1982b7d  tiles/lumen_t02_04_corner_inner_270.png
+5eda8b8cf822d484a68c5bc97d0fb8452e460c331fb7c26cdb42828004f23187  tiles/lumen_t02_05_corner_outer_90.png
+8f18dd1aeed06023c026df35c4cda2f8b4b65e854aaa33073ea92283b6b03e5d  tiles/lumen_t02_06_corner_outer_180.png
+1a4a74329acdaecb4a026256e4193356f6ead7fe3a0a797441278ac8449198b4  tiles/lumen_t02_07_corner_outer_270.png
+ecdf2a9be96f2dbabaa67908f2ffb7171e2d5992a3bfa4553a4a855a96c5be59  tiles/lumen_t02_08_metal_transition_north.png
+851b0888e8a6c02d730b08b1988c49aed6f733973247b678dbc06c222941895e  tiles/lumen_t02_09_metal_transition_south.png
+1523aaa6cae876658f57aa1ee538a1c7210ea5dfa1421af769bafd5d273eebf6  tiles/lumen_t02_10_metal_transition_east.png
+922b40e20260a994f23eb50409efcee9cdf0ac1ea78aa08d60f4b286c6505875  tiles/lumen_t02_11_metal_transition_west.png
+1c64359329db440541389bf62fcfcf2170701610a13fbeec30191d399bd04b6a  tiles/lumen_t02_12_ramp_north.png
+4c4c0c1a52366813ff87f1604245d1f410e7860734817b22d64175adc564198d  tiles/lumen_t02_13_ramp_south.png
+8e994b823ab956bb15f4ec076435e06755c3719e4d9c4661e78cb0e1af74f7c6  tiles/lumen_t02_14_ramp_east.png
+f90c9987eaf0b3e5da13d8d55bbafa3ff9f81b454209bc7429e04c72da4fe047  tiles/lumen_t02_15_ramp_west.png
+9f8a8006208133ea76575e0401ec32c60357b75c6b367f34a00cc410a67d2a3c  validacao.json

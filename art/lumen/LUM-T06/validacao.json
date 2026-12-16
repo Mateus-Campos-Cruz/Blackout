@@ -1,0 +1,300 @@
+{
+  "source_hashes_before": {
+    "LUM-T01/lumen_terrain_01.png": "7967396b2e6ba1aced5d44e1c1286f8c1a63049273a322af6a241a96dc166cf2",
+    "LUM-T02/lumen_terrain_02.png": "e7d2f243177333355d661bd4c14420f56efa044f279c0a9b845e25a53c846dad",
+    "LUM-T02-C01/lumen_terrain_02_completion.png": "7f1e126e87a5e0dda4d0ef6d8c95fbe77afe61d6d93b31cf0261db318b212d1a",
+    "LUM-T03/lumen_facades_03.png": "c59c926ea8c4640f2f9d0df0a17396bd609a2509bf3539a76a01877eddd778cf",
+    "LUM-T04/art/lumen/LUM-T04/atlas/lumen_doors_windows_04_atlas.png": "6c2725ebf71c94aeeedbc82906a72705e0e8588d09a01d788614528a94d9c4b4",
+    "LUM-T05/art/lumen/LUM-T05/atlas/lumen_roofs_05_atlas.png": "a3d7c2fc8988fc0d4e8b64df2ae334f3051cfba187c67a566327c6aad986f14d"
+  },
+  "buildings": {
+    "LUM-BLD-01": {
+      "dimensions": [
+        192,
+        160
+      ],
+      "energy_changed_pixels": 241,
+      "same_alpha_mask": true,
+      "exact_emissive_recomposition": true,
+      "changes_inside_light_masks": true,
+      "roof_edges_exact": 38,
+      "roof_edges_total": 38,
+      "facade_edges_exact": 5,
+      "facade_edges_total": 5,
+      "roof_facade_edges_exact": 4,
+      "roof_facade_edges_total": 6,
+      "source_tile_placements": 35,
+      "extra_placements": 3,
+      "visual_bbox": [
+        0,
+        0,
+        192,
+        160
+      ]
+    },
+    "LUM-BLD-02": {
+      "dimensions": [
+        128,
+        128
+      ],
+      "energy_changed_pixels": 117,
+      "same_alpha_mask": true,
+      "exact_emissive_recomposition": true,
+      "changes_inside_light_masks": true,
+      "roof_edges_exact": 17,
+      "roof_edges_total": 17,
+      "facade_edges_exact": 3,
+      "facade_edges_total": 3,
+      "roof_facade_edges_exact": 2,
+      "roof_facade_edges_total": 4,
+      "source_tile_placements": 20,
+      "extra_placements": 0,
+      "visual_bbox": [
+        0,
+        0,
+        128,
+        128
+      ]
+    },
+    "LUM-BLD-03": {
+      "dimensions": [
+        160,
+        128
+      ],
+      "energy_changed_pixels": 260,
+      "same_alpha_mask": true,
+      "exact_emissive_recomposition": true,
+      "changes_inside_light_masks": true,
+      "roof_edges_exact": 22,
+      "roof_edges_total": 22,
+      "facade_edges_exact": 4,
+      "facade_edges_total": 4,
+      "roof_facade_edges_exact": 3,
+      "roof_facade_edges_total": 5,
+      "source_tile_placements": 26,
+      "extra_placements": 1,
+      "visual_bbox": [
+        0,
+        0,
+        160,
+        128
+      ]
+    },
+    "LUM-BLD-04": {
+      "dimensions": [
+        128,
+        128
+      ],
+      "energy_changed_pixels": 265,
+      "same_alpha_mask": true,
+      "exact_emissive_recomposition": true,
+      "changes_inside_light_masks": true,
+      "roof_edges_exact": 17,
+      "roof_edges_total": 17,
+      "facade_edges_exact": 3,
+      "facade_edges_total": 3,
+      "roof_facade_edges_exact": 2,
+      "roof_facade_edges_total": 4,
+      "source_tile_placements": 20,
+      "extra_placements": 1,
+      "visual_bbox": [
+        0,
+        0,
+        128,
+        128
+      ]
+    },
+    "LUM-BLD-05": {
+      "dimensions": [
+        160,
+        128
+      ],
+      "energy_changed_pixels": 8,
+      "same_alpha_mask": true,
+      "exact_emissive_recomposition": true,
+      "changes_inside_light_masks": true,
+      "roof_edges_exact": 22,
+      "roof_edges_total": 22,
+      "facade_edges_exact": 4,
+      "facade_edges_total": 4,
+      "roof_facade_edges_exact": 0,
+      "roof_facade_edges_total": 5,
+      "source_tile_placements": 24,
+      "extra_placements": 3,
+      "visual_bbox": [
+        0,
+        0,
+        160,
+        128
+      ]
+    },
+    "LUM-BLD-06": {
+      "dimensions": [
+        192,
+        160
+      ],
+      "energy_changed_pixels": 1,
+      "same_alpha_mask": true,
+      "exact_emissive_recomposition": true,
+      "changes_inside_light_masks": true,
+      "roof_edges_exact": 38,
+      "roof_edges_total": 38,
+      "facade_edges_exact": 5,
+      "facade_edges_total": 5,
+      "roof_facade_edges_exact": 0,
+      "roof_facade_edges_total": 6,
+      "source_tile_placements": 35,
+      "extra_placements": 3,
+      "visual_bbox": [
+        0,
+        0,
+        192,
+        160
+      ]
+    }
+  },
+  "extra_tiles": {
+    "antenna": {
+      "index": 0,
+      "size": [
+        32,
+        32
+      ],
+      "binary_alpha": true,
+      "exact_atlas_crop": true,
+      "purpose": "Antena de comunicação da oficina; reutilizável em coberturas."
+    },
+    "workshop_cables": {
+      "index": 1,
+      "size": [
+        32,
+        32
+      ],
+      "binary_alpha": true,
+      "exact_atlas_crop": true,
+      "purpose": "Cabos e caixa de manutenção externa da oficina."
+    },
+    "power_bank": {
+      "index": 2,
+      "size": [
+        32,
+        32
+      ],
+      "binary_alpha": true,
+      "exact_atlas_crop": true,
+      "purpose": "Distribuidor elétrico para subestação; overlay superior."
+    },
+    "shop_fascia": {
+      "index": 3,
+      "size": [
+        32,
+        32
+      ],
+      "binary_alpha": true,
+      "exact_atlas_crop": true,
+      "purpose": "Suporte de letreiro sem texto para mercado/loja."
+    },
+    "repair_panel": {
+      "index": 4,
+      "size": [
+        32,
+        32
+      ],
+      "binary_alpha": true,
+      "exact_atlas_crop": true,
+      "purpose": "Painel de diagnóstico para loja e oficina."
+    },
+    "industrial_pipe": {
+      "index": 5,
+      "size": [
+        32,
+        32
+      ],
+      "binary_alpha": true,
+      "exact_atlas_crop": true,
+      "purpose": "Tubulação de manutenção da subestação e armazém."
+    },
+    "warehouse_gate_left": {
+      "index": 6,
+      "size": [
+        32,
+        32
+      ],
+      "binary_alpha": true,
+      "exact_atlas_crop": true,
+      "purpose": "Metade de portão logístico reforçado de 64×32; utilizar em par L+R."
+    },
+    "warehouse_gate_right": {
+      "index": 7,
+      "size": [
+        32,
+        32
+      ],
+      "binary_alpha": true,
+      "exact_atlas_crop": true,
+      "purpose": "Metade de portão logístico reforçado de 64×32; utilizar em par L+R."
+    }
+  },
+  "tests": {
+    "urban": {
+      "terrain_edges_exact": 916,
+      "terrain_edges_total": 916,
+      "mismatches": [],
+      "state_changes": 892,
+      "energy_only_exact": true,
+      "building_positions_tiles": [
+        [
+          3,
+          3
+        ],
+        [
+          10,
+          4
+        ],
+        [
+          16,
+          4
+        ],
+        [
+          3,
+          14
+        ],
+        [
+          9,
+          14
+        ],
+        [
+          16,
+          13
+        ]
+      ],
+      "atlas_sources_used": [
+        "T01",
+        "T02",
+        "T02-C01",
+        "T03",
+        "T04",
+        "T05",
+        "T06 extras"
+      ],
+      "dimensions": [
+        768,
+        640
+      ]
+    },
+    "png_integrity_count": 89,
+    "binary_alpha_native": true,
+    "palette_subset_native": true,
+    "components_same_size": true,
+    "native_rgba_grid": true,
+    "sources_unchanged": true
+  },
+  "source_hashes_after": {
+    "LUM-T01/lumen_terrain_01.png": "7967396b2e6ba1aced5d44e1c1286f8c1a63049273a322af6a241a96dc166cf2",
+    "LUM-T02/lumen_terrain_02.png": "e7d2f243177333355d661bd4c14420f56efa044f279c0a9b845e25a53c846dad",
+    "LUM-T02-C01/lumen_terrain_02_completion.png": "7f1e126e87a5e0dda4d0ef6d8c95fbe77afe61d6d93b31cf0261db318b212d1a",
+    "LUM-T03/lumen_facades_03.png": "c59c926ea8c4640f2f9d0df0a17396bd609a2509bf3539a76a01877eddd778cf",
+    "LUM-T04/art/lumen/LUM-T04/atlas/lumen_doors_windows_04_atlas.png": "6c2725ebf71c94aeeedbc82906a72705e0e8588d09a01d788614528a94d9c4b4",
+    "LUM-T05/art/lumen/LUM-T05/atlas/lumen_roofs_05_atlas.png": "a3d7c2fc8988fc0d4e8b64df2ae334f3051cfba187c67a566327c6aad986f14d"
+  }
+}
