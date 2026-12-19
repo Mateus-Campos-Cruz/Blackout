@@ -126,6 +126,7 @@ class Handler(BaseHTTPRequestHandler):
 def serve(root):
     with ThreadingHTTPServer(("127.0.0.1", 0), Handler) as server:
         files = [root / f for f in (*RUNTIME, "tests/tiled.html", "tests/tiled-tests.js", "tests/tileset-images.html", "tests/tileset-images-browser.js")]
+        files.append(root / 'lighting.js')
         files.append(FIXTURE)
         files.append(root / "tests/fixtures/game-004c-baseline.js")
         files.append(root / "tests/fixtures/game-005c-baseline.js")

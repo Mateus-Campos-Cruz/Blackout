@@ -1,0 +1,8525 @@
+{
+  "version": 1,
+  "images": {
+    "A": {
+      "file": "lumen_light_masks_12a.png",
+      "width": 512,
+      "height": 256
+    },
+    "B": {
+      "file": "lumen_emissive_12b.png",
+      "width": 128,
+      "height": 128
+    },
+    "C": {
+      "file": "lumen_light_animations_12c.png",
+      "width": 192,
+      "height": 128
+    },
+    "D": {
+      "file": "lumen_atmosphere_12d.png",
+      "width": 192,
+      "height": 256
+    },
+    "E": {
+      "file": "lumen_reflections_12e.png",
+      "width": 128,
+      "height": 64
+    }
+  },
+  "resources": {
+    "LUM-T12-A-00": {
+      "id": "LUM-T12-A-00",
+      "name": "circular_suave",
+      "family": "A",
+      "atlas": "atlas/lumen_light_masks_12a.png",
+      "local_index": 0,
+      "rect_xywh": [
+        0,
+        0,
+        128,
+        128
+      ],
+      "size": [
+        128,
+        128
+      ],
+      "file": "tiles/A/lumen_t12_a_00_circular_suave.png",
+      "anchor_px": [
+        64,
+        64
+      ],
+      "depth_category": "light_map",
+      "bbox_xyxy_exclusive": [
+        4,
+        4,
+        124,
+        124
+      ],
+      "blend_recommended": "ADD or light buffer",
+      "energy_dependency": "contextual"
+    },
+    "LUM-T12-A-01": {
+      "id": "LUM-T12-A-01",
+      "name": "circular_concentrada",
+      "family": "A",
+      "atlas": "atlas/lumen_light_masks_12a.png",
+      "local_index": 1,
+      "rect_xywh": [
+        128,
+        0,
+        128,
+        128
+      ],
+      "size": [
+        128,
+        128
+      ],
+      "file": "tiles/A/lumen_t12_a_01_circular_concentrada.png",
+      "anchor_px": [
+        64,
+        64
+      ],
+      "depth_category": "light_map",
+      "bbox_xyxy_exclusive": [
+        22,
+        22,
+        106,
+        106
+      ],
+      "blend_recommended": "ADD or light buffer",
+      "energy_dependency": "contextual"
+    },
+    "LUM-T12-A-02": {
+      "id": "LUM-T12-A-02",
+      "name": "ampla_difusa",
+      "family": "A",
+      "atlas": "atlas/lumen_light_masks_12a.png",
+      "local_index": 2,
+      "rect_xywh": [
+        256,
+        0,
+        128,
+        128
+      ],
+      "size": [
+        128,
+        128
+      ],
+      "file": "tiles/A/lumen_t12_a_02_ampla_difusa.png",
+      "anchor_px": [
+        64,
+        64
+      ],
+      "depth_category": "light_map",
+      "bbox_xyxy_exclusive": [
+        2,
+        2,
+        126,
+        126
+      ],
+      "blend_recommended": "ADD or light buffer",
+      "energy_dependency": "contextual"
+    },
+    "LUM-T12-A-03": {
+      "id": "LUM-T12-A-03",
+      "name": "eliptica_horizontal",
+      "family": "A",
+      "atlas": "atlas/lumen_light_masks_12a.png",
+      "local_index": 3,
+      "rect_xywh": [
+        384,
+        0,
+        128,
+        128
+      ],
+      "size": [
+        128,
+        128
+      ],
+      "file": "tiles/A/lumen_t12_a_03_eliptica_horizontal.png",
+      "anchor_px": [
+        64,
+        64
+      ],
+      "depth_category": "light_map",
+      "bbox_xyxy_exclusive": [
+        3,
+        30,
+        125,
+        98
+      ],
+      "blend_recommended": "ADD or light buffer",
+      "energy_dependency": "contextual"
+    },
+    "LUM-T12-A-04": {
+      "id": "LUM-T12-A-04",
+      "name": "eliptica_vertical",
+      "family": "A",
+      "atlas": "atlas/lumen_light_masks_12a.png",
+      "local_index": 4,
+      "rect_xywh": [
+        0,
+        128,
+        128,
+        128
+      ],
+      "size": [
+        128,
+        128
+      ],
+      "file": "tiles/A/lumen_t12_a_04_eliptica_vertical.png",
+      "anchor_px": [
+        64,
+        64
+      ],
+      "depth_category": "light_map",
+      "bbox_xyxy_exclusive": [
+        30,
+        3,
+        98,
+        125
+      ],
+      "blend_recommended": "ADD or light buffer",
+      "energy_dependency": "contextual"
+    },
+    "LUM-T12-A-05": {
+      "id": "LUM-T12-A-05",
+      "name": "facho_direcional",
+      "family": "A",
+      "atlas": "atlas/lumen_light_masks_12a.png",
+      "local_index": 5,
+      "rect_xywh": [
+        128,
+        128,
+        128,
+        128
+      ],
+      "size": [
+        128,
+        128
+      ],
+      "file": "tiles/A/lumen_t12_a_05_facho_direcional.png",
+      "anchor_px": [
+        64,
+        12
+      ],
+      "depth_category": "light_map",
+      "bbox_xyxy_exclusive": [
+        21,
+        13,
+        107,
+        123
+      ],
+      "blend_recommended": "ADD or light buffer",
+      "energy_dependency": "contextual"
+    },
+    "LUM-T12-A-06": {
+      "id": "LUM-T12-A-06",
+      "name": "halo_luminaria",
+      "family": "A",
+      "atlas": "atlas/lumen_light_masks_12a.png",
+      "local_index": 6,
+      "rect_xywh": [
+        256,
+        128,
+        128,
+        128
+      ],
+      "size": [
+        128,
+        128
+      ],
+      "file": "tiles/A/lumen_t12_a_06_halo_luminaria.png",
+      "anchor_px": [
+        64,
+        64
+      ],
+      "depth_category": "light_map",
+      "bbox_xyxy_exclusive": [
+        10,
+        21,
+        118,
+        107
+      ],
+      "blend_recommended": "ADD or light buffer",
+      "energy_dependency": "contextual"
+    },
+    "LUM-T12-A-07": {
+      "id": "LUM-T12-A-07",
+      "name": "halo_industrial_irregular",
+      "family": "A",
+      "atlas": "atlas/lumen_light_masks_12a.png",
+      "local_index": 7,
+      "rect_xywh": [
+        384,
+        128,
+        128,
+        128
+      ],
+      "size": [
+        128,
+        128
+      ],
+      "file": "tiles/A/lumen_t12_a_07_halo_industrial_irregular.png",
+      "anchor_px": [
+        64,
+        64
+      ],
+      "depth_category": "light_map",
+      "bbox_xyxy_exclusive": [
+        6,
+        18,
+        119,
+        106
+      ],
+      "blend_recommended": "ADD or light buffer",
+      "energy_dependency": "contextual"
+    },
+    "LUM-T12-B-00": {
+      "id": "LUM-T12-B-00",
+      "name": "janela_residencial",
+      "family": "B",
+      "atlas": "atlas/lumen_emissive_12b.png",
+      "local_index": 0,
+      "rect_xywh": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "file": "tiles/B/lumen_t12_b_00_janela_residencial.png",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "depth_category": "emissive_surface",
+      "bbox_xyxy_exclusive": [
+        9,
+        11,
+        24,
+        20
+      ],
+      "blend_recommended": "ADD or light buffer",
+      "energy_dependency": "powered_or_standby",
+      "source_alignment": "exact_state_delta",
+      "state": "powered"
+    },
+    "LUM-T12-B-01": {
+      "id": "LUM-T12-B-01",
+      "name": "janela_comercial",
+      "family": "B",
+      "atlas": "atlas/lumen_emissive_12b.png",
+      "local_index": 1,
+      "rect_xywh": [
+        32,
+        0,
+        32,
+        32
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "file": "tiles/B/lumen_t12_b_01_janela_comercial.png",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "depth_category": "emissive_surface",
+      "bbox_xyxy_exclusive": [
+        2,
+        11,
+        15,
+        21
+      ],
+      "blend_recommended": "ADD or light buffer",
+      "energy_dependency": "powered_or_standby",
+      "source_alignment": "exact_mask_subset",
+      "state": "powered"
+    },
+    "LUM-T12-B-02": {
+      "id": "LUM-T12-B-02",
+      "name": "vitrine",
+      "family": "B",
+      "atlas": "atlas/lumen_emissive_12b.png",
+      "local_index": 2,
+      "rect_xywh": [
+        64,
+        0,
+        32,
+        32
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "file": "tiles/B/lumen_t12_b_02_vitrine.png",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "depth_category": "emissive_surface",
+      "bbox_xyxy_exclusive": [
+        2,
+        11,
+        30,
+        21
+      ],
+      "blend_recommended": "ADD or light buffer",
+      "energy_dependency": "powered_or_standby",
+      "source_alignment": "exact_existing_mask",
+      "state": "powered"
+    },
+    "LUM-T12-B-03": {
+      "id": "LUM-T12-B-03",
+      "name": "letreiro_horizontal",
+      "family": "B",
+      "atlas": "atlas/lumen_emissive_12b.png",
+      "local_index": 3,
+      "rect_xywh": [
+        96,
+        0,
+        32,
+        32
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "file": "tiles/B/lumen_t12_b_03_letreiro_horizontal.png",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "depth_category": "emissive_surface",
+      "bbox_xyxy_exclusive": [
+        0,
+        14,
+        32,
+        17
+      ],
+      "blend_recommended": "ADD or light buffer",
+      "energy_dependency": "powered_or_standby",
+      "source_alignment": "exact_existing_mask",
+      "state": "powered"
+    },
+    "LUM-T12-B-04": {
+      "id": "LUM-T12-B-04",
+      "name": "letreiro_vertical",
+      "family": "B",
+      "atlas": "atlas/lumen_emissive_12b.png",
+      "local_index": 4,
+      "rect_xywh": [
+        0,
+        32,
+        32,
+        32
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "file": "tiles/B/lumen_t12_b_04_letreiro_vertical.png",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "depth_category": "emissive_surface",
+      "bbox_xyxy_exclusive": [
+        14,
+        0,
+        17,
+        32
+      ],
+      "blend_recommended": "ADD or light buffer",
+      "energy_dependency": "powered_or_standby",
+      "source_alignment": "exact_existing_mask",
+      "state": "powered"
+    },
+    "LUM-T12-B-05": {
+      "id": "LUM-T12-B-05",
+      "name": "lampada_urbana",
+      "family": "B",
+      "atlas": "atlas/lumen_emissive_12b.png",
+      "local_index": 5,
+      "rect_xywh": [
+        32,
+        32,
+        32,
+        32
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "file": "tiles/B/lumen_t12_b_05_lampada_urbana.png",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "depth_category": "emissive_surface",
+      "bbox_xyxy_exclusive": [
+        9,
+        10,
+        24,
+        13
+      ],
+      "blend_recommended": "ADD or light buffer",
+      "energy_dependency": "powered_or_standby",
+      "source_alignment": "exact_existing_mask",
+      "state": "powered"
+    },
+    "LUM-T12-B-06": {
+      "id": "LUM-T12-B-06",
+      "name": "indicador_eletronico",
+      "family": "B",
+      "atlas": "atlas/lumen_emissive_12b.png",
+      "local_index": 6,
+      "rect_xywh": [
+        64,
+        32,
+        32,
+        32
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "file": "tiles/B/lumen_t12_b_06_indicador_eletronico.png",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "depth_category": "emissive_surface",
+      "bbox_xyxy_exclusive": [
+        10,
+        10,
+        22,
+        22
+      ],
+      "blend_recommended": "ADD or light buffer",
+      "energy_dependency": "powered_or_standby",
+      "source_alignment": "exact_existing_mask",
+      "state": "powered"
+    },
+    "LUM-T12-B-07": {
+      "id": "LUM-T12-B-07",
+      "name": "painel_tecnologico",
+      "family": "B",
+      "atlas": "atlas/lumen_emissive_12b.png",
+      "local_index": 7,
+      "rect_xywh": [
+        96,
+        32,
+        32,
+        32
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "file": "tiles/B/lumen_t12_b_07_painel_tecnologico.png",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "depth_category": "emissive_surface",
+      "bbox_xyxy_exclusive": [
+        12,
+        10,
+        24,
+        25
+      ],
+      "blend_recommended": "ADD or light buffer",
+      "energy_dependency": "powered_or_standby",
+      "source_alignment": "exact_existing_mask",
+      "state": "powered"
+    },
+    "LUM-T12-B-08": {
+      "id": "LUM-T12-B-08",
+      "name": "tubulacao_energizada",
+      "family": "B",
+      "atlas": "atlas/lumen_emissive_12b.png",
+      "local_index": 8,
+      "rect_xywh": [
+        0,
+        64,
+        32,
+        32
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "file": "tiles/B/lumen_t12_b_08_tubulacao_energizada.png",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "depth_category": "emissive_surface",
+      "bbox_xyxy_exclusive": [
+        7,
+        12,
+        25,
+        14
+      ],
+      "blend_recommended": "ADD or light buffer",
+      "energy_dependency": "powered_or_standby",
+      "source_alignment": "new_geometry_overlay",
+      "state": "powered"
+    },
+    "LUM-T12-B-09": {
+      "id": "LUM-T12-B-09",
+      "name": "grade_tecnologica",
+      "family": "B",
+      "atlas": "atlas/lumen_emissive_12b.png",
+      "local_index": 9,
+      "rect_xywh": [
+        32,
+        64,
+        32,
+        32
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "file": "tiles/B/lumen_t12_b_09_grade_tecnologica.png",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "depth_category": "emissive_surface",
+      "bbox_xyxy_exclusive": [
+        4,
+        3,
+        27,
+        28
+      ],
+      "blend_recommended": "ADD or light buffer",
+      "energy_dependency": "powered_or_standby",
+      "source_alignment": "new_geometry_overlay",
+      "state": "powered"
+    },
+    "LUM-T12-B-10": {
+      "id": "LUM-T12-B-10",
+      "name": "faixa_sinalizacao_luminosa",
+      "family": "B",
+      "atlas": "atlas/lumen_emissive_12b.png",
+      "local_index": 10,
+      "rect_xywh": [
+        64,
+        64,
+        32,
+        32
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "file": "tiles/B/lumen_t12_b_10_faixa_sinalizacao_luminosa.png",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "depth_category": "emissive_surface",
+      "bbox_xyxy_exclusive": [
+        6,
+        13,
+        26,
+        19
+      ],
+      "blend_recommended": "ADD or light buffer",
+      "energy_dependency": "powered_or_standby",
+      "source_alignment": "exact_existing_mask",
+      "state": "powered"
+    },
+    "LUM-T12-B-11": {
+      "id": "LUM-T12-B-11",
+      "name": "terminal_eletronico",
+      "family": "B",
+      "atlas": "atlas/lumen_emissive_12b.png",
+      "local_index": 11,
+      "rect_xywh": [
+        96,
+        64,
+        32,
+        32
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "file": "tiles/B/lumen_t12_b_11_terminal_eletronico.png",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "depth_category": "emissive_surface",
+      "bbox_xyxy_exclusive": [
+        11,
+        10,
+        21,
+        16
+      ],
+      "blend_recommended": "ADD or light buffer",
+      "energy_dependency": "powered_or_standby",
+      "source_alignment": "exact_existing_mask",
+      "state": "powered"
+    },
+    "LUM-T12-B-12": {
+      "id": "LUM-T12-B-12",
+      "name": "luz_emergencia",
+      "family": "B",
+      "atlas": "atlas/lumen_emissive_12b.png",
+      "local_index": 12,
+      "rect_xywh": [
+        0,
+        96,
+        32,
+        32
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "file": "tiles/B/lumen_t12_b_12_luz_emergencia.png",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "depth_category": "emissive_surface",
+      "bbox_xyxy_exclusive": [
+        10,
+        11,
+        22,
+        20
+      ],
+      "blend_recommended": "ADD or light buffer",
+      "energy_dependency": "powered_or_standby",
+      "source_alignment": "exact_existing_mask",
+      "state": "powered"
+    },
+    "LUM-T12-B-13": {
+      "id": "LUM-T12-B-13",
+      "name": "sinalizador_industrial",
+      "family": "B",
+      "atlas": "atlas/lumen_emissive_12b.png",
+      "local_index": 13,
+      "rect_xywh": [
+        32,
+        96,
+        32,
+        32
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "file": "tiles/B/lumen_t12_b_13_sinalizador_industrial.png",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "depth_category": "emissive_surface",
+      "bbox_xyxy_exclusive": [
+        6,
+        11,
+        26,
+        21
+      ],
+      "blend_recommended": "ADD or light buffer",
+      "energy_dependency": "powered_or_standby",
+      "source_alignment": "exact_existing_mask",
+      "state": "powered"
+    },
+    "LUM-T12-B-14": {
+      "id": "LUM-T12-B-14",
+      "name": "indicador_ativo",
+      "family": "B",
+      "atlas": "atlas/lumen_emissive_12b.png",
+      "local_index": 14,
+      "rect_xywh": [
+        64,
+        96,
+        32,
+        32
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "file": "tiles/B/lumen_t12_b_14_indicador_ativo.png",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "depth_category": "emissive_surface",
+      "bbox_xyxy_exclusive": [
+        19,
+        14,
+        22,
+        16
+      ],
+      "blend_recommended": "ADD or light buffer",
+      "energy_dependency": "powered_or_standby",
+      "source_alignment": "exact_existing_mask",
+      "state": "powered"
+    },
+    "LUM-T12-B-15": {
+      "id": "LUM-T12-B-15",
+      "name": "indicador_inativo",
+      "family": "B",
+      "atlas": "atlas/lumen_emissive_12b.png",
+      "local_index": 15,
+      "rect_xywh": [
+        96,
+        96,
+        32,
+        32
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "file": "tiles/B/lumen_t12_b_15_indicador_inativo.png",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "depth_category": "emissive_surface",
+      "bbox_xyxy_exclusive": [
+        19,
+        14,
+        22,
+        16
+      ],
+      "blend_recommended": "ADD or light buffer",
+      "energy_dependency": "powered_or_standby",
+      "source_alignment": "new_standby_overlay",
+      "state": "standby_optional"
+    },
+    "LUM-T12-C-00": {
+      "id": "LUM-T12-C-00",
+      "name": "light-flicker_f00",
+      "family": "C",
+      "atlas": "atlas/lumen_light_animations_12c.png",
+      "local_index": 0,
+      "rect_xywh": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "file": "frames/C/lumen_t12_c_00_light-flicker_f00.png",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "depth_category": "emissive_surface",
+      "bbox_xyxy_exclusive": [
+        9,
+        10,
+        24,
+        13
+      ],
+      "blend_recommended": "ADD or light buffer",
+      "energy_dependency": "powered_or_standby",
+      "state": "powered",
+      "animation": "LIGHT-FLICKER",
+      "frame": 0,
+      "duration_ms": 220
+    },
+    "LUM-T12-C-01": {
+      "id": "LUM-T12-C-01",
+      "name": "light-flicker_f01",
+      "family": "C",
+      "atlas": "atlas/lumen_light_animations_12c.png",
+      "local_index": 1,
+      "rect_xywh": [
+        32,
+        0,
+        32,
+        32
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "file": "frames/C/lumen_t12_c_01_light-flicker_f01.png",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "depth_category": "emissive_surface",
+      "bbox_xyxy_exclusive": [
+        9,
+        10,
+        24,
+        13
+      ],
+      "blend_recommended": "ADD or light buffer",
+      "energy_dependency": "powered_or_standby",
+      "state": "powered",
+      "animation": "LIGHT-FLICKER",
+      "frame": 1,
+      "duration_ms": 120
+    },
+    "LUM-T12-C-02": {
+      "id": "LUM-T12-C-02",
+      "name": "light-flicker_f02",
+      "family": "C",
+      "atlas": "atlas/lumen_light_animations_12c.png",
+      "local_index": 2,
+      "rect_xywh": [
+        64,
+        0,
+        32,
+        32
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "file": "frames/C/lumen_t12_c_02_light-flicker_f02.png",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "depth_category": "emissive_surface",
+      "bbox_xyxy_exclusive": [
+        9,
+        10,
+        24,
+        13
+      ],
+      "blend_recommended": "ADD or light buffer",
+      "energy_dependency": "powered_or_standby",
+      "state": "powered",
+      "animation": "LIGHT-FLICKER",
+      "frame": 2,
+      "duration_ms": 250
+    },
+    "LUM-T12-C-03": {
+      "id": "LUM-T12-C-03",
+      "name": "light-flicker_f03",
+      "family": "C",
+      "atlas": "atlas/lumen_light_animations_12c.png",
+      "local_index": 3,
+      "rect_xywh": [
+        96,
+        0,
+        32,
+        32
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "file": "frames/C/lumen_t12_c_03_light-flicker_f03.png",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "depth_category": "emissive_surface",
+      "bbox_xyxy_exclusive": [
+        9,
+        10,
+        24,
+        13
+      ],
+      "blend_recommended": "ADD or light buffer",
+      "energy_dependency": "powered_or_standby",
+      "state": "powered",
+      "animation": "LIGHT-FLICKER",
+      "frame": 3,
+      "duration_ms": 170
+    },
+    "LUM-T12-C-04": {
+      "id": "LUM-T12-C-04",
+      "name": "light-flicker_f04",
+      "family": "C",
+      "atlas": "atlas/lumen_light_animations_12c.png",
+      "local_index": 4,
+      "rect_xywh": [
+        128,
+        0,
+        32,
+        32
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "file": "frames/C/lumen_t12_c_04_light-flicker_f04.png",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "depth_category": "emissive_surface",
+      "bbox_xyxy_exclusive": [
+        9,
+        10,
+        24,
+        13
+      ],
+      "blend_recommended": "ADD or light buffer",
+      "energy_dependency": "powered_or_standby",
+      "state": "powered",
+      "animation": "LIGHT-FLICKER",
+      "frame": 4,
+      "duration_ms": 220
+    },
+    "LUM-T12-C-05": {
+      "id": "LUM-T12-C-05",
+      "name": "light-flicker_f05",
+      "family": "C",
+      "atlas": "atlas/lumen_light_animations_12c.png",
+      "local_index": 5,
+      "rect_xywh": [
+        160,
+        0,
+        32,
+        32
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "file": "frames/C/lumen_t12_c_05_light-flicker_f05.png",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "depth_category": "emissive_surface",
+      "bbox_xyxy_exclusive": [
+        9,
+        10,
+        24,
+        13
+      ],
+      "blend_recommended": "ADD or light buffer",
+      "energy_dependency": "powered_or_standby",
+      "state": "powered",
+      "animation": "LIGHT-FLICKER",
+      "frame": 5,
+      "duration_ms": 420
+    },
+    "LUM-T12-C-06": {
+      "id": "LUM-T12-C-06",
+      "name": "neon-unstable_f00",
+      "family": "C",
+      "atlas": "atlas/lumen_light_animations_12c.png",
+      "local_index": 6,
+      "rect_xywh": [
+        0,
+        32,
+        32,
+        32
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "file": "frames/C/lumen_t12_c_06_neon-unstable_f00.png",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "depth_category": "emissive_surface",
+      "bbox_xyxy_exclusive": [
+        0,
+        14,
+        32,
+        17
+      ],
+      "blend_recommended": "ADD or light buffer",
+      "energy_dependency": "powered_or_standby",
+      "state": "powered",
+      "animation": "NEON-UNSTABLE",
+      "frame": 0,
+      "duration_ms": 280
+    },
+    "LUM-T12-C-07": {
+      "id": "LUM-T12-C-07",
+      "name": "neon-unstable_f01",
+      "family": "C",
+      "atlas": "atlas/lumen_light_animations_12c.png",
+      "local_index": 7,
+      "rect_xywh": [
+        32,
+        32,
+        32,
+        32
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "file": "frames/C/lumen_t12_c_07_neon-unstable_f01.png",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "depth_category": "emissive_surface",
+      "bbox_xyxy_exclusive": [
+        0,
+        14,
+        32,
+        17
+      ],
+      "blend_recommended": "ADD or light buffer",
+      "energy_dependency": "powered_or_standby",
+      "state": "powered",
+      "animation": "NEON-UNSTABLE",
+      "frame": 1,
+      "duration_ms": 190
+    },
+    "LUM-T12-C-08": {
+      "id": "LUM-T12-C-08",
+      "name": "neon-unstable_f02",
+      "family": "C",
+      "atlas": "atlas/lumen_light_animations_12c.png",
+      "local_index": 8,
+      "rect_xywh": [
+        64,
+        32,
+        32,
+        32
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "file": "frames/C/lumen_t12_c_08_neon-unstable_f02.png",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "depth_category": "emissive_surface",
+      "bbox_xyxy_exclusive": [
+        0,
+        14,
+        32,
+        17
+      ],
+      "blend_recommended": "ADD or light buffer",
+      "energy_dependency": "powered_or_standby",
+      "state": "powered",
+      "animation": "NEON-UNSTABLE",
+      "frame": 2,
+      "duration_ms": 240
+    },
+    "LUM-T12-C-09": {
+      "id": "LUM-T12-C-09",
+      "name": "neon-unstable_f03",
+      "family": "C",
+      "atlas": "atlas/lumen_light_animations_12c.png",
+      "local_index": 9,
+      "rect_xywh": [
+        96,
+        32,
+        32,
+        32
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "file": "frames/C/lumen_t12_c_09_neon-unstable_f03.png",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "depth_category": "emissive_surface",
+      "bbox_xyxy_exclusive": [
+        0,
+        14,
+        32,
+        17
+      ],
+      "blend_recommended": "ADD or light buffer",
+      "energy_dependency": "powered_or_standby",
+      "state": "powered",
+      "animation": "NEON-UNSTABLE",
+      "frame": 3,
+      "duration_ms": 180
+    },
+    "LUM-T12-C-10": {
+      "id": "LUM-T12-C-10",
+      "name": "neon-unstable_f04",
+      "family": "C",
+      "atlas": "atlas/lumen_light_animations_12c.png",
+      "local_index": 10,
+      "rect_xywh": [
+        128,
+        32,
+        32,
+        32
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "file": "frames/C/lumen_t12_c_10_neon-unstable_f04.png",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "depth_category": "emissive_surface",
+      "bbox_xyxy_exclusive": [
+        0,
+        14,
+        32,
+        17
+      ],
+      "blend_recommended": "ADD or light buffer",
+      "energy_dependency": "powered_or_standby",
+      "state": "powered",
+      "animation": "NEON-UNSTABLE",
+      "frame": 4,
+      "duration_ms": 280
+    },
+    "LUM-T12-C-11": {
+      "id": "LUM-T12-C-11",
+      "name": "neon-unstable_f05",
+      "family": "C",
+      "atlas": "atlas/lumen_light_animations_12c.png",
+      "local_index": 11,
+      "rect_xywh": [
+        160,
+        32,
+        32,
+        32
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "file": "frames/C/lumen_t12_c_11_neon-unstable_f05.png",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "depth_category": "emissive_surface",
+      "bbox_xyxy_exclusive": [
+        0,
+        14,
+        32,
+        17
+      ],
+      "blend_recommended": "ADD or light buffer",
+      "energy_dependency": "powered_or_standby",
+      "state": "powered",
+      "animation": "NEON-UNSTABLE",
+      "frame": 5,
+      "duration_ms": 420
+    },
+    "LUM-T12-C-12": {
+      "id": "LUM-T12-C-12",
+      "name": "emergency-pulse_f00",
+      "family": "C",
+      "atlas": "atlas/lumen_light_animations_12c.png",
+      "local_index": 12,
+      "rect_xywh": [
+        0,
+        64,
+        32,
+        32
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "file": "frames/C/lumen_t12_c_12_emergency-pulse_f00.png",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "depth_category": "emissive_surface",
+      "bbox_xyxy_exclusive": [
+        10,
+        11,
+        22,
+        20
+      ],
+      "blend_recommended": "ADD or light buffer",
+      "energy_dependency": "powered_or_standby",
+      "state": "powered",
+      "animation": "EMERGENCY-PULSE",
+      "frame": 0,
+      "duration_ms": 180
+    },
+    "LUM-T12-C-13": {
+      "id": "LUM-T12-C-13",
+      "name": "emergency-pulse_f01",
+      "family": "C",
+      "atlas": "atlas/lumen_light_animations_12c.png",
+      "local_index": 13,
+      "rect_xywh": [
+        32,
+        64,
+        32,
+        32
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "file": "frames/C/lumen_t12_c_13_emergency-pulse_f01.png",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "depth_category": "emissive_surface",
+      "bbox_xyxy_exclusive": [
+        10,
+        11,
+        22,
+        20
+      ],
+      "blend_recommended": "ADD or light buffer",
+      "energy_dependency": "powered_or_standby",
+      "state": "powered",
+      "animation": "EMERGENCY-PULSE",
+      "frame": 1,
+      "duration_ms": 180
+    },
+    "LUM-T12-C-14": {
+      "id": "LUM-T12-C-14",
+      "name": "emergency-pulse_f02",
+      "family": "C",
+      "atlas": "atlas/lumen_light_animations_12c.png",
+      "local_index": 14,
+      "rect_xywh": [
+        64,
+        64,
+        32,
+        32
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "file": "frames/C/lumen_t12_c_14_emergency-pulse_f02.png",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "depth_category": "emissive_surface",
+      "bbox_xyxy_exclusive": [
+        10,
+        11,
+        22,
+        20
+      ],
+      "blend_recommended": "ADD or light buffer",
+      "energy_dependency": "powered_or_standby",
+      "state": "powered",
+      "animation": "EMERGENCY-PULSE",
+      "frame": 2,
+      "duration_ms": 200
+    },
+    "LUM-T12-C-15": {
+      "id": "LUM-T12-C-15",
+      "name": "emergency-pulse_f03",
+      "family": "C",
+      "atlas": "atlas/lumen_light_animations_12c.png",
+      "local_index": 15,
+      "rect_xywh": [
+        96,
+        64,
+        32,
+        32
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "file": "frames/C/lumen_t12_c_15_emergency-pulse_f03.png",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "depth_category": "emissive_surface",
+      "bbox_xyxy_exclusive": [
+        10,
+        11,
+        22,
+        20
+      ],
+      "blend_recommended": "ADD or light buffer",
+      "energy_dependency": "powered_or_standby",
+      "state": "powered",
+      "animation": "EMERGENCY-PULSE",
+      "frame": 3,
+      "duration_ms": 230
+    },
+    "LUM-T12-C-16": {
+      "id": "LUM-T12-C-16",
+      "name": "emergency-pulse_f04",
+      "family": "C",
+      "atlas": "atlas/lumen_light_animations_12c.png",
+      "local_index": 16,
+      "rect_xywh": [
+        128,
+        64,
+        32,
+        32
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "file": "frames/C/lumen_t12_c_16_emergency-pulse_f04.png",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "depth_category": "emissive_surface",
+      "bbox_xyxy_exclusive": [
+        10,
+        11,
+        22,
+        20
+      ],
+      "blend_recommended": "ADD or light buffer",
+      "energy_dependency": "powered_or_standby",
+      "state": "powered",
+      "animation": "EMERGENCY-PULSE",
+      "frame": 4,
+      "duration_ms": 200
+    },
+    "LUM-T12-C-17": {
+      "id": "LUM-T12-C-17",
+      "name": "emergency-pulse_f05",
+      "family": "C",
+      "atlas": "atlas/lumen_light_animations_12c.png",
+      "local_index": 17,
+      "rect_xywh": [
+        160,
+        64,
+        32,
+        32
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "file": "frames/C/lumen_t12_c_17_emergency-pulse_f05.png",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "depth_category": "emissive_surface",
+      "bbox_xyxy_exclusive": [
+        10,
+        11,
+        22,
+        20
+      ],
+      "blend_recommended": "ADD or light buffer",
+      "energy_dependency": "powered_or_standby",
+      "state": "powered",
+      "animation": "EMERGENCY-PULSE",
+      "frame": 5,
+      "duration_ms": 180
+    },
+    "LUM-T12-C-18": {
+      "id": "LUM-T12-C-18",
+      "name": "energy-surge_f00",
+      "family": "C",
+      "atlas": "atlas/lumen_light_animations_12c.png",
+      "local_index": 18,
+      "rect_xywh": [
+        0,
+        96,
+        32,
+        32
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "file": "frames/C/lumen_t12_c_18_energy-surge_f00.png",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "depth_category": "emissive_surface",
+      "bbox_xyxy_exclusive": [
+        12,
+        10,
+        24,
+        25
+      ],
+      "blend_recommended": "ADD or light buffer",
+      "energy_dependency": "powered_or_standby",
+      "state": "powered",
+      "animation": "ENERGY-SURGE",
+      "frame": 0,
+      "duration_ms": 150
+    },
+    "LUM-T12-C-19": {
+      "id": "LUM-T12-C-19",
+      "name": "energy-surge_f01",
+      "family": "C",
+      "atlas": "atlas/lumen_light_animations_12c.png",
+      "local_index": 19,
+      "rect_xywh": [
+        32,
+        96,
+        32,
+        32
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "file": "frames/C/lumen_t12_c_19_energy-surge_f01.png",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "depth_category": "emissive_surface",
+      "bbox_xyxy_exclusive": [
+        12,
+        10,
+        24,
+        25
+      ],
+      "blend_recommended": "ADD or light buffer",
+      "energy_dependency": "powered_or_standby",
+      "state": "powered",
+      "animation": "ENERGY-SURGE",
+      "frame": 1,
+      "duration_ms": 150
+    },
+    "LUM-T12-C-20": {
+      "id": "LUM-T12-C-20",
+      "name": "energy-surge_f02",
+      "family": "C",
+      "atlas": "atlas/lumen_light_animations_12c.png",
+      "local_index": 20,
+      "rect_xywh": [
+        64,
+        96,
+        32,
+        32
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "file": "frames/C/lumen_t12_c_20_energy-surge_f02.png",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "depth_category": "emissive_surface",
+      "bbox_xyxy_exclusive": [
+        12,
+        10,
+        24,
+        25
+      ],
+      "blend_recommended": "ADD or light buffer",
+      "energy_dependency": "powered_or_standby",
+      "state": "powered",
+      "animation": "ENERGY-SURGE",
+      "frame": 2,
+      "duration_ms": 160
+    },
+    "LUM-T12-C-21": {
+      "id": "LUM-T12-C-21",
+      "name": "energy-surge_f03",
+      "family": "C",
+      "atlas": "atlas/lumen_light_animations_12c.png",
+      "local_index": 21,
+      "rect_xywh": [
+        96,
+        96,
+        32,
+        32
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "file": "frames/C/lumen_t12_c_21_energy-surge_f03.png",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "depth_category": "emissive_surface",
+      "bbox_xyxy_exclusive": [
+        12,
+        10,
+        24,
+        25
+      ],
+      "blend_recommended": "ADD or light buffer",
+      "energy_dependency": "powered_or_standby",
+      "state": "powered",
+      "animation": "ENERGY-SURGE",
+      "frame": 3,
+      "duration_ms": 200
+    },
+    "LUM-T12-C-22": {
+      "id": "LUM-T12-C-22",
+      "name": "energy-surge_f04",
+      "family": "C",
+      "atlas": "atlas/lumen_light_animations_12c.png",
+      "local_index": 22,
+      "rect_xywh": [
+        128,
+        96,
+        32,
+        32
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "file": "frames/C/lumen_t12_c_22_energy-surge_f04.png",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "depth_category": "emissive_surface",
+      "bbox_xyxy_exclusive": [
+        12,
+        10,
+        24,
+        25
+      ],
+      "blend_recommended": "ADD or light buffer",
+      "energy_dependency": "powered_or_standby",
+      "state": "powered",
+      "animation": "ENERGY-SURGE",
+      "frame": 4,
+      "duration_ms": 180
+    },
+    "LUM-T12-C-23": {
+      "id": "LUM-T12-C-23",
+      "name": "energy-surge_f05",
+      "family": "C",
+      "atlas": "atlas/lumen_light_animations_12c.png",
+      "local_index": 23,
+      "rect_xywh": [
+        160,
+        96,
+        32,
+        32
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "file": "frames/C/lumen_t12_c_23_energy-surge_f05.png",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "depth_category": "emissive_surface",
+      "bbox_xyxy_exclusive": [
+        12,
+        10,
+        24,
+        25
+      ],
+      "blend_recommended": "ADD or light buffer",
+      "energy_dependency": "powered_or_standby",
+      "state": "powered",
+      "animation": "ENERGY-SURGE",
+      "frame": 5,
+      "duration_ms": 220
+    },
+    "LUM-T12-D-00": {
+      "id": "LUM-T12-D-00",
+      "name": "poeira_suspensa_f00",
+      "family": "D",
+      "atlas": "atlas/lumen_atmosphere_12d.png",
+      "local_index": 0,
+      "rect_xywh": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "file": "frames/D/lumen_t12_d_00_poeira_suspensa_f00.png",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "depth_category": "atmosphere_above_world",
+      "bbox_xyxy_exclusive": [
+        4,
+        5,
+        29,
+        26
+      ],
+      "blend_recommended": "NORMAL",
+      "energy_dependency": "none",
+      "state": "environmental_event",
+      "animation": "poeira_suspensa",
+      "frame": 0,
+      "duration_ms": 210
+    },
+    "LUM-T12-D-01": {
+      "id": "LUM-T12-D-01",
+      "name": "poeira_suspensa_f01",
+      "family": "D",
+      "atlas": "atlas/lumen_atmosphere_12d.png",
+      "local_index": 1,
+      "rect_xywh": [
+        32,
+        0,
+        32,
+        32
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "file": "frames/D/lumen_t12_d_01_poeira_suspensa_f01.png",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "depth_category": "atmosphere_above_world",
+      "bbox_xyxy_exclusive": [
+        5,
+        5,
+        29,
+        28
+      ],
+      "blend_recommended": "NORMAL",
+      "energy_dependency": "none",
+      "state": "environmental_event",
+      "animation": "poeira_suspensa",
+      "frame": 1,
+      "duration_ms": 210
+    },
+    "LUM-T12-D-02": {
+      "id": "LUM-T12-D-02",
+      "name": "poeira_suspensa_f02",
+      "family": "D",
+      "atlas": "atlas/lumen_atmosphere_12d.png",
+      "local_index": 2,
+      "rect_xywh": [
+        64,
+        0,
+        32,
+        32
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "file": "frames/D/lumen_t12_d_02_poeira_suspensa_f02.png",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "depth_category": "atmosphere_above_world",
+      "bbox_xyxy_exclusive": [
+        5,
+        5,
+        28,
+        28
+      ],
+      "blend_recommended": "NORMAL",
+      "energy_dependency": "none",
+      "state": "environmental_event",
+      "animation": "poeira_suspensa",
+      "frame": 2,
+      "duration_ms": 210
+    },
+    "LUM-T12-D-03": {
+      "id": "LUM-T12-D-03",
+      "name": "poeira_suspensa_f03",
+      "family": "D",
+      "atlas": "atlas/lumen_atmosphere_12d.png",
+      "local_index": 3,
+      "rect_xywh": [
+        96,
+        0,
+        32,
+        32
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "file": "frames/D/lumen_t12_d_03_poeira_suspensa_f03.png",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "depth_category": "atmosphere_above_world",
+      "bbox_xyxy_exclusive": [
+        4,
+        7,
+        28,
+        28
+      ],
+      "blend_recommended": "NORMAL",
+      "energy_dependency": "none",
+      "state": "environmental_event",
+      "animation": "poeira_suspensa",
+      "frame": 3,
+      "duration_ms": 210
+    },
+    "LUM-T12-D-04": {
+      "id": "LUM-T12-D-04",
+      "name": "poeira_suspensa_f04",
+      "family": "D",
+      "atlas": "atlas/lumen_atmosphere_12d.png",
+      "local_index": 4,
+      "rect_xywh": [
+        128,
+        0,
+        32,
+        32
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "file": "frames/D/lumen_t12_d_04_poeira_suspensa_f04.png",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "depth_category": "atmosphere_above_world",
+      "bbox_xyxy_exclusive": [
+        3,
+        7,
+        28,
+        26
+      ],
+      "blend_recommended": "NORMAL",
+      "energy_dependency": "none",
+      "state": "environmental_event",
+      "animation": "poeira_suspensa",
+      "frame": 4,
+      "duration_ms": 210
+    },
+    "LUM-T12-D-05": {
+      "id": "LUM-T12-D-05",
+      "name": "poeira_suspensa_f05",
+      "family": "D",
+      "atlas": "atlas/lumen_atmosphere_12d.png",
+      "local_index": 5,
+      "rect_xywh": [
+        160,
+        0,
+        32,
+        32
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "file": "frames/D/lumen_t12_d_05_poeira_suspensa_f05.png",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "depth_category": "atmosphere_above_world",
+      "bbox_xyxy_exclusive": [
+        3,
+        7,
+        28,
+        26
+      ],
+      "blend_recommended": "NORMAL",
+      "energy_dependency": "none",
+      "state": "environmental_event",
+      "animation": "poeira_suspensa",
+      "frame": 5,
+      "duration_ms": 210
+    },
+    "LUM-T12-D-06": {
+      "id": "LUM-T12-D-06",
+      "name": "particulas_luminosas_f00",
+      "family": "D",
+      "atlas": "atlas/lumen_atmosphere_12d.png",
+      "local_index": 6,
+      "rect_xywh": [
+        0,
+        32,
+        32,
+        32
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "file": "frames/D/lumen_t12_d_06_particulas_luminosas_f00.png",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "depth_category": "atmosphere_above_world",
+      "bbox_xyxy_exclusive": [
+        7,
+        6,
+        27,
+        26
+      ],
+      "blend_recommended": "NORMAL",
+      "energy_dependency": "contextual",
+      "state": "environmental_event",
+      "animation": "particulas_luminosas",
+      "frame": 0,
+      "duration_ms": 170
+    },
+    "LUM-T12-D-07": {
+      "id": "LUM-T12-D-07",
+      "name": "particulas_luminosas_f01",
+      "family": "D",
+      "atlas": "atlas/lumen_atmosphere_12d.png",
+      "local_index": 7,
+      "rect_xywh": [
+        32,
+        32,
+        32,
+        32
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "file": "frames/D/lumen_t12_d_07_particulas_luminosas_f01.png",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "depth_category": "atmosphere_above_world",
+      "bbox_xyxy_exclusive": [
+        8,
+        9,
+        28,
+        25
+      ],
+      "blend_recommended": "NORMAL",
+      "energy_dependency": "contextual",
+      "state": "environmental_event",
+      "animation": "particulas_luminosas",
+      "frame": 1,
+      "duration_ms": 170
+    },
+    "LUM-T12-D-08": {
+      "id": "LUM-T12-D-08",
+      "name": "particulas_luminosas_f02",
+      "family": "D",
+      "atlas": "atlas/lumen_atmosphere_12d.png",
+      "local_index": 8,
+      "rect_xywh": [
+        64,
+        32,
+        32,
+        32
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "file": "frames/D/lumen_t12_d_08_particulas_luminosas_f02.png",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "depth_category": "atmosphere_above_world",
+      "bbox_xyxy_exclusive": [
+        8,
+        8,
+        28,
+        24
+      ],
+      "blend_recommended": "NORMAL",
+      "energy_dependency": "contextual",
+      "state": "environmental_event",
+      "animation": "particulas_luminosas",
+      "frame": 2,
+      "duration_ms": 170
+    },
+    "LUM-T12-D-09": {
+      "id": "LUM-T12-D-09",
+      "name": "particulas_luminosas_f03",
+      "family": "D",
+      "atlas": "atlas/lumen_atmosphere_12d.png",
+      "local_index": 9,
+      "rect_xywh": [
+        96,
+        32,
+        32,
+        32
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "file": "frames/D/lumen_t12_d_09_particulas_luminosas_f03.png",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "depth_category": "atmosphere_above_world",
+      "bbox_xyxy_exclusive": [
+        7,
+        11,
+        27,
+        26
+      ],
+      "blend_recommended": "NORMAL",
+      "energy_dependency": "contextual",
+      "state": "environmental_event",
+      "animation": "particulas_luminosas",
+      "frame": 3,
+      "duration_ms": 170
+    },
+    "LUM-T12-D-10": {
+      "id": "LUM-T12-D-10",
+      "name": "particulas_luminosas_f04",
+      "family": "D",
+      "atlas": "atlas/lumen_atmosphere_12d.png",
+      "local_index": 10,
+      "rect_xywh": [
+        128,
+        32,
+        32,
+        32
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "file": "frames/D/lumen_t12_d_10_particulas_luminosas_f04.png",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "depth_category": "atmosphere_above_world",
+      "bbox_xyxy_exclusive": [
+        6,
+        9,
+        26,
+        28
+      ],
+      "blend_recommended": "NORMAL",
+      "energy_dependency": "contextual",
+      "state": "environmental_event",
+      "animation": "particulas_luminosas",
+      "frame": 4,
+      "duration_ms": 170
+    },
+    "LUM-T12-D-11": {
+      "id": "LUM-T12-D-11",
+      "name": "particulas_luminosas_f05",
+      "family": "D",
+      "atlas": "atlas/lumen_atmosphere_12d.png",
+      "local_index": 11,
+      "rect_xywh": [
+        160,
+        32,
+        32,
+        32
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "file": "frames/D/lumen_t12_d_11_particulas_luminosas_f05.png",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "depth_category": "atmosphere_above_world",
+      "bbox_xyxy_exclusive": [
+        6,
+        7,
+        26,
+        28
+      ],
+      "blend_recommended": "NORMAL",
+      "energy_dependency": "contextual",
+      "state": "environmental_event",
+      "animation": "particulas_luminosas",
+      "frame": 5,
+      "duration_ms": 170
+    },
+    "LUM-T12-D-12": {
+      "id": "LUM-T12-D-12",
+      "name": "vapor_tubulacao_f00",
+      "family": "D",
+      "atlas": "atlas/lumen_atmosphere_12d.png",
+      "local_index": 12,
+      "rect_xywh": [
+        0,
+        64,
+        32,
+        32
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "file": "frames/D/lumen_t12_d_12_vapor_tubulacao_f00.png",
+      "anchor_px": [
+        16,
+        26
+      ],
+      "depth_category": "atmosphere_above_world",
+      "bbox_xyxy_exclusive": [
+        9,
+        7,
+        21,
+        29
+      ],
+      "blend_recommended": "NORMAL",
+      "energy_dependency": "none",
+      "state": "environmental_event",
+      "animation": "vapor_tubulacao",
+      "frame": 0,
+      "duration_ms": 150
+    },
+    "LUM-T12-D-13": {
+      "id": "LUM-T12-D-13",
+      "name": "vapor_tubulacao_f01",
+      "family": "D",
+      "atlas": "atlas/lumen_atmosphere_12d.png",
+      "local_index": 13,
+      "rect_xywh": [
+        32,
+        64,
+        32,
+        32
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "file": "frames/D/lumen_t12_d_13_vapor_tubulacao_f01.png",
+      "anchor_px": [
+        16,
+        26
+      ],
+      "depth_category": "atmosphere_above_world",
+      "bbox_xyxy_exclusive": [
+        10,
+        2,
+        23,
+        25
+      ],
+      "blend_recommended": "NORMAL",
+      "energy_dependency": "none",
+      "state": "environmental_event",
+      "animation": "vapor_tubulacao",
+      "frame": 1,
+      "duration_ms": 150
+    },
+    "LUM-T12-D-14": {
+      "id": "LUM-T12-D-14",
+      "name": "vapor_tubulacao_f02",
+      "family": "D",
+      "atlas": "atlas/lumen_atmosphere_12d.png",
+      "local_index": 14,
+      "rect_xywh": [
+        64,
+        64,
+        32,
+        32
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "file": "frames/D/lumen_t12_d_14_vapor_tubulacao_f02.png",
+      "anchor_px": [
+        16,
+        26
+      ],
+      "depth_category": "atmosphere_above_world",
+      "bbox_xyxy_exclusive": [
+        9,
+        7,
+        23,
+        29
+      ],
+      "blend_recommended": "NORMAL",
+      "energy_dependency": "none",
+      "state": "environmental_event",
+      "animation": "vapor_tubulacao",
+      "frame": 2,
+      "duration_ms": 150
+    },
+    "LUM-T12-D-15": {
+      "id": "LUM-T12-D-15",
+      "name": "vapor_tubulacao_f03",
+      "family": "D",
+      "atlas": "atlas/lumen_atmosphere_12d.png",
+      "local_index": 15,
+      "rect_xywh": [
+        96,
+        64,
+        32,
+        32
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "file": "frames/D/lumen_t12_d_15_vapor_tubulacao_f03.png",
+      "anchor_px": [
+        16,
+        26
+      ],
+      "depth_category": "atmosphere_above_world",
+      "bbox_xyxy_exclusive": [
+        7,
+        2,
+        23,
+        25
+      ],
+      "blend_recommended": "NORMAL",
+      "energy_dependency": "none",
+      "state": "environmental_event",
+      "animation": "vapor_tubulacao",
+      "frame": 3,
+      "duration_ms": 150
+    },
+    "LUM-T12-D-16": {
+      "id": "LUM-T12-D-16",
+      "name": "vapor_tubulacao_f04",
+      "family": "D",
+      "atlas": "atlas/lumen_atmosphere_12d.png",
+      "local_index": 16,
+      "rect_xywh": [
+        128,
+        64,
+        32,
+        32
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "file": "frames/D/lumen_t12_d_16_vapor_tubulacao_f04.png",
+      "anchor_px": [
+        16,
+        26
+      ],
+      "depth_category": "atmosphere_above_world",
+      "bbox_xyxy_exclusive": [
+        11,
+        7,
+        23,
+        29
+      ],
+      "blend_recommended": "NORMAL",
+      "energy_dependency": "none",
+      "state": "environmental_event",
+      "animation": "vapor_tubulacao",
+      "frame": 4,
+      "duration_ms": 150
+    },
+    "LUM-T12-D-17": {
+      "id": "LUM-T12-D-17",
+      "name": "vapor_tubulacao_f05",
+      "family": "D",
+      "atlas": "atlas/lumen_atmosphere_12d.png",
+      "local_index": 17,
+      "rect_xywh": [
+        160,
+        64,
+        32,
+        32
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "file": "frames/D/lumen_t12_d_17_vapor_tubulacao_f05.png",
+      "anchor_px": [
+        16,
+        26
+      ],
+      "depth_category": "atmosphere_above_world",
+      "bbox_xyxy_exclusive": [
+        9,
+        2,
+        22,
+        25
+      ],
+      "blend_recommended": "NORMAL",
+      "energy_dependency": "none",
+      "state": "environmental_event",
+      "animation": "vapor_tubulacao",
+      "frame": 5,
+      "duration_ms": 150
+    },
+    "LUM-T12-D-18": {
+      "id": "LUM-T12-D-18",
+      "name": "fumaca_industrial_f00",
+      "family": "D",
+      "atlas": "atlas/lumen_atmosphere_12d.png",
+      "local_index": 18,
+      "rect_xywh": [
+        0,
+        96,
+        32,
+        32
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "file": "frames/D/lumen_t12_d_18_fumaca_industrial_f00.png",
+      "anchor_px": [
+        16,
+        26
+      ],
+      "depth_category": "atmosphere_above_world",
+      "bbox_xyxy_exclusive": [
+        10,
+        10,
+        24,
+        29
+      ],
+      "blend_recommended": "NORMAL",
+      "energy_dependency": "none",
+      "state": "environmental_event",
+      "animation": "fumaca_industrial",
+      "frame": 0,
+      "duration_ms": 190
+    },
+    "LUM-T12-D-19": {
+      "id": "LUM-T12-D-19",
+      "name": "fumaca_industrial_f01",
+      "family": "D",
+      "atlas": "atlas/lumen_atmosphere_12d.png",
+      "local_index": 19,
+      "rect_xywh": [
+        32,
+        96,
+        32,
+        32
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "file": "frames/D/lumen_t12_d_19_fumaca_industrial_f01.png",
+      "anchor_px": [
+        16,
+        26
+      ],
+      "depth_category": "atmosphere_above_world",
+      "bbox_xyxy_exclusive": [
+        11,
+        6,
+        29,
+        26
+      ],
+      "blend_recommended": "NORMAL",
+      "energy_dependency": "none",
+      "state": "environmental_event",
+      "animation": "fumaca_industrial",
+      "frame": 1,
+      "duration_ms": 190
+    },
+    "LUM-T12-D-20": {
+      "id": "LUM-T12-D-20",
+      "name": "fumaca_industrial_f02",
+      "family": "D",
+      "atlas": "atlas/lumen_atmosphere_12d.png",
+      "local_index": 20,
+      "rect_xywh": [
+        64,
+        96,
+        32,
+        32
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "file": "frames/D/lumen_t12_d_20_fumaca_industrial_f02.png",
+      "anchor_px": [
+        16,
+        26
+      ],
+      "depth_category": "atmosphere_above_world",
+      "bbox_xyxy_exclusive": [
+        9,
+        10,
+        24,
+        29
+      ],
+      "blend_recommended": "NORMAL",
+      "energy_dependency": "none",
+      "state": "environmental_event",
+      "animation": "fumaca_industrial",
+      "frame": 2,
+      "duration_ms": 190
+    },
+    "LUM-T12-D-21": {
+      "id": "LUM-T12-D-21",
+      "name": "fumaca_industrial_f03",
+      "family": "D",
+      "atlas": "atlas/lumen_atmosphere_12d.png",
+      "local_index": 21,
+      "rect_xywh": [
+        96,
+        96,
+        32,
+        32
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "file": "frames/D/lumen_t12_d_21_fumaca_industrial_f03.png",
+      "anchor_px": [
+        16,
+        26
+      ],
+      "depth_category": "atmosphere_above_world",
+      "bbox_xyxy_exclusive": [
+        9,
+        6,
+        27,
+        26
+      ],
+      "blend_recommended": "NORMAL",
+      "energy_dependency": "none",
+      "state": "environmental_event",
+      "animation": "fumaca_industrial",
+      "frame": 3,
+      "duration_ms": 190
+    },
+    "LUM-T12-D-22": {
+      "id": "LUM-T12-D-22",
+      "name": "fumaca_industrial_f04",
+      "family": "D",
+      "atlas": "atlas/lumen_atmosphere_12d.png",
+      "local_index": 22,
+      "rect_xywh": [
+        128,
+        96,
+        32,
+        32
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "file": "frames/D/lumen_t12_d_22_fumaca_industrial_f04.png",
+      "anchor_px": [
+        16,
+        26
+      ],
+      "depth_category": "atmosphere_above_world",
+      "bbox_xyxy_exclusive": [
+        9,
+        10,
+        27,
+        29
+      ],
+      "blend_recommended": "NORMAL",
+      "energy_dependency": "none",
+      "state": "environmental_event",
+      "animation": "fumaca_industrial",
+      "frame": 4,
+      "duration_ms": 190
+    },
+    "LUM-T12-D-23": {
+      "id": "LUM-T12-D-23",
+      "name": "fumaca_industrial_f05",
+      "family": "D",
+      "atlas": "atlas/lumen_atmosphere_12d.png",
+      "local_index": 23,
+      "rect_xywh": [
+        160,
+        96,
+        32,
+        32
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "file": "frames/D/lumen_t12_d_23_fumaca_industrial_f05.png",
+      "anchor_px": [
+        16,
+        26
+      ],
+      "depth_category": "atmosphere_above_world",
+      "bbox_xyxy_exclusive": [
+        10,
+        6,
+        31,
+        26
+      ],
+      "blend_recommended": "NORMAL",
+      "energy_dependency": "none",
+      "state": "environmental_event",
+      "animation": "fumaca_industrial",
+      "frame": 5,
+      "duration_ms": 190
+    },
+    "LUM-T12-D-24": {
+      "id": "LUM-T12-D-24",
+      "name": "faiscas_ocasionais_f00",
+      "family": "D",
+      "atlas": "atlas/lumen_atmosphere_12d.png",
+      "local_index": 24,
+      "rect_xywh": [
+        0,
+        128,
+        32,
+        32
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "file": "frames/D/lumen_t12_d_24_faiscas_ocasionais_f00.png",
+      "anchor_px": [
+        16,
+        26
+      ],
+      "depth_category": "atmosphere_above_world",
+      "bbox_xyxy_exclusive": [
+        15,
+        22,
+        18,
+        25
+      ],
+      "blend_recommended": "NORMAL",
+      "energy_dependency": "contextual",
+      "state": "environmental_event",
+      "animation": "faiscas_ocasionais",
+      "frame": 0,
+      "duration_ms": 90
+    },
+    "LUM-T12-D-25": {
+      "id": "LUM-T12-D-25",
+      "name": "faiscas_ocasionais_f01",
+      "family": "D",
+      "atlas": "atlas/lumen_atmosphere_12d.png",
+      "local_index": 25,
+      "rect_xywh": [
+        32,
+        128,
+        32,
+        32
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "file": "frames/D/lumen_t12_d_25_faiscas_ocasionais_f01.png",
+      "anchor_px": [
+        16,
+        26
+      ],
+      "depth_category": "atmosphere_above_world",
+      "bbox_xyxy_exclusive": [
+        14,
+        20,
+        19,
+        25
+      ],
+      "blend_recommended": "NORMAL",
+      "energy_dependency": "contextual",
+      "state": "environmental_event",
+      "animation": "faiscas_ocasionais",
+      "frame": 1,
+      "duration_ms": 90
+    },
+    "LUM-T12-D-26": {
+      "id": "LUM-T12-D-26",
+      "name": "faiscas_ocasionais_f02",
+      "family": "D",
+      "atlas": "atlas/lumen_atmosphere_12d.png",
+      "local_index": 26,
+      "rect_xywh": [
+        64,
+        128,
+        32,
+        32
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "file": "frames/D/lumen_t12_d_26_faiscas_ocasionais_f02.png",
+      "anchor_px": [
+        16,
+        26
+      ],
+      "depth_category": "atmosphere_above_world",
+      "bbox_xyxy_exclusive": [
+        12,
+        17,
+        21,
+        25
+      ],
+      "blend_recommended": "NORMAL",
+      "energy_dependency": "contextual",
+      "state": "environmental_event",
+      "animation": "faiscas_ocasionais",
+      "frame": 2,
+      "duration_ms": 100
+    },
+    "LUM-T12-D-27": {
+      "id": "LUM-T12-D-27",
+      "name": "faiscas_ocasionais_f03",
+      "family": "D",
+      "atlas": "atlas/lumen_atmosphere_12d.png",
+      "local_index": 27,
+      "rect_xywh": [
+        96,
+        128,
+        32,
+        32
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "file": "frames/D/lumen_t12_d_27_faiscas_ocasionais_f03.png",
+      "anchor_px": [
+        16,
+        26
+      ],
+      "depth_category": "atmosphere_above_world",
+      "bbox_xyxy_exclusive": [
+        10,
+        16,
+        23,
+        25
+      ],
+      "blend_recommended": "NORMAL",
+      "energy_dependency": "contextual",
+      "state": "environmental_event",
+      "animation": "faiscas_ocasionais",
+      "frame": 3,
+      "duration_ms": 130
+    },
+    "LUM-T12-D-28": {
+      "id": "LUM-T12-D-28",
+      "name": "faiscas_ocasionais_f04",
+      "family": "D",
+      "atlas": "atlas/lumen_atmosphere_12d.png",
+      "local_index": 28,
+      "rect_xywh": [
+        128,
+        128,
+        32,
+        32
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "file": "frames/D/lumen_t12_d_28_faiscas_ocasionais_f04.png",
+      "anchor_px": [
+        16,
+        26
+      ],
+      "depth_category": "atmosphere_above_world",
+      "bbox_xyxy_exclusive": [
+        8,
+        14,
+        25,
+        25
+      ],
+      "blend_recommended": "NORMAL",
+      "energy_dependency": "contextual",
+      "state": "environmental_event",
+      "animation": "faiscas_ocasionais",
+      "frame": 4,
+      "duration_ms": 150
+    },
+    "LUM-T12-D-29": {
+      "id": "LUM-T12-D-29",
+      "name": "faiscas_ocasionais_f05",
+      "family": "D",
+      "atlas": "atlas/lumen_atmosphere_12d.png",
+      "local_index": 29,
+      "rect_xywh": [
+        160,
+        128,
+        32,
+        32
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "file": "frames/D/lumen_t12_d_29_faiscas_ocasionais_f05.png",
+      "anchor_px": [
+        16,
+        26
+      ],
+      "depth_category": "atmosphere_above_world",
+      "bbox_xyxy_exclusive": [
+        6,
+        12,
+        27,
+        25
+      ],
+      "blend_recommended": "NORMAL",
+      "energy_dependency": "contextual",
+      "state": "environmental_event",
+      "animation": "faiscas_ocasionais",
+      "frame": 5,
+      "duration_ms": 220
+    },
+    "LUM-T12-D-30": {
+      "id": "LUM-T12-D-30",
+      "name": "gotas_agua_f00",
+      "family": "D",
+      "atlas": "atlas/lumen_atmosphere_12d.png",
+      "local_index": 30,
+      "rect_xywh": [
+        0,
+        160,
+        32,
+        32
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "file": "frames/D/lumen_t12_d_30_gotas_agua_f00.png",
+      "anchor_px": [
+        16,
+        26
+      ],
+      "depth_category": "ground_water_vfx",
+      "bbox_xyxy_exclusive": [
+        16,
+        3,
+        17,
+        6
+      ],
+      "blend_recommended": "NORMAL",
+      "energy_dependency": "none",
+      "state": "environmental_event",
+      "animation": "gotas_agua",
+      "frame": 0,
+      "duration_ms": 90
+    },
+    "LUM-T12-D-31": {
+      "id": "LUM-T12-D-31",
+      "name": "gotas_agua_f01",
+      "family": "D",
+      "atlas": "atlas/lumen_atmosphere_12d.png",
+      "local_index": 31,
+      "rect_xywh": [
+        32,
+        160,
+        32,
+        32
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "file": "frames/D/lumen_t12_d_31_gotas_agua_f01.png",
+      "anchor_px": [
+        16,
+        26
+      ],
+      "depth_category": "ground_water_vfx",
+      "bbox_xyxy_exclusive": [
+        16,
+        9,
+        17,
+        12
+      ],
+      "blend_recommended": "NORMAL",
+      "energy_dependency": "none",
+      "state": "environmental_event",
+      "animation": "gotas_agua",
+      "frame": 1,
+      "duration_ms": 90
+    },
+    "LUM-T12-D-32": {
+      "id": "LUM-T12-D-32",
+      "name": "gotas_agua_f02",
+      "family": "D",
+      "atlas": "atlas/lumen_atmosphere_12d.png",
+      "local_index": 32,
+      "rect_xywh": [
+        64,
+        160,
+        32,
+        32
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "file": "frames/D/lumen_t12_d_32_gotas_agua_f02.png",
+      "anchor_px": [
+        16,
+        26
+      ],
+      "depth_category": "ground_water_vfx",
+      "bbox_xyxy_exclusive": [
+        16,
+        15,
+        17,
+        18
+      ],
+      "blend_recommended": "NORMAL",
+      "energy_dependency": "none",
+      "state": "environmental_event",
+      "animation": "gotas_agua",
+      "frame": 2,
+      "duration_ms": 100
+    },
+    "LUM-T12-D-33": {
+      "id": "LUM-T12-D-33",
+      "name": "gotas_agua_f03",
+      "family": "D",
+      "atlas": "atlas/lumen_atmosphere_12d.png",
+      "local_index": 33,
+      "rect_xywh": [
+        96,
+        160,
+        32,
+        32
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "file": "frames/D/lumen_t12_d_33_gotas_agua_f03.png",
+      "anchor_px": [
+        16,
+        26
+      ],
+      "depth_category": "ground_water_vfx",
+      "bbox_xyxy_exclusive": [
+        16,
+        21,
+        17,
+        24
+      ],
+      "blend_recommended": "NORMAL",
+      "energy_dependency": "none",
+      "state": "environmental_event",
+      "animation": "gotas_agua",
+      "frame": 3,
+      "duration_ms": 100
+    },
+    "LUM-T12-D-34": {
+      "id": "LUM-T12-D-34",
+      "name": "gotas_agua_f04",
+      "family": "D",
+      "atlas": "atlas/lumen_atmosphere_12d.png",
+      "local_index": 34,
+      "rect_xywh": [
+        128,
+        160,
+        32,
+        32
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "file": "frames/D/lumen_t12_d_34_gotas_agua_f04.png",
+      "anchor_px": [
+        16,
+        26
+      ],
+      "depth_category": "ground_water_vfx",
+      "bbox_xyxy_exclusive": [
+        12,
+        24,
+        21,
+        28
+      ],
+      "blend_recommended": "NORMAL",
+      "energy_dependency": "none",
+      "state": "environmental_event",
+      "animation": "gotas_agua",
+      "frame": 4,
+      "duration_ms": 120
+    },
+    "LUM-T12-D-35": {
+      "id": "LUM-T12-D-35",
+      "name": "gotas_agua_f05",
+      "family": "D",
+      "atlas": "atlas/lumen_atmosphere_12d.png",
+      "local_index": 35,
+      "rect_xywh": [
+        160,
+        160,
+        32,
+        32
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "file": "frames/D/lumen_t12_d_35_gotas_agua_f05.png",
+      "anchor_px": [
+        16,
+        26
+      ],
+      "depth_category": "ground_water_vfx",
+      "bbox_xyxy_exclusive": [
+        11,
+        24,
+        22,
+        28
+      ],
+      "blend_recommended": "NORMAL",
+      "energy_dependency": "none",
+      "state": "environmental_event",
+      "animation": "gotas_agua",
+      "frame": 5,
+      "duration_ms": 180
+    },
+    "LUM-T12-D-36": {
+      "id": "LUM-T12-D-36",
+      "name": "ondulacoes_agua_f00",
+      "family": "D",
+      "atlas": "atlas/lumen_atmosphere_12d.png",
+      "local_index": 36,
+      "rect_xywh": [
+        0,
+        192,
+        32,
+        32
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "file": "frames/D/lumen_t12_d_36_ondulacoes_agua_f00.png",
+      "anchor_px": [
+        16,
+        19
+      ],
+      "depth_category": "ground_water_vfx",
+      "bbox_xyxy_exclusive": [
+        14,
+        18,
+        19,
+        21
+      ],
+      "blend_recommended": "NORMAL",
+      "energy_dependency": "none",
+      "state": "environmental_event",
+      "animation": "ondulacoes_agua",
+      "frame": 0,
+      "duration_ms": 130
+    },
+    "LUM-T12-D-37": {
+      "id": "LUM-T12-D-37",
+      "name": "ondulacoes_agua_f01",
+      "family": "D",
+      "atlas": "atlas/lumen_atmosphere_12d.png",
+      "local_index": 37,
+      "rect_xywh": [
+        32,
+        192,
+        32,
+        32
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "file": "frames/D/lumen_t12_d_37_ondulacoes_agua_f01.png",
+      "anchor_px": [
+        16,
+        19
+      ],
+      "depth_category": "ground_water_vfx",
+      "bbox_xyxy_exclusive": [
+        12,
+        18,
+        21,
+        21
+      ],
+      "blend_recommended": "NORMAL",
+      "energy_dependency": "none",
+      "state": "environmental_event",
+      "animation": "ondulacoes_agua",
+      "frame": 1,
+      "duration_ms": 130
+    },
+    "LUM-T12-D-38": {
+      "id": "LUM-T12-D-38",
+      "name": "ondulacoes_agua_f02",
+      "family": "D",
+      "atlas": "atlas/lumen_atmosphere_12d.png",
+      "local_index": 38,
+      "rect_xywh": [
+        64,
+        192,
+        32,
+        32
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "file": "frames/D/lumen_t12_d_38_ondulacoes_agua_f02.png",
+      "anchor_px": [
+        16,
+        19
+      ],
+      "depth_category": "ground_water_vfx",
+      "bbox_xyxy_exclusive": [
+        10,
+        17,
+        23,
+        22
+      ],
+      "blend_recommended": "NORMAL",
+      "energy_dependency": "none",
+      "state": "environmental_event",
+      "animation": "ondulacoes_agua",
+      "frame": 2,
+      "duration_ms": 140
+    },
+    "LUM-T12-D-39": {
+      "id": "LUM-T12-D-39",
+      "name": "ondulacoes_agua_f03",
+      "family": "D",
+      "atlas": "atlas/lumen_atmosphere_12d.png",
+      "local_index": 39,
+      "rect_xywh": [
+        96,
+        192,
+        32,
+        32
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "file": "frames/D/lumen_t12_d_39_ondulacoes_agua_f03.png",
+      "anchor_px": [
+        16,
+        19
+      ],
+      "depth_category": "ground_water_vfx",
+      "bbox_xyxy_exclusive": [
+        8,
+        17,
+        25,
+        22
+      ],
+      "blend_recommended": "NORMAL",
+      "energy_dependency": "none",
+      "state": "environmental_event",
+      "animation": "ondulacoes_agua",
+      "frame": 3,
+      "duration_ms": 150
+    },
+    "LUM-T12-D-40": {
+      "id": "LUM-T12-D-40",
+      "name": "ondulacoes_agua_f04",
+      "family": "D",
+      "atlas": "atlas/lumen_atmosphere_12d.png",
+      "local_index": 40,
+      "rect_xywh": [
+        128,
+        192,
+        32,
+        32
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "file": "frames/D/lumen_t12_d_40_ondulacoes_agua_f04.png",
+      "anchor_px": [
+        16,
+        19
+      ],
+      "depth_category": "ground_water_vfx",
+      "bbox_xyxy_exclusive": [
+        6,
+        16,
+        27,
+        23
+      ],
+      "blend_recommended": "NORMAL",
+      "energy_dependency": "none",
+      "state": "environmental_event",
+      "animation": "ondulacoes_agua",
+      "frame": 4,
+      "duration_ms": 170
+    },
+    "LUM-T12-D-41": {
+      "id": "LUM-T12-D-41",
+      "name": "ondulacoes_agua_f05",
+      "family": "D",
+      "atlas": "atlas/lumen_atmosphere_12d.png",
+      "local_index": 41,
+      "rect_xywh": [
+        160,
+        192,
+        32,
+        32
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "file": "frames/D/lumen_t12_d_41_ondulacoes_agua_f05.png",
+      "anchor_px": [
+        16,
+        19
+      ],
+      "depth_category": "ground_water_vfx",
+      "bbox_xyxy_exclusive": [
+        4,
+        16,
+        29,
+        23
+      ],
+      "blend_recommended": "NORMAL",
+      "energy_dependency": "none",
+      "state": "environmental_event",
+      "animation": "ondulacoes_agua",
+      "frame": 5,
+      "duration_ms": 190
+    },
+    "LUM-T12-D-42": {
+      "id": "LUM-T12-D-42",
+      "name": "fragmentos_energia_f00",
+      "family": "D",
+      "atlas": "atlas/lumen_atmosphere_12d.png",
+      "local_index": 42,
+      "rect_xywh": [
+        0,
+        224,
+        32,
+        32
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "file": "frames/D/lumen_t12_d_42_fragmentos_energia_f00.png",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "depth_category": "atmosphere_above_world",
+      "bbox_xyxy_exclusive": [
+        15,
+        16,
+        18,
+        19
+      ],
+      "blend_recommended": "NORMAL",
+      "energy_dependency": "contextual",
+      "state": "environmental_event",
+      "animation": "fragmentos_energia",
+      "frame": 0,
+      "duration_ms": 110
+    },
+    "LUM-T12-D-43": {
+      "id": "LUM-T12-D-43",
+      "name": "fragmentos_energia_f01",
+      "family": "D",
+      "atlas": "atlas/lumen_atmosphere_12d.png",
+      "local_index": 43,
+      "rect_xywh": [
+        32,
+        224,
+        32,
+        32
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "file": "frames/D/lumen_t12_d_43_fragmentos_energia_f01.png",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "depth_category": "atmosphere_above_world",
+      "bbox_xyxy_exclusive": [
+        14,
+        15,
+        20,
+        18
+      ],
+      "blend_recommended": "NORMAL",
+      "energy_dependency": "contextual",
+      "state": "environmental_event",
+      "animation": "fragmentos_energia",
+      "frame": 1,
+      "duration_ms": 110
+    },
+    "LUM-T12-D-44": {
+      "id": "LUM-T12-D-44",
+      "name": "fragmentos_energia_f02",
+      "family": "D",
+      "atlas": "atlas/lumen_atmosphere_12d.png",
+      "local_index": 44,
+      "rect_xywh": [
+        64,
+        224,
+        32,
+        32
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "file": "frames/D/lumen_t12_d_44_fragmentos_energia_f02.png",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "depth_category": "atmosphere_above_world",
+      "bbox_xyxy_exclusive": [
+        12,
+        13,
+        22,
+        19
+      ],
+      "blend_recommended": "NORMAL",
+      "energy_dependency": "contextual",
+      "state": "environmental_event",
+      "animation": "fragmentos_energia",
+      "frame": 2,
+      "duration_ms": 130
+    },
+    "LUM-T12-D-45": {
+      "id": "LUM-T12-D-45",
+      "name": "fragmentos_energia_f03",
+      "family": "D",
+      "atlas": "atlas/lumen_atmosphere_12d.png",
+      "local_index": 45,
+      "rect_xywh": [
+        96,
+        224,
+        32,
+        32
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "file": "frames/D/lumen_t12_d_45_fragmentos_energia_f03.png",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "depth_category": "atmosphere_above_world",
+      "bbox_xyxy_exclusive": [
+        9,
+        11,
+        25,
+        19
+      ],
+      "blend_recommended": "NORMAL",
+      "energy_dependency": "contextual",
+      "state": "environmental_event",
+      "animation": "fragmentos_energia",
+      "frame": 3,
+      "duration_ms": 150
+    },
+    "LUM-T12-D-46": {
+      "id": "LUM-T12-D-46",
+      "name": "fragmentos_energia_f04",
+      "family": "D",
+      "atlas": "atlas/lumen_atmosphere_12d.png",
+      "local_index": 46,
+      "rect_xywh": [
+        128,
+        224,
+        32,
+        32
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "file": "frames/D/lumen_t12_d_46_fragmentos_energia_f04.png",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "depth_category": "atmosphere_above_world",
+      "bbox_xyxy_exclusive": [
+        7,
+        10,
+        26,
+        20
+      ],
+      "blend_recommended": "NORMAL",
+      "energy_dependency": "contextual",
+      "state": "environmental_event",
+      "animation": "fragmentos_energia",
+      "frame": 4,
+      "duration_ms": 170
+    },
+    "LUM-T12-D-47": {
+      "id": "LUM-T12-D-47",
+      "name": "fragmentos_energia_f05",
+      "family": "D",
+      "atlas": "atlas/lumen_atmosphere_12d.png",
+      "local_index": 47,
+      "rect_xywh": [
+        160,
+        224,
+        32,
+        32
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "file": "frames/D/lumen_t12_d_47_fragmentos_energia_f05.png",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "depth_category": "atmosphere_above_world",
+      "bbox_xyxy_exclusive": [
+        4,
+        8,
+        29,
+        21
+      ],
+      "blend_recommended": "NORMAL",
+      "energy_dependency": "contextual",
+      "state": "environmental_event",
+      "animation": "fragmentos_energia",
+      "frame": 5,
+      "duration_ms": 200
+    },
+    "LUM-T12-E-00": {
+      "id": "LUM-T12-E-00",
+      "name": "neon_horizontal",
+      "family": "E",
+      "atlas": "atlas/lumen_reflections_12e.png",
+      "local_index": 0,
+      "rect_xywh": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "file": "tiles/E/lumen_t12_e_00_neon_horizontal.png",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "depth_category": "ground_reflection",
+      "bbox_xyxy_exclusive": [
+        4,
+        7,
+        29,
+        26
+      ],
+      "blend_recommended": "ADD or light buffer",
+      "energy_dependency": "contextual"
+    },
+    "LUM-T12-E-01": {
+      "id": "LUM-T12-E-01",
+      "name": "neon_vertical",
+      "family": "E",
+      "atlas": "atlas/lumen_reflections_12e.png",
+      "local_index": 1,
+      "rect_xywh": [
+        32,
+        0,
+        32,
+        32
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "file": "tiles/E/lumen_t12_e_01_neon_vertical.png",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "depth_category": "ground_reflection",
+      "bbox_xyxy_exclusive": [
+        10,
+        3,
+        23,
+        30
+      ],
+      "blend_recommended": "ADD or light buffer",
+      "energy_dependency": "contextual"
+    },
+    "LUM-T12-E-02": {
+      "id": "LUM-T12-E-02",
+      "name": "asfalto_molhado",
+      "family": "E",
+      "atlas": "atlas/lumen_reflections_12e.png",
+      "local_index": 2,
+      "rect_xywh": [
+        64,
+        0,
+        32,
+        32
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "file": "tiles/E/lumen_t12_e_02_asfalto_molhado.png",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "depth_category": "ground_reflection",
+      "bbox_xyxy_exclusive": [
+        6,
+        5,
+        25,
+        29
+      ],
+      "blend_recommended": "ADD or light buffer",
+      "energy_dependency": "contextual"
+    },
+    "LUM-T12-E-03": {
+      "id": "LUM-T12-E-03",
+      "name": "superficie_metalica",
+      "family": "E",
+      "atlas": "atlas/lumen_reflections_12e.png",
+      "local_index": 3,
+      "rect_xywh": [
+        96,
+        0,
+        32,
+        32
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "file": "tiles/E/lumen_t12_e_03_superficie_metalica.png",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "depth_category": "ground_reflection",
+      "bbox_xyxy_exclusive": [
+        5,
+        7,
+        28,
+        24
+      ],
+      "blend_recommended": "ADD or light buffer",
+      "energy_dependency": "contextual"
+    },
+    "LUM-T12-E-04": {
+      "id": "LUM-T12-E-04",
+      "name": "janela",
+      "family": "E",
+      "atlas": "atlas/lumen_reflections_12e.png",
+      "local_index": 4,
+      "rect_xywh": [
+        0,
+        32,
+        32,
+        32
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "file": "tiles/E/lumen_t12_e_04_janela.png",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "depth_category": "ground_reflection",
+      "bbox_xyxy_exclusive": [
+        6,
+        9,
+        25,
+        26
+      ],
+      "blend_recommended": "ADD or light buffer",
+      "energy_dependency": "contextual"
+    },
+    "LUM-T12-E-05": {
+      "id": "LUM-T12-E-05",
+      "name": "iluminacao_industrial",
+      "family": "E",
+      "atlas": "atlas/lumen_reflections_12e.png",
+      "local_index": 5,
+      "rect_xywh": [
+        32,
+        32,
+        32,
+        32
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "file": "tiles/E/lumen_t12_e_05_iluminacao_industrial.png",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "depth_category": "ground_reflection",
+      "bbox_xyxy_exclusive": [
+        4,
+        5,
+        27,
+        26
+      ],
+      "blend_recommended": "ADD or light buffer",
+      "energy_dependency": "contextual"
+    },
+    "LUM-T12-E-06": {
+      "id": "LUM-T12-E-06",
+      "name": "sinalizador_emergencia",
+      "family": "E",
+      "atlas": "atlas/lumen_reflections_12e.png",
+      "local_index": 6,
+      "rect_xywh": [
+        64,
+        32,
+        32,
+        32
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "file": "tiles/E/lumen_t12_e_06_sinalizador_emergencia.png",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "depth_category": "ground_reflection",
+      "bbox_xyxy_exclusive": [
+        8,
+        6,
+        22,
+        28
+      ],
+      "blend_recommended": "ADD or light buffer",
+      "energy_dependency": "contextual"
+    },
+    "LUM-T12-E-07": {
+      "id": "LUM-T12-E-07",
+      "name": "brilho_poca",
+      "family": "E",
+      "atlas": "atlas/lumen_reflections_12e.png",
+      "local_index": 7,
+      "rect_xywh": [
+        96,
+        32,
+        32,
+        32
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "file": "tiles/E/lumen_t12_e_07_brilho_poca.png",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "depth_category": "ground_reflection",
+      "bbox_xyxy_exclusive": [
+        3,
+        9,
+        25,
+        25
+      ],
+      "blend_recommended": "ADD or light buffer",
+      "energy_dependency": "contextual"
+    }
+  },
+  "animations": [
+    {
+      "id": "LIGHT-FLICKER",
+      "family": "C",
+      "frames": [
+        {
+          "id": "LUM-T12-C-00",
+          "duration_ms": 220
+        },
+        {
+          "id": "LUM-T12-C-01",
+          "duration_ms": 120
+        },
+        {
+          "id": "LUM-T12-C-02",
+          "duration_ms": 250
+        },
+        {
+          "id": "LUM-T12-C-03",
+          "duration_ms": 170
+        },
+        {
+          "id": "LUM-T12-C-04",
+          "duration_ms": 220
+        },
+        {
+          "id": "LUM-T12-C-05",
+          "duration_ms": 420
+        }
+      ],
+      "repeat": "loop",
+      "total_duration_ms": 1400,
+      "on_complete": "loop",
+      "source_overlay": "LUM-T12-B-05",
+      "frame_anchor_px": [
+        16,
+        16
+      ]
+    },
+    {
+      "id": "NEON-UNSTABLE",
+      "family": "C",
+      "frames": [
+        {
+          "id": "LUM-T12-C-06",
+          "duration_ms": 280
+        },
+        {
+          "id": "LUM-T12-C-07",
+          "duration_ms": 190
+        },
+        {
+          "id": "LUM-T12-C-08",
+          "duration_ms": 240
+        },
+        {
+          "id": "LUM-T12-C-09",
+          "duration_ms": 180
+        },
+        {
+          "id": "LUM-T12-C-10",
+          "duration_ms": 280
+        },
+        {
+          "id": "LUM-T12-C-11",
+          "duration_ms": 420
+        }
+      ],
+      "repeat": "loop",
+      "total_duration_ms": 1590,
+      "on_complete": "loop",
+      "source_overlay": "LUM-T12-B-03",
+      "frame_anchor_px": [
+        16,
+        16
+      ]
+    },
+    {
+      "id": "EMERGENCY-PULSE",
+      "family": "C",
+      "frames": [
+        {
+          "id": "LUM-T12-C-12",
+          "duration_ms": 180
+        },
+        {
+          "id": "LUM-T12-C-13",
+          "duration_ms": 180
+        },
+        {
+          "id": "LUM-T12-C-14",
+          "duration_ms": 200
+        },
+        {
+          "id": "LUM-T12-C-15",
+          "duration_ms": 230
+        },
+        {
+          "id": "LUM-T12-C-16",
+          "duration_ms": 200
+        },
+        {
+          "id": "LUM-T12-C-17",
+          "duration_ms": 180
+        }
+      ],
+      "repeat": "loop",
+      "total_duration_ms": 1170,
+      "on_complete": "loop",
+      "source_overlay": "LUM-T12-B-12",
+      "frame_anchor_px": [
+        16,
+        16
+      ]
+    },
+    {
+      "id": "ENERGY-SURGE",
+      "family": "C",
+      "frames": [
+        {
+          "id": "LUM-T12-C-18",
+          "duration_ms": 150
+        },
+        {
+          "id": "LUM-T12-C-19",
+          "duration_ms": 150
+        },
+        {
+          "id": "LUM-T12-C-20",
+          "duration_ms": 160
+        },
+        {
+          "id": "LUM-T12-C-21",
+          "duration_ms": 200
+        },
+        {
+          "id": "LUM-T12-C-22",
+          "duration_ms": 180
+        },
+        {
+          "id": "LUM-T12-C-23",
+          "duration_ms": 220
+        }
+      ],
+      "repeat": "once",
+      "total_duration_ms": 1060,
+      "on_complete": "restore_base_emissive_or_hide_if_unpowered",
+      "source_overlay": "LUM-T12-B-07",
+      "frame_anchor_px": [
+        16,
+        16
+      ]
+    },
+    {
+      "id": "poeira_suspensa",
+      "family": "D",
+      "frames": [
+        {
+          "id": "LUM-T12-D-00",
+          "duration_ms": 210
+        },
+        {
+          "id": "LUM-T12-D-01",
+          "duration_ms": 210
+        },
+        {
+          "id": "LUM-T12-D-02",
+          "duration_ms": 210
+        },
+        {
+          "id": "LUM-T12-D-03",
+          "duration_ms": 210
+        },
+        {
+          "id": "LUM-T12-D-04",
+          "duration_ms": 210
+        },
+        {
+          "id": "LUM-T12-D-05",
+          "duration_ms": 210
+        }
+      ],
+      "repeat": "loop",
+      "total_duration_ms": 1260,
+      "on_complete": "loop",
+      "source_overlay": null,
+      "frame_anchor_px": [
+        16,
+        16
+      ]
+    },
+    {
+      "id": "particulas_luminosas",
+      "family": "D",
+      "frames": [
+        {
+          "id": "LUM-T12-D-06",
+          "duration_ms": 170
+        },
+        {
+          "id": "LUM-T12-D-07",
+          "duration_ms": 170
+        },
+        {
+          "id": "LUM-T12-D-08",
+          "duration_ms": 170
+        },
+        {
+          "id": "LUM-T12-D-09",
+          "duration_ms": 170
+        },
+        {
+          "id": "LUM-T12-D-10",
+          "duration_ms": 170
+        },
+        {
+          "id": "LUM-T12-D-11",
+          "duration_ms": 170
+        }
+      ],
+      "repeat": "loop",
+      "total_duration_ms": 1020,
+      "on_complete": "loop",
+      "source_overlay": null,
+      "frame_anchor_px": [
+        16,
+        16
+      ]
+    },
+    {
+      "id": "vapor_tubulacao",
+      "family": "D",
+      "frames": [
+        {
+          "id": "LUM-T12-D-12",
+          "duration_ms": 150
+        },
+        {
+          "id": "LUM-T12-D-13",
+          "duration_ms": 150
+        },
+        {
+          "id": "LUM-T12-D-14",
+          "duration_ms": 150
+        },
+        {
+          "id": "LUM-T12-D-15",
+          "duration_ms": 150
+        },
+        {
+          "id": "LUM-T12-D-16",
+          "duration_ms": 150
+        },
+        {
+          "id": "LUM-T12-D-17",
+          "duration_ms": 150
+        }
+      ],
+      "repeat": "loop",
+      "total_duration_ms": 900,
+      "on_complete": "loop",
+      "source_overlay": null,
+      "frame_anchor_px": [
+        16,
+        26
+      ]
+    },
+    {
+      "id": "fumaca_industrial",
+      "family": "D",
+      "frames": [
+        {
+          "id": "LUM-T12-D-18",
+          "duration_ms": 190
+        },
+        {
+          "id": "LUM-T12-D-19",
+          "duration_ms": 190
+        },
+        {
+          "id": "LUM-T12-D-20",
+          "duration_ms": 190
+        },
+        {
+          "id": "LUM-T12-D-21",
+          "duration_ms": 190
+        },
+        {
+          "id": "LUM-T12-D-22",
+          "duration_ms": 190
+        },
+        {
+          "id": "LUM-T12-D-23",
+          "duration_ms": 190
+        }
+      ],
+      "repeat": "loop",
+      "total_duration_ms": 1140,
+      "on_complete": "loop",
+      "source_overlay": null,
+      "frame_anchor_px": [
+        16,
+        26
+      ]
+    },
+    {
+      "id": "faiscas_ocasionais",
+      "family": "D",
+      "frames": [
+        {
+          "id": "LUM-T12-D-24",
+          "duration_ms": 90
+        },
+        {
+          "id": "LUM-T12-D-25",
+          "duration_ms": 90
+        },
+        {
+          "id": "LUM-T12-D-26",
+          "duration_ms": 100
+        },
+        {
+          "id": "LUM-T12-D-27",
+          "duration_ms": 130
+        },
+        {
+          "id": "LUM-T12-D-28",
+          "duration_ms": 150
+        },
+        {
+          "id": "LUM-T12-D-29",
+          "duration_ms": 220
+        }
+      ],
+      "repeat": "once",
+      "total_duration_ms": 780,
+      "on_complete": "hide",
+      "source_overlay": null,
+      "frame_anchor_px": [
+        16,
+        26
+      ]
+    },
+    {
+      "id": "gotas_agua",
+      "family": "D",
+      "frames": [
+        {
+          "id": "LUM-T12-D-30",
+          "duration_ms": 90
+        },
+        {
+          "id": "LUM-T12-D-31",
+          "duration_ms": 90
+        },
+        {
+          "id": "LUM-T12-D-32",
+          "duration_ms": 100
+        },
+        {
+          "id": "LUM-T12-D-33",
+          "duration_ms": 100
+        },
+        {
+          "id": "LUM-T12-D-34",
+          "duration_ms": 120
+        },
+        {
+          "id": "LUM-T12-D-35",
+          "duration_ms": 180
+        }
+      ],
+      "repeat": "once",
+      "total_duration_ms": 680,
+      "on_complete": "hide",
+      "source_overlay": null,
+      "frame_anchor_px": [
+        16,
+        26
+      ]
+    },
+    {
+      "id": "ondulacoes_agua",
+      "family": "D",
+      "frames": [
+        {
+          "id": "LUM-T12-D-36",
+          "duration_ms": 130
+        },
+        {
+          "id": "LUM-T12-D-37",
+          "duration_ms": 130
+        },
+        {
+          "id": "LUM-T12-D-38",
+          "duration_ms": 140
+        },
+        {
+          "id": "LUM-T12-D-39",
+          "duration_ms": 150
+        },
+        {
+          "id": "LUM-T12-D-40",
+          "duration_ms": 170
+        },
+        {
+          "id": "LUM-T12-D-41",
+          "duration_ms": 190
+        }
+      ],
+      "repeat": "once",
+      "total_duration_ms": 910,
+      "on_complete": "hide",
+      "source_overlay": null,
+      "frame_anchor_px": [
+        16,
+        19
+      ]
+    },
+    {
+      "id": "fragmentos_energia",
+      "family": "D",
+      "frames": [
+        {
+          "id": "LUM-T12-D-42",
+          "duration_ms": 110
+        },
+        {
+          "id": "LUM-T12-D-43",
+          "duration_ms": 110
+        },
+        {
+          "id": "LUM-T12-D-44",
+          "duration_ms": 130
+        },
+        {
+          "id": "LUM-T12-D-45",
+          "duration_ms": 150
+        },
+        {
+          "id": "LUM-T12-D-46",
+          "duration_ms": 170
+        },
+        {
+          "id": "LUM-T12-D-47",
+          "duration_ms": 200
+        }
+      ],
+      "repeat": "once",
+      "total_duration_ms": 870,
+      "on_complete": "hide",
+      "source_overlay": null,
+      "frame_anchor_px": [
+        16,
+        16
+      ]
+    }
+  ],
+  "dustCells": [
+    [
+      12,
+      11
+    ],
+    [
+      28,
+      12
+    ],
+    [
+      13,
+      30
+    ],
+    [
+      25,
+      34
+    ],
+    [
+      49,
+      12
+    ],
+    [
+      51,
+      31
+    ]
+  ],
+  "emitters": [
+    {
+      "overlay": "LUM-T12-B-00",
+      "mask_id": "LUM-T12-A-03",
+      "light_anchor_in_overlay_px": [
+        16.0,
+        15.0
+      ],
+      "light_anchor_in_source_px": [
+        48.0,
+        47.0
+      ],
+      "color_suggested": "#DDAE44",
+      "radius_px_suggested": 42,
+      "intensity_suggested": 0.29,
+      "blend": "additive_local_light_buffer",
+      "state": "powered",
+      "requires_energy": true,
+      "note": "ajustável; sem GID"
+    },
+    {
+      "overlay": "LUM-T12-B-01",
+      "mask_id": "LUM-T12-A-03",
+      "light_anchor_in_overlay_px": [
+        8.0,
+        15.5
+      ],
+      "light_anchor_in_source_px": [
+        40.0,
+        111.5
+      ],
+      "color_suggested": "#36D7DA",
+      "radius_px_suggested": 35,
+      "intensity_suggested": 0.2,
+      "blend": "additive_local_light_buffer",
+      "state": "powered",
+      "requires_energy": true,
+      "note": "ajustável; sem GID"
+    },
+    {
+      "overlay": "LUM-T12-B-02",
+      "mask_id": "LUM-T12-A-03",
+      "light_anchor_in_overlay_px": [
+        15.5,
+        15.5
+      ],
+      "light_anchor_in_source_px": [
+        79.5,
+        111.5
+      ],
+      "color_suggested": "#36D7DA",
+      "radius_px_suggested": 44,
+      "intensity_suggested": 0.26,
+      "blend": "additive_local_light_buffer",
+      "state": "powered",
+      "requires_energy": true,
+      "note": "ajustável; sem GID"
+    },
+    {
+      "overlay": "LUM-T12-B-03",
+      "mask_id": "LUM-T12-A-03",
+      "light_anchor_in_overlay_px": [
+        15.5,
+        15.0
+      ],
+      "light_anchor_in_source_px": [
+        15.5,
+        15.0
+      ],
+      "color_suggested": "#E44D9B",
+      "radius_px_suggested": 48,
+      "intensity_suggested": 0.38,
+      "blend": "additive_local_light_buffer",
+      "state": "powered",
+      "requires_energy": true,
+      "note": "ajustável; sem GID"
+    },
+    {
+      "overlay": "LUM-T12-B-04",
+      "mask_id": "LUM-T12-A-04",
+      "light_anchor_in_overlay_px": [
+        15.0,
+        15.5
+      ],
+      "light_anchor_in_source_px": [
+        47.0,
+        15.5
+      ],
+      "color_suggested": "#36D7DA",
+      "radius_px_suggested": 40,
+      "intensity_suggested": 0.33,
+      "blend": "additive_local_light_buffer",
+      "state": "powered",
+      "requires_energy": true,
+      "note": "ajustável; sem GID"
+    },
+    {
+      "overlay": "LUM-T12-B-05",
+      "mask_id": "LUM-T12-A-06",
+      "light_anchor_in_overlay_px": [
+        16.0,
+        11.0
+      ],
+      "light_anchor_in_source_px": [
+        16.0,
+        11.0
+      ],
+      "color_suggested": "#DDAE44",
+      "radius_px_suggested": 72,
+      "intensity_suggested": 0.52,
+      "blend": "additive_local_light_buffer",
+      "state": "powered",
+      "requires_energy": true,
+      "note": "ajustável; sem GID"
+    },
+    {
+      "overlay": "LUM-T12-B-06",
+      "mask_id": "LUM-T12-A-01",
+      "light_anchor_in_overlay_px": [
+        15.5,
+        15.5
+      ],
+      "light_anchor_in_source_px": [
+        79.5,
+        79.5
+      ],
+      "color_suggested": "#36D7DA",
+      "radius_px_suggested": 18,
+      "intensity_suggested": 0.16,
+      "blend": "additive_local_light_buffer",
+      "state": "powered",
+      "requires_energy": true,
+      "note": "ajustável; sem GID"
+    },
+    {
+      "overlay": "LUM-T12-B-07",
+      "mask_id": "LUM-T12-A-01",
+      "light_anchor_in_overlay_px": [
+        17.5,
+        17.0
+      ],
+      "light_anchor_in_source_px": [
+        113.5,
+        49.0
+      ],
+      "color_suggested": "#36D7DA",
+      "radius_px_suggested": 30,
+      "intensity_suggested": 0.22,
+      "blend": "additive_local_light_buffer",
+      "state": "powered",
+      "requires_energy": true,
+      "note": "ajustável; sem GID"
+    },
+    {
+      "overlay": "LUM-T12-B-08",
+      "mask_id": "LUM-T12-A-03",
+      "light_anchor_in_overlay_px": [
+        15.5,
+        12.5
+      ],
+      "light_anchor_in_source_px": [
+        15.5,
+        12.5
+      ],
+      "color_suggested": "#36D7DA",
+      "radius_px_suggested": 29,
+      "intensity_suggested": 0.22,
+      "blend": "additive_local_light_buffer",
+      "state": "powered",
+      "requires_energy": true,
+      "note": "ajustável; sem GID"
+    },
+    {
+      "overlay": "LUM-T12-B-09",
+      "mask_id": "LUM-T12-A-03",
+      "light_anchor_in_overlay_px": [
+        15.0,
+        15.0
+      ],
+      "light_anchor_in_source_px": [
+        111.0,
+        79.0
+      ],
+      "color_suggested": "#36D7DA",
+      "radius_px_suggested": 25,
+      "intensity_suggested": 0.15,
+      "blend": "additive_local_light_buffer",
+      "state": "powered",
+      "requires_energy": true,
+      "note": "ajustável; sem GID"
+    },
+    {
+      "overlay": "LUM-T12-B-10",
+      "mask_id": "LUM-T12-A-03",
+      "light_anchor_in_overlay_px": [
+        15.5,
+        15.5
+      ],
+      "light_anchor_in_source_px": [
+        15.5,
+        111.5
+      ],
+      "color_suggested": "#C5BBC0",
+      "radius_px_suggested": 38,
+      "intensity_suggested": 0.23,
+      "blend": "additive_local_light_buffer",
+      "state": "powered",
+      "requires_energy": true,
+      "note": "ajustável; sem GID"
+    },
+    {
+      "overlay": "LUM-T12-B-11",
+      "mask_id": "LUM-T12-A-01",
+      "light_anchor_in_overlay_px": [
+        15.5,
+        12.5
+      ],
+      "light_anchor_in_source_px": [
+        15.5,
+        12.5
+      ],
+      "color_suggested": "#36D7DA",
+      "radius_px_suggested": 28,
+      "intensity_suggested": 0.23,
+      "blend": "additive_local_light_buffer",
+      "state": "powered",
+      "requires_energy": true,
+      "note": "ajustável; sem GID"
+    },
+    {
+      "overlay": "LUM-T12-B-12",
+      "mask_id": "LUM-T12-A-01",
+      "light_anchor_in_overlay_px": [
+        15.5,
+        15.0
+      ],
+      "light_anchor_in_source_px": [
+        79.5,
+        111.0
+      ],
+      "color_suggested": "#C95966",
+      "radius_px_suggested": 44,
+      "intensity_suggested": 0.37,
+      "blend": "additive_local_light_buffer",
+      "state": "powered",
+      "requires_energy": true,
+      "note": "ajustável; sem GID"
+    },
+    {
+      "overlay": "LUM-T12-B-13",
+      "mask_id": "LUM-T12-A-07",
+      "light_anchor_in_overlay_px": [
+        15.5,
+        15.5
+      ],
+      "light_anchor_in_source_px": [
+        111.5,
+        111.5
+      ],
+      "color_suggested": "#DDAE44",
+      "radius_px_suggested": 52,
+      "intensity_suggested": 0.4,
+      "blend": "additive_local_light_buffer",
+      "state": "powered",
+      "requires_energy": true,
+      "note": "ajustável; sem GID"
+    },
+    {
+      "overlay": "LUM-T12-B-14",
+      "mask_id": "LUM-T12-A-01",
+      "light_anchor_in_overlay_px": [
+        20.0,
+        14.5
+      ],
+      "light_anchor_in_source_px": [
+        20.0,
+        14.5
+      ],
+      "color_suggested": "#5499A3",
+      "radius_px_suggested": 17,
+      "intensity_suggested": 0.12,
+      "blend": "additive_local_light_buffer",
+      "state": "powered",
+      "requires_energy": true,
+      "note": "ajustável; sem GID"
+    },
+    {
+      "overlay": "LUM-T12-B-15",
+      "mask_id": "LUM-T12-A-01",
+      "light_anchor_in_overlay_px": [
+        20.0,
+        14.5
+      ],
+      "light_anchor_in_source_px": [
+        20.0,
+        14.5
+      ],
+      "color_suggested": "#C95966",
+      "radius_px_suggested": 0,
+      "intensity_suggested": 0,
+      "blend": "additive_local_light_buffer",
+      "state": "standby_optional",
+      "requires_energy": true,
+      "note": "raio 0 = sem halo por padrão"
+    }
+  ],
+  "rules": [
+    {
+      "source": "lumen_openings_04",
+      "rect": [
+        32,
+        32,
+        32,
+        32
+      ],
+      "overlay": "LUM-T12-B-00",
+      "crop": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "mask": null,
+      "animation": null,
+      "owner": null,
+      "halo": true,
+      "light": {
+        "overlay": "LUM-T12-B-00",
+        "mask_id": "LUM-T12-A-03",
+        "light_anchor_in_overlay_px": [
+          16.0,
+          15.0
+        ],
+        "light_anchor_in_source_px": [
+          48.0,
+          47.0
+        ],
+        "color_suggested": "#DDAE44",
+        "radius_px_suggested": 42,
+        "intensity_suggested": 0.29,
+        "blend": "additive_local_light_buffer",
+        "state": "powered",
+        "requires_energy": true,
+        "note": "ajustável; sem GID"
+      }
+    },
+    {
+      "source": "lumen_openings_04",
+      "rect": [
+        96,
+        64,
+        32,
+        32
+      ],
+      "overlay": "LUM-T12-B-02",
+      "crop": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "mask": null,
+      "animation": null,
+      "owner": "LUM-BLD-03",
+      "halo": true,
+      "light": {
+        "overlay": "LUM-T12-B-02",
+        "mask_id": "LUM-T12-A-03",
+        "light_anchor_in_overlay_px": [
+          15.5,
+          15.5
+        ],
+        "light_anchor_in_source_px": [
+          79.5,
+          111.5
+        ],
+        "color_suggested": "#36D7DA",
+        "radius_px_suggested": 44,
+        "intensity_suggested": 0.26,
+        "blend": "additive_local_light_buffer",
+        "state": "powered",
+        "requires_energy": true,
+        "note": "ajustável; sem GID"
+      }
+    },
+    {
+      "source": "lumen_openings_04",
+      "rect": [
+        96,
+        64,
+        32,
+        32
+      ],
+      "overlay": "LUM-T12-B-01",
+      "crop": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "mask": null,
+      "animation": null,
+      "owner": "LUM-BLD-04",
+      "halo": true,
+      "light": {
+        "overlay": "LUM-T12-B-01",
+        "mask_id": "LUM-T12-A-03",
+        "light_anchor_in_overlay_px": [
+          8.0,
+          15.5
+        ],
+        "light_anchor_in_source_px": [
+          40.0,
+          111.5
+        ],
+        "color_suggested": "#36D7DA",
+        "radius_px_suggested": 35,
+        "intensity_suggested": 0.2,
+        "blend": "additive_local_light_buffer",
+        "state": "powered",
+        "requires_energy": true,
+        "note": "ajustável; sem GID"
+      }
+    },
+    {
+      "source": "lumen_urban_tall_07c",
+      "rect": [
+        0,
+        0,
+        32,
+        64
+      ],
+      "overlay": "LUM-T12-B-05",
+      "crop": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "mask": null,
+      "animation": "LIGHT-FLICKER",
+      "owner": null,
+      "halo": true,
+      "light": {
+        "overlay": "LUM-T12-B-05",
+        "mask_id": "LUM-T12-A-06",
+        "light_anchor_in_overlay_px": [
+          16.0,
+          11.0
+        ],
+        "light_anchor_in_source_px": [
+          16.0,
+          11.0
+        ],
+        "color_suggested": "#DDAE44",
+        "radius_px_suggested": 72,
+        "intensity_suggested": 0.52,
+        "blend": "additive_local_light_buffer",
+        "state": "powered",
+        "requires_energy": true,
+        "note": "ajustável; sem GID"
+      }
+    },
+    {
+      "source": "lumen_urban_equipment_07b",
+      "rect": [
+        64,
+        0,
+        32,
+        32
+      ],
+      "overlay": "LUM-T12-B-14",
+      "crop": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "mask": null,
+      "animation": null,
+      "owner": null,
+      "halo": true,
+      "light": {
+        "overlay": "LUM-T12-B-14",
+        "mask_id": "LUM-T12-A-01",
+        "light_anchor_in_overlay_px": [
+          20.0,
+          14.5
+        ],
+        "light_anchor_in_source_px": [
+          20.0,
+          14.5
+        ],
+        "color_suggested": "#5499A3",
+        "radius_px_suggested": 17,
+        "intensity_suggested": 0.12,
+        "blend": "additive_local_light_buffer",
+        "state": "powered",
+        "requires_energy": true,
+        "note": "ajustável; sem GID"
+      }
+    },
+    {
+      "source": "lumen_neon_08c",
+      "rect": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "overlay": "LUM-T12-B-03",
+      "crop": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "mask": null,
+      "animation": "NEON-UNSTABLE",
+      "owner": null,
+      "halo": true,
+      "light": {
+        "overlay": "LUM-T12-B-03",
+        "mask_id": "LUM-T12-A-03",
+        "light_anchor_in_overlay_px": [
+          15.5,
+          15.0
+        ],
+        "light_anchor_in_source_px": [
+          15.5,
+          15.0
+        ],
+        "color_suggested": "#E44D9B",
+        "radius_px_suggested": 48,
+        "intensity_suggested": 0.38,
+        "blend": "additive_local_light_buffer",
+        "state": "powered",
+        "requires_energy": true,
+        "note": "ajustável; sem GID"
+      }
+    },
+    {
+      "source": "lumen_neon_08c",
+      "rect": [
+        32,
+        0,
+        32,
+        32
+      ],
+      "overlay": "LUM-T12-B-04",
+      "crop": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "mask": null,
+      "animation": null,
+      "owner": null,
+      "halo": true,
+      "light": {
+        "overlay": "LUM-T12-B-04",
+        "mask_id": "LUM-T12-A-04",
+        "light_anchor_in_overlay_px": [
+          15.0,
+          15.5
+        ],
+        "light_anchor_in_source_px": [
+          47.0,
+          15.5
+        ],
+        "color_suggested": "#36D7DA",
+        "radius_px_suggested": 40,
+        "intensity_suggested": 0.33,
+        "blend": "additive_local_light_buffer",
+        "state": "powered",
+        "requires_energy": true,
+        "note": "ajustável; sem GID"
+      }
+    },
+    {
+      "source": "lumen_neon_08c",
+      "rect": [
+        64,
+        64,
+        32,
+        32
+      ],
+      "overlay": "LUM-T12-B-06",
+      "crop": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "mask": null,
+      "animation": null,
+      "owner": null,
+      "halo": true,
+      "light": {
+        "overlay": "LUM-T12-B-06",
+        "mask_id": "LUM-T12-A-01",
+        "light_anchor_in_overlay_px": [
+          15.5,
+          15.5
+        ],
+        "light_anchor_in_source_px": [
+          79.5,
+          79.5
+        ],
+        "color_suggested": "#36D7DA",
+        "radius_px_suggested": 18,
+        "intensity_suggested": 0.16,
+        "blend": "additive_local_light_buffer",
+        "state": "powered",
+        "requires_energy": true,
+        "note": "ajustável; sem GID"
+      }
+    },
+    {
+      "source": "lumen_neon_08c",
+      "rect": [
+        0,
+        96,
+        32,
+        32
+      ],
+      "overlay": "LUM-T12-B-10",
+      "crop": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "mask": null,
+      "animation": null,
+      "owner": null,
+      "halo": true,
+      "light": {
+        "overlay": "LUM-T12-B-10",
+        "mask_id": "LUM-T12-A-03",
+        "light_anchor_in_overlay_px": [
+          15.5,
+          15.5
+        ],
+        "light_anchor_in_source_px": [
+          15.5,
+          111.5
+        ],
+        "color_suggested": "#C5BBC0",
+        "radius_px_suggested": 38,
+        "intensity_suggested": 0.23,
+        "blend": "additive_local_light_buffer",
+        "state": "powered",
+        "requires_energy": true,
+        "note": "ajustável; sem GID"
+      }
+    },
+    {
+      "source": "lumen_neon_08c",
+      "rect": [
+        64,
+        96,
+        32,
+        32
+      ],
+      "overlay": "LUM-T12-B-12",
+      "crop": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "mask": null,
+      "animation": "EMERGENCY-PULSE",
+      "owner": null,
+      "halo": true,
+      "light": {
+        "overlay": "LUM-T12-B-12",
+        "mask_id": "LUM-T12-A-01",
+        "light_anchor_in_overlay_px": [
+          15.5,
+          15.0
+        ],
+        "light_anchor_in_source_px": [
+          79.5,
+          111.0
+        ],
+        "color_suggested": "#C95966",
+        "radius_px_suggested": 44,
+        "intensity_suggested": 0.37,
+        "blend": "additive_local_light_buffer",
+        "state": "powered",
+        "requires_energy": true,
+        "note": "ajustável; sem GID"
+      }
+    },
+    {
+      "source": "lumen_neon_08c",
+      "rect": [
+        96,
+        96,
+        32,
+        32
+      ],
+      "overlay": "LUM-T12-B-13",
+      "crop": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "mask": null,
+      "animation": null,
+      "owner": null,
+      "halo": true,
+      "light": {
+        "overlay": "LUM-T12-B-13",
+        "mask_id": "LUM-T12-A-07",
+        "light_anchor_in_overlay_px": [
+          15.5,
+          15.5
+        ],
+        "light_anchor_in_source_px": [
+          111.5,
+          111.5
+        ],
+        "color_suggested": "#DDAE44",
+        "radius_px_suggested": 52,
+        "intensity_suggested": 0.4,
+        "blend": "additive_local_light_buffer",
+        "state": "powered",
+        "requires_energy": true,
+        "note": "ajustável; sem GID"
+      }
+    },
+    {
+      "source": "lumen_industrial_pipes_09a",
+      "rect": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "overlay": "LUM-T12-B-08",
+      "crop": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "mask": null,
+      "animation": null,
+      "owner": null,
+      "halo": true,
+      "light": {
+        "overlay": "LUM-T12-B-08",
+        "mask_id": "LUM-T12-A-03",
+        "light_anchor_in_overlay_px": [
+          15.5,
+          12.5
+        ],
+        "light_anchor_in_source_px": [
+          15.5,
+          12.5
+        ],
+        "color_suggested": "#36D7DA",
+        "radius_px_suggested": 29,
+        "intensity_suggested": 0.22,
+        "blend": "additive_local_light_buffer",
+        "state": "powered",
+        "requires_energy": true,
+        "note": "ajustável; sem GID"
+      }
+    },
+    {
+      "source": "lumen_urban_equipment_07b",
+      "rect": [
+        96,
+        0,
+        32,
+        32
+      ],
+      "overlay": "LUM-T12-B-15",
+      "crop": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "mask": null,
+      "animation": null,
+      "owner": null,
+      "halo": false,
+      "light": {
+        "overlay": "LUM-T12-B-15",
+        "mask_id": "LUM-T12-A-01",
+        "light_anchor_in_overlay_px": [
+          20.0,
+          14.5
+        ],
+        "light_anchor_in_source_px": [
+          20.0,
+          14.5
+        ],
+        "color_suggested": "#C95966",
+        "radius_px_suggested": 0,
+        "intensity_suggested": 0,
+        "blend": "additive_local_light_buffer",
+        "state": "standby_optional",
+        "requires_energy": true,
+        "note": "raio 0 = sem halo por padrão"
+      }
+    },
+    {
+      "source": "lumen_signs_08a",
+      "rect": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "mask": "mask_0.png",
+      "crop": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "owner": null,
+      "points": [
+        [
+          18,
+          16
+        ]
+      ],
+      "color": "#36d7da",
+      "intensity": 0.4,
+      "radius": 48
+    },
+    {
+      "source": "lumen_signs_08a",
+      "rect": [
+        32,
+        0,
+        32,
+        32
+      ],
+      "mask": "mask_0.png",
+      "crop": [
+        32,
+        0,
+        32,
+        32
+      ],
+      "owner": null,
+      "points": [
+        [
+          14,
+          16
+        ]
+      ],
+      "color": "#36d7da",
+      "intensity": 0.4,
+      "radius": 48
+    },
+    {
+      "source": "lumen_signs_08a",
+      "rect": [
+        64,
+        0,
+        32,
+        32
+      ],
+      "mask": "mask_1.png",
+      "crop": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "owner": null,
+      "points": [
+        [
+          20,
+          16
+        ]
+      ],
+      "color": "#e44d9b",
+      "intensity": 0.4,
+      "radius": 48
+    },
+    {
+      "source": "lumen_signs_08a",
+      "rect": [
+        96,
+        0,
+        32,
+        32
+      ],
+      "mask": "mask_1.png",
+      "crop": [
+        32,
+        0,
+        32,
+        32
+      ],
+      "owner": null,
+      "points": [
+        [
+          15,
+          16
+        ]
+      ],
+      "color": "#e44d9b",
+      "intensity": 0.4,
+      "radius": 48
+    },
+    {
+      "source": "lumen_signs_08a",
+      "rect": [
+        128,
+        0,
+        32,
+        32
+      ],
+      "mask": "mask_2.png",
+      "crop": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "owner": null,
+      "points": [
+        [
+          18,
+          16
+        ]
+      ],
+      "color": "#36d7da",
+      "intensity": 0.4,
+      "radius": 48
+    },
+    {
+      "source": "lumen_signs_08a",
+      "rect": [
+        160,
+        0,
+        32,
+        32
+      ],
+      "mask": "mask_2.png",
+      "crop": [
+        32,
+        0,
+        32,
+        32
+      ],
+      "owner": null,
+      "points": [
+        [
+          15,
+          16
+        ]
+      ],
+      "color": "#36d7da",
+      "intensity": 0.4,
+      "radius": 48
+    },
+    {
+      "source": "lumen_signs_08a",
+      "rect": [
+        192,
+        0,
+        32,
+        32
+      ],
+      "mask": "mask_3.png",
+      "crop": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "owner": null,
+      "points": [
+        [
+          18,
+          15
+        ]
+      ],
+      "color": "#ddae44",
+      "intensity": 0.4,
+      "radius": 48
+    },
+    {
+      "source": "lumen_signs_08a",
+      "rect": [
+        224,
+        0,
+        32,
+        32
+      ],
+      "mask": "mask_3.png",
+      "crop": [
+        32,
+        0,
+        32,
+        32
+      ],
+      "owner": null,
+      "points": [
+        [
+          11,
+          16
+        ]
+      ],
+      "color": "#ddae44",
+      "intensity": 0.4,
+      "radius": 48
+    },
+    {
+      "source": "lumen_signs_08a",
+      "rect": [
+        0,
+        32,
+        32,
+        32
+      ],
+      "mask": "mask_4.png",
+      "crop": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "owner": null,
+      "points": [
+        [
+          19,
+          16
+        ]
+      ],
+      "color": "#ddae44",
+      "intensity": 0.4,
+      "radius": 48
+    },
+    {
+      "source": "lumen_signs_08a",
+      "rect": [
+        32,
+        32,
+        32,
+        32
+      ],
+      "mask": "mask_4.png",
+      "crop": [
+        32,
+        0,
+        32,
+        32
+      ],
+      "owner": null,
+      "points": [
+        [
+          15,
+          16
+        ]
+      ],
+      "color": "#ddae44",
+      "intensity": 0.4,
+      "radius": 48
+    },
+    {
+      "source": "lumen_signs_08a",
+      "rect": [
+        64,
+        32,
+        32,
+        32
+      ],
+      "mask": "mask_5.png",
+      "crop": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "owner": null,
+      "points": [
+        [
+          17,
+          17
+        ]
+      ],
+      "color": "#e44d9b",
+      "intensity": 0.4,
+      "radius": 48
+    },
+    {
+      "source": "lumen_signs_08a",
+      "rect": [
+        96,
+        32,
+        32,
+        32
+      ],
+      "mask": "mask_5.png",
+      "crop": [
+        32,
+        0,
+        32,
+        32
+      ],
+      "owner": null,
+      "points": [
+        [
+          14,
+          20
+        ]
+      ],
+      "color": "#e44d9b",
+      "intensity": 0.4,
+      "radius": 48
+    },
+    {
+      "source": "lumen_signs_08a",
+      "rect": [
+        128,
+        32,
+        32,
+        32
+      ],
+      "mask": "mask_6.png",
+      "crop": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "owner": null,
+      "points": [
+        [
+          18,
+          16
+        ]
+      ],
+      "color": "#84ba83",
+      "intensity": 0.4,
+      "radius": 48
+    },
+    {
+      "source": "lumen_signs_08a",
+      "rect": [
+        160,
+        32,
+        32,
+        32
+      ],
+      "mask": "mask_6.png",
+      "crop": [
+        32,
+        0,
+        32,
+        32
+      ],
+      "owner": null,
+      "points": [
+        [
+          11,
+          16
+        ]
+      ],
+      "color": "#84ba83",
+      "intensity": 0.4,
+      "radius": 48
+    },
+    {
+      "source": "lumen_signs_08a",
+      "rect": [
+        192,
+        32,
+        32,
+        32
+      ],
+      "mask": "mask_7.png",
+      "crop": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "owner": null,
+      "points": [
+        [
+          19,
+          17
+        ]
+      ],
+      "color": "#c5bbc0",
+      "intensity": 0.4,
+      "radius": 48
+    },
+    {
+      "source": "lumen_signs_08a",
+      "rect": [
+        224,
+        32,
+        32,
+        32
+      ],
+      "mask": "mask_7.png",
+      "crop": [
+        32,
+        0,
+        32,
+        32
+      ],
+      "owner": null,
+      "points": [
+        [
+          14,
+          20
+        ]
+      ],
+      "color": "#c5bbc0",
+      "intensity": 0.4,
+      "radius": 48
+    },
+    {
+      "source": "lumen_signs_08a",
+      "rect": [
+        0,
+        64,
+        32,
+        32
+      ],
+      "mask": "mask_8.png",
+      "crop": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "owner": null,
+      "points": [
+        [
+          17,
+          18
+        ]
+      ],
+      "color": "#518bd0",
+      "intensity": 0.4,
+      "radius": 48
+    },
+    {
+      "source": "lumen_signs_08a",
+      "rect": [
+        32,
+        64,
+        32,
+        32
+      ],
+      "mask": "mask_8.png",
+      "crop": [
+        32,
+        0,
+        32,
+        32
+      ],
+      "owner": null,
+      "points": [
+        [
+          14,
+          17
+        ]
+      ],
+      "color": "#518bd0",
+      "intensity": 0.4,
+      "radius": 48
+    },
+    {
+      "source": "lumen_signs_08a",
+      "rect": [
+        64,
+        64,
+        32,
+        32
+      ],
+      "mask": "mask_9.png",
+      "crop": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "owner": null,
+      "points": [
+        [
+          18,
+          16
+        ]
+      ],
+      "color": "#e44d9b",
+      "intensity": 0.4,
+      "radius": 48
+    },
+    {
+      "source": "lumen_signs_08a",
+      "rect": [
+        96,
+        64,
+        32,
+        32
+      ],
+      "mask": "mask_9.png",
+      "crop": [
+        32,
+        0,
+        32,
+        32
+      ],
+      "owner": null,
+      "points": [
+        [
+          11,
+          16
+        ]
+      ],
+      "color": "#e44d9b",
+      "intensity": 0.4,
+      "radius": 48
+    },
+    {
+      "source": "lumen_signs_08a",
+      "rect": [
+        128,
+        64,
+        32,
+        32
+      ],
+      "mask": "mask_10.png",
+      "crop": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "owner": null,
+      "points": [
+        [
+          18,
+          16
+        ]
+      ],
+      "color": "#ddae44",
+      "intensity": 0.4,
+      "radius": 48
+    },
+    {
+      "source": "lumen_signs_08a",
+      "rect": [
+        160,
+        64,
+        32,
+        32
+      ],
+      "mask": "mask_10.png",
+      "crop": [
+        32,
+        0,
+        32,
+        32
+      ],
+      "owner": null,
+      "points": [
+        [
+          15,
+          16
+        ]
+      ],
+      "color": "#ddae44",
+      "intensity": 0.4,
+      "radius": 48
+    },
+    {
+      "source": "lumen_signs_08a",
+      "rect": [
+        192,
+        64,
+        32,
+        32
+      ],
+      "mask": "mask_11.png",
+      "crop": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "owner": null,
+      "points": [
+        [
+          18,
+          14
+        ]
+      ],
+      "color": "#36d7da",
+      "intensity": 0.4,
+      "radius": 48
+    },
+    {
+      "source": "lumen_signs_08a",
+      "rect": [
+        224,
+        64,
+        32,
+        32
+      ],
+      "mask": "mask_11.png",
+      "crop": [
+        32,
+        0,
+        32,
+        32
+      ],
+      "owner": null,
+      "points": [
+        [
+          14,
+          20
+        ]
+      ],
+      "color": "#36d7da",
+      "intensity": 0.4,
+      "radius": 48
+    },
+    {
+      "source": "lumen_signs_08a",
+      "rect": [
+        0,
+        96,
+        32,
+        32
+      ],
+      "mask": "mask_12.png",
+      "crop": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "owner": null,
+      "points": [
+        [
+          18,
+          15
+        ]
+      ],
+      "color": "#36d7da",
+      "intensity": 0.4,
+      "radius": 48
+    },
+    {
+      "source": "lumen_signs_08a",
+      "rect": [
+        32,
+        96,
+        32,
+        32
+      ],
+      "mask": "mask_12.png",
+      "crop": [
+        32,
+        0,
+        32,
+        32
+      ],
+      "owner": null,
+      "points": [
+        [
+          14,
+          15
+        ]
+      ],
+      "color": "#36d7da",
+      "intensity": 0.4,
+      "radius": 48
+    },
+    {
+      "source": "lumen_signs_08a",
+      "rect": [
+        64,
+        96,
+        32,
+        32
+      ],
+      "mask": "mask_13.png",
+      "crop": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "owner": null,
+      "points": [
+        [
+          18,
+          15
+        ]
+      ],
+      "color": "#e44d9b",
+      "intensity": 0.4,
+      "radius": 48
+    },
+    {
+      "source": "lumen_signs_08a",
+      "rect": [
+        96,
+        96,
+        32,
+        32
+      ],
+      "mask": "mask_13.png",
+      "crop": [
+        32,
+        0,
+        32,
+        32
+      ],
+      "owner": null,
+      "points": [
+        [
+          14,
+          15
+        ]
+      ],
+      "color": "#e44d9b",
+      "intensity": 0.4,
+      "radius": 48
+    },
+    {
+      "source": "lumen_signs_08a",
+      "rect": [
+        128,
+        96,
+        32,
+        32
+      ],
+      "mask": "mask_14.png",
+      "crop": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "owner": null,
+      "points": [
+        [
+          18,
+          15
+        ]
+      ],
+      "color": "#ddae44",
+      "intensity": 0.4,
+      "radius": 48
+    },
+    {
+      "source": "lumen_signs_08a",
+      "rect": [
+        160,
+        96,
+        32,
+        32
+      ],
+      "mask": "mask_14.png",
+      "crop": [
+        32,
+        0,
+        32,
+        32
+      ],
+      "owner": null,
+      "points": [
+        [
+          14,
+          15
+        ]
+      ],
+      "color": "#ddae44",
+      "intensity": 0.4,
+      "radius": 48
+    },
+    {
+      "source": "lumen_signs_08a",
+      "rect": [
+        192,
+        96,
+        32,
+        32
+      ],
+      "mask": "mask_15.png",
+      "crop": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "owner": null,
+      "points": [
+        [
+          19,
+          17
+        ]
+      ],
+      "color": "#ddae44",
+      "intensity": 0.4,
+      "radius": 48
+    },
+    {
+      "source": "lumen_signs_08a",
+      "rect": [
+        224,
+        96,
+        32,
+        32
+      ],
+      "mask": "mask_15.png",
+      "crop": [
+        32,
+        0,
+        32,
+        32
+      ],
+      "owner": null,
+      "points": [
+        [
+          14,
+          20
+        ]
+      ],
+      "color": "#ddae44",
+      "intensity": 0.4,
+      "radius": 48
+    },
+    {
+      "source": "lumen_signage_08b",
+      "rect": [
+        0,
+        32,
+        32,
+        32
+      ],
+      "mask": "mask_16.png",
+      "crop": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "owner": null,
+      "points": [
+        [
+          16,
+          19
+        ]
+      ],
+      "color": "#84ba83",
+      "intensity": 0.25,
+      "radius": 24
+    },
+    {
+      "source": "lumen_signage_08b",
+      "rect": [
+        32,
+        32,
+        32,
+        32
+      ],
+      "mask": "mask_17.png",
+      "crop": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "owner": null,
+      "points": [
+        [
+          16,
+          17
+        ]
+      ],
+      "color": "#c95966",
+      "intensity": 0.25,
+      "radius": 24
+    },
+    {
+      "source": "lumen_signage_08b",
+      "rect": [
+        96,
+        32,
+        32,
+        32
+      ],
+      "mask": "mask_18.png",
+      "crop": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "owner": null,
+      "points": [
+        [
+          16,
+          17
+        ]
+      ],
+      "color": "#84ba83",
+      "intensity": 0.25,
+      "radius": 24
+    },
+    {
+      "source": "lumen_signage_08b",
+      "rect": [
+        32,
+        64,
+        32,
+        32
+      ],
+      "mask": "mask_19.png",
+      "crop": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "owner": null,
+      "points": [
+        [
+          15,
+          17
+        ]
+      ],
+      "color": "#518bd0",
+      "intensity": 0.25,
+      "radius": 24
+    },
+    {
+      "source": "lumen_signage_08b",
+      "rect": [
+        96,
+        64,
+        32,
+        32
+      ],
+      "mask": "mask_20.png",
+      "crop": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "owner": null,
+      "points": [
+        [
+          16,
+          20
+        ]
+      ],
+      "color": "#36d7da",
+      "intensity": 0.25,
+      "radius": 24
+    },
+    {
+      "source": "lumen_signage_08b",
+      "rect": [
+        0,
+        96,
+        32,
+        32
+      ],
+      "mask": "mask_21.png",
+      "crop": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "owner": null,
+      "points": [
+        [
+          16,
+          18
+        ]
+      ],
+      "color": "#c95966",
+      "intensity": 0.25,
+      "radius": 24
+    },
+    {
+      "source": "lumen_signage_08b",
+      "rect": [
+        32,
+        96,
+        32,
+        32
+      ],
+      "mask": "mask_22.png",
+      "crop": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "owner": null,
+      "points": [
+        [
+          16,
+          22
+        ]
+      ],
+      "color": "#c95966",
+      "intensity": 0.25,
+      "radius": 24
+    },
+    {
+      "source": "lumen_signage_08b",
+      "rect": [
+        64,
+        96,
+        32,
+        32
+      ],
+      "mask": "mask_23.png",
+      "crop": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "owner": null,
+      "points": [
+        [
+          16,
+          19
+        ]
+      ],
+      "color": "#c5bbc0",
+      "intensity": 0.25,
+      "radius": 24
+    },
+    {
+      "source": "lumen_energy_equipment_09c",
+      "rect": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "mask": "mask_24.png",
+      "crop": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "owner": null,
+      "points": [],
+      "color": "#36D7DA",
+      "intensity": 0.3,
+      "radius": 32
+    },
+    {
+      "source": "lumen_energy_equipment_09c",
+      "rect": [
+        32,
+        0,
+        32,
+        32
+      ],
+      "mask": "mask_24.png",
+      "crop": [
+        32,
+        0,
+        32,
+        32
+      ],
+      "owner": null,
+      "points": [],
+      "color": "#36D7DA",
+      "intensity": 0.3,
+      "radius": 32
+    },
+    {
+      "source": "lumen_energy_equipment_09c",
+      "rect": [
+        0,
+        32,
+        32,
+        32
+      ],
+      "mask": "mask_24.png",
+      "crop": [
+        0,
+        32,
+        32,
+        32
+      ],
+      "owner": null,
+      "points": [],
+      "color": "#36D7DA",
+      "intensity": 0.3,
+      "radius": 32
+    },
+    {
+      "source": "lumen_energy_equipment_09c",
+      "rect": [
+        32,
+        32,
+        32,
+        32
+      ],
+      "mask": "mask_24.png",
+      "crop": [
+        32,
+        32,
+        32,
+        32
+      ],
+      "owner": null,
+      "points": [
+        [
+          18,
+          17
+        ]
+      ],
+      "color": "#36D7DA",
+      "intensity": 0.3,
+      "radius": 32
+    },
+    {
+      "source": "lumen_energy_equipment_09c",
+      "rect": [
+        64,
+        0,
+        32,
+        32
+      ],
+      "mask": "mask_25.png",
+      "crop": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "owner": null,
+      "points": [],
+      "color": "#36D7DA",
+      "intensity": 0.3,
+      "radius": 32
+    },
+    {
+      "source": "lumen_energy_equipment_09c",
+      "rect": [
+        96,
+        0,
+        32,
+        32
+      ],
+      "mask": "mask_25.png",
+      "crop": [
+        32,
+        0,
+        32,
+        32
+      ],
+      "owner": null,
+      "points": [
+        [
+          8,
+          31
+        ]
+      ],
+      "color": "#36D7DA",
+      "intensity": 0.3,
+      "radius": 32
+    },
+    {
+      "source": "lumen_energy_equipment_09c",
+      "rect": [
+        64,
+        32,
+        32,
+        32
+      ],
+      "mask": "mask_25.png",
+      "crop": [
+        0,
+        32,
+        32,
+        32
+      ],
+      "owner": null,
+      "points": [],
+      "color": "#36D7DA",
+      "intensity": 0.3,
+      "radius": 32
+    },
+    {
+      "source": "lumen_energy_equipment_09c",
+      "rect": [
+        96,
+        32,
+        32,
+        32
+      ],
+      "mask": "mask_25.png",
+      "crop": [
+        32,
+        32,
+        32,
+        32
+      ],
+      "owner": null,
+      "points": [],
+      "color": "#36D7DA",
+      "intensity": 0.3,
+      "radius": 32
+    },
+    {
+      "source": "lumen_energy_equipment_09c",
+      "rect": [
+        128,
+        0,
+        32,
+        32
+      ],
+      "mask": "mask_26.png",
+      "crop": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "owner": null,
+      "points": [
+        [
+          15,
+          29
+        ]
+      ],
+      "color": "#36D7DA",
+      "intensity": 0.3,
+      "radius": 32
+    },
+    {
+      "source": "lumen_energy_equipment_09c",
+      "rect": [
+        160,
+        0,
+        32,
+        32
+      ],
+      "mask": "mask_26.png",
+      "crop": [
+        32,
+        0,
+        32,
+        32
+      ],
+      "owner": null,
+      "points": [],
+      "color": "#36D7DA",
+      "intensity": 0.3,
+      "radius": 32
+    },
+    {
+      "source": "lumen_energy_equipment_09c",
+      "rect": [
+        128,
+        32,
+        32,
+        32
+      ],
+      "mask": "mask_26.png",
+      "crop": [
+        0,
+        32,
+        32,
+        32
+      ],
+      "owner": null,
+      "points": [],
+      "color": "#36D7DA",
+      "intensity": 0.3,
+      "radius": 32
+    },
+    {
+      "source": "lumen_energy_equipment_09c",
+      "rect": [
+        160,
+        32,
+        32,
+        32
+      ],
+      "mask": "mask_26.png",
+      "crop": [
+        32,
+        32,
+        32,
+        32
+      ],
+      "owner": null,
+      "points": [],
+      "color": "#36D7DA",
+      "intensity": 0.3,
+      "radius": 32
+    },
+    {
+      "source": "lumen_energy_equipment_09c",
+      "rect": [
+        128,
+        0,
+        32,
+        32
+      ],
+      "mask": "mask_26.png",
+      "crop": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "owner": null,
+      "points": [
+        [
+          31,
+          29
+        ]
+      ],
+      "color": "#36D7DA",
+      "intensity": 0.3,
+      "radius": 32
+    },
+    {
+      "source": "lumen_energy_equipment_09c",
+      "rect": [
+        160,
+        0,
+        32,
+        32
+      ],
+      "mask": "mask_26.png",
+      "crop": [
+        32,
+        0,
+        32,
+        32
+      ],
+      "owner": null,
+      "points": [],
+      "color": "#36D7DA",
+      "intensity": 0.3,
+      "radius": 32
+    },
+    {
+      "source": "lumen_energy_equipment_09c",
+      "rect": [
+        128,
+        32,
+        32,
+        32
+      ],
+      "mask": "mask_26.png",
+      "crop": [
+        0,
+        32,
+        32,
+        32
+      ],
+      "owner": null,
+      "points": [],
+      "color": "#36D7DA",
+      "intensity": 0.3,
+      "radius": 32
+    },
+    {
+      "source": "lumen_energy_equipment_09c",
+      "rect": [
+        160,
+        32,
+        32,
+        32
+      ],
+      "mask": "mask_26.png",
+      "crop": [
+        32,
+        32,
+        32,
+        32
+      ],
+      "owner": null,
+      "points": [],
+      "color": "#36D7DA",
+      "intensity": 0.3,
+      "radius": 32
+    },
+    {
+      "source": "lumen_energy_equipment_09c",
+      "rect": [
+        128,
+        0,
+        32,
+        32
+      ],
+      "mask": "mask_26.png",
+      "crop": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "owner": null,
+      "points": [],
+      "color": "#36D7DA",
+      "intensity": 0.3,
+      "radius": 32
+    },
+    {
+      "source": "lumen_energy_equipment_09c",
+      "rect": [
+        160,
+        0,
+        32,
+        32
+      ],
+      "mask": "mask_26.png",
+      "crop": [
+        32,
+        0,
+        32,
+        32
+      ],
+      "owner": null,
+      "points": [
+        [
+          15,
+          29
+        ]
+      ],
+      "color": "#36D7DA",
+      "intensity": 0.3,
+      "radius": 32
+    },
+    {
+      "source": "lumen_energy_equipment_09c",
+      "rect": [
+        128,
+        32,
+        32,
+        32
+      ],
+      "mask": "mask_26.png",
+      "crop": [
+        0,
+        32,
+        32,
+        32
+      ],
+      "owner": null,
+      "points": [],
+      "color": "#36D7DA",
+      "intensity": 0.3,
+      "radius": 32
+    },
+    {
+      "source": "lumen_energy_equipment_09c",
+      "rect": [
+        160,
+        32,
+        32,
+        32
+      ],
+      "mask": "mask_26.png",
+      "crop": [
+        32,
+        32,
+        32,
+        32
+      ],
+      "owner": null,
+      "points": [],
+      "color": "#36D7DA",
+      "intensity": 0.3,
+      "radius": 32
+    },
+    {
+      "source": "lumen_energy_equipment_09c",
+      "rect": [
+        192,
+        0,
+        32,
+        32
+      ],
+      "mask": "mask_27.png",
+      "crop": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "owner": null,
+      "points": [],
+      "color": "#ddae44",
+      "intensity": 0.3,
+      "radius": 32
+    },
+    {
+      "source": "lumen_energy_equipment_09c",
+      "rect": [
+        224,
+        0,
+        32,
+        32
+      ],
+      "mask": "mask_27.png",
+      "crop": [
+        32,
+        0,
+        32,
+        32
+      ],
+      "owner": null,
+      "points": [
+        [
+          14,
+          27
+        ]
+      ],
+      "color": "#ddae44",
+      "intensity": 0.3,
+      "radius": 32
+    },
+    {
+      "source": "lumen_energy_equipment_09c",
+      "rect": [
+        192,
+        32,
+        32,
+        32
+      ],
+      "mask": "mask_27.png",
+      "crop": [
+        0,
+        32,
+        32,
+        32
+      ],
+      "owner": null,
+      "points": [],
+      "color": "#ddae44",
+      "intensity": 0.3,
+      "radius": 32
+    },
+    {
+      "source": "lumen_energy_equipment_09c",
+      "rect": [
+        224,
+        32,
+        32,
+        32
+      ],
+      "mask": "mask_27.png",
+      "crop": [
+        32,
+        32,
+        32,
+        32
+      ],
+      "owner": null,
+      "points": [],
+      "color": "#ddae44",
+      "intensity": 0.3,
+      "radius": 32
+    },
+    {
+      "source": "lumen_energy_equipment_09c",
+      "rect": [
+        0,
+        64,
+        32,
+        32
+      ],
+      "mask": "mask_28.png",
+      "crop": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "owner": null,
+      "points": [],
+      "color": "#36D7DA",
+      "intensity": 0.3,
+      "radius": 32
+    },
+    {
+      "source": "lumen_energy_equipment_09c",
+      "rect": [
+        32,
+        64,
+        32,
+        32
+      ],
+      "mask": "mask_28.png",
+      "crop": [
+        32,
+        0,
+        32,
+        32
+      ],
+      "owner": null,
+      "points": [],
+      "color": "#36D7DA",
+      "intensity": 0.3,
+      "radius": 32
+    },
+    {
+      "source": "lumen_energy_equipment_09c",
+      "rect": [
+        0,
+        96,
+        32,
+        32
+      ],
+      "mask": "mask_28.png",
+      "crop": [
+        0,
+        32,
+        32,
+        32
+      ],
+      "owner": null,
+      "points": [
+        [
+          23,
+          0
+        ]
+      ],
+      "color": "#36D7DA",
+      "intensity": 0.3,
+      "radius": 32
+    },
+    {
+      "source": "lumen_energy_equipment_09c",
+      "rect": [
+        32,
+        96,
+        32,
+        32
+      ],
+      "mask": "mask_28.png",
+      "crop": [
+        32,
+        32,
+        32,
+        32
+      ],
+      "owner": null,
+      "points": [],
+      "color": "#36D7DA",
+      "intensity": 0.3,
+      "radius": 32
+    },
+    {
+      "source": "lumen_energy_equipment_09c",
+      "rect": [
+        0,
+        64,
+        32,
+        32
+      ],
+      "mask": "mask_28.png",
+      "crop": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "owner": null,
+      "points": [],
+      "color": "#36D7DA",
+      "intensity": 0.3,
+      "radius": 32
+    },
+    {
+      "source": "lumen_energy_equipment_09c",
+      "rect": [
+        32,
+        64,
+        32,
+        32
+      ],
+      "mask": "mask_28.png",
+      "crop": [
+        32,
+        0,
+        32,
+        32
+      ],
+      "owner": null,
+      "points": [
+        [
+          7,
+          29
+        ]
+      ],
+      "color": "#36D7DA",
+      "intensity": 0.3,
+      "radius": 32
+    },
+    {
+      "source": "lumen_energy_equipment_09c",
+      "rect": [
+        0,
+        96,
+        32,
+        32
+      ],
+      "mask": "mask_28.png",
+      "crop": [
+        0,
+        32,
+        32,
+        32
+      ],
+      "owner": null,
+      "points": [],
+      "color": "#36D7DA",
+      "intensity": 0.3,
+      "radius": 32
+    },
+    {
+      "source": "lumen_energy_equipment_09c",
+      "rect": [
+        32,
+        96,
+        32,
+        32
+      ],
+      "mask": "mask_28.png",
+      "crop": [
+        32,
+        32,
+        32,
+        32
+      ],
+      "owner": null,
+      "points": [],
+      "color": "#36D7DA",
+      "intensity": 0.3,
+      "radius": 32
+    },
+    {
+      "source": "lumen_energy_equipment_09c",
+      "rect": [
+        0,
+        64,
+        32,
+        32
+      ],
+      "mask": "mask_28.png",
+      "crop": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "owner": null,
+      "points": [],
+      "color": "#ddae44",
+      "intensity": 0.3,
+      "radius": 32
+    },
+    {
+      "source": "lumen_energy_equipment_09c",
+      "rect": [
+        32,
+        64,
+        32,
+        32
+      ],
+      "mask": "mask_28.png",
+      "crop": [
+        32,
+        0,
+        32,
+        32
+      ],
+      "owner": null,
+      "points": [],
+      "color": "#ddae44",
+      "intensity": 0.3,
+      "radius": 32
+    },
+    {
+      "source": "lumen_energy_equipment_09c",
+      "rect": [
+        0,
+        96,
+        32,
+        32
+      ],
+      "mask": "mask_28.png",
+      "crop": [
+        0,
+        32,
+        32,
+        32
+      ],
+      "owner": null,
+      "points": [],
+      "color": "#ddae44",
+      "intensity": 0.3,
+      "radius": 32
+    },
+    {
+      "source": "lumen_energy_equipment_09c",
+      "rect": [
+        32,
+        96,
+        32,
+        32
+      ],
+      "mask": "mask_28.png",
+      "crop": [
+        32,
+        32,
+        32,
+        32
+      ],
+      "owner": null,
+      "points": [
+        [
+          7,
+          1
+        ]
+      ],
+      "color": "#ddae44",
+      "intensity": 0.3,
+      "radius": 32
+    },
+    {
+      "source": "lumen_energy_equipment_09c",
+      "rect": [
+        64,
+        64,
+        32,
+        32
+      ],
+      "mask": "mask_29.png",
+      "crop": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "owner": null,
+      "points": [
+        [
+          31,
+          18
+        ]
+      ],
+      "color": "#36D7DA",
+      "intensity": 0.3,
+      "radius": 32
+    },
+    {
+      "source": "lumen_energy_equipment_09c",
+      "rect": [
+        96,
+        64,
+        32,
+        32
+      ],
+      "mask": "mask_29.png",
+      "crop": [
+        32,
+        0,
+        32,
+        32
+      ],
+      "owner": null,
+      "points": [],
+      "color": "#36D7DA",
+      "intensity": 0.3,
+      "radius": 32
+    },
+    {
+      "source": "lumen_energy_equipment_09c",
+      "rect": [
+        64,
+        96,
+        32,
+        32
+      ],
+      "mask": "mask_29.png",
+      "crop": [
+        0,
+        32,
+        32,
+        32
+      ],
+      "owner": null,
+      "points": [],
+      "color": "#36D7DA",
+      "intensity": 0.3,
+      "radius": 32
+    },
+    {
+      "source": "lumen_energy_equipment_09c",
+      "rect": [
+        96,
+        96,
+        32,
+        32
+      ],
+      "mask": "mask_29.png",
+      "crop": [
+        32,
+        32,
+        32,
+        32
+      ],
+      "owner": null,
+      "points": [],
+      "color": "#36D7DA",
+      "intensity": 0.3,
+      "radius": 32
+    },
+    {
+      "source": "lumen_energy_equipment_09c",
+      "rect": [
+        128,
+        64,
+        32,
+        32
+      ],
+      "mask": "mask_30.png",
+      "crop": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "owner": null,
+      "points": [],
+      "color": "#36D7DA",
+      "intensity": 0.3,
+      "radius": 32
+    },
+    {
+      "source": "lumen_energy_equipment_09c",
+      "rect": [
+        160,
+        64,
+        32,
+        32
+      ],
+      "mask": "mask_30.png",
+      "crop": [
+        32,
+        0,
+        32,
+        32
+      ],
+      "owner": null,
+      "points": [],
+      "color": "#36D7DA",
+      "intensity": 0.3,
+      "radius": 32
+    },
+    {
+      "source": "lumen_energy_equipment_09c",
+      "rect": [
+        128,
+        96,
+        32,
+        32
+      ],
+      "mask": "mask_30.png",
+      "crop": [
+        0,
+        32,
+        32,
+        32
+      ],
+      "owner": null,
+      "points": [
+        [
+          31,
+          5
+        ]
+      ],
+      "color": "#36D7DA",
+      "intensity": 0.3,
+      "radius": 32
+    },
+    {
+      "source": "lumen_energy_equipment_09c",
+      "rect": [
+        160,
+        96,
+        32,
+        32
+      ],
+      "mask": "mask_30.png",
+      "crop": [
+        32,
+        32,
+        32,
+        32
+      ],
+      "owner": null,
+      "points": [],
+      "color": "#36D7DA",
+      "intensity": 0.3,
+      "radius": 32
+    },
+    {
+      "source": "lumen_energy_equipment_09c",
+      "rect": [
+        192,
+        64,
+        32,
+        32
+      ],
+      "mask": "mask_31.png",
+      "crop": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "owner": null,
+      "points": [
+        [
+          21,
+          20
+        ]
+      ],
+      "color": "#ddae44",
+      "intensity": 0.3,
+      "radius": 32
+    },
+    {
+      "source": "lumen_energy_equipment_09c",
+      "rect": [
+        224,
+        64,
+        32,
+        32
+      ],
+      "mask": "mask_31.png",
+      "crop": [
+        32,
+        0,
+        32,
+        32
+      ],
+      "owner": null,
+      "points": [],
+      "color": "#ddae44",
+      "intensity": 0.3,
+      "radius": 32
+    },
+    {
+      "source": "lumen_energy_equipment_09c",
+      "rect": [
+        192,
+        96,
+        32,
+        32
+      ],
+      "mask": "mask_31.png",
+      "crop": [
+        0,
+        32,
+        32,
+        32
+      ],
+      "owner": null,
+      "points": [],
+      "color": "#ddae44",
+      "intensity": 0.3,
+      "radius": 32
+    },
+    {
+      "source": "lumen_energy_equipment_09c",
+      "rect": [
+        224,
+        96,
+        32,
+        32
+      ],
+      "mask": "mask_31.png",
+      "crop": [
+        32,
+        32,
+        32,
+        32
+      ],
+      "owner": null,
+      "points": [],
+      "color": "#ddae44",
+      "intensity": 0.3,
+      "radius": 32
+    },
+    {
+      "source": "lumen_energy_equipment_09c",
+      "rect": [
+        192,
+        64,
+        32,
+        32
+      ],
+      "mask": "mask_31.png",
+      "crop": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "owner": null,
+      "points": [],
+      "color": "#36D7DA",
+      "intensity": 0.3,
+      "radius": 32
+    },
+    {
+      "source": "lumen_energy_equipment_09c",
+      "rect": [
+        224,
+        64,
+        32,
+        32
+      ],
+      "mask": "mask_31.png",
+      "crop": [
+        32,
+        0,
+        32,
+        32
+      ],
+      "owner": null,
+      "points": [
+        [
+          10,
+          20
+        ]
+      ],
+      "color": "#36D7DA",
+      "intensity": 0.3,
+      "radius": 32
+    },
+    {
+      "source": "lumen_energy_equipment_09c",
+      "rect": [
+        192,
+        96,
+        32,
+        32
+      ],
+      "mask": "mask_31.png",
+      "crop": [
+        0,
+        32,
+        32,
+        32
+      ],
+      "owner": null,
+      "points": [],
+      "color": "#36D7DA",
+      "intensity": 0.3,
+      "radius": 32
+    },
+    {
+      "source": "lumen_energy_equipment_09c",
+      "rect": [
+        224,
+        96,
+        32,
+        32
+      ],
+      "mask": "mask_31.png",
+      "crop": [
+        32,
+        32,
+        32,
+        32
+      ],
+      "owner": null,
+      "points": [],
+      "color": "#36D7DA",
+      "intensity": 0.3,
+      "radius": 32
+    },
+    {
+      "source": "lumen_energy_equipment_09c",
+      "rect": [
+        0,
+        128,
+        32,
+        32
+      ],
+      "mask": "mask_32.png",
+      "crop": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "owner": null,
+      "points": [],
+      "color": "#36D7DA",
+      "intensity": 0.3,
+      "radius": 32
+    },
+    {
+      "source": "lumen_energy_equipment_09c",
+      "rect": [
+        32,
+        128,
+        32,
+        32
+      ],
+      "mask": "mask_32.png",
+      "crop": [
+        32,
+        0,
+        32,
+        32
+      ],
+      "owner": null,
+      "points": [
+        [
+          17,
+          25
+        ]
+      ],
+      "color": "#36D7DA",
+      "intensity": 0.3,
+      "radius": 32
+    },
+    {
+      "source": "lumen_energy_equipment_09c",
+      "rect": [
+        0,
+        160,
+        32,
+        32
+      ],
+      "mask": "mask_32.png",
+      "crop": [
+        0,
+        32,
+        32,
+        32
+      ],
+      "owner": null,
+      "points": [],
+      "color": "#36D7DA",
+      "intensity": 0.3,
+      "radius": 32
+    },
+    {
+      "source": "lumen_energy_equipment_09c",
+      "rect": [
+        32,
+        160,
+        32,
+        32
+      ],
+      "mask": "mask_32.png",
+      "crop": [
+        32,
+        32,
+        32,
+        32
+      ],
+      "owner": null,
+      "points": [],
+      "color": "#36D7DA",
+      "intensity": 0.3,
+      "radius": 32
+    },
+    {
+      "source": "lumen_energy_equipment_09c",
+      "rect": [
+        64,
+        128,
+        32,
+        32
+      ],
+      "mask": "mask_33.png",
+      "crop": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "owner": null,
+      "points": [],
+      "color": "#ddae44",
+      "intensity": 0.3,
+      "radius": 32
+    },
+    {
+      "source": "lumen_energy_equipment_09c",
+      "rect": [
+        96,
+        128,
+        32,
+        32
+      ],
+      "mask": "mask_33.png",
+      "crop": [
+        32,
+        0,
+        32,
+        32
+      ],
+      "owner": null,
+      "points": [
+        [
+          5,
+          18
+        ]
+      ],
+      "color": "#ddae44",
+      "intensity": 0.3,
+      "radius": 32
+    },
+    {
+      "source": "lumen_energy_equipment_09c",
+      "rect": [
+        64,
+        160,
+        32,
+        32
+      ],
+      "mask": "mask_33.png",
+      "crop": [
+        0,
+        32,
+        32,
+        32
+      ],
+      "owner": null,
+      "points": [],
+      "color": "#ddae44",
+      "intensity": 0.3,
+      "radius": 32
+    },
+    {
+      "source": "lumen_energy_equipment_09c",
+      "rect": [
+        96,
+        160,
+        32,
+        32
+      ],
+      "mask": "mask_33.png",
+      "crop": [
+        32,
+        32,
+        32,
+        32
+      ],
+      "owner": null,
+      "points": [],
+      "color": "#ddae44",
+      "intensity": 0.3,
+      "radius": 32
+    },
+    {
+      "source": "lumen_energy_equipment_09c",
+      "rect": [
+        128,
+        128,
+        32,
+        32
+      ],
+      "mask": "mask_34.png",
+      "crop": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "owner": null,
+      "points": [],
+      "color": "#36D7DA",
+      "intensity": 0.3,
+      "radius": 32
+    },
+    {
+      "source": "lumen_energy_equipment_09c",
+      "rect": [
+        160,
+        128,
+        32,
+        32
+      ],
+      "mask": "mask_34.png",
+      "crop": [
+        32,
+        0,
+        32,
+        32
+      ],
+      "owner": null,
+      "points": [],
+      "color": "#36D7DA",
+      "intensity": 0.3,
+      "radius": 32
+    },
+    {
+      "source": "lumen_energy_equipment_09c",
+      "rect": [
+        128,
+        160,
+        32,
+        32
+      ],
+      "mask": "mask_34.png",
+      "crop": [
+        0,
+        32,
+        32,
+        32
+      ],
+      "owner": null,
+      "points": [],
+      "color": "#36D7DA",
+      "intensity": 0.3,
+      "radius": 32
+    },
+    {
+      "source": "lumen_energy_equipment_09c",
+      "rect": [
+        160,
+        160,
+        32,
+        32
+      ],
+      "mask": "mask_34.png",
+      "crop": [
+        32,
+        32,
+        32,
+        32
+      ],
+      "owner": null,
+      "points": [
+        [
+          14,
+          17
+        ]
+      ],
+      "color": "#36D7DA",
+      "intensity": 0.3,
+      "radius": 32
+    },
+    {
+      "source": "lumen_energy_equipment_09c",
+      "rect": [
+        0,
+        192,
+        32,
+        32
+      ],
+      "mask": "mask_35.png",
+      "crop": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "owner": null,
+      "points": [
+        [
+          24,
+          22
+        ]
+      ],
+      "color": "#36D7DA",
+      "intensity": 0.3,
+      "radius": 32
+    },
+    {
+      "source": "lumen_energy_equipment_09c",
+      "rect": [
+        32,
+        192,
+        32,
+        32
+      ],
+      "mask": "mask_35.png",
+      "crop": [
+        32,
+        0,
+        32,
+        32
+      ],
+      "owner": null,
+      "points": [],
+      "color": "#36D7DA",
+      "intensity": 0.3,
+      "radius": 32
+    },
+    {
+      "source": "lumen_energy_equipment_09c",
+      "rect": [
+        0,
+        224,
+        32,
+        32
+      ],
+      "mask": "mask_35.png",
+      "crop": [
+        0,
+        32,
+        32,
+        32
+      ],
+      "owner": null,
+      "points": [],
+      "color": "#36D7DA",
+      "intensity": 0.3,
+      "radius": 32
+    },
+    {
+      "source": "lumen_energy_equipment_09c",
+      "rect": [
+        32,
+        224,
+        32,
+        32
+      ],
+      "mask": "mask_35.png",
+      "crop": [
+        32,
+        32,
+        32,
+        32
+      ],
+      "owner": null,
+      "points": [],
+      "color": "#36D7DA",
+      "intensity": 0.3,
+      "radius": 32
+    },
+    {
+      "source": "lumen_energy_equipment_09c",
+      "rect": [
+        128,
+        192,
+        32,
+        32
+      ],
+      "mask": "mask_36.png",
+      "crop": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "owner": null,
+      "points": [
+        [
+          17,
+          31
+        ]
+      ],
+      "color": "#36D7DA",
+      "intensity": 0.3,
+      "radius": 32
+    },
+    {
+      "source": "lumen_energy_equipment_09c",
+      "rect": [
+        160,
+        192,
+        32,
+        32
+      ],
+      "mask": "mask_36.png",
+      "crop": [
+        32,
+        0,
+        32,
+        32
+      ],
+      "owner": null,
+      "points": [],
+      "color": "#36D7DA",
+      "intensity": 0.3,
+      "radius": 32
+    },
+    {
+      "source": "lumen_energy_equipment_09c",
+      "rect": [
+        128,
+        224,
+        32,
+        32
+      ],
+      "mask": "mask_36.png",
+      "crop": [
+        0,
+        32,
+        32,
+        32
+      ],
+      "owner": null,
+      "points": [],
+      "color": "#36D7DA",
+      "intensity": 0.3,
+      "radius": 32
+    },
+    {
+      "source": "lumen_energy_equipment_09c",
+      "rect": [
+        160,
+        224,
+        32,
+        32
+      ],
+      "mask": "mask_36.png",
+      "crop": [
+        32,
+        32,
+        32,
+        32
+      ],
+      "owner": null,
+      "points": [],
+      "color": "#36D7DA",
+      "intensity": 0.3,
+      "radius": 32
+    },
+    {
+      "source": "lumen_energy_equipment_09c",
+      "rect": [
+        128,
+        192,
+        32,
+        32
+      ],
+      "mask": "mask_36.png",
+      "crop": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "owner": null,
+      "points": [
+        [
+          31,
+          31
+        ]
+      ],
+      "color": "#36D7DA",
+      "intensity": 0.3,
+      "radius": 32
+    },
+    {
+      "source": "lumen_energy_equipment_09c",
+      "rect": [
+        160,
+        192,
+        32,
+        32
+      ],
+      "mask": "mask_36.png",
+      "crop": [
+        32,
+        0,
+        32,
+        32
+      ],
+      "owner": null,
+      "points": [],
+      "color": "#36D7DA",
+      "intensity": 0.3,
+      "radius": 32
+    },
+    {
+      "source": "lumen_energy_equipment_09c",
+      "rect": [
+        128,
+        224,
+        32,
+        32
+      ],
+      "mask": "mask_36.png",
+      "crop": [
+        0,
+        32,
+        32,
+        32
+      ],
+      "owner": null,
+      "points": [],
+      "color": "#36D7DA",
+      "intensity": 0.3,
+      "radius": 32
+    },
+    {
+      "source": "lumen_energy_equipment_09c",
+      "rect": [
+        160,
+        224,
+        32,
+        32
+      ],
+      "mask": "mask_36.png",
+      "crop": [
+        32,
+        32,
+        32,
+        32
+      ],
+      "owner": null,
+      "points": [],
+      "color": "#36D7DA",
+      "intensity": 0.3,
+      "radius": 32
+    },
+    {
+      "source": "lumen_energy_equipment_09c",
+      "rect": [
+        128,
+        192,
+        32,
+        32
+      ],
+      "mask": "mask_36.png",
+      "crop": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "owner": null,
+      "points": [],
+      "color": "#36D7DA",
+      "intensity": 0.3,
+      "radius": 32
+    },
+    {
+      "source": "lumen_energy_equipment_09c",
+      "rect": [
+        160,
+        192,
+        32,
+        32
+      ],
+      "mask": "mask_36.png",
+      "crop": [
+        32,
+        0,
+        32,
+        32
+      ],
+      "owner": null,
+      "points": [
+        [
+          13,
+          31
+        ]
+      ],
+      "color": "#36D7DA",
+      "intensity": 0.3,
+      "radius": 32
+    },
+    {
+      "source": "lumen_energy_equipment_09c",
+      "rect": [
+        128,
+        224,
+        32,
+        32
+      ],
+      "mask": "mask_36.png",
+      "crop": [
+        0,
+        32,
+        32,
+        32
+      ],
+      "owner": null,
+      "points": [],
+      "color": "#36D7DA",
+      "intensity": 0.3,
+      "radius": 32
+    },
+    {
+      "source": "lumen_energy_equipment_09c",
+      "rect": [
+        160,
+        224,
+        32,
+        32
+      ],
+      "mask": "mask_36.png",
+      "crop": [
+        32,
+        32,
+        32,
+        32
+      ],
+      "owner": null,
+      "points": [],
+      "color": "#36D7DA",
+      "intensity": 0.3,
+      "radius": 32
+    },
+    {
+      "source": "lumen_interactive_terminals_11a",
+      "rect": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "mask": "mask_37.png",
+      "crop": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "owner": null,
+      "points": [
+        [
+          15,
+          12
+        ]
+      ],
+      "color": "#2b4b6b",
+      "intensity": 0.3,
+      "radius": 24
+    },
+    {
+      "source": "lumen_interactive_terminals_11a",
+      "rect": [
+        32,
+        0,
+        32,
+        32
+      ],
+      "mask": "mask_38.png",
+      "crop": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "owner": null,
+      "points": [
+        [
+          15,
+          15
+        ]
+      ],
+      "color": "#36d7da",
+      "intensity": 0.3,
+      "radius": 24
+    },
+    {
+      "source": "lumen_interactive_terminals_11a",
+      "rect": [
+        64,
+        0,
+        32,
+        32
+      ],
+      "mask": "mask_39.png",
+      "crop": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "owner": null,
+      "points": [
+        [
+          16,
+          16
+        ]
+      ],
+      "color": "#36d7da",
+      "intensity": 0.3,
+      "radius": 24
+    },
+    {
+      "source": "lumen_interactive_terminals_11a",
+      "rect": [
+        96,
+        0,
+        32,
+        32
+      ],
+      "mask": "mask_40.png",
+      "crop": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "owner": null,
+      "points": [
+        [
+          15,
+          15
+        ]
+      ],
+      "color": "#36d7da",
+      "intensity": 0.3,
+      "radius": 24
+    },
+    {
+      "source": "lumen_interactive_terminals_11a",
+      "rect": [
+        0,
+        32,
+        32,
+        32
+      ],
+      "mask": "mask_41.png",
+      "crop": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "owner": null,
+      "points": [
+        [
+          15,
+          23
+        ]
+      ],
+      "color": "#b8eff0",
+      "intensity": 0.3,
+      "radius": 24
+    },
+    {
+      "source": "lumen_interactive_terminals_11a_04_activated",
+      "rect": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "mask": "mask_42.png",
+      "crop": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "owner": null,
+      "points": [
+        [
+          15,
+          23
+        ]
+      ],
+      "color": "#84ba83",
+      "intensity": 0.3,
+      "radius": 24
+    },
+    {
+      "source": "lumen_interactive_terminals_11a",
+      "rect": [
+        32,
+        32,
+        32,
+        32
+      ],
+      "mask": "mask_43.png",
+      "crop": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "owner": null,
+      "points": [
+        [
+          15,
+          25
+        ]
+      ],
+      "color": "#f4d35e",
+      "intensity": 0.3,
+      "radius": 24
+    },
+    {
+      "source": "lumen_interactive_terminals_11a",
+      "rect": [
+        64,
+        32,
+        32,
+        32
+      ],
+      "mask": "mask_44.png",
+      "crop": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "owner": null,
+      "points": [
+        [
+          15,
+          16
+        ]
+      ],
+      "color": "#c95966",
+      "intensity": 0.3,
+      "radius": 24
+    },
+    {
+      "source": "lumen_interactive_terminals_11a",
+      "rect": [
+        96,
+        32,
+        32,
+        32
+      ],
+      "mask": "mask_45.png",
+      "crop": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "owner": null,
+      "points": [
+        [
+          17,
+          15
+        ]
+      ],
+      "color": "#36d7da",
+      "intensity": 0.3,
+      "radius": 24
+    },
+    {
+      "source": "lumen_interactive_terminals_11a",
+      "rect": [
+        0,
+        64,
+        32,
+        32
+      ],
+      "mask": "mask_46.png",
+      "crop": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "owner": null,
+      "points": [
+        [
+          15,
+          23
+        ]
+      ],
+      "color": "#b8eff0",
+      "intensity": 0.3,
+      "radius": 24
+    },
+    {
+      "source": "lumen_interactive_terminals_11a",
+      "rect": [
+        32,
+        64,
+        32,
+        32
+      ],
+      "mask": "mask_47.png",
+      "crop": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "owner": null,
+      "points": [
+        [
+          15,
+          23
+        ]
+      ],
+      "color": "#c1e0b1",
+      "intensity": 0.3,
+      "radius": 24
+    },
+    {
+      "source": "lumen_interactive_terminals_11a",
+      "rect": [
+        64,
+        64,
+        32,
+        32
+      ],
+      "mask": "mask_48.png",
+      "crop": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "owner": null,
+      "points": [
+        [
+          15,
+          14
+        ]
+      ],
+      "color": "#36d7da",
+      "intensity": 0.3,
+      "radius": 24
+    },
+    {
+      "source": "lumen_interactive_terminals_11a",
+      "rect": [
+        96,
+        64,
+        32,
+        32
+      ],
+      "mask": "mask_49.png",
+      "crop": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "owner": null,
+      "points": [
+        [
+          15,
+          14
+        ]
+      ],
+      "color": "#e44d9b",
+      "intensity": 0.3,
+      "radius": 24
+    },
+    {
+      "source": "lumen_interactive_terminals_11a",
+      "rect": [
+        0,
+        96,
+        32,
+        32
+      ],
+      "mask": "mask_50.png",
+      "crop": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "owner": null,
+      "points": [
+        [
+          15,
+          13
+        ]
+      ],
+      "color": "#ddae44",
+      "intensity": 0.3,
+      "radius": 24
+    },
+    {
+      "source": "lumen_interactive_terminals_11a",
+      "rect": [
+        32,
+        96,
+        32,
+        32
+      ],
+      "mask": "mask_51.png",
+      "crop": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "owner": null,
+      "points": [
+        [
+          15,
+          23
+        ]
+      ],
+      "color": "#b8eff0",
+      "intensity": 0.3,
+      "radius": 24
+    },
+    {
+      "source": "lumen_interactive_terminals_11a",
+      "rect": [
+        64,
+        96,
+        32,
+        32
+      ],
+      "mask": "mask_52.png",
+      "crop": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "owner": null,
+      "points": [
+        [
+          17,
+          23
+        ]
+      ],
+      "color": "#b8eff0",
+      "intensity": 0.3,
+      "radius": 24
+    },
+    {
+      "source": "lumen_interactive_terminals_11a",
+      "rect": [
+        96,
+        96,
+        32,
+        32
+      ],
+      "mask": "mask_53.png",
+      "crop": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "owner": null,
+      "points": [
+        [
+          22,
+          23
+        ]
+      ],
+      "color": "#c95966",
+      "intensity": 0.3,
+      "radius": 24
+    },
+    {
+      "source": "lumen_collectibles_11c",
+      "rect": [
+        64,
+        0,
+        32,
+        32
+      ],
+      "mask": "mask_54.png",
+      "crop": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "owner": null,
+      "points": [
+        [
+          9,
+          15
+        ]
+      ],
+      "color": "#36d7da",
+      "intensity": 0.3,
+      "radius": 24
+    },
+    {
+      "source": "lumen_t11_checkpoint_activation",
+      "rect": [
+        256,
+        0,
+        64,
+        64
+      ],
+      "mask": "mask_55.png",
+      "crop": [
+        0,
+        0,
+        64,
+        64
+      ],
+      "owner": null,
+      "points": [
+        [
+          26,
+          51
+        ]
+      ],
+      "color": "#84ba83",
+      "intensity": 0.3,
+      "radius": 40
+    },
+    {
+      "source": "lumen_int_03_available",
+      "rect": [
+        0,
+        0,
+        64,
+        96
+      ],
+      "mask": "mask_56.png",
+      "crop": [
+        0,
+        0,
+        64,
+        96
+      ],
+      "owner": null,
+      "points": [
+        [
+          31,
+          67
+        ]
+      ],
+      "color": "#b8eff0",
+      "intensity": 0.45,
+      "radius": 40
+    },
+    {
+      "source": "lumen_t11_terminal_processing",
+      "rect": [
+        0,
+        0,
+        64,
+        96
+      ],
+      "mask": "mask_57.png",
+      "crop": [
+        0,
+        0,
+        64,
+        96
+      ],
+      "owner": null,
+      "points": [
+        [
+          31,
+          67
+        ]
+      ],
+      "color": "#ddae44",
+      "intensity": 0.3,
+      "radius": 40
+    },
+    {
+      "source": "lumen_t11_terminal_processing",
+      "rect": [
+        64,
+        0,
+        64,
+        96
+      ],
+      "mask": "mask_57.png",
+      "crop": [
+        0,
+        0,
+        64,
+        96
+      ],
+      "owner": null,
+      "points": [
+        [
+          31,
+          67
+        ]
+      ],
+      "color": "#ddae44",
+      "intensity": 0.3,
+      "radius": 40
+    },
+    {
+      "source": "lumen_t11_terminal_processing",
+      "rect": [
+        128,
+        0,
+        64,
+        96
+      ],
+      "mask": "mask_57.png",
+      "crop": [
+        0,
+        0,
+        64,
+        96
+      ],
+      "owner": null,
+      "points": [
+        [
+          31,
+          67
+        ]
+      ],
+      "color": "#ddae44",
+      "intensity": 0.3,
+      "radius": 40
+    },
+    {
+      "source": "lumen_t11_terminal_processing",
+      "rect": [
+        192,
+        0,
+        64,
+        96
+      ],
+      "mask": "mask_57.png",
+      "crop": [
+        0,
+        0,
+        64,
+        96
+      ],
+      "owner": null,
+      "points": [
+        [
+          31,
+          67
+        ]
+      ],
+      "color": "#ddae44",
+      "intensity": 0.3,
+      "radius": 40
+    },
+    {
+      "source": "lumen_int_03_success",
+      "rect": [
+        0,
+        0,
+        64,
+        96
+      ],
+      "mask": "mask_58.png",
+      "crop": [
+        0,
+        0,
+        64,
+        96
+      ],
+      "owner": null,
+      "points": [
+        [
+          31,
+          67
+        ]
+      ],
+      "color": "#84ba83",
+      "intensity": 0.3,
+      "radius": 40
+    },
+    {
+      "source": "lumen_int_05_locked",
+      "rect": [
+        0,
+        0,
+        96,
+        96
+      ],
+      "mask": "mask_59.png",
+      "crop": [
+        0,
+        0,
+        96,
+        96
+      ],
+      "owner": null,
+      "points": [
+        [
+          47,
+          21
+        ]
+      ],
+      "color": "#c95966",
+      "intensity": 0.3,
+      "radius": 40
+    },
+    {
+      "source": "lumen_int_05_active",
+      "rect": [
+        0,
+        0,
+        96,
+        96
+      ],
+      "mask": "mask_60.png",
+      "crop": [
+        0,
+        0,
+        96,
+        96
+      ],
+      "owner": null,
+      "points": [
+        [
+          18,
+          72
+        ]
+      ],
+      "color": "#84ba83",
+      "intensity": 0.3,
+      "radius": 40
+    }
+  ],
+  "atmosphere": {
+    "version": "1.0",
+    "sampling": "nearest",
+    "alpha": "straight (not premultiplied)",
+    "color_space": "sRGB PNG; lighting pipeline subject to engine",
+    "masks": {
+      "encoding": "white RGB, alpha intensity; zero edge",
+      "directional": "south, anchor [64,12]",
+      "apply": "tint once, scale nearest in world; do not use as opaque terrain"
+    },
+    "reflective": {
+      "encoding": "white RGB, alpha intensity",
+      "opacity_suggested": [
+        0.2,
+        0.62
+      ],
+      "mask_by_ground_material": true
+    },
+    "atmosphere": {
+      "suggested_instances_per_view": 8,
+      "randomize_start_time": true,
+      "maximum_opacity": 0.72,
+      "clip_to_world": true,
+      "no_collision": true
+    },
+    "environment": {
+      "ambient_rgb_multiplier_suggested": [
+        0.56,
+        0.61,
+        0.75
+      ],
+      "tint_suggested": {
+        "cyan": "#36D7DA",
+        "magenta": "#E44D9B",
+        "amber": "#DDAE44",
+        "emergency": "#C95966",
+        "petrol": "#2B4B6B"
+      },
+      "default_energy_off": "disable relevant emitters and emissive overlays",
+      "emergency": "separate power bus optional"
+    },
+    "accessibility": {
+      "local_effects_only": true,
+      "reduce_motion": "freeze or hide animated overlays",
+      "no_screen_flash": true,
+      "suggested_max_concurrent_emergency_pulses": 2
+    },
+    "integration": "experimental 008; no code/map modifications"
+  },
+  "masks": [
+    "mask_0.png",
+    "mask_1.png",
+    "mask_10.png",
+    "mask_11.png",
+    "mask_12.png",
+    "mask_13.png",
+    "mask_14.png",
+    "mask_15.png",
+    "mask_16.png",
+    "mask_17.png",
+    "mask_18.png",
+    "mask_19.png",
+    "mask_2.png",
+    "mask_20.png",
+    "mask_21.png",
+    "mask_22.png",
+    "mask_23.png",
+    "mask_24.png",
+    "mask_25.png",
+    "mask_26.png",
+    "mask_27.png",
+    "mask_28.png",
+    "mask_29.png",
+    "mask_3.png",
+    "mask_30.png",
+    "mask_31.png",
+    "mask_32.png",
+    "mask_33.png",
+    "mask_34.png",
+    "mask_35.png",
+    "mask_36.png",
+    "mask_37.png",
+    "mask_38.png",
+    "mask_39.png",
+    "mask_4.png",
+    "mask_40.png",
+    "mask_41.png",
+    "mask_42.png",
+    "mask_43.png",
+    "mask_44.png",
+    "mask_45.png",
+    "mask_46.png",
+    "mask_47.png",
+    "mask_48.png",
+    "mask_49.png",
+    "mask_5.png",
+    "mask_50.png",
+    "mask_51.png",
+    "mask_52.png",
+    "mask_53.png",
+    "mask_54.png",
+    "mask_55.png",
+    "mask_56.png",
+    "mask_57.png",
+    "mask_58.png",
+    "mask_59.png",
+    "mask_6.png",
+    "mask_60.png",
+    "mask_7.png",
+    "mask_8.png",
+    "mask_9.png"
+  ],
+  "audit": {
+    "hashes": 155,
+    "originalEmissions": 149,
+    "resources": 104
+  },
+  "settings": {
+    "ambient": "#434f76",
+    "opacity": 0.88,
+    "intensity": 1.6,
+    "occlusion": true,
+    "maxLights": 48,
+    "maxAtmosphere": 8,
+    "quality": "high",
+    "enabled": true,
+    "reducedMotion": false
+  }
+}

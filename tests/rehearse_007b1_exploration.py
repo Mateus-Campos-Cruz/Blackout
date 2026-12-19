@@ -1,6 +1,7 @@
 """Capture named locations through game movement in an isolated Chrome run."""
 import base64
 import html
+import json
 import re
 import subprocess
 import sys
@@ -56,12 +57,17 @@ def main():
         if run.returncode: raise RuntimeError(run.stderr[-5000:])
         match=re.search(r'<pre id="results"([^>]*)>(.*?)</pre>',run.stdout,re.S)
         if not match: raise RuntimeError('Resultados ausentes')
-        output=html.unescape(match.group(2));print(output)
+        output=html.unescape(match.group(2));print(output);print('METRICS',html.unescape(match.group(1)))
         shots=re.findall(r'<img[^>]*id="evidence-([a-z0-9-]+)"[^>]*src="data:image/png;base64,([^"]+)"',run.stdout)
         if shots:
             dest.mkdir()
+            for key in ('lighting','performance'):
+                attr=re.search(r'data-'+key+r'="([^"]*)"',match.group(1))
+                if attr:
+                    value=json.loads(html.unescape(attr.group(1)))
+                    (dest/(key+'.json')).write_text(json.dumps(value,indent=2),encoding='utf8')
             for name,data in shots:(dest/(name+'.png')).write_bytes(base64.b64decode(data,validate=True))
             print('CAPTURAS',dest)
-        if '8 passaram; 0 falharam.' not in output: raise RuntimeError('Ensaio incompleto')
+        if '9 passaram; 0 falharam.' not in output: raise RuntimeError('Ensaio incompleto')
 
 if __name__=='__main__':main()

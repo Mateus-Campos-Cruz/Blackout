@@ -17,6 +17,7 @@
   const instrumented=code.replace('\nboot();','\n'+hook).trim().replace(/;$/,'');
   const adapter={load:(source)=>BlackoutMaps.load(source,{baseUrl:base}),loadArtistic:()=>fail?Promise.reject(Error('falha controlada')):BlackoutMaps.loadArtistic({baseUrl:base}),isValidatedImageDescriptor:BlackoutMaps.isValidatedImageDescriptor};
   const api=frame.contentWindow.Function('localStorage','requestAnimationFrame','BlackoutMaps','BlackoutCollision','BlackoutTilesetImages','location',`return (${instrumented});`)(storage,()=>0,adapter,BlackoutCollision,BlackoutTilesetImages,{search:''});
+  frame.contentWindow.BlackoutLighting=window.BlackoutLighting;
   await api.boot();return {frame,doc,api,canvas:doc.querySelector('canvas')};
  }
  const shot=(r,name)=>{r.api.render();const img=document.createElement('img');img.hidden=true;img.id='evidence-'+name;img.src=r.canvas.toDataURL('image/png');document.body.append(img)};
@@ -81,7 +82,7 @@
  await test('estados T11 no Canvas e passagem lateral',()=>{
   const g=fresh(a),api=a.api,ctx=a.canvas.getContext('2d'),draw=ctx.drawImage;
   const images=new Map();
-  ctx.drawImage=function(im,...args){images.set(im.src.split('/').pop(),args[0]);return draw.call(this,im,...args)};
+  ctx.drawImage=function(im,...args){if(im.src)images.set(im.src.split('/').pop(),args[0]);return draw.call(this,im,...args)};
   function pose(x,y,name){
     Object.assign(g.player,{x:x*32+16,y:y*32+16});g.ion.x=g.player.x+38;g.ion.y=g.player.y-44;
     images.clear();shot(a,name);
@@ -110,6 +111,60 @@
  await test('medição preliminar comparativa do renderizador',()=>{
   function measure(r){fresh(r);const c=r.canvas.getContext('2d'),draw=c.drawImage;let calls=0;c.drawImage=function(...args){calls++;return draw.apply(this,args)};const start=performance.now();try{for(let i=0;i<60;i++)r.api.render()}finally{c.drawImage=draw}return {ms:(performance.now()-start)/60,draws:calls/60}}
   result.dataset.performance=JSON.stringify({official:measure(o),artistic:measure(a)});
+ });
+ await test('iluminacao 008, HUD, qualidade e composicao nas regioes',async()=>{
+  const g=fresh(a),api=a.api,engine=api.map.lighting,ctx=a.canvas.getContext('2d');
+  check(engine&&!o.api.map.lighting,'isolamento da entrada');
+  const timings={};
+  function pixels(){return ctx.getImageData(0,0,960,576).data.slice()}
+  function pose(x,y){Object.assign(g.player,{x:(x+.5)*32,y:(y+.5)*32});g.ion.x=g.player.x+38;g.ion.y=g.player.y-44;g.time=8;g.player.empAt=-10;g.player.laserAt=-10;g.ion.laserUntil=0;g.fx=[];g.bullets=[];check(!api.collides(g.player.x,g.player.y),'posicao de captura bloqueada '+x+','+y);}
+  for(const [name,x,y] of [['residencial',10,12],['comercial',30,10],['industrial',53,10],['apagada',38,25]]){
+    pose(x,y);engine.configure({enabled:false});shot(a,'008-'+name+'-antes');const before=pixels();
+    engine.configure({enabled:true});for(let n=0;n<4;n++)api.render();shot(a,'008-'+name+'-depois');const after=pixels();
+    {let sum=0;for(let i=0;i<960*72*4;i++)sum+=Math.abs(before[i]-after[i]);
+    check(sum/(960*72*4)<.5,'HUD alterado '+name);
+    for(const [x,y] of [[2,2],[220,34],[380,34],[510,34]])for(let c=0;c<3;c++)check(Math.abs(before[(y*960+x)*4+c]-after[(y*960+x)*4+c])<=2,'painel HUD '+name);}
+    let changed=0,low=1,high=0;for(let i=960*72*4;i<after.length;i+=64){if(before[i]!==after[i])changed++;if(before[i]>20){const ratio=after[i]/before[i];low=Math.min(low,ratio);high=Math.max(high,ratio);}}
+    check(changed>100&&high-low>.2,'luz localizada ausente '+name);
+    const debug=engine.diagnostics();check(debug.lights>0&&debug.lights<=48,'limite de fontes');
+    check(debug.visible.some(s=>s.key==='ion'&&s.x===g.ion.x),'luz de ?on');
+    timings[name]={stats:debug};
+  }
+  pose(32,19);g.phase=1;engine.configure({enabled:true});api.emp();for(let n=0;n<8;n++)api.step(1/60);shot(a,'008-pem');
+  check(engine.diagnostics().visible.some(s=>s.key==='emp'),'luz PEM');
+  api.laser();api.step(1/60);shot(a,'008-laser');check(engine.diagnostics().visible.some(s=>s.key==='laser'),'luz laser');
+  g.time+=2;shot(a,'008-terminal-sucesso');
+  pose(49,19);g.phase=2;g.gateOpen=true;engine.configure({enabled:false});engine.configure({enabled:true});
+  shot(a,'008-vapor-industrial');check(engine.diagnostics().particles>0&&engine.diagnostics().emissions>0,'atmosfera industrial');
+  pose(13,30);engine.configure({enabled:false});engine.configure({enabled:true});api.render();shot(a,'008-reflexos');check(engine.diagnostics().reflections>0,'reflexos em materiais');
+  pose(53,10);g.phase=3;
+  for(const [mode,enabled,quality] of [['off',false,'high'],['high',true,'high'],['low',true,'low']]){
+    engine.configure({enabled,quality});for(let i=0;i<10;i++)api.render();
+    const values=[];for(let batch=0;batch<5;batch++){const t=performance.now();for(let n=0;n<20;n++)api.render();values.push((performance.now()-t)/20);}
+    values.sort((a,b)=>a-b);timings[mode]={median:values[2],samples:values,stats:engine.diagnostics()};
+  }
+  check(timings.low.stats.lights<=24,'qualidade baixa');
+  const saved=JSON.stringify(g);engine.configure({reducedMotion:true});api.render();check(engine.diagnostics().particles===0,'redu??o de movimento');check(JSON.stringify(g)===saved,'estado alterado pela luz');
+  engine.configure({enabled:true,quality:'high',reducedMotion:false});
+  pose(30,10);engine.configure({enabled:true,quality:'high',intensity:0,emissive:false,atmosphere:false,reflections:false});
+  for(let i=0;i<3;i++)api.render();const noEmission=pixels();
+  engine.configure({emissive:true});api.render();const withEmission=pixels();
+  check(withEmission.some((v,i)=>i>960*72*4&&v>noEmission[i]+6),'emissividade independente ausente');
+  engine.configure({intensity:1.6,atmosphere:true,reflections:true});
+  const probe=document.createElement('canvas');probe.width=256;probe.height=128;
+  const pc=probe.getContext('2d'),pack=await BlackoutLighting.load({baseUrl:base});
+  const isolated={width:8,height:4,entities:[{type:'building',x:112,y:128,width:32,height:128}],
+    graphicLayers:[{name:'terrain',tiles:Array.from({length:4},()=>Array(8).fill(0))},{name:'details',tiles:Array.from({length:4},()=>Array(8).fill(null))}],props:{gate:[99,99]}};
+  const sim=BlackoutLighting.create({map:isolated,graphics:{catalog:[{id:'lumen_terrain_01',localId:0,image:{}}]},assets:{},pack,width:256,height:128});
+  const state={camx:0,camy:0,time:1,gateOpen:true,checkpoint:{x:-999,y:-999},player:{x:64,y:64,empAt:-10,laserAt:-10},ion:{x:64,y:69,laserUntil:0}};
+  function sample(){pc.fillStyle='#aaaaaa';pc.fillRect(0,0,256,128);sim.begin(pc,state);sim.finish();return pc.getImageData(0,0,256,128).data;}
+  const shadow=sample();sim.configure({occlusion:false});const unblocked=sample();
+  check(unblocked[(64*256+150)*4+1]>shadow[(64*256+150)*4+1]+5,'luz atravessou arquitetura');
+  const litPixel=unblocked[(64*256+64)*4+1];sim.setSource('ion',{enabled:false});
+  for(let i=0;i<45;i++){state.time+=1/60;sample();}
+  const dark=sample();check(dark[(64*256+64)*4+1]<litPixel-15,'fonte n?o desativou');
+  timings.shadowProbe={blocked:shadow[(64*256+150)*4+1],unblocked:unblocked[(64*256+150)*4+1]};
+  result.dataset.lighting=JSON.stringify(timings);
  });
  a.frame.remove();o.frame.remove();
  result.textContent=results.map(t=>`${t.ok?'PASS':'FAIL'} ${t.name}${t.error?' '+t.error:''}`).join('\n');result.textContent+=`\n${results.filter(t=>t.ok).length} passaram; ${results.filter(t=>!t.ok).length} falharam.`;

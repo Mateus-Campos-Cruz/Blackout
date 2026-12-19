@@ -1,0 +1,289 @@
+Ambiente: %TEMP%\blackout-d4-e1vtmxqg
+
+GID 15; livres 1709; bloqueadas 1107
+
+OK: lumen_map.json (legacy) 64x44, total=2816, livres=1709, bloqueadas=1107
+
+OK: lumen_terrain.tmj (tiled-terrain) 64x44, total=2816, livres=1709, bloqueadas=1107
+
+OK: lumen.tmj (tiled-collision, firstgid=15) 64x44, total=2816, livres=1709, bloqueadas=1107
+
+lumen_terrain.tmj x legado (collision): divergencias=0
+
+lumen_terrain.tmj x legado (tiles): divergencias=0
+
+lumen.tmj x legado (collision): divergencias=0
+
+lumen.tmj x legado (tiles): divergencias=0
+
+Migração original reproduzida em %TEMP%\blackout-d4-e1vtmxqg
+
+BOOT OK: ['/assets/world/collision.tsj', '/assets/world/lumen.tmj', '/assets/world/lumen.tsj', '/assets/world/lumen_map.json', '/assets/world/tileset.png']
+
+REJEITADO: sem Collision Mapa BLACKOUT: Collision ausente no mapa físico.
+
+REJEITADO: duplicada Mapa BLACKOUT: use terrain e uma única Collision no mapa físico, com ordem e nomes válidos.
+
+REJEITADO: TSJ inválido Mapa BLACKOUT: dimensões ou contagem inválidas no tileset Collision.
+
+REJEITADO: GID visual na física Mapa BLACKOUT: GID fora do tileset Collision: 1
+
+REJEITADO: dimensões Mapa BLACKOUT: camada Collision inválida.
+
+REJEITADO: referência insegura Mapa BLACKOUT: referência ao tileset Collision inválida.
+
+REJEITADO: TSJ indisponível Mapa BLACKOUT: falha HTTP 404 em http://127.0.0.1:50119/assets/world/collision.tsj.
+
+REJEITADO: mapa misto bloqueado Mapa BLACKOUT: múltiplos tilesets experimentais não estão habilitados na produção.
+
+REJEITADO: atlas ausente Falha ao carregar imagem http://127.0.0.1:50119/assets/world/tileset.png
+
+REJEITADO: atlas corrompido Falha ao carregar imagem http://127.0.0.1:50119/assets/world/tileset.png
+
+REJEITADO: atlas dimensões Dimensões incompatíveis para tileset lumen.
+
+PASS Carregamento legado
+
+PASS Carregamento Tiled externo
+
+PASS 2816 IDs, dimensões, props e colisões exatamente iguais
+
+PASS firstgid diferente de 1 resolve IDs locais
+
+PASS Rejeita GID vazio
+
+PASS Rejeita GID fora do tileset
+
+PASS Rejeita GID fracionário
+
+PASS Rejeita flip horizontal
+
+PASS Rejeita flip vertical
+
+PASS Rejeita flip diagonal
+
+PASS Rejeita rotação hexagonal
+
+PASS Rejeita dimensões
+
+PASS Rejeita tile 16px
+
+PASS Rejeita células faltando
+
+PASS Rejeita compressão
+
+PASS Rejeita base64
+
+PASS Rejeita mapa infinito
+
+PASS Rejeita segunda camada
+
+PASS Rejeita segundo tileset
+
+PASS Rejeita offset
+
+PASS Rejeita opacidade
+
+PASS Rejeita camada oculta
+
+PASS Rejeita firstgid zero
+
+PASS Tileset incorporado
+
+PASS Rejeita caminho ../lumen.tsj
+
+PASS Rejeita caminho https://example.com/a.tsj
+
+PASS Rejeita caminho /lumen.tsj
+
+PASS Rejeita caminho lumen.tsx
+
+PASS Rejeita caminho %2e%2e/a.tsj
+
+PASS Rejeita imagem substituída
+
+PASS Falha HTTP explícita, sem fallback silencioso
+
+PASS legacy: boot, 108 imagens, render e resolução
+
+PASS legacy: colisão em todas as células e portão dinâmico
+
+PASS legacy: movimento, câmera, Íon e esquiva
+
+PASS legacy: ataque, PEM, laser e IDs inimigos
+
+PASS legacy: perseguição, projétil e ataque de contato
+
+PASS legacy: Maia → barreira → interruptor → registro → saída
+
+PASS legacy: save v1 anterior e round trip
+
+PASS legacy: sem erros críticos
+
+PASS tiled: boot, 108 imagens, render e resolução
+
+PASS tiled: colisão em todas as células e portão dinâmico
+
+PASS tiled: movimento, câmera, Íon e esquiva
+
+PASS tiled: ataque, PEM, laser e IDs inimigos
+
+PASS tiled: perseguição, projétil e ataque de contato
+
+PASS tiled: Maia → barreira → interruptor → registro → saída
+
+PASS tiled: save v1 anterior e round trip
+
+PASS tiled: sem erros críticos
+
+PASS Imagem inicial idêntica pixel a pixel entre fontes
+
+PASS legacy: um modelo no boot e consultas reais em isSolid
+
+PASS tiled: um modelo no boot e consultas reais em isSolid
+
+PASS alternate: um modelo no boot e consultas reais em isSolid
+
+PASS terrain: um modelo no boot e consultas reais em isSolid
+
+PASS boot recusa máscara ausente sem usar tiles
+
+PASS boot recusa máscara inválida sem usar tiles
+
+PASS oficial: somente terrain muda pixels sem bloquear o movimento
+
+PASS oficial: somente Collision muda o movimento sem mudar pixels
+
+PASS portão fechado: esquiva, inimigo, projétil e laser comum
+
+PASS portão PEM ativo: esquiva, inimigo, projétil e laser comum
+
+PASS portão PEM expirado: esquiva, inimigo, projétil e laser comum
+
+PASS portão aberto: esquiva, inimigo, projétil e laser comum
+
+PASS save v1 e nova partida atualizam o portão sem perpetuar o PEM
+
+PASS somente o interruptor pode ignorar outro obstáculo durante o PEM
+
+PASS Mateus: quatro cantos e volume 10 × 9 junto a uma peça isolada
+
+PASS Mateus: diagonal normalizada, deslizamento e parada na quina
+
+PASS Mateus: corredor de 32 px, esquiva rápida e quatro limites
+
+PASS Inimigos: patrulha, borda e perseguição no corredor por espécie
+
+PASS Inimigos: perseguição contínua até o portão e travessia após abertura
+
+PASS Drones: separação junto à parede, na borda e em sobreposição total
+
+PASS Projéteis: arte livre, parede invisível, limites e impacto antes do dano
+
+PASS Íon: alvo comum durante o PEM respeita Collision e ignora a peça visual
+
+PASS Portão: expiração em tempo de jogo, reativação, morte e retorno ao checkpoint
+
+PASS Oficial: Collision visível no editor não altera nenhum pixel
+
+PASS Oficial: campanha a pé, combate, portão, registro, save v1 e saída
+
+PASS Canvas: null e tile zero, ordem details e structures
+
+PASS Canvas: personagem cobre base e foreground cobre personagem
+
+PASS Canvas: camada oculta, opacidade zero, alfa parcial e restauração
+
+PASS Canvas: foreground não cobre HUD e Collision não é desenhada
+
+PASS Canvas: camadas e recorte acompanham câmera e bordas
+
+PASS Canvas: camadas visuais preservam movimento e máscara física
+
+PASS Mapas de interface: leituras do terreno e marcador independem das outras camadas
+
+PASS Canvas: métricas de uma e quatro camadas, vazias e ocultas
+
+PASS DEF-004: mapa ampliado desenha grade, cores e preserva interface
+
+PASS Referência visual controlada
+
+PASS 005D: atlas mistos na mesma camada, linhas, colunas e zero
+
+PASS 005D: details, structures, foreground, null, opacidade e estado Canvas
+
+PASS 005D: minimapa e mapa ampliado classificam atlas pela identidade
+
+PASS 005D: portão aberto só substitui identidade histórica
+
+PASS 005D: máscara física independente dos atlas e da apresentação
+
+PASS 005D: preparação rejeita referências, matrizes e registros inválidos
+
+PASS 005D: câmera e recorte misto não desenham fora da área
+
+PASS 005D: medição comparativa controlada de composição
+
+Canvas 960x576: PNG idêntico ao legado e ao oficial com Collision visível.
+
+Oficial: 833 quadros de caminhada, fases 0-1-2-3-4, inimigos derrotados 0,2,3,4, HP 3, save v1 restaurado nas fases 3 e 4.
+
+MAPAS_004D 704 leituras minimapa, 2816 ampliado, grade e marcador preservados
+
+METRICAS_004C {"one":{"calls":570,"cells":1274,"ms":2.0099999984105428},"four":{"calls":2280,"cells":2984,"ms":8.569999996821085},"hidden":{"calls":570,"cells":1274,"ms":2.606666668256124},"empty":{"calls":570,"cells":2984,"ms":3.0633333325386047},"viewport":[960,576],"frames":30}
+
+DEF-004 grade anterior=0 corrigida=2816 cores, marcador e fechamento verificados
+
+QUADROS_005C oito quadros idênticos à referência 300f9b2 com textos canônicos adaptados em memória
+
+DEF-004 pixels alterados dentro=137834 fora=0
+
+QUADROS_004C inicial=273a15c8e66b1f754ecc22873391daefcb95ce50a83a4fdb24eefb88ce164250 movimento=4ae88bc9233a98add447c7b4ec457ec5a5cbbb87a13efd79f8bfa1174b2bddbd combate=d0f62416ea7b5bb58c042d11414cf42379e4123898caa8a0512e6794b26cec77 portao_fechado=67593479b26b28aa7a61f0fc3337818142fdb3f6fb4b8ace1e070b3d44af4e81 pem_ativo=30c5f4a50b02b8f2f339dbeb18ffbd4b9b493fb77454b35204ffef312c7120a7 portao_aberto=b70a4f269458145d0177b4bf1a0965366ad1a4cfc336f74bd8d200c210e22b9b hud=c1f7e9504478a1e7f49d621d1563df291b493f7ed6f66c61bf0ff85a8aa32f01 mapa_ampliado=9ddd595fce3defd75a45f1691a9ace4fa6c27b1271da9f9743b06fb3374fb103
+
+PIXELS_005D [[200,30,100,255],[50,30,100,255],[50,60,115,255],[50,70,120,255],[50,170,170,255]]
+
+METRICAS_005D {"warmup":10,"frames":50,"viewport":[960,576],"results":{"one":{"old":{"msPerFrame":2.0440000009536745,"draws":570},"current":{"msPerFrame":1.7659999990463258,"draws":570},"cells":570},"four":{"old":{"msPerFrame":7.7340000009536745,"draws":2280},"current":{"msPerFrame":9.325999999046326,"draws":2280},"cells":2280},"hidden":{"old":{"msPerFrame":4.394000000953675,"draws":570},"current":{"msPerFrame":1.9720000004768372,"draws":570},"cells":570},"empty":{"old":{"msPerFrame":4.325999999046326,"draws":570},"current":{"msPerFrame":2.085999999046326,"draws":570},"cells":2280},"mixed":{"current":{"msPerFrame":2.42,"draws":570},"cells":570,"images":3}}}
+
+
+
+91 passaram; 0 falharam.
+
+CAPTURA official %TEMP%\blackout-005d-evidence-jat3ius4\official.png
+
+CAPTURA mixed %TEMP%\blackout-005d-evidence-jat3ius4\mixed.png
+
+IMAGENS normal PASS atlas reais decodificados, dimensões e registro atômico
+
+PASS deduplicação concorrente preserva identidades e instância
+
+PASS imagem compartilhada com dimensões conflitantes rejeitada
+
+PASS descritor não validado e identidade desconhecida rejeitados
+
+PASS falha de decode propagada sem registro parcial
+
+PASS máscara física independente do carregamento
+
+6 passaram; 0 falharam.
+
+MÉTRICAS {&quot;images&quot;:3,&quot;decodes&quot;:3,&quot;completed&quot;:3,&quot;decodeMsSum&quot;:4.699999928474426,&quot;elapsedMs&quot;:10.599999904632568,&quot;estimatedRgbaBytes&quot;:188416,&quot;scope&quot;:&quot;carregamento e decode somados&quot;}
+
+IMAGENS missing PASS erro real missing rejeita conjunto sem registro parcial
+
+1 passaram; 0 falharam.
+
+IMAGENS corrupt PASS erro real corrupt rejeita conjunto sem registro parcial
+
+1 passaram; 0 falharam.
+
+IMAGENS dimensions PASS erro real dimensions rejeita conjunto sem registro parcial
+
+1 passaram; 0 falharam.
+
+IMAGENS retry PASS erro real retry rejeita conjunto sem registro parcial
+
+1 passaram; 0 falharam.
+
+SHA-256 preservado: 276 arquivos de produção e referência
+
+Ensaio 003-D4 concluído. Ambiente temporário removido.

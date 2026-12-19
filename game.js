@@ -193,10 +193,11 @@ function addDepth(type,x,y,anchor,rank,ref,camx,camy){
   depthEntries.push(item);
 }
 function compareDepth(a,b){return a.anchor-b.anchor||a.rank-b.rank||a.order-b.order;}
-function drawWorld(){let p=game.player,camx=clamp(p.x-W/2,0,map.width*T-W),camy=clamp(p.y-H/2,0,map.height*T-H);if(shake>0){camx+=Math.sin(game.time*80)*3;camy+=Math.cos(game.time*70)*2;shake=Math.max(0,shake-.01);}game.camx=camx;game.camy=camy;ctx.save();ctx.translate(-Math.round(camx),-Math.round(camy));
+function drawWorld(){let p=game.player,camx=clamp(p.x-W/2,0,map.width*T-W),camy=clamp(p.y-H/2,0,map.height*T-H);if(shake>0){camx+=Math.sin(game.time*80)*3;camy+=Math.cos(game.time*70)*2;shake=Math.max(0,shake-.01);}game.camx=camx;game.camy=camy;map.lighting?.begin(ctx,game);ctx.save();ctx.translate(-Math.round(camx),-Math.round(camy));
 let viewX=Math.round(camx),viewY=Math.round(camy);
 let x0=Math.max(0,Math.floor(viewX/T)),x1=Math.min(map.width,Math.ceil((viewX+W)/T)),y0=Math.max(0,Math.floor(viewY/T)),y1=Math.min(map.height,Math.ceil((viewY+H)/T));
 for(const layer of map.graphicLayers)if(layer.name==='terrain'||layer.name==='details'||layer.name==='structures')drawGraphicLayer(layer,x0,x1,y0,y1);
+map.lighting?.ground();
 // Large building signage / rooftop textures.
 ctx.font='bold 18px monospace';ctx.fillStyle='#63d7e9';ctx.fillText('OFICINA 9',6*T,3*T+24);ctx.fillStyle='#d75ca5';ctx.fillText('REGENTE // ZONA LÚMEN',24*T,3*T+22);ctx.fillStyle='#70b9da';ctx.fillText('ACESSO CONTROLADO',45*T,3*T+22);
 // Sort grounded entities at their fixed ground contact point; fixed Tiled layers stay outside the queue.
@@ -223,6 +224,7 @@ add('player',pl.x,pl.y,pl.y+22,3,pl);
 depthEntries.sort(compareDepth);
 function deviceTile(id,local,x,y,ay=28){const index=map.urbanRefs?.get(id+':'+local),tile=index===undefined?null:graphics.catalog[index];if(!tile)return false;ctx.drawImage(tile.image,tile.sx,tile.sy,tile.tw,tile.th,Math.round(x-16),Math.round(y-ay),tile.tw,tile.th);return true;}
 for(const item of depthEntries){
+  map.lighting?.setOwner(item.ref);
   const x=item.x,y=item.y;
   switch(item.type){
     case 'building':{const e=item.ref,left=(e.x-e.width/2)/T,top=(e.y-e.height)/T;for(const name of ['structures','details']){const layer=map.graphicLayers.find(l=>l.name===name);ctx.save();ctx.globalAlpha*=layer.opacity;for(let dy=0;dy<e.height/T;dy++)for(let dx=0;dx<e.width/T;dx++){const index=layer.tiles[top+dy][left+dx];if(index===null)continue;let tile=graphics.catalog[index];if(e.state==='on'&&tile.id==='lumen_openings_04'){const pair={4:5,9:11,14:3}[tile.localId];if(pair!==undefined&&!(e.preset==='LUM-BLD-02'&&dx===0&&dy===3))tile=graphics.catalog[map.urbanRefs.get(tile.id+':'+pair)];}ctx.drawImage(tile.image,tile.sx,tile.sy,tile.tw,tile.th,(left+dx)*T,(top+dy)*T,T,T);}ctx.restore();}const details=map.graphicLayers.find(l=>l.name==='details');const fix=(px,py,expectedId,expectedLocal,sourceId,sourceLocal,sx,sy)=>{const index=details.tiles[top+Math.floor(py/T)][left+Math.floor(px/T)];const original=graphics.catalog[index];if(!original||original.id!==expectedId||original.localId!==expectedLocal)return;const source=graphics.catalog[map.urbanRefs.get(sourceId+':'+sourceLocal)];ctx.save();ctx.globalAlpha*=details.opacity;ctx.drawImage(source.image,source.sx+sx,source.sy+sy,1,1,left*T+px,top*T+py,1,1);ctx.restore();};if(e.state==='off'){const patch={'LUM-BLD-01':[36,'lumen_building_extras_06',0],'LUM-BLD-05':[45,'lumen_roofs_05',15],'LUM-BLD-06':[77,'lumen_roofs_05',15]}[e.preset];if(patch)fix(111,patch[0],patch[1],patch[2],'lumen_facades_03',0,0,4);}if(e.state==='on'){const patches={'LUM-BLD-01':[[152,151,1]],'LUM-BLD-05':[[74,51,2],[84,51,2]]}[e.preset];if(patches)for(const [px,py,id] of patches)fix(px,py,'lumen_building_extras_06',id,'lumen_building_extras_06',4,22,11);}if(e.preset==='LUM-BLD-01'){ctx.fillStyle='#63d7e9';ctx.font='bold 12px monospace';ctx.fillText('OFICINA 9',left*T+20,top*T+e.height-40);}break;}
@@ -256,7 +258,7 @@ for(const item of depthEntries){
 break;}
     case 'gate':{if(!game.gateOpen){ctx.globalAlpha=.45+.25*Math.sin(game.time*8);px(bar.x-13,bar.y-22,26,44,game.gateStun>game.time?'#81ecff':'#e54cbb');ctx.globalAlpha=1;px(bar.x-14,bar.y-23,28,6,'#3a183b');}
 break;}
-    case 'switch':{const state=game.gateOpen?'activated':game.gateStun>game.time?'available':'powered';const im=typeof ARTISTIC!=='undefined'&&ARTISTIC?assets[switchImages[state]]:null;if(im&&im.naturalWidth===32&&im.naturalHeight===32)ctx.drawImage(im,sw.x-16,sw.y+16-28,32,32);else if(!deviceTile('lumen_interactive_terminals_11a',4,sw.x,sw.y+16))propConsole(sw.x,sw.y+7);if(game.gateStun>game.time&&!game.gateOpen){ctx.strokeStyle='#7aeefc';ctx.lineWidth=3;ctx.strokeRect(sw.x-17,sw.y-15,34,38);}
+    case 'switch':{const state=game.gateOpen?'activated':game.gateStun>game.time?'available':'powered';const im=typeof ARTISTIC!=='undefined'&&ARTISTIC?assets[switchImages[state]]:null;if(im&&im.naturalWidth===32&&im.naturalHeight===32)ctx.drawImage(im,sw.x-16,sw.y+16-28,32,32);else if(!deviceTile('lumen_interactive_terminals_11a',4,sw.x,sw.y+16))propConsole(sw.x,sw.y+7);if(game.gateStun>game.time&&!game.gateOpen){ctx.strokeStyle='#7aeefc';ctx.lineWidth=3;ctx.strokeRect(sw.x-17,sw.y-(typeof ARTISTIC!=='undefined'&&ARTISTIC?15:28),34,38);}
 break;}
     case 'archive':{if(!game.archive&&!deviceTile('lumen_collectibles_11c',2,ar.x,ar.y+8,23)){px(ar.x-14,ar.y-12,28,20,'#173750');px(ar.x-11,ar.y-10,22,14,'#88dbec');px(ar.x-5,ar.y-7,15,3,'#223f53');}
 break;}
@@ -283,16 +285,16 @@ for(let fx of game.fx){ctx.globalAlpha=Math.max(0,fx.t/fx.max);if(fx.kind==='rin
 // Interaction marker and guidance.
 for(let [pos,condition] of [[npc,true],[ar,game.phase>=2],[ex,game.phase>=3],[cell,!game.upgrades]])if(condition&&dist(pl,pos)<80){px(pos.x-10,pos.y-67,20,19,'#12243e');ctx.font='bold 13px monospace';ctx.fillStyle='#79e6f7';ctx.fillText('E',pos.x-4,pos.y-52);}
 for(const layer of map.graphicLayers)if(layer.name==='foreground')drawGraphicLayer(layer,x0,x1,y0,y1);
-ctx.restore();}
+ctx.restore();map.lighting?.finish();}
 function uiBar(x,y,w,h,frac,color){px(x,y,w,h,'#0d182b');px(x+2,y+2,(w-4)*clamp(frac,0,1),h-4,color);ctx.strokeStyle='#4f829e';ctx.lineWidth=2;ctx.strokeRect(x+.5,y+.5,w-1,h-1);}
-function drawHUD(){px(0,0,W,72,'#0a1124e9');px(0,69,W,3,'#6d5694');const p=game.player,g=game,t=g.time;ctx.fillStyle='#ffffff';ctx.font='bold 20px monospace';ctx.fillText('BLACK',17,26);ctx.fillStyle='#fb4f8a';ctx.fillText('OUT',77,26);ctx.fillStyle='#67daea';ctx.font='12px monospace';ctx.fillText('LÚMEN / RUA 9',19,51);
+function drawHUD(){px(0,0,W,72,ARTISTIC?'#0a1124':'#0a1124e9');px(0,69,W,3,'#6d5694');const p=game.player,g=game,t=g.time;ctx.fillStyle='#ffffff';ctx.font='bold 20px monospace';ctx.fillText('BLACK',17,26);ctx.fillStyle='#fb4f8a';ctx.fillText('OUT',77,26);ctx.fillStyle='#67daea';ctx.font='12px monospace';ctx.fillText('LÚMEN / RUA 9',19,51);
 ctx.fillStyle='#d3e7fd';ctx.font='bold 13px monospace';ctx.fillText('VIDA',209,18);uiBar(209,26,140,17,p.hp/p.maxhp,'#f05280');ctx.fillText('PEM',370,18);uiBar(370,26,113,17,(t-p.empAt)/(g.upgrades?3.25:4.5),'#57e1ed');ctx.fillText('ÍON',498,18);uiBar(498,26,113,17,(t-p.laserAt)/1.5,'#99baf3');ctx.fillStyle='#d3e7fd';ctx.fillText('MODO '+(p.mode?'FOCO':'AMPLO'),635,31);
 ctx.fillStyle='#fed28e';ctx.font='bold 12px monospace';ctx.fillText('OBJETIVO',20,96);ctx.fillStyle='#f0f6ff';ctx.font='bold 14px monospace';let objective=objectives();ctx.fillText(objective.length>58?objective.slice(0,56)+'…':objective,20,119);
-px(14,535,645,31,'#0d172bbb');ctx.font='11px monospace';ctx.fillStyle='#c2d6e3';ctx.fillText('WASD MOVER   J ATACAR   K PEM   L ÍON   E INTERAGIR   Q MODO   P SALVAR',24,554);
+px(14,535,645,31,ARTISTIC?'#0d172b':'#0d172bbb');ctx.font='11px monospace';ctx.fillStyle='#c2d6e3';ctx.fillText('WASD MOVER   J ATACAR   K PEM   L ÍON   E INTERAGIR   Q MODO   P SALVAR',24,554);
 // Mini-map shows geometry and player marker.
-const mx=804,my=95,s=2.18;px(mx-9,my-17,150,119,'#081423d9');ctx.fillStyle='#a7d2ef';ctx.font='10px monospace';ctx.fillText('MAPA / LÚMEN',mx,my-4);for(let yy=0;yy<44;yy+=2)for(let xx=0;xx<64;xx+=2){let id=graphics.terrain.tiles[yy][xx];let c=mapColor(id,false);px(mx+xx*s,my+yy*s*.84,4.3,3.6,c)}px(mx+(p.x/T)*s-3,my+(p.y/T)*s*.84-3,7,7,'#f1db63');
+const mx=804,my=95,s=2.18;px(mx-9,my-17,150,119,ARTISTIC?'#081423':'#081423d9');ctx.fillStyle='#a7d2ef';ctx.font='10px monospace';ctx.fillText('MAPA / LÚMEN',mx,my-4);for(let yy=0;yy<44;yy+=2)for(let xx=0;xx<64;xx+=2){let id=graphics.terrain.tiles[yy][xx];let c=mapColor(id,false);px(mx+xx*s,my+yy*s*.84,4.3,3.6,c)}px(mx+(p.x/T)*s-3,my+(p.y/T)*s*.84-3,7,7,'#f1db63');
 if(game.gateStun>t&&!game.gateOpen){ctx.fillStyle='#aef7ff';ctx.font='bold 13px monospace';ctx.fillText('BARREIRA INSTÁVEL',355,96);}}
-function render(){ctx.fillStyle='#141a2d';ctx.fillRect(0,0,W,H);if(!game||!map||!tilesImage){ctx.fillStyle='#83eafa';ctx.font='20px monospace';ctx.fillText('CARREGANDO LÚMEN…',370,280);return;}drawWorld();drawHUD();if(game.mapOpen){px(230,111,500,350,'#0a1529ec');ctx.fillStyle='#84e8f1';ctx.font='bold 24px monospace';ctx.fillText('MAPA DE LÚMEN',275,151);const z=7,offx=255,offy=170;for(let y=0;y<44;y++)for(let x=0;x<64;x++){let id=graphics.terrain.tiles[y][x];px(offx+x*z,offy+y*z,z,z,mapColor(id,true));}px(offx+(game.player.x/T)*z-5,offy+(game.player.y/T)*z-5,10,10,'#ffe183');ctx.fillStyle='#fff';ctx.font='12px monospace';ctx.fillText('M PARA FECHAR',560,448);}}
+function render(){ctx.fillStyle='#141a2d';ctx.fillRect(0,0,W,H);if(!game||!map||!tilesImage){ctx.fillStyle='#83eafa';ctx.font='20px monospace';ctx.fillText('CARREGANDO LÚMEN…',370,280);return;}drawWorld();drawHUD();if(game.mapOpen){px(230,111,500,350,ARTISTIC?'#0a1529':'#0a1529ec');ctx.fillStyle='#84e8f1';ctx.font='bold 24px monospace';ctx.fillText('MAPA DE LÚMEN',275,151);const z=7,offx=255,offy=170;for(let y=0;y<44;y++)for(let x=0;x<64;x++){let id=graphics.terrain.tiles[y][x];px(offx+x*z,offy+y*z,z,z,mapColor(id,true));}px(offx+(game.player.x/T)*z-5,offy+(game.player.y/T)*z-5,10,10,'#ffe183');ctx.fillStyle='#fff';ctx.font='12px monospace';ctx.fillText('M PARA FECHAR',560,448);}}
 function frame(ts){let dt=Math.min(.033,(ts-last)/1000||.016);last=ts;if(game)step(dt);render();if(toaster&&now()>toaster){$('#toast').classList.remove('shown');toaster=0}requestAnimationFrame(frame);}
 function onKey(e){let k=e.code;if(['ArrowUp','ArrowDown','ArrowLeft','ArrowRight','Space','Tab'].includes(k))e.preventDefault();if(['KeyJ','KeyK','KeyL','KeyE','KeyQ','KeyP','KeyM','Escape','Enter','ShiftLeft','ShiftRight'].includes(k)&&e.repeat)return;if(e.type==='keydown'){pressed.add(k);if(isSpeaking()){if(['Enter','KeyE','Space'].includes(k))nextDialogue();return;}if(k==='KeyJ')attack();if(k==='KeyK')emp();if(k==='KeyL')laser();if(k==='KeyE')interact();if(k==='ShiftLeft'||k==='ShiftRight')dodge();if(k==='KeyQ'&&game){game.player.mode=1-game.player.mode;toast(game.player.mode?'PEM concentrado':'PEM amplo');}if(k==='KeyP')save();if(k==='KeyM'&&game)game.mapOpen=!game.mapOpen;if(k==='Escape')pause();}else pressed.delete(k);}
 window.addEventListener('keydown',onKey);window.addEventListener('keyup',onKey);window.addEventListener('blur',()=>pressed.clear());ui.dlg.addEventListener('pointerdown',nextDialogue);
@@ -319,13 +321,31 @@ async function boot(){
       for(const [name,w,h,,,count=1] of Object.values(devices)){
         const im=assets[devicePath(name)];
         if(!im || (im.naturalWidth!==undefined && (im.naturalWidth!==w*count || im.naturalHeight!==h)))
-          throw Error('Sprite T11 inv?lido: '+name);
+          throw Error('Sprite T11 inválido: '+name);
       }
       map.panelIds=map.entities.filter(e=>e.type==='panel').map(e=>e.id);
       map.drawDevice=drawDevice;
     }
     tilesImage=imageRegistry.get('lumen');
     assets[world.imageUrl]=tilesImage;
+    if(ARTISTIC&&document.documentElement.dataset.blackoutLighting==='t12'&&!window.BlackoutLighting)throw Error('Módulo de iluminação indisponível');
+    if(ARTISTIC&&window.BlackoutLighting){
+      const pack=await window.BlackoutLighting.load({baseUrl:document.baseURI});
+      map.lighting=window.BlackoutLighting.create({map,graphics,assets,pack});
+      const query=new URLSearchParams(location.search);
+      map.lighting.configure({enabled:query.get('lighting')!=='off',quality:query.get('quality')==='low'?'low':'high',
+        reducedMotion:query.get('motion')==='off'||window.matchMedia?.('(prefers-reduced-motion: reduce)').matches===true});
+      window.blackoutLighting=map.lighting;
+      const controls=document.createElement('span');controls.id='lighting-controls';
+      const toggle=document.createElement('button');toggle.textContent='LUZ';toggle.title='Ativar ou desativar a iluminação do mundo';
+      toggle.setAttribute('aria-pressed',String(map.lighting.settings.enabled));
+      toggle.onclick=()=>{map.lighting.configure({enabled:!map.lighting.settings.enabled});toggle.setAttribute('aria-pressed',String(map.lighting.settings.enabled))};
+      const quality=document.createElement('select');quality.setAttribute('aria-label','Qualidade da iluminação');
+      for(const [value,label] of [['high','Luz alta'],['low','Luz baixa']]){const o=document.createElement('option');o.value=value;o.textContent=label;quality.append(o);}
+      quality.value=map.lighting.settings.quality;quality.onchange=()=>map.lighting.configure({quality:quality.value});
+      controls.append(toggle,quality);document.querySelector('#lighting-controls')?.remove();
+      document.querySelector('.header-right').append(controls);
+    }
     game=newState();
     let hasSave=false;
     try{hasSave=!!localStorage.getItem(SAVE)}catch(e){}
