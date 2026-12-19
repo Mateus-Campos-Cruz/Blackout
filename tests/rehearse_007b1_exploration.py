@@ -62,6 +62,6 @@ def main():
             dest.mkdir()
             for name,data in shots:(dest/(name+'.png')).write_bytes(base64.b64decode(data,validate=True))
             print('CAPTURAS',dest)
-        if '7 passaram; 0 falharam.' not in output: raise RuntimeError('Ensaio incompleto')
+        if '8 passaram; 0 falharam.' not in output: raise RuntimeError('Ensaio incompleto')
 
 if __name__=='__main__':main()

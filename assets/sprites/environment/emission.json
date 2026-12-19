@@ -1,0 +1,2184 @@
+[
+  {
+    "resource": "LUM-T08-A-00",
+    "state": "powered",
+    "points": [
+      [
+        18,
+        16
+      ],
+      [
+        46,
+        16
+      ]
+    ],
+    "color": "#36d7da",
+    "intensity": 0.4,
+    "radius": 48,
+    "mask": "art/lumen/LUM-T08/emissive/LUM-T08-A/lumen_signs_08a_00_emissive.png"
+  },
+  {
+    "resource": "LUM-T08-A-01",
+    "state": "powered",
+    "points": [
+      [
+        20,
+        16
+      ],
+      [
+        47,
+        16
+      ]
+    ],
+    "color": "#e44d9b",
+    "intensity": 0.4,
+    "radius": 48,
+    "mask": "art/lumen/LUM-T08/emissive/LUM-T08-A/lumen_signs_08a_01_emissive.png"
+  },
+  {
+    "resource": "LUM-T08-A-02",
+    "state": "powered",
+    "points": [
+      [
+        18,
+        16
+      ],
+      [
+        47,
+        16
+      ]
+    ],
+    "color": "#36d7da",
+    "intensity": 0.4,
+    "radius": 48,
+    "mask": "art/lumen/LUM-T08/emissive/LUM-T08-A/lumen_signs_08a_02_emissive.png"
+  },
+  {
+    "resource": "LUM-T08-A-03",
+    "state": "powered",
+    "points": [
+      [
+        18,
+        15
+      ],
+      [
+        43,
+        16
+      ]
+    ],
+    "color": "#ddae44",
+    "intensity": 0.4,
+    "radius": 48,
+    "mask": "art/lumen/LUM-T08/emissive/LUM-T08-A/lumen_signs_08a_03_emissive.png"
+  },
+  {
+    "resource": "LUM-T08-A-04",
+    "state": "powered",
+    "points": [
+      [
+        19,
+        16
+      ],
+      [
+        47,
+        16
+      ]
+    ],
+    "color": "#ddae44",
+    "intensity": 0.4,
+    "radius": 48,
+    "mask": "art/lumen/LUM-T08/emissive/LUM-T08-A/lumen_signs_08a_04_emissive.png"
+  },
+  {
+    "resource": "LUM-T08-A-05",
+    "state": "powered",
+    "points": [
+      [
+        17,
+        17
+      ],
+      [
+        46,
+        20
+      ]
+    ],
+    "color": "#e44d9b",
+    "intensity": 0.4,
+    "radius": 48,
+    "mask": "art/lumen/LUM-T08/emissive/LUM-T08-A/lumen_signs_08a_05_emissive.png"
+  },
+  {
+    "resource": "LUM-T08-A-06",
+    "state": "powered",
+    "points": [
+      [
+        18,
+        16
+      ],
+      [
+        43,
+        16
+      ]
+    ],
+    "color": "#84ba83",
+    "intensity": 0.4,
+    "radius": 48,
+    "mask": "art/lumen/LUM-T08/emissive/LUM-T08-A/lumen_signs_08a_06_emissive.png"
+  },
+  {
+    "resource": "LUM-T08-A-07",
+    "state": "powered",
+    "points": [
+      [
+        19,
+        17
+      ],
+      [
+        46,
+        20
+      ]
+    ],
+    "color": "#c5bbc0",
+    "intensity": 0.4,
+    "radius": 48,
+    "mask": "art/lumen/LUM-T08/emissive/LUM-T08-A/lumen_signs_08a_07_emissive.png"
+  },
+  {
+    "resource": "LUM-T08-A-08",
+    "state": "powered",
+    "points": [
+      [
+        17,
+        18
+      ],
+      [
+        46,
+        17
+      ]
+    ],
+    "color": "#518bd0",
+    "intensity": 0.4,
+    "radius": 48,
+    "mask": "art/lumen/LUM-T08/emissive/LUM-T08-A/lumen_signs_08a_08_emissive.png"
+  },
+  {
+    "resource": "LUM-T08-A-09",
+    "state": "powered",
+    "points": [
+      [
+        18,
+        16
+      ],
+      [
+        43,
+        16
+      ]
+    ],
+    "color": "#e44d9b",
+    "intensity": 0.4,
+    "radius": 48,
+    "mask": "art/lumen/LUM-T08/emissive/LUM-T08-A/lumen_signs_08a_09_emissive.png"
+  },
+  {
+    "resource": "LUM-T08-A-10",
+    "state": "powered",
+    "points": [
+      [
+        18,
+        16
+      ],
+      [
+        47,
+        16
+      ]
+    ],
+    "color": "#ddae44",
+    "intensity": 0.4,
+    "radius": 48,
+    "mask": "art/lumen/LUM-T08/emissive/LUM-T08-A/lumen_signs_08a_10_emissive.png"
+  },
+  {
+    "resource": "LUM-T08-A-11",
+    "state": "powered",
+    "points": [
+      [
+        18,
+        14
+      ],
+      [
+        46,
+        20
+      ]
+    ],
+    "color": "#36d7da",
+    "intensity": 0.4,
+    "radius": 48,
+    "mask": "art/lumen/LUM-T08/emissive/LUM-T08-A/lumen_signs_08a_11_emissive.png"
+  },
+  {
+    "resource": "LUM-T08-A-12",
+    "state": "powered",
+    "points": [
+      [
+        18,
+        15
+      ],
+      [
+        46,
+        15
+      ]
+    ],
+    "color": "#36d7da",
+    "intensity": 0.4,
+    "radius": 48,
+    "mask": "art/lumen/LUM-T08/emissive/LUM-T08-A/lumen_signs_08a_12_emissive.png"
+  },
+  {
+    "resource": "LUM-T08-A-13",
+    "state": "powered",
+    "points": [
+      [
+        18,
+        15
+      ],
+      [
+        46,
+        15
+      ]
+    ],
+    "color": "#e44d9b",
+    "intensity": 0.4,
+    "radius": 48,
+    "mask": "art/lumen/LUM-T08/emissive/LUM-T08-A/lumen_signs_08a_13_emissive.png"
+  },
+  {
+    "resource": "LUM-T08-A-14",
+    "state": "powered",
+    "points": [
+      [
+        18,
+        15
+      ],
+      [
+        46,
+        15
+      ]
+    ],
+    "color": "#ddae44",
+    "intensity": 0.4,
+    "radius": 48,
+    "mask": "art/lumen/LUM-T08/emissive/LUM-T08-A/lumen_signs_08a_14_emissive.png"
+  },
+  {
+    "resource": "LUM-T08-A-15",
+    "state": "powered",
+    "points": [
+      [
+        19,
+        17
+      ],
+      [
+        46,
+        20
+      ]
+    ],
+    "color": "#ddae44",
+    "intensity": 0.4,
+    "radius": 48,
+    "mask": "art/lumen/LUM-T08/emissive/LUM-T08-A/lumen_signs_08a_15_emissive.png"
+  },
+  {
+    "resource": "LUM-T08-B-04",
+    "state": "powered",
+    "points": [
+      [
+        16,
+        19
+      ]
+    ],
+    "color": "#84ba83",
+    "intensity": 0.25,
+    "radius": 24,
+    "mask": "art/lumen/LUM-T08/emissive/LUM-T08-B/lumen_signage_08b_04_emissive.png"
+  },
+  {
+    "resource": "LUM-T08-B-05",
+    "state": "powered",
+    "points": [
+      [
+        16,
+        17
+      ]
+    ],
+    "color": "#c95966",
+    "intensity": 0.25,
+    "radius": 24,
+    "mask": "art/lumen/LUM-T08/emissive/LUM-T08-B/lumen_signage_08b_05_emissive.png"
+  },
+  {
+    "resource": "LUM-T08-B-07",
+    "state": "powered",
+    "points": [
+      [
+        16,
+        17
+      ]
+    ],
+    "color": "#84ba83",
+    "intensity": 0.25,
+    "radius": 24,
+    "mask": "art/lumen/LUM-T08/emissive/LUM-T08-B/lumen_signage_08b_07_emissive.png"
+  },
+  {
+    "resource": "LUM-T08-B-09",
+    "state": "powered",
+    "points": [
+      [
+        15,
+        17
+      ]
+    ],
+    "color": "#518bd0",
+    "intensity": 0.25,
+    "radius": 24,
+    "mask": "art/lumen/LUM-T08/emissive/LUM-T08-B/lumen_signage_08b_09_emissive.png"
+  },
+  {
+    "resource": "LUM-T08-B-11",
+    "state": "powered",
+    "points": [
+      [
+        16,
+        20
+      ]
+    ],
+    "color": "#36d7da",
+    "intensity": 0.25,
+    "radius": 24,
+    "mask": "art/lumen/LUM-T08/emissive/LUM-T08-B/lumen_signage_08b_11_emissive.png"
+  },
+  {
+    "resource": "LUM-T08-B-12",
+    "state": "powered",
+    "points": [
+      [
+        16,
+        18
+      ]
+    ],
+    "color": "#c95966",
+    "intensity": 0.25,
+    "radius": 24,
+    "mask": "art/lumen/LUM-T08/emissive/LUM-T08-B/lumen_signage_08b_12_emissive.png"
+  },
+  {
+    "resource": "LUM-T08-B-13",
+    "state": "powered",
+    "points": [
+      [
+        16,
+        22
+      ]
+    ],
+    "color": "#c95966",
+    "intensity": 0.25,
+    "radius": 24,
+    "mask": "art/lumen/LUM-T08/emissive/LUM-T08-B/lumen_signage_08b_13_emissive.png"
+  },
+  {
+    "resource": "LUM-T08-B-14",
+    "state": "powered",
+    "points": [
+      [
+        16,
+        19
+      ]
+    ],
+    "color": "#c5bbc0",
+    "intensity": 0.25,
+    "radius": 24,
+    "mask": "art/lumen/LUM-T08/emissive/LUM-T08-B/lumen_signage_08b_14_emissive.png"
+  },
+  {
+    "resource": "LUM-T08-C-00",
+    "state": "powered",
+    "points": [
+      [
+        16,
+        15
+      ]
+    ],
+    "color": "#36d7da",
+    "intensity": 0.25,
+    "radius": 24,
+    "mask": "art/lumen/LUM-T08/emissive/LUM-T08-C/lumen_neon_08c_00_emissive.png"
+  },
+  {
+    "resource": "LUM-T08-C-01",
+    "state": "powered",
+    "points": [
+      [
+        16,
+        15
+      ]
+    ],
+    "color": "#36d7da",
+    "intensity": 0.25,
+    "radius": 24,
+    "mask": "art/lumen/LUM-T08/emissive/LUM-T08-C/lumen_neon_08c_01_emissive.png"
+  },
+  {
+    "resource": "LUM-T08-C-02",
+    "state": "powered",
+    "points": [
+      [
+        16,
+        15
+      ]
+    ],
+    "color": "#36d7da",
+    "intensity": 0.25,
+    "radius": 24,
+    "mask": "art/lumen/LUM-T08/emissive/LUM-T08-C/lumen_neon_08c_02_emissive.png"
+  },
+  {
+    "resource": "LUM-T08-C-03",
+    "state": "powered",
+    "points": [
+      [
+        16,
+        15
+      ]
+    ],
+    "color": "#36d7da",
+    "intensity": 0.25,
+    "radius": 24,
+    "mask": "art/lumen/LUM-T08/emissive/LUM-T08-C/lumen_neon_08c_03_emissive.png"
+  },
+  {
+    "resource": "LUM-T08-C-04",
+    "state": "powered",
+    "points": [
+      [
+        16,
+        23
+      ]
+    ],
+    "color": "#36d7da",
+    "intensity": 0.25,
+    "radius": 24,
+    "mask": "art/lumen/LUM-T08/emissive/LUM-T08-C/lumen_neon_08c_04_emissive.png"
+  },
+  {
+    "resource": "LUM-T08-C-05",
+    "state": "powered",
+    "points": [
+      [
+        16,
+        7
+      ]
+    ],
+    "color": "#36d7da",
+    "intensity": 0.25,
+    "radius": 24,
+    "mask": "art/lumen/LUM-T08/emissive/LUM-T08-C/lumen_neon_08c_05_emissive.png"
+  },
+  {
+    "resource": "LUM-T08-C-06",
+    "state": "powered",
+    "points": [
+      [
+        16,
+        16
+      ]
+    ],
+    "color": "#36d7da",
+    "intensity": 0.25,
+    "radius": 24,
+    "mask": "art/lumen/LUM-T08/emissive/LUM-T08-C/lumen_neon_08c_06_emissive.png"
+  },
+  {
+    "resource": "LUM-T08-C-07",
+    "state": "powered",
+    "points": [
+      [
+        16,
+        16
+      ]
+    ],
+    "color": "#36d7da",
+    "intensity": 0.25,
+    "radius": 24,
+    "mask": "art/lumen/LUM-T08/emissive/LUM-T08-C/lumen_neon_08c_07_emissive.png"
+  },
+  {
+    "resource": "LUM-T08-C-08",
+    "state": "powered",
+    "points": [
+      [
+        16,
+        14
+      ]
+    ],
+    "color": "#36d7da",
+    "intensity": 0.25,
+    "radius": 24,
+    "mask": "art/lumen/LUM-T08/emissive/LUM-T08-C/lumen_neon_08c_08_emissive.png"
+  },
+  {
+    "resource": "LUM-T08-C-09",
+    "state": "powered",
+    "points": [
+      [
+        16,
+        14
+      ]
+    ],
+    "color": "#36d7da",
+    "intensity": 0.25,
+    "radius": 24,
+    "mask": "art/lumen/LUM-T08/emissive/LUM-T08-C/lumen_neon_08c_09_emissive.png"
+  },
+  {
+    "resource": "LUM-T08-C-10",
+    "state": "powered",
+    "points": [
+      [
+        16,
+        15
+      ]
+    ],
+    "color": "#36d7da",
+    "intensity": 0.25,
+    "radius": 24,
+    "mask": "art/lumen/LUM-T08/emissive/LUM-T08-C/lumen_neon_08c_10_emissive.png"
+  },
+  {
+    "resource": "LUM-T08-C-11",
+    "state": "powered",
+    "points": [
+      [
+        16,
+        15
+      ]
+    ],
+    "color": "#36d7da",
+    "intensity": 0.25,
+    "radius": 24,
+    "mask": "art/lumen/LUM-T08/emissive/LUM-T08-C/lumen_neon_08c_11_emissive.png"
+  },
+  {
+    "resource": "LUM-T08-C-12",
+    "state": "powered",
+    "points": [
+      [
+        16,
+        15
+      ]
+    ],
+    "color": "#c5bbc0",
+    "intensity": 0.25,
+    "radius": 24,
+    "mask": "art/lumen/LUM-T08/emissive/LUM-T08-C/lumen_neon_08c_12_emissive.png"
+  },
+  {
+    "resource": "LUM-T08-C-13",
+    "state": "powered",
+    "points": [
+      [
+        16,
+        15
+      ]
+    ],
+    "color": "#c5bbc0",
+    "intensity": 0.25,
+    "radius": 24,
+    "mask": "art/lumen/LUM-T08/emissive/LUM-T08-C/lumen_neon_08c_13_emissive.png"
+  },
+  {
+    "resource": "LUM-T08-C-14",
+    "state": "powered",
+    "points": [
+      [
+        16,
+        14
+      ]
+    ],
+    "color": "#c95966",
+    "intensity": 0.25,
+    "radius": 24,
+    "mask": "art/lumen/LUM-T08/emissive/LUM-T08-C/lumen_neon_08c_14_emissive.png"
+  },
+  {
+    "resource": "LUM-T08-C-15",
+    "state": "powered",
+    "points": [
+      [
+        15,
+        15
+      ]
+    ],
+    "color": "#ddae44",
+    "intensity": 0.25,
+    "radius": 24,
+    "mask": "art/lumen/LUM-T08/emissive/LUM-T08-C/lumen_neon_08c_15_emissive.png"
+  },
+  {
+    "resource": "LUM-T08-D-00",
+    "state": "powered",
+    "points": [
+      [
+        17,
+        32
+      ],
+      [
+        46,
+        32
+      ]
+    ],
+    "color": "#e44d9b",
+    "intensity": 0.6,
+    "radius": 64,
+    "mask": "art/lumen/LUM-T08/emissive/LUM-T08-D/lumen_billboards_08d_00_emissive.png"
+  },
+  {
+    "resource": "LUM-T08-D-01",
+    "state": "powered",
+    "points": [
+      [
+        19,
+        26
+      ],
+      [
+        44,
+        26
+      ]
+    ],
+    "color": "#36d7da",
+    "intensity": 0.6,
+    "radius": 64,
+    "mask": "art/lumen/LUM-T08/emissive/LUM-T08-D/lumen_billboards_08d_01_emissive.png"
+  },
+  {
+    "resource": "LUM-T08-D-02",
+    "state": "powered",
+    "points": [
+      [
+        20,
+        24
+      ],
+      [
+        46,
+        24
+      ]
+    ],
+    "color": "#ddae44",
+    "intensity": 0.6,
+    "radius": 64,
+    "mask": "art/lumen/LUM-T08/emissive/LUM-T08-D/lumen_billboards_08d_02_emissive.png"
+  },
+  {
+    "resource": "LUM-T08-D-03",
+    "state": "powered",
+    "points": [
+      [
+        19,
+        33
+      ],
+      [
+        40,
+        33
+      ]
+    ],
+    "color": "#c5bbc0",
+    "intensity": 0.6,
+    "radius": 64,
+    "mask": "art/lumen/LUM-T08/emissive/LUM-T08-D/lumen_billboards_08d_03_emissive.png"
+  },
+  {
+    "resource": "LUM-T08-D-04",
+    "state": "powered",
+    "points": [
+      [
+        18,
+        26
+      ],
+      [
+        46,
+        28
+      ]
+    ],
+    "color": "#518bd0",
+    "intensity": 0.6,
+    "radius": 64,
+    "mask": "art/lumen/LUM-T08/emissive/LUM-T08-D/lumen_billboards_08d_04_emissive.png"
+  },
+  {
+    "resource": "LUM-T08-D-05",
+    "state": "powered",
+    "points": [
+      [
+        19,
+        28
+      ],
+      [
+        46,
+        26
+      ]
+    ],
+    "color": "#36d7da",
+    "intensity": 0.6,
+    "radius": 64,
+    "mask": "art/lumen/LUM-T08/emissive/LUM-T08-D/lumen_billboards_08d_05_emissive.png"
+  },
+  {
+    "resource": "LUM-T08-D-06",
+    "state": "powered",
+    "points": [
+      [
+        19,
+        35
+      ],
+      [
+        44,
+        37
+      ]
+    ],
+    "color": "#c95966",
+    "intensity": 0.6,
+    "radius": 64,
+    "mask": "art/lumen/LUM-T08/emissive/LUM-T08-D/lumen_billboards_08d_06_emissive.png"
+  },
+  {
+    "resource": "LUM-T08-D-07",
+    "state": "powered",
+    "points": [
+      [
+        18,
+        31
+      ],
+      [
+        38,
+        30
+      ]
+    ],
+    "color": "#e44d9b",
+    "intensity": 0.6,
+    "radius": 64,
+    "mask": "art/lumen/LUM-T08/emissive/LUM-T08-D/lumen_billboards_08d_07_emissive.png"
+  },
+  {
+    "resource": "T09-C-00",
+    "state": "powered",
+    "points": [
+      [
+        50,
+        49
+      ]
+    ],
+    "color": "#36D7DA",
+    "intensity": 0.3,
+    "radius": 32,
+    "mask": "art/lumen/LUM-T09/emissive/LUM-T09-C/lumen_energy_equipment_09c_00_emissive.png"
+  },
+  {
+    "resource": "T09-C-01",
+    "state": "powered",
+    "points": [
+      [
+        40,
+        31
+      ]
+    ],
+    "color": "#36D7DA",
+    "intensity": 0.3,
+    "radius": 32,
+    "mask": "art/lumen/LUM-T09/emissive/LUM-T09-C/lumen_energy_equipment_09c_01_emissive.png"
+  },
+  {
+    "resource": "T09-C-02",
+    "state": "powered",
+    "points": [
+      [
+        15,
+        29
+      ]
+    ],
+    "color": "#36D7DA",
+    "intensity": 0.3,
+    "radius": 32,
+    "mask": "art/lumen/LUM-T09/emissive/LUM-T09-C/lumen_energy_equipment_09c_02_emissive.png"
+  },
+  {
+    "resource": "T09-C-02",
+    "state": "powered",
+    "points": [
+      [
+        31,
+        29
+      ]
+    ],
+    "color": "#36D7DA",
+    "intensity": 0.3,
+    "radius": 32,
+    "mask": "art/lumen/LUM-T09/emissive/LUM-T09-C/lumen_energy_equipment_09c_02_emissive.png"
+  },
+  {
+    "resource": "T09-C-02",
+    "state": "powered",
+    "points": [
+      [
+        47,
+        29
+      ]
+    ],
+    "color": "#36D7DA",
+    "intensity": 0.3,
+    "radius": 32,
+    "mask": "art/lumen/LUM-T09/emissive/LUM-T09-C/lumen_energy_equipment_09c_02_emissive.png"
+  },
+  {
+    "resource": "T09-C-03",
+    "state": "powered",
+    "points": [
+      [
+        46,
+        27
+      ]
+    ],
+    "color": "#ddae44",
+    "intensity": 0.3,
+    "radius": 32,
+    "mask": "art/lumen/LUM-T09/emissive/LUM-T09-C/lumen_energy_equipment_09c_03_emissive.png"
+  },
+  {
+    "resource": "T09-C-04",
+    "state": "powered",
+    "points": [
+      [
+        23,
+        32
+      ]
+    ],
+    "color": "#36D7DA",
+    "intensity": 0.3,
+    "radius": 32,
+    "mask": "art/lumen/LUM-T09/emissive/LUM-T09-C/lumen_energy_equipment_09c_04_emissive.png"
+  },
+  {
+    "resource": "T09-C-04",
+    "state": "powered",
+    "points": [
+      [
+        39,
+        29
+      ]
+    ],
+    "color": "#36D7DA",
+    "intensity": 0.3,
+    "radius": 32,
+    "mask": "art/lumen/LUM-T09/emissive/LUM-T09-C/lumen_energy_equipment_09c_04_emissive.png"
+  },
+  {
+    "resource": "T09-C-04",
+    "state": "powered",
+    "points": [
+      [
+        39,
+        33
+      ]
+    ],
+    "color": "#ddae44",
+    "intensity": 0.3,
+    "radius": 32,
+    "mask": "art/lumen/LUM-T09/emissive/LUM-T09-C/lumen_energy_equipment_09c_04_emissive.png"
+  },
+  {
+    "resource": "T09-C-05",
+    "state": "powered",
+    "points": [
+      [
+        31,
+        18
+      ]
+    ],
+    "color": "#36D7DA",
+    "intensity": 0.3,
+    "radius": 32,
+    "mask": "art/lumen/LUM-T09/emissive/LUM-T09-C/lumen_energy_equipment_09c_05_emissive.png"
+  },
+  {
+    "resource": "T09-C-06",
+    "state": "powered",
+    "points": [
+      [
+        31,
+        37
+      ]
+    ],
+    "color": "#36D7DA",
+    "intensity": 0.3,
+    "radius": 32,
+    "mask": "art/lumen/LUM-T09/emissive/LUM-T09-C/lumen_energy_equipment_09c_06_emissive.png"
+  },
+  {
+    "resource": "T09-C-07",
+    "state": "powered",
+    "points": [
+      [
+        21,
+        20
+      ]
+    ],
+    "color": "#ddae44",
+    "intensity": 0.3,
+    "radius": 32,
+    "mask": "art/lumen/LUM-T09/emissive/LUM-T09-C/lumen_energy_equipment_09c_07_emissive.png"
+  },
+  {
+    "resource": "T09-C-07",
+    "state": "powered",
+    "points": [
+      [
+        42,
+        20
+      ]
+    ],
+    "color": "#36D7DA",
+    "intensity": 0.3,
+    "radius": 32,
+    "mask": "art/lumen/LUM-T09/emissive/LUM-T09-C/lumen_energy_equipment_09c_07_emissive.png"
+  },
+  {
+    "resource": "T09-C-08",
+    "state": "powered",
+    "points": [
+      [
+        49,
+        25
+      ]
+    ],
+    "color": "#36D7DA",
+    "intensity": 0.3,
+    "radius": 32,
+    "mask": "art/lumen/LUM-T09/emissive/LUM-T09-C/lumen_energy_equipment_09c_08_emissive.png"
+  },
+  {
+    "resource": "T09-C-09",
+    "state": "powered",
+    "points": [
+      [
+        37,
+        18
+      ]
+    ],
+    "color": "#ddae44",
+    "intensity": 0.3,
+    "radius": 32,
+    "mask": "art/lumen/LUM-T09/emissive/LUM-T09-C/lumen_energy_equipment_09c_09_emissive.png"
+  },
+  {
+    "resource": "T09-C-10",
+    "state": "powered",
+    "points": [
+      [
+        46,
+        49
+      ]
+    ],
+    "color": "#36D7DA",
+    "intensity": 0.3,
+    "radius": 32,
+    "mask": "art/lumen/LUM-T09/emissive/LUM-T09-C/lumen_energy_equipment_09c_10_emissive.png"
+  },
+  {
+    "resource": "T09-C-12",
+    "state": "powered",
+    "points": [
+      [
+        24,
+        22
+      ]
+    ],
+    "color": "#36D7DA",
+    "intensity": 0.3,
+    "radius": 32,
+    "mask": "art/lumen/LUM-T09/emissive/LUM-T09-C/lumen_energy_equipment_09c_12_emissive.png"
+  },
+  {
+    "resource": "T09-C-14",
+    "state": "powered",
+    "points": [
+      [
+        17,
+        31
+      ]
+    ],
+    "color": "#36D7DA",
+    "intensity": 0.3,
+    "radius": 32,
+    "mask": "art/lumen/LUM-T09/emissive/LUM-T09-C/lumen_energy_equipment_09c_14_emissive.png"
+  },
+  {
+    "resource": "T09-C-14",
+    "state": "powered",
+    "points": [
+      [
+        31,
+        31
+      ]
+    ],
+    "color": "#36D7DA",
+    "intensity": 0.3,
+    "radius": 32,
+    "mask": "art/lumen/LUM-T09/emissive/LUM-T09-C/lumen_energy_equipment_09c_14_emissive.png"
+  },
+  {
+    "resource": "T09-C-14",
+    "state": "powered",
+    "points": [
+      [
+        45,
+        31
+      ]
+    ],
+    "color": "#36D7DA",
+    "intensity": 0.3,
+    "radius": 32,
+    "mask": "art/lumen/LUM-T09/emissive/LUM-T09-C/lumen_energy_equipment_09c_14_emissive.png"
+  },
+  {
+    "resource": "LUM-IND-01",
+    "state": "powered",
+    "points": [
+      [
+        75,
+        41
+      ]
+    ],
+    "color": "#36D7DA",
+    "intensity": 0.4,
+    "radius": 48,
+    "mask": "art/lumen/LUM-T09/emissive/LUM-T09-E/lumen_ind_01_emissive.png"
+  },
+  {
+    "resource": "LUM-IND-02",
+    "state": "powered",
+    "points": [
+      [
+        25,
+        29
+      ]
+    ],
+    "color": "#36D7DA",
+    "intensity": 0.4,
+    "radius": 48,
+    "mask": "art/lumen/LUM-T09/emissive/LUM-T09-E/lumen_ind_02_emissive.png"
+  },
+  {
+    "resource": "LUM-IND-02",
+    "state": "powered",
+    "points": [
+      [
+        63,
+        29
+      ]
+    ],
+    "color": "#36D7DA",
+    "intensity": 0.4,
+    "radius": 48,
+    "mask": "art/lumen/LUM-T09/emissive/LUM-T09-E/lumen_ind_02_emissive.png"
+  },
+  {
+    "resource": "LUM-IND-02",
+    "state": "powered",
+    "points": [
+      [
+        101,
+        29
+      ]
+    ],
+    "color": "#36D7DA",
+    "intensity": 0.4,
+    "radius": 48,
+    "mask": "art/lumen/LUM-T09/emissive/LUM-T09-E/lumen_ind_02_emissive.png"
+  },
+  {
+    "resource": "LUM-IND-04",
+    "state": "powered",
+    "points": [
+      [
+        47,
+        68
+      ]
+    ],
+    "color": "#e44d59",
+    "intensity": 0.4,
+    "radius": 48,
+    "mask": "art/lumen/LUM-T09/emissive/LUM-T09-E/lumen_ind_04_emissive.png"
+  },
+  {
+    "resource": "LUM-IND-04",
+    "state": "powered",
+    "points": [
+      [
+        47,
+        11
+      ]
+    ],
+    "color": "#e44d59",
+    "intensity": 0.4,
+    "radius": 48,
+    "mask": "art/lumen/LUM-T09/emissive/LUM-T09-E/lumen_ind_04_emissive.png"
+  },
+  {
+    "resource": "LUM-T11-A-00",
+    "state": "powered",
+    "points": [
+      [
+        15,
+        12
+      ]
+    ],
+    "color": "#2b4b6b",
+    "intensity": 0.3,
+    "radius": 24,
+    "mask": "art/lumen/LUM-T11/emissive/LUM-T11-A/lumen_interactive_terminals_11a_00_emissive.png"
+  },
+  {
+    "resource": "LUM-T11-A-01",
+    "state": "powered",
+    "points": [
+      [
+        15,
+        15
+      ]
+    ],
+    "color": "#36d7da",
+    "intensity": 0.3,
+    "radius": 24,
+    "mask": "art/lumen/LUM-T11/emissive/LUM-T11-A/lumen_interactive_terminals_11a_01_emissive.png"
+  },
+  {
+    "resource": "LUM-T11-A-02",
+    "state": "powered",
+    "points": [
+      [
+        16,
+        16
+      ]
+    ],
+    "color": "#36d7da",
+    "intensity": 0.3,
+    "radius": 24,
+    "mask": "art/lumen/LUM-T11/emissive/LUM-T11-A/lumen_interactive_terminals_11a_02_emissive.png"
+  },
+  {
+    "resource": "LUM-T11-A-03",
+    "state": "powered",
+    "points": [
+      [
+        15,
+        15
+      ]
+    ],
+    "color": "#36d7da",
+    "intensity": 0.3,
+    "radius": 24,
+    "mask": "art/lumen/LUM-T11/emissive/LUM-T11-A/lumen_interactive_terminals_11a_03_emissive.png"
+  },
+  {
+    "resource": "LUM-T11-A-04",
+    "state": "powered",
+    "points": [
+      [
+        15,
+        23
+      ]
+    ],
+    "color": "#b8eff0",
+    "intensity": 0.3,
+    "radius": 24,
+    "mask": "art/lumen/LUM-T11/emissive/LUM-T11-A/lumen_interactive_terminals_11a_04_emissive.png"
+  },
+  {
+    "resource": "LUM-T11-A-04",
+    "state": "activated",
+    "points": [
+      [
+        15,
+        23
+      ]
+    ],
+    "color": "#84ba83",
+    "intensity": 0.3,
+    "radius": 24,
+    "mask": "art/lumen/LUM-T11/emissive/LUM-T11-A/lumen_interactive_terminals_11a_04_activated_emissive.png"
+  },
+  {
+    "resource": "LUM-T11-A-05",
+    "state": "powered",
+    "points": [
+      [
+        15,
+        25
+      ]
+    ],
+    "color": "#f4d35e",
+    "intensity": 0.3,
+    "radius": 24,
+    "mask": "art/lumen/LUM-T11/emissive/LUM-T11-A/lumen_interactive_terminals_11a_05_emissive.png"
+  },
+  {
+    "resource": "LUM-T11-A-05",
+    "state": "activated",
+    "points": [
+      [
+        15,
+        25
+      ]
+    ],
+    "color": "#84ba83",
+    "intensity": 0.3,
+    "radius": 24,
+    "mask": "art/lumen/LUM-T11/emissive/LUM-T11-A/lumen_interactive_terminals_11a_05_activated_emissive.png"
+  },
+  {
+    "resource": "LUM-T11-A-06",
+    "state": "powered",
+    "points": [
+      [
+        15,
+        16
+      ]
+    ],
+    "color": "#c95966",
+    "intensity": 0.3,
+    "radius": 24,
+    "mask": "art/lumen/LUM-T11/emissive/LUM-T11-A/lumen_interactive_terminals_11a_06_emissive.png"
+  },
+  {
+    "resource": "LUM-T11-A-07",
+    "state": "powered",
+    "points": [
+      [
+        17,
+        15
+      ]
+    ],
+    "color": "#36d7da",
+    "intensity": 0.3,
+    "radius": 24,
+    "mask": "art/lumen/LUM-T11/emissive/LUM-T11-A/lumen_interactive_terminals_11a_07_emissive.png"
+  },
+  {
+    "resource": "LUM-T11-A-08",
+    "state": "powered",
+    "points": [
+      [
+        15,
+        23
+      ]
+    ],
+    "color": "#b8eff0",
+    "intensity": 0.3,
+    "radius": 24,
+    "mask": "art/lumen/LUM-T11/emissive/LUM-T11-A/lumen_interactive_terminals_11a_08_emissive.png"
+  },
+  {
+    "resource": "LUM-T11-A-09",
+    "state": "powered",
+    "points": [
+      [
+        15,
+        23
+      ]
+    ],
+    "color": "#c1e0b1",
+    "intensity": 0.3,
+    "radius": 24,
+    "mask": "art/lumen/LUM-T11/emissive/LUM-T11-A/lumen_interactive_terminals_11a_09_emissive.png"
+  },
+  {
+    "resource": "LUM-T11-A-10",
+    "state": "powered",
+    "points": [
+      [
+        15,
+        14
+      ]
+    ],
+    "color": "#36d7da",
+    "intensity": 0.3,
+    "radius": 24,
+    "mask": "art/lumen/LUM-T11/emissive/LUM-T11-A/lumen_interactive_terminals_11a_10_emissive.png"
+  },
+  {
+    "resource": "LUM-T11-A-11",
+    "state": "powered",
+    "points": [
+      [
+        15,
+        14
+      ]
+    ],
+    "color": "#e44d9b",
+    "intensity": 0.3,
+    "radius": 24,
+    "mask": "art/lumen/LUM-T11/emissive/LUM-T11-A/lumen_interactive_terminals_11a_11_emissive.png"
+  },
+  {
+    "resource": "LUM-T11-A-12",
+    "state": "powered",
+    "points": [
+      [
+        15,
+        13
+      ]
+    ],
+    "color": "#ddae44",
+    "intensity": 0.3,
+    "radius": 24,
+    "mask": "art/lumen/LUM-T11/emissive/LUM-T11-A/lumen_interactive_terminals_11a_12_emissive.png"
+  },
+  {
+    "resource": "LUM-T11-A-13",
+    "state": "powered",
+    "points": [
+      [
+        15,
+        23
+      ]
+    ],
+    "color": "#b8eff0",
+    "intensity": 0.3,
+    "radius": 24,
+    "mask": "art/lumen/LUM-T11/emissive/LUM-T11-A/lumen_interactive_terminals_11a_13_emissive.png"
+  },
+  {
+    "resource": "LUM-T11-A-14",
+    "state": "powered",
+    "points": [
+      [
+        17,
+        23
+      ]
+    ],
+    "color": "#b8eff0",
+    "intensity": 0.3,
+    "radius": 24,
+    "mask": "art/lumen/LUM-T11/emissive/LUM-T11-A/lumen_interactive_terminals_11a_14_emissive.png"
+  },
+  {
+    "resource": "LUM-T11-A-15",
+    "state": "powered",
+    "points": [
+      [
+        22,
+        23
+      ]
+    ],
+    "color": "#c95966",
+    "intensity": 0.3,
+    "radius": 24,
+    "mask": "art/lumen/LUM-T11/emissive/LUM-T11-A/lumen_interactive_terminals_11a_15_emissive.png"
+  },
+  {
+    "resource": "LUM-T11-B-00",
+    "state": "powered",
+    "points": [
+      [
+        15,
+        9
+      ]
+    ],
+    "color": "#b8eff0",
+    "intensity": 0.3,
+    "radius": 24,
+    "mask": "art/lumen/LUM-T11/emissive/LUM-T11-B/lumen_access_mechanisms_11b_00_emissive.png"
+  },
+  {
+    "resource": "LUM-T11-B-01",
+    "state": "powered",
+    "points": [
+      [
+        15,
+        9
+      ]
+    ],
+    "color": "#b8eff0",
+    "intensity": 0.3,
+    "radius": 24,
+    "mask": "art/lumen/LUM-T11/emissive/LUM-T11-B/lumen_access_mechanisms_11b_01_emissive.png"
+  },
+  {
+    "resource": "LUM-T11-B-02",
+    "state": "powered",
+    "points": [
+      [
+        15,
+        9
+      ]
+    ],
+    "color": "#b8eff0",
+    "intensity": 0.3,
+    "radius": 24,
+    "mask": "art/lumen/LUM-T11/emissive/LUM-T11-B/lumen_access_mechanisms_11b_02_emissive.png"
+  },
+  {
+    "resource": "LUM-T11-B-03",
+    "state": "powered",
+    "points": [
+      [
+        15,
+        9
+      ]
+    ],
+    "color": "#b8eff0",
+    "intensity": 0.3,
+    "radius": 24,
+    "mask": "art/lumen/LUM-T11/emissive/LUM-T11-B/lumen_access_mechanisms_11b_03_emissive.png"
+  },
+  {
+    "resource": "LUM-T11-B-04",
+    "state": "powered",
+    "points": [
+      [
+        15,
+        19
+      ]
+    ],
+    "color": "#36d7da",
+    "intensity": 0.3,
+    "radius": 24,
+    "mask": "art/lumen/LUM-T11/emissive/LUM-T11-B/lumen_access_mechanisms_11b_04_emissive.png"
+  },
+  {
+    "resource": "LUM-T11-B-05",
+    "state": "powered",
+    "points": [
+      [
+        15,
+        46
+      ]
+    ],
+    "color": "#ddae44",
+    "intensity": 0.3,
+    "radius": 24,
+    "mask": "art/lumen/LUM-T11/emissive/LUM-T11-B/lumen_access_mechanisms_11b_05_emissive.png"
+  },
+  {
+    "resource": "LUM-T11-B-06",
+    "state": "powered",
+    "points": [
+      [
+        18,
+        19
+      ]
+    ],
+    "color": "#36d7da",
+    "intensity": 0.3,
+    "radius": 24,
+    "mask": "art/lumen/LUM-T11/emissive/LUM-T11-B/lumen_access_mechanisms_11b_06_emissive.png"
+  },
+  {
+    "resource": "LUM-T11-B-07",
+    "state": "powered",
+    "points": [
+      [
+        15,
+        26
+      ]
+    ],
+    "color": "#b8eff0",
+    "intensity": 0.3,
+    "radius": 24,
+    "mask": "art/lumen/LUM-T11/emissive/LUM-T11-B/lumen_access_mechanisms_11b_07_emissive.png"
+  },
+  {
+    "resource": "LUM-T11-B-08",
+    "state": "powered",
+    "points": [
+      [
+        15,
+        19
+      ]
+    ],
+    "color": "#36d7da",
+    "intensity": 0.3,
+    "radius": 24,
+    "mask": "art/lumen/LUM-T11/emissive/LUM-T11-B/lumen_access_mechanisms_11b_08_emissive.png"
+  },
+  {
+    "resource": "LUM-T11-B-09",
+    "state": "powered",
+    "points": [
+      [
+        15,
+        19
+      ]
+    ],
+    "color": "#e44d9b",
+    "intensity": 0.3,
+    "radius": 24,
+    "mask": "art/lumen/LUM-T11/emissive/LUM-T11-B/lumen_access_mechanisms_11b_09_emissive.png"
+  },
+  {
+    "resource": "LUM-T11-B-10",
+    "state": "powered",
+    "points": [
+      [
+        15,
+        46
+      ]
+    ],
+    "color": "#ddae44",
+    "intensity": 0.3,
+    "radius": 24,
+    "mask": "art/lumen/LUM-T11/emissive/LUM-T11-B/lumen_access_mechanisms_11b_10_emissive.png"
+  },
+  {
+    "resource": "LUM-T11-B-11",
+    "state": "powered",
+    "points": [
+      [
+        15,
+        19
+      ]
+    ],
+    "color": "#36d7da",
+    "intensity": 0.3,
+    "radius": 24,
+    "mask": "art/lumen/LUM-T11/emissive/LUM-T11-B/lumen_access_mechanisms_11b_11_emissive.png"
+  },
+  {
+    "resource": "LUM-T11-B-12",
+    "state": "powered",
+    "points": [
+      [
+        15,
+        46
+      ]
+    ],
+    "color": "#ddae44",
+    "intensity": 0.3,
+    "radius": 24,
+    "mask": "art/lumen/LUM-T11/emissive/LUM-T11-B/lumen_access_mechanisms_11b_12_emissive.png"
+  },
+  {
+    "resource": "LUM-T11-B-13",
+    "state": "powered",
+    "points": [
+      [
+        15,
+        46
+      ]
+    ],
+    "color": "#ddae44",
+    "intensity": 0.3,
+    "radius": 24,
+    "mask": "art/lumen/LUM-T11/emissive/LUM-T11-B/lumen_access_mechanisms_11b_13_emissive.png"
+  },
+  {
+    "resource": "LUM-T11-B-14",
+    "state": "powered",
+    "points": [
+      [
+        15,
+        46
+      ]
+    ],
+    "color": "#ddae44",
+    "intensity": 0.3,
+    "radius": 24,
+    "mask": "art/lumen/LUM-T11/emissive/LUM-T11-B/lumen_access_mechanisms_11b_14_emissive.png"
+  },
+  {
+    "resource": "LUM-T11-B-15",
+    "state": "powered",
+    "points": [
+      [
+        15,
+        46
+      ]
+    ],
+    "color": "#c95966",
+    "intensity": 0.3,
+    "radius": 24,
+    "mask": "art/lumen/LUM-T11/emissive/LUM-T11-B/lumen_access_mechanisms_11b_15_emissive.png"
+  },
+  {
+    "resource": "LUM-T11-C-00",
+    "state": "powered",
+    "points": [
+      [
+        9,
+        15
+      ]
+    ],
+    "color": "#36d7da",
+    "intensity": 0.3,
+    "radius": 24,
+    "mask": "art/lumen/LUM-T11/emissive/LUM-T11-C/lumen_collectibles_11c_00_emissive.png"
+  },
+  {
+    "resource": "LUM-T11-C-01",
+    "state": "powered",
+    "points": [
+      [
+        15,
+        22
+      ]
+    ],
+    "color": "#b8eff0",
+    "intensity": 0.3,
+    "radius": 24,
+    "mask": "art/lumen/LUM-T11/emissive/LUM-T11-C/lumen_collectibles_11c_01_emissive.png"
+  },
+  {
+    "resource": "LUM-T11-C-02",
+    "state": "powered",
+    "points": [
+      [
+        9,
+        15
+      ]
+    ],
+    "color": "#36d7da",
+    "intensity": 0.3,
+    "radius": 24,
+    "mask": "art/lumen/LUM-T11/emissive/LUM-T11-C/lumen_collectibles_11c_02_emissive.png"
+  },
+  {
+    "resource": "LUM-T11-C-03",
+    "state": "powered",
+    "points": [
+      [
+        15,
+        22
+      ]
+    ],
+    "color": "#b8eff0",
+    "intensity": 0.3,
+    "radius": 24,
+    "mask": "art/lumen/LUM-T11/emissive/LUM-T11-C/lumen_collectibles_11c_03_emissive.png"
+  },
+  {
+    "resource": "LUM-T11-C-04",
+    "state": "powered",
+    "points": [
+      [
+        15,
+        20
+      ]
+    ],
+    "color": "#b8eff0",
+    "intensity": 0.3,
+    "radius": 24,
+    "mask": "art/lumen/LUM-T11/emissive/LUM-T11-C/lumen_collectibles_11c_04_emissive.png"
+  },
+  {
+    "resource": "LUM-T11-C-05",
+    "state": "powered",
+    "points": [
+      [
+        15,
+        20
+      ]
+    ],
+    "color": "#b8eff0",
+    "intensity": 0.3,
+    "radius": 24,
+    "mask": "art/lumen/LUM-T11/emissive/LUM-T11-C/lumen_collectibles_11c_05_emissive.png"
+  },
+  {
+    "resource": "LUM-T11-C-06",
+    "state": "powered",
+    "points": [
+      [
+        15,
+        20
+      ]
+    ],
+    "color": "#b8eff0",
+    "intensity": 0.3,
+    "radius": 24,
+    "mask": "art/lumen/LUM-T11/emissive/LUM-T11-C/lumen_collectibles_11c_06_emissive.png"
+  },
+  {
+    "resource": "LUM-T11-C-07",
+    "state": "powered",
+    "points": [
+      [
+        13,
+        14
+      ]
+    ],
+    "color": "#e44d9b",
+    "intensity": 0.3,
+    "radius": 24,
+    "mask": "art/lumen/LUM-T11/emissive/LUM-T11-C/lumen_collectibles_11c_07_emissive.png"
+  },
+  {
+    "resource": "LUM-T11-C-08",
+    "state": "powered",
+    "points": [
+      [
+        15,
+        16
+      ]
+    ],
+    "color": "#b8eff0",
+    "intensity": 0.3,
+    "radius": 24,
+    "mask": "art/lumen/LUM-T11/emissive/LUM-T11-C/lumen_collectibles_11c_08_emissive.png"
+  },
+  {
+    "resource": "LUM-T11-C-09",
+    "state": "powered",
+    "points": [
+      [
+        15,
+        22
+      ]
+    ],
+    "color": "#f4d35e",
+    "intensity": 0.3,
+    "radius": 24,
+    "mask": "art/lumen/LUM-T11/emissive/LUM-T11-C/lumen_collectibles_11c_09_emissive.png"
+  },
+  {
+    "resource": "LUM-T11-C-10",
+    "state": "powered",
+    "points": [
+      [
+        13,
+        14
+      ]
+    ],
+    "color": "#36d7da",
+    "intensity": 0.3,
+    "radius": 24,
+    "mask": "art/lumen/LUM-T11/emissive/LUM-T11-C/lumen_collectibles_11c_10_emissive.png"
+  },
+  {
+    "resource": "LUM-T11-C-11",
+    "state": "powered",
+    "points": [
+      [
+        15,
+        22
+      ]
+    ],
+    "color": "#b8eff0",
+    "intensity": 0.3,
+    "radius": 24,
+    "mask": "art/lumen/LUM-T11/emissive/LUM-T11-C/lumen_collectibles_11c_11_emissive.png"
+  },
+  {
+    "resource": "LUM-T11-C-12",
+    "state": "powered",
+    "points": [
+      [
+        9,
+        15
+      ]
+    ],
+    "color": "#84ba83",
+    "intensity": 0.3,
+    "radius": 24,
+    "mask": "art/lumen/LUM-T11/emissive/LUM-T11-C/lumen_collectibles_11c_12_emissive.png"
+  },
+  {
+    "resource": "LUM-T11-C-13",
+    "state": "powered",
+    "points": [
+      [
+        9,
+        7
+      ]
+    ],
+    "color": "#b8eff0",
+    "intensity": 0.3,
+    "radius": 24,
+    "mask": "art/lumen/LUM-T11/emissive/LUM-T11-C/lumen_collectibles_11c_13_emissive.png"
+  },
+  {
+    "resource": "LUM-T11-C-14",
+    "state": "powered",
+    "points": [
+      [
+        15,
+        16
+      ]
+    ],
+    "color": "#36d7da",
+    "intensity": 0.3,
+    "radius": 24,
+    "mask": "art/lumen/LUM-T11/emissive/LUM-T11-C/lumen_collectibles_11c_14_emissive.png"
+  },
+  {
+    "resource": "LUM-T11-C-15",
+    "state": "powered",
+    "points": [
+      [
+        13,
+        14
+      ]
+    ],
+    "color": "#e44d9b",
+    "intensity": 0.3,
+    "radius": 24,
+    "mask": "art/lumen/LUM-T11/emissive/LUM-T11-C/lumen_collectibles_11c_15_emissive.png"
+  },
+  {
+    "resource": "LUM-T11-D-00",
+    "state": "powered",
+    "points": [
+      [
+        26,
+        51
+      ]
+    ],
+    "color": "#36d7da",
+    "intensity": 0.3,
+    "radius": 40,
+    "mask": "art/lumen/LUM-T11/emissive/LUM-T11-D/lumen_interactive_stations_11d_00_emissive.png"
+  },
+  {
+    "resource": "LUM-T11-D-00",
+    "state": "activated",
+    "points": [
+      [
+        26,
+        51
+      ]
+    ],
+    "color": "#84ba83",
+    "intensity": 0.3,
+    "radius": 40,
+    "mask": "art/lumen/LUM-T11/emissive/LUM-T11-D/lumen_interactive_stations_11d_00_activated_emissive.png"
+  },
+  {
+    "resource": "LUM-T11-D-01",
+    "state": "powered",
+    "points": [
+      [
+        24,
+        22
+      ]
+    ],
+    "color": "#36d7da",
+    "intensity": 0.3,
+    "radius": 40,
+    "mask": "art/lumen/LUM-T11/emissive/LUM-T11-D/lumen_interactive_stations_11d_01_emissive.png"
+  },
+  {
+    "resource": "LUM-T11-D-02",
+    "state": "powered",
+    "points": [
+      [
+        31,
+        50
+      ]
+    ],
+    "color": "#b8eff0",
+    "intensity": 0.3,
+    "radius": 40,
+    "mask": "art/lumen/LUM-T11/emissive/LUM-T11-D/lumen_interactive_stations_11d_02_emissive.png"
+  },
+  {
+    "resource": "LUM-T11-D-03",
+    "state": "powered",
+    "points": [
+      [
+        30,
+        32
+      ]
+    ],
+    "color": "#36d7da",
+    "intensity": 0.3,
+    "radius": 40,
+    "mask": "art/lumen/LUM-T11/emissive/LUM-T11-D/lumen_interactive_stations_11d_03_emissive.png"
+  },
+  {
+    "resource": "LUM-T11-D-04",
+    "state": "powered",
+    "points": [
+      [
+        32,
+        22
+      ]
+    ],
+    "color": "#36d7da",
+    "intensity": 0.3,
+    "radius": 40,
+    "mask": "art/lumen/LUM-T11/emissive/LUM-T11-D/lumen_interactive_stations_11d_04_emissive.png"
+  },
+  {
+    "resource": "LUM-T11-D-05",
+    "state": "powered",
+    "points": [
+      [
+        31,
+        50
+      ]
+    ],
+    "color": "#f4b4d4",
+    "intensity": 0.3,
+    "radius": 40,
+    "mask": "art/lumen/LUM-T11/emissive/LUM-T11-D/lumen_interactive_stations_11d_05_emissive.png"
+  },
+  {
+    "resource": "LUM-T11-D-06",
+    "state": "powered",
+    "points": [
+      [
+        39,
+        47
+      ]
+    ],
+    "color": "#36d7da",
+    "intensity": 0.3,
+    "radius": 40,
+    "mask": "art/lumen/LUM-T11/emissive/LUM-T11-D/lumen_interactive_stations_11d_06_emissive.png"
+  },
+  {
+    "resource": "LUM-T11-D-07",
+    "state": "powered",
+    "points": [
+      [
+        45,
+        49
+      ]
+    ],
+    "color": "#c95966",
+    "intensity": 0.3,
+    "radius": 40,
+    "mask": "art/lumen/LUM-T11/emissive/LUM-T11-D/lumen_interactive_stations_11d_07_emissive.png"
+  },
+  {
+    "resource": "LUM-INT-01",
+    "state": "powered",
+    "points": [
+      [
+        12,
+        18
+      ]
+    ],
+    "color": "#c95966",
+    "intensity": 0.45,
+    "radius": 40,
+    "mask": "art/lumen/LUM-T11/emissive/LUM-T11-E/lumen_int_01_emissive.png"
+  },
+  {
+    "resource": "LUM-INT-01",
+    "state": "emp-affected",
+    "points": [
+      [
+        12,
+        18
+      ]
+    ],
+    "color": "#ddae44",
+    "intensity": 0.3,
+    "radius": 40,
+    "mask": "art/lumen/LUM-T11/emissive/LUM-T11-E/lumen_int_01_emp-affected_emissive.png"
+  },
+  {
+    "resource": "LUM-INT-01",
+    "state": "open",
+    "points": [
+      [
+        12,
+        18
+      ]
+    ],
+    "color": "#84ba83",
+    "intensity": 0.3,
+    "radius": 40,
+    "mask": "art/lumen/LUM-T11/emissive/LUM-T11-E/lumen_int_01_open_emissive.png"
+  },
+  {
+    "resource": "LUM-INT-02",
+    "state": "powered",
+    "points": [
+      [
+        19,
+        26
+      ]
+    ],
+    "color": "#36d7da",
+    "intensity": 0.45,
+    "radius": 40,
+    "mask": "art/lumen/LUM-T11/emissive/LUM-T11-E/lumen_int_02_emissive.png"
+  },
+  {
+    "resource": "LUM-INT-02",
+    "state": "interrupted",
+    "points": [
+      [
+        19,
+        26
+      ]
+    ],
+    "color": "#ddae44",
+    "intensity": 0.3,
+    "radius": 40,
+    "mask": "art/lumen/LUM-T11/emissive/LUM-T11-E/lumen_int_02_interrupted_emissive.png"
+  },
+  {
+    "resource": "LUM-INT-02",
+    "state": "active",
+    "points": [
+      [
+        47,
+        20
+      ]
+    ],
+    "color": "#b8eff0",
+    "intensity": 0.3,
+    "radius": 40,
+    "mask": "art/lumen/LUM-T11/emissive/LUM-T11-E/lumen_int_02_active_emissive.png"
+  },
+  {
+    "resource": "LUM-INT-03",
+    "state": "powered",
+    "points": [
+      [
+        31,
+        67
+      ]
+    ],
+    "color": "#b8eff0",
+    "intensity": 0.45,
+    "radius": 40,
+    "mask": "art/lumen/LUM-T11/emissive/LUM-T11-E/lumen_int_03_emissive.png"
+  },
+  {
+    "resource": "LUM-INT-03",
+    "state": "processing",
+    "points": [
+      [
+        31,
+        67
+      ]
+    ],
+    "color": "#ddae44",
+    "intensity": 0.3,
+    "radius": 40,
+    "mask": "art/lumen/LUM-T11/emissive/LUM-T11-E/lumen_int_03_processing_emissive.png"
+  },
+  {
+    "resource": "LUM-INT-03",
+    "state": "success",
+    "points": [
+      [
+        31,
+        67
+      ]
+    ],
+    "color": "#84ba83",
+    "intensity": 0.3,
+    "radius": 40,
+    "mask": "art/lumen/LUM-T11/emissive/LUM-T11-E/lumen_int_03_success_emissive.png"
+  },
+  {
+    "resource": "LUM-INT-03",
+    "state": "failure",
+    "points": [
+      [
+        31,
+        67
+      ]
+    ],
+    "color": "#c95966",
+    "intensity": 0.3,
+    "radius": 40,
+    "mask": "art/lumen/LUM-T11/emissive/LUM-T11-E/lumen_int_03_failure_emissive.png"
+  },
+  {
+    "resource": "LUM-INT-04",
+    "state": "powered",
+    "points": [
+      [
+        47,
+        43
+      ]
+    ],
+    "color": "#36d7da",
+    "intensity": 0.45,
+    "radius": 40,
+    "mask": "art/lumen/LUM-T11/emissive/LUM-T11-E/lumen_int_04_emissive.png"
+  },
+  {
+    "resource": "LUM-INT-05",
+    "state": "powered",
+    "points": [
+      [
+        18,
+        72
+      ]
+    ],
+    "color": "#36d7da",
+    "intensity": 0.45,
+    "radius": 40,
+    "mask": "art/lumen/LUM-T11/emissive/LUM-T11-E/lumen_int_05_emissive.png"
+  },
+  {
+    "resource": "LUM-INT-05",
+    "state": "locked",
+    "points": [
+      [
+        47,
+        21
+      ]
+    ],
+    "color": "#c95966",
+    "intensity": 0.3,
+    "radius": 40,
+    "mask": "art/lumen/LUM-T11/emissive/LUM-T11-E/lumen_int_05_locked_emissive.png"
+  },
+  {
+    "resource": "LUM-INT-05",
+    "state": "active",
+    "points": [
+      [
+        18,
+        72
+      ]
+    ],
+    "color": "#84ba83",
+    "intensity": 0.3,
+    "radius": 40,
+    "mask": "art/lumen/LUM-T11/emissive/LUM-T11-E/lumen_int_05_active_emissive.png"
+  },
+  {
+    "resource": "LUM-INT-06",
+    "state": "powered",
+    "points": [
+      [
+        31,
+        51
+      ]
+    ],
+    "color": "#b8eff0",
+    "intensity": 0.45,
+    "radius": 40,
+    "mask": "art/lumen/LUM-T11/emissive/LUM-T11-E/lumen_int_06_emissive.png"
+  },
+  {
+    "resource": "LUM-INT-06",
+    "state": "used",
+    "points": [
+      [
+        31,
+        52
+      ]
+    ],
+    "color": "#84ba83",
+    "intensity": 0.3,
+    "radius": 40,
+    "mask": "art/lumen/LUM-T11/emissive/LUM-T11-E/lumen_int_06_used_emissive.png"
+  }
+]

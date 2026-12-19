@@ -31,7 +31,7 @@ def main():
                 dest.mkdir()
                 for name,data in shots:(dest/(name+'.png')).write_bytes(base64.b64decode(data,validate=True))
                 print('CAPTURAS CANVAS',dest)
-            if '7 passaram; 0 falharam.' not in output or output.count('PASS ')!=7:
+            if '8 passaram; 0 falharam.' not in output or output.count('PASS ')!=8:
                 raise RuntimeError('Ensaio incompleto ou reprovado; capturas disponíveis foram preservadas')
 
 if __name__=='__main__':main()

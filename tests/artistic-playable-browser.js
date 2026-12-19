@@ -23,7 +23,7 @@
  function fresh(r){r.api.start(true);for(let i=0;i<5;i++)r.api.nextDialogue();return r.api.game}
  const a=await runtime(artHtml),o=await runtime(officialHtml);
  await test('duas páginas carregam mapas distintos e mantêm física idêntica',()=>{
-  check(a.doc.querySelector('#save-state').textContent==='SISTEMA PRONTO','artístico');check(o.doc.querySelector('#save-state').textContent==='SISTEMA PRONTO','oficial');
+  check(a.doc.querySelector('#save-state').textContent==='SISTEMA PRONTO','artístico: '+a.doc.querySelector('#title-overlay .sub').textContent);check(o.doc.querySelector('#save-state').textContent==='SISTEMA PRONTO','oficial');
   check(a.doc.querySelector('#continue-game').disabled&&o.doc.querySelector('#continue-game').disabled,'save ausente');
   check(a.api.map.graphicLayers[0].tiles[12][10]!==o.api.map.graphicLayers[0].tiles[12][10],'terrain igual');
   check(equal(a.api.map.collision,o.api.map.collision),'máscara');
@@ -44,19 +44,29 @@
   memory.clear();
  });
  await test('campanha artística a pé, combate, PEM, laser, save e continuação',()=>{
-  const g=fresh(a),api=a.api;let frames=0;shot(a,'nova-partida');
+  const g=fresh(a),api=a.api;let frames=0;
+  const context=a.canvas.getContext('2d'),draw=context.drawImage,seen=new Map();
+  context.drawImage=function(image,...args){
+    if(image.src?.includes('/environment/'))seen.set(image.src.split('/').pop(),args[0]);
+    return draw.call(this,image,...args);
+  };
+  function verify(name,expected,offset){
+    seen.clear();shot(a,name);
+    check(seen.has(expected+'.png')&&(offset===undefined||seen.get(expected+'.png')===offset),name+' '+expected);
+  }
+  verify('nova-partida','lumen_t11_checkpoint_activation',0);
   function walk(axis,cell){const target=(cell+.5)*32,state=api.game,p=state.player,key=axis==='x'?'KeyD':'KeyS';
    const near=r=>state.enemies.some(e=>!e.dead&&Math.hypot(e.x-p.x,e.y-p.y)<r);
    api.pressed.add(key);try{for(let i=0;p[axis]<target-1.4&&i<500;i++){api.step(1/60);frames++;check(!api.collides(p.x,p.y),'colisão');if(near(70))api.attack();if((state.gateOpen||p.x<880)&&near(250))api.laser()}}finally{api.pressed.delete(key)}
    check(Math.abs(p[axis]-target)<1.5,'rota '+axis+cell);
   }
   function talk(speaker){api.interact();check(a.doc.querySelector('#speaker').textContent===speaker,'diálogo '+speaker);for(let i=0;i<4;i++)api.nextDialogue()}
-  walk('x',18);shot(a,'exploracao');api.interact();check(a.doc.querySelector('#speaker').textContent==='MAIA','Maia');shot(a,'maia');for(let i=0;i<4;i++)api.nextDialogue();check(g.phase===1,'fase 1');
-  walk('y',18);walk('x',33);check(g.dead.length&&g.player.laserAt>=0&&api.solidTile(34,18),'combate ou barreira');shot(a,'combate');
-  api.emp();shot(a,'pem');for(let i=0;i<100&&g.time-g.player.laserAt<1.5;i++)api.step(1/60);check(g.gateStun>g.time&&!g.gateOpen,'PEM');api.laser();check(g.phase===2&&g.gateOpen,'interruptor');shot(a,'portao-aberto');
-  walk('x',42);walk('y',30);walk('x',45);talk('REGISTRO 19-A');check(g.phase===3,'registro');
+  walk('x',18);verify('exploracao','lumen_t11_checkpoint_activation',256);api.interact();check(a.doc.querySelector('#speaker').textContent==='MAIA','Maia');shot(a,'maia');for(let i=0;i<4;i++)api.nextDialogue();check(g.phase===1,'fase 1');
+  walk('y',18);walk('x',33);check(g.dead.length&&g.player.laserAt>=0&&api.solidTile(34,18),'combate ou barreira');verify('combate','lumen_int_03_available');
+  api.emp();verify('pem','lumen_t11_terminal_processing',0);for(let i=0;i<100&&g.time-g.player.laserAt<1.5;i++)api.step(1/60);check(g.gateStun>g.time&&!g.gateOpen,'PEM');api.laser();check(g.phase===2&&g.gateOpen,'interruptor');verify('portao-aberto','lumen_int_03_success');
+  shot(a,'acesso-liberado');walk('x',42);walk('y',30);walk('x',45);talk('REGISTRO 19-A');check(g.phase===3,'registro');
   api.start(false);const resumed=api.game;check(resumed.phase===3&&resumed.archive&&resumed.gateOpen,'restauração');shot(a,'continuacao');
-  walk('y',35);walk('x',59);talk('ÍON');check(resumed.phase===4&&resumed.complete,'conclusão');shot(a,'conclusao');
+  walk('y',35);walk('x',59);talk('ÍON');check(resumed.phase===4&&resumed.complete,'conclusão');verify('conclusao','lumen_int_05_active');context.drawImage=draw;
   api.start(false);check(api.game.complete&&api.game.phase===4,'save final');
   check(frames===833,'quadros observados: '+frames);result.dataset.frames=frames;
  });
@@ -66,6 +76,35 @@
    check(r.api.game.phase===4&&r.api.game.complete&&r.api.game.gateOpen,'restauração após reinicialização');
    check(memory.get(artKey)===before,'save modificado na leitura');
   }finally{r.frame.remove()}
+ });
+ // Inspect device poses in a separate session, keeping the walked campaign intact.
+ await test('estados T11 no Canvas e passagem lateral',()=>{
+  const g=fresh(a),api=a.api,ctx=a.canvas.getContext('2d'),draw=ctx.drawImage;
+  const images=new Map();
+  ctx.drawImage=function(im,...args){images.set(im.src.split('/').pop(),args[0]);return draw.call(this,im,...args)};
+  function pose(x,y,name){
+    Object.assign(g.player,{x:x*32+16,y:y*32+16});g.ion.x=g.player.x+38;g.ion.y=g.player.y-44;
+    images.clear();shot(a,name);
+  }
+  try{
+    pose(57,36,'docas-bloqueadas');check(images.has('lumen_int_05_locked.png'),'sa?da bloqueada');
+    pose(24,28,'melhoria');check(images.has('lumen_t11_collectible_indicator.png'),'indicador');
+    api.interact();pose(24,28,'coleta');check(g.upgrades&&!images.has('lumen_t11_collectible_indicator.png'),'coleta');
+    g.phase=1;pose(32,19,'fechado');api.emp();
+    for(let n=0;n<9;n++)api.step(1/60);
+    pose(32,19,'processando');check(images.get('lumen_t11_terminal_processing.png')===64,'segundo quadro');
+    check(!api.solidTile(33,18)&&!api.solidTile(35,18)&&api.solidTile(34,18),'passagem fechada');
+    api.laser();pose(32,19,'liberado');check(!api.solidTile(34,18)&&api.solidTile(34,17)&&api.solidTile(34,19),'passagem aberta');
+    pose(44,31,'registro');pose(38,35,'sul');
+    const retry=fresh(a);
+    retry.phase=1;
+    Object.assign(retry.player,{x:32.5*32,y:18.5*32});
+    api.emp();
+    check(retry.gateStun>retry.time,'janela de PEM ausente');
+    for(let i=0;i<305;i++)api.step(1/60);
+    images.clear();api.render();
+    check(images.has('lumen_int_03_available.png')&&!images.has('lumen_t11_terminal_processing.png')&&api.solidTile(34,18),'fim do PEM');
+  }finally{ctx.drawImage=draw}
  });
  await test('mapa ampliado e marcador continuam dinâmicos',()=>{fresh(a);a.api.render();shot(a,'minimapa');a.api.game.mapOpen=true;shot(a,'mapa-ampliado');a.api.game.mapOpen=false;check(a.api.map.graphicLayers[0].tiles.flat().length===2816,'dimensões')});
  await test('medição preliminar comparativa do renderizador',()=>{

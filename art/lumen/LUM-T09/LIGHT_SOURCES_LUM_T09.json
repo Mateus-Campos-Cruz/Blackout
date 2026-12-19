@@ -1,0 +1,314 @@
+[
+  {
+    "id": "T09-C-00",
+    "xy": [
+      50,
+      49
+    ],
+    "cor": "#36D7DA",
+    "intensidade_sugerida": 0.3,
+    "raio_px_sugerido": 32,
+    "mascara": "emissive/LUM-T09-C/lumen_energy_equipment_09c_00_emissive.png",
+    "estado": "powered"
+  },
+  {
+    "id": "T09-C-01",
+    "xy": [
+      40,
+      31
+    ],
+    "cor": "#36D7DA",
+    "intensidade_sugerida": 0.3,
+    "raio_px_sugerido": 32,
+    "mascara": "emissive/LUM-T09-C/lumen_energy_equipment_09c_01_emissive.png",
+    "estado": "powered"
+  },
+  {
+    "id": "T09-C-02",
+    "xy": [
+      15,
+      29
+    ],
+    "cor": "#36D7DA",
+    "intensidade_sugerida": 0.3,
+    "raio_px_sugerido": 32,
+    "mascara": "emissive/LUM-T09-C/lumen_energy_equipment_09c_02_emissive.png",
+    "estado": "powered"
+  },
+  {
+    "id": "T09-C-02",
+    "xy": [
+      31,
+      29
+    ],
+    "cor": "#36D7DA",
+    "intensidade_sugerida": 0.3,
+    "raio_px_sugerido": 32,
+    "mascara": "emissive/LUM-T09-C/lumen_energy_equipment_09c_02_emissive.png",
+    "estado": "powered"
+  },
+  {
+    "id": "T09-C-02",
+    "xy": [
+      47,
+      29
+    ],
+    "cor": "#36D7DA",
+    "intensidade_sugerida": 0.3,
+    "raio_px_sugerido": 32,
+    "mascara": "emissive/LUM-T09-C/lumen_energy_equipment_09c_02_emissive.png",
+    "estado": "powered"
+  },
+  {
+    "id": "T09-C-03",
+    "xy": [
+      46,
+      27
+    ],
+    "cor": "#ddae44",
+    "intensidade_sugerida": 0.3,
+    "raio_px_sugerido": 32,
+    "mascara": "emissive/LUM-T09-C/lumen_energy_equipment_09c_03_emissive.png",
+    "estado": "powered"
+  },
+  {
+    "id": "T09-C-04",
+    "xy": [
+      23,
+      32
+    ],
+    "cor": "#36D7DA",
+    "intensidade_sugerida": 0.3,
+    "raio_px_sugerido": 32,
+    "mascara": "emissive/LUM-T09-C/lumen_energy_equipment_09c_04_emissive.png",
+    "estado": "powered"
+  },
+  {
+    "id": "T09-C-04",
+    "xy": [
+      39,
+      29
+    ],
+    "cor": "#36D7DA",
+    "intensidade_sugerida": 0.3,
+    "raio_px_sugerido": 32,
+    "mascara": "emissive/LUM-T09-C/lumen_energy_equipment_09c_04_emissive.png",
+    "estado": "powered"
+  },
+  {
+    "id": "T09-C-04",
+    "xy": [
+      39,
+      33
+    ],
+    "cor": "#ddae44",
+    "intensidade_sugerida": 0.3,
+    "raio_px_sugerido": 32,
+    "mascara": "emissive/LUM-T09-C/lumen_energy_equipment_09c_04_emissive.png",
+    "estado": "powered"
+  },
+  {
+    "id": "T09-C-05",
+    "xy": [
+      31,
+      18
+    ],
+    "cor": "#36D7DA",
+    "intensidade_sugerida": 0.3,
+    "raio_px_sugerido": 32,
+    "mascara": "emissive/LUM-T09-C/lumen_energy_equipment_09c_05_emissive.png",
+    "estado": "powered"
+  },
+  {
+    "id": "T09-C-06",
+    "xy": [
+      31,
+      37
+    ],
+    "cor": "#36D7DA",
+    "intensidade_sugerida": 0.3,
+    "raio_px_sugerido": 32,
+    "mascara": "emissive/LUM-T09-C/lumen_energy_equipment_09c_06_emissive.png",
+    "estado": "powered"
+  },
+  {
+    "id": "T09-C-07",
+    "xy": [
+      21,
+      20
+    ],
+    "cor": "#ddae44",
+    "intensidade_sugerida": 0.3,
+    "raio_px_sugerido": 32,
+    "mascara": "emissive/LUM-T09-C/lumen_energy_equipment_09c_07_emissive.png",
+    "estado": "powered"
+  },
+  {
+    "id": "T09-C-07",
+    "xy": [
+      42,
+      20
+    ],
+    "cor": "#36D7DA",
+    "intensidade_sugerida": 0.3,
+    "raio_px_sugerido": 32,
+    "mascara": "emissive/LUM-T09-C/lumen_energy_equipment_09c_07_emissive.png",
+    "estado": "powered"
+  },
+  {
+    "id": "T09-C-08",
+    "xy": [
+      49,
+      25
+    ],
+    "cor": "#36D7DA",
+    "intensidade_sugerida": 0.3,
+    "raio_px_sugerido": 32,
+    "mascara": "emissive/LUM-T09-C/lumen_energy_equipment_09c_08_emissive.png",
+    "estado": "powered"
+  },
+  {
+    "id": "T09-C-09",
+    "xy": [
+      37,
+      18
+    ],
+    "cor": "#ddae44",
+    "intensidade_sugerida": 0.3,
+    "raio_px_sugerido": 32,
+    "mascara": "emissive/LUM-T09-C/lumen_energy_equipment_09c_09_emissive.png",
+    "estado": "powered"
+  },
+  {
+    "id": "T09-C-10",
+    "xy": [
+      46,
+      49
+    ],
+    "cor": "#36D7DA",
+    "intensidade_sugerida": 0.3,
+    "raio_px_sugerido": 32,
+    "mascara": "emissive/LUM-T09-C/lumen_energy_equipment_09c_10_emissive.png",
+    "estado": "powered"
+  },
+  {
+    "id": "T09-C-12",
+    "xy": [
+      24,
+      22
+    ],
+    "cor": "#36D7DA",
+    "intensidade_sugerida": 0.3,
+    "raio_px_sugerido": 32,
+    "mascara": "emissive/LUM-T09-C/lumen_energy_equipment_09c_12_emissive.png",
+    "estado": "powered"
+  },
+  {
+    "id": "T09-C-14",
+    "xy": [
+      17,
+      31
+    ],
+    "cor": "#36D7DA",
+    "intensidade_sugerida": 0.3,
+    "raio_px_sugerido": 32,
+    "mascara": "emissive/LUM-T09-C/lumen_energy_equipment_09c_14_emissive.png",
+    "estado": "powered"
+  },
+  {
+    "id": "T09-C-14",
+    "xy": [
+      31,
+      31
+    ],
+    "cor": "#36D7DA",
+    "intensidade_sugerida": 0.3,
+    "raio_px_sugerido": 32,
+    "mascara": "emissive/LUM-T09-C/lumen_energy_equipment_09c_14_emissive.png",
+    "estado": "powered"
+  },
+  {
+    "id": "T09-C-14",
+    "xy": [
+      45,
+      31
+    ],
+    "cor": "#36D7DA",
+    "intensidade_sugerida": 0.3,
+    "raio_px_sugerido": 32,
+    "mascara": "emissive/LUM-T09-C/lumen_energy_equipment_09c_14_emissive.png",
+    "estado": "powered"
+  },
+  {
+    "id": "LUM-IND-01",
+    "xy": [
+      75,
+      41
+    ],
+    "cor": "#36D7DA",
+    "intensidade_sugerida": 0.4,
+    "raio_px_sugerido": 48,
+    "mascara": "emissive/LUM-T09-E/lumen_ind_01_emissive.png",
+    "estado": "powered"
+  },
+  {
+    "id": "LUM-IND-02",
+    "xy": [
+      25,
+      29
+    ],
+    "cor": "#36D7DA",
+    "intensidade_sugerida": 0.4,
+    "raio_px_sugerido": 48,
+    "mascara": "emissive/LUM-T09-E/lumen_ind_02_emissive.png",
+    "estado": "powered"
+  },
+  {
+    "id": "LUM-IND-02",
+    "xy": [
+      63,
+      29
+    ],
+    "cor": "#36D7DA",
+    "intensidade_sugerida": 0.4,
+    "raio_px_sugerido": 48,
+    "mascara": "emissive/LUM-T09-E/lumen_ind_02_emissive.png",
+    "estado": "powered"
+  },
+  {
+    "id": "LUM-IND-02",
+    "xy": [
+      101,
+      29
+    ],
+    "cor": "#36D7DA",
+    "intensidade_sugerida": 0.4,
+    "raio_px_sugerido": 48,
+    "mascara": "emissive/LUM-T09-E/lumen_ind_02_emissive.png",
+    "estado": "powered"
+  },
+  {
+    "id": "LUM-IND-04",
+    "xy": [
+      47,
+      68
+    ],
+    "cor": "#e44d59",
+    "intensidade_sugerida": 0.4,
+    "raio_px_sugerido": 48,
+    "mascara": "emissive/LUM-T09-E/lumen_ind_04_emissive.png",
+    "estado": "powered"
+  },
+  {
+    "id": "LUM-IND-04",
+    "xy": [
+      47,
+      11
+    ],
+    "cor": "#e44d59",
+    "intensidade_sugerida": 0.4,
+    "raio_px_sugerido": 48,
+    "mascara": "emissive/LUM-T09-E/lumen_ind_04_emissive.png",
+    "estado": "powered"
+  }
+]

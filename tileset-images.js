@@ -52,7 +52,7 @@
           expected.search || expected.hash || /%|\\\\/.test(expected.pathname))
           throw Error('Imagem fora do diretório autorizado.');
         const {tilewidth:tw,tileheight:th,tilecount:n,columns:c,imagewidth:w,imageheight:h}=item;
-        if(tw!==32||th!==32||!Number.isSafeInteger(n)||n<1||!Number.isSafeInteger(c)||c<1||c>n||
+        if(!((tw===32&&(th===32||(item.id==='lumen_urban_tall_07c'&&th===64)))||(item.id==='lumen_urban_trees_10c'&&tw===64&&th===96))||!Number.isSafeInteger(n)||n<1||!Number.isSafeInteger(c)||c<1||c>n||
           !Number.isSafeInteger(w)||!Number.isSafeInteger(h)||w!==c*tw||h!==Math.ceil(n/c)*th||
           item.margin!==0||item.spacing!==0)throw Error('Dimensões do descritor inválidas: '+item.id);
         graphics.push(item);

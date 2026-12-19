@@ -5,7 +5,8 @@ const window={BlackoutCollision:require('../collision.js'),BlackoutTiledEntities
 const adapter=path.join(__dirname,'../map-adapter.js');
 vm.runInNewContext(fs.readFileSync(adapter,'utf8'),{window,URL},{filename:adapter});
 const allowed=new Set(['lumen.tsj','collision.tsj','tilesets/experimental_a.tsj','tilesets/experimental_b.tsj',
- 'tilesets/lumen/lumen_terrain_01.tsj','tilesets/lumen/lumen_terrain_02.tsj','tilesets/lumen/lumen_terrain_02_completion.tsj','tilesets/lumen/lumen_facades_03.tsj','tilesets/lumen/lumen_openings_04.tsj','tilesets/lumen/lumen_roofs_05.tsj','tilesets/lumen/lumen_building_extras_06.tsj','tilesets/lumen/lumen_urban_props_07a.tsj','tilesets/lumen/lumen_urban_equipment_07b.tsj','tilesets/lumen/lumen_urban_tall_07c.tsj']);
+ 'tilesets/lumen/lumen_terrain_01.tsj','tilesets/lumen/lumen_terrain_02.tsj','tilesets/lumen/lumen_terrain_02_completion.tsj','tilesets/lumen/lumen_facades_03.tsj','tilesets/lumen/lumen_openings_04.tsj','tilesets/lumen/lumen_roofs_05.tsj','tilesets/lumen/lumen_building_extras_06.tsj','tilesets/lumen/lumen_urban_props_07a.tsj','tilesets/lumen/lumen_urban_equipment_07b.tsj','tilesets/lumen/lumen_urban_tall_07c.tsj','tilesets/lumen/lumen_signage_08b.tsj','tilesets/lumen/lumen_neon_08c.tsj','tilesets/lumen/lumen_interactive_terminals_11a.tsj','tilesets/lumen/lumen_collectibles_11c.tsj','tilesets/lumen/lumen_signs_08a.tsj']);
+for(const id of ['lumen_industrial_pipes_09a','lumen_industrial_fences_09b','lumen_ground_vegetation_10a','lumen_urban_plants_10b','lumen_invasive_vegetation_10d','lumen_energy_equipment_09c','lumen_urban_trees_10c'])allowed.add('tilesets/lumen/'+id+'.tsj');
 const crcTable=Array.from({length:256},(_,n)=>{for(let k=0;k<8;k++)n=n&1?0xedb88320^(n>>>1):n>>>1;return n>>>0});
 function crc32(bytes){let c=0xffffffff;for(const b of bytes)c=crcTable[(c^b)&255]^(c>>>8);return (c^0xffffffff)>>>0}
 function validatePng(bytes,d,name){

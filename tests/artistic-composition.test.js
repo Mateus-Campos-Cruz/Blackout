@@ -33,9 +33,9 @@ test('inventário permanente por identidade e índice local',async()=>{
  const art=Object.fromEntries(Object.entries(inventory).filter(([k])=>/^(terrain|details)\/lumen_terrain_/.test(k)));
  const flat={};for(const [l,tilesets] of Object.entries(expected))for(const [id,entries] of Object.entries(tilesets))for(const [i,n] of Object.entries(entries))flat[`${l}/${id}/${i}`]=n;
  assert.deepEqual(art,flat);assert.equal(Object.values(flat).reduce((a,b)=>a+b,0),1631);
- assert.equal(layer(raw,'terrain').data.filter((g,i)=>g!==layer(original,'terrain').data[i]).length,1598);
+ assert.equal(layer(raw,'terrain').data.filter((g,i)=>g!==layer(original,'terrain').data[i]).length,1919);
  assert.equal(layer(previous,'details').data.filter(Boolean).length,33);
- const groups=layer(raw,'Entities').objects.filter(o=>o.type==='building');for(let i=0;i<2816;i++){const x=i%64,y=Math.floor(i/64);if(!groups.some(o=>x>=o.x/32&&x<(o.x+o.width)/32&&y>=o.y/32&&y<(o.y+o.height)/32))assert.equal(layer(raw,'details').data[i],layer(previous,'details').data[i]);}
+ const groups=layer(raw,'Entities').objects.filter(o=>o.type==='building');for(let i=0;i<2816;i++){const x=i%64,y=Math.floor(i/64),now=layer(raw,'details').data[i],old=layer(previous,'details').data[i];if(!groups.some(o=>x>=o.x/32&&x<(o.x+o.width)/32&&y>=o.y/32&&y<(o.y+o.height)/32)){if(old===0&&now>=248&&now<392)continue;assert.equal(now,old);}}
 });
 
 test('atlas PNG e TSJ permanecem idênticos à referência auditada',()=>{
@@ -54,7 +54,12 @@ test('física e elementos históricos fora de rua e pavimento permanecem intacto
  assert.equal(hash(path.join(world,'lumen_map.json')),'72e1e9960050d6533f90d1ed5e720b257bc0a67aaef416ba93e8844bb86e8984');
  assert.deepEqual(layer(raw,'Collision'),layer(original,'Collision'));
  assert.deepEqual(counts(layer(raw,'Collision').data),{'0':1709,'15':1107});
- for(let i=0;i<b.length;i++)if(![1,2,13].includes(b[i]))assert.equal(a[i],b[i],`célula ${i%64},${Math.floor(i/64)}`);
+ let surfaces=0;
+ for(let i=0;i<b.length;i++)if(![1,2,13].includes(b[i])){
+  if(a[i]!==b[i]&&[3,4].includes(b[i])){assert(layer(raw,'Collision').data[i]);assert.equal(layer(raw,'structures').data[i],0);assert((a[i]>=56&&a[i]<72)||(a[i]>=88&&a[i]<100));surfaces++;}
+  else assert.equal(a[i],b[i],`célula ${i%64},${Math.floor(i/64)}`);
+ }
+ assert.equal(surfaces,321);
  assert.deepEqual(layer(raw,'foreground'),layer(original,'foreground'));
  assertStructureMetadata(layer(raw,'structures'),layer(original,'structures'));
  const structures=layer(raw,'structures').data, originalStructures=layer(previous,'structures').data,groups=layer(raw,'Entities').objects.filter(o=>o.type==='building');

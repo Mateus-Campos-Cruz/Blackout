@@ -1,0 +1,14 @@
+{
+  "type": "tileset",
+  "version": "1.10",
+  "name": "lumen_signs_08a",
+  "tilewidth": 32,
+  "tileheight": 32,
+  "tilecount": 32,
+  "columns": 8,
+  "margin": 0,
+  "spacing": 0,
+  "image": "lumen_signs_08a.png",
+  "imagewidth": 256,
+  "imageheight": 128
+}

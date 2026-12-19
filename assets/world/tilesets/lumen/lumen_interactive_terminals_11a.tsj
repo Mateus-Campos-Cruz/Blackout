@@ -1,0 +1,14 @@
+{
+  "type": "tileset",
+  "version": "1.10",
+  "name": "lumen_interactive_terminals_11a",
+  "tilewidth": 32,
+  "tileheight": 32,
+  "tilecount": 16,
+  "columns": 4,
+  "margin": 0,
+  "spacing": 0,
+  "image": "lumen_interactive_terminals_11a.png",
+  "imagewidth": 128,
+  "imageheight": 128
+}

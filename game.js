@@ -14,6 +14,32 @@ const allSpritePaths=[];
 for(let d of dirs){allSpritePaths.push(spriteKey('mateus',d,'idle'));for(let a of ['walk','attack','dodge','pem'])for(let i=0;i<4;i++)allSpritePaths.push(spriteKey('mateus',d,a,i));}
 for(let i=0;i<8;i++)for(let a of ['hover','laser','scan'])allSpritePaths.push(`assets/sprites/ion_${a}_${i}.png`);
 for(let ch of ['drone','dog','humanoid'])for(let i=0;i<5;i++)allSpritePaths.push(`assets/sprites/${ch}_${i}.png`);
+const collectibleIndicator='assets/sprites/environment/lumen_t11_collectible_indicator.png';
+const switchImages=Object.freeze(Object.fromEntries(['powered','available','activated'].map(state=>[state,`assets/sprites/environment/lumen_interactive_terminals_11a_04_${state}.png`])));
+// Native T11 frames, anchors and timing from ANIMATIONS / INTERACTION_STATES.
+const devices={
+  checkpoint:['lumen_t11_checkpoint_activation',64,64,32,61,5,120],
+  processing:['lumen_t11_terminal_processing',64,96,32,92,4,120],
+  ready:['lumen_int_03_available',64,96,32,92],
+  success:['lumen_int_03_success',64,96,32,92],
+  locked:['lumen_int_05_locked',96,96,48,91],
+  active:['lumen_int_05_active',96,96,48,91]
+};
+const devicePath=name=>'assets/sprites/environment/'+name+'.png';
+if(ARTISTIC)allSpritePaths.push(collectibleIndicator,...Object.values(switchImages),
+  ...Object.values(devices).map(([name])=>devicePath(name)));
+function drawDevice(key,x,base,elapsed=0){
+  const [name,w,h,ax,ay,count=1,ms=1]=devices[key];
+  const step=Math.max(0,Math.floor(elapsed*1000/ms));
+  const frame=key==='processing'?step%count:Math.min(step,count-1);
+  // A player behind a tall station must remain visible on walkable cells.
+  const player=game.player,feet=player.y+22;
+  const obscured=feet<base && feet>base-ay && Math.abs(player.x-x)<w/2+10;
+  ctx.save();
+  if(obscured)ctx.globalAlpha*=.45;
+  ctx.drawImage(assets[devicePath(name)],frame*w,0,w,h,Math.round(x-ax),Math.round(base-ay),w,h);
+  ctx.restore();
+}
 const loadImg=src=>new Promise(resolve=>{const im=new Image();im.onload=()=>resolve([src,im]);im.onerror=()=>resolve([src,null]);im.src=src.startsWith('assets/sprites/drone_')?`${src}?v=direction-2`:src;});
 const clamp=(v,a,b)=>Math.max(a,Math.min(b,v)),dist=(a,b)=>Math.hypot(a.x-b.x,a.y-b.y),xy=(tx,ty)=>({x:(tx+.5)*T,y:(ty+.5)*T}),now=()=>performance.now()/1000;
 // The five source images are frontal poses: neutral, left, right, up, down.
@@ -132,6 +158,7 @@ function mapColor(index,expanded){
   const id=tile&&tile.id==='lumen'?tile.localId:-1;
   const category=tile&&Object.hasOwn(ART_SEMANTICS,tile.id)?ART_SEMANTICS[tile.id][tile.localId]:null;
   if(category)return ART_MAP_COLORS[category][expanded?1:0];
+  if(tile&&['lumen_facades_03','lumen_roofs_05'].includes(tile.id))return expanded?'#514b60':'#443e55';
   return expanded?(id===2?'#4b5065':id===3?'#12637c':id===4?'#9d4183':id===6?'#31634d':'#2f3a54'):
     (id===2?'#515172':id===3?'#27748a':id===4?'#b15396':'#252d47');
 }
@@ -145,6 +172,13 @@ function drawGraphicLayer(layer,x0,x1,y0,y1){
       if(id===null || (layer.name==='structures' && map.facadeCells?.has(y*map.width+x)) || (layer.name==='details' && map.buildingCells?.has(y*map.width+x)))continue;
       let tile=graphics.catalog[id];
       if(layer.name==='terrain'&&game.gateOpen&&x===Math.floor(map.props.gate[0]+.5)&&y===Math.floor(map.props.gate[1]+.5)&&tile.id==='lumen')tile=graphics.gateFloor;
+      // Fixed barrier segments use the industrial fence. Keep the gate cell dynamic.
+      if(map.drawDevice && layer.name==='terrain' && tile.id==='lumen' && tile.localId===4 &&
+          !(x===Math.floor(map.props.gate[0]+.5)&&y===Math.floor(map.props.gate[1]+.5))){
+        const bed=graphics.catalog[map.urbanRefs.get('lumen_terrain_01:10')];
+        ctx.drawImage(bed.image,bed.sx,bed.sy,T,T,x*T,y*T,T,T);
+        tile=graphics.catalog[map.urbanRefs.get('lumen_industrial_fences_09b:1')];
+      }
       ctx.drawImage(tile.image,tile.sx,tile.sy,tile.tw,tile.th,x*T,y*T,T,T);
     }
   }finally{ctx.restore();}
@@ -172,7 +206,11 @@ function add(type,x,y,anchor,rank,ref){const extra=(type==='player'?map.entities
 for(const [x,y] of map.props.trees){const xx=(x+.5)*T,yy=(y+.65)*T;add('tree',xx,yy,yy+12,0,null);}
 for(const [x,y] of map.props.crates){const xx=(x+.5)*T,yy=(y+.5)*T;add('crate',xx,yy,yy+6,0,null);}
 for(const [x,y] of map.props.lamps){const xx=(x+.5)*T,yy=(y+.65)*T;add('lamp',xx,yy,yy+2,0,null);}
-for(const [x,y] of map.props.panels){const xx=(x+.5)*T,yy=(y+.7)*T;add('panel',xx,yy,yy+9,0,null);}
+for(const [i,[x,y]] of map.props.panels.entries()){
+  const xx=(x+.5)*T,yy=(y+.7)*T;
+  add('panel',xx,yy,yy+9,0,map.panelIds?.[i]);
+}
+if(map.drawDevice)add('checkpoint',game.checkpoint.x,game.checkpoint.y,game.checkpoint.y+10,0,null);
 add('npc',npc.x,npc.y,npc.y-3,1,null);
 if(!game.gateOpen)add('gate',bar.x,bar.y,bar.y+22,0,null);
 add('switch',sw.x,sw.y,sw.y+16,0,null);
@@ -183,27 +221,54 @@ for(const e of (map.entities||[]))if(['facade','building','urban'].includes(e.ty
 for(const e of game.enemies)if(!e.dead)add('enemy',e.x,e.y,e.y+18,2,e);
 add('player',pl.x,pl.y,pl.y+22,3,pl);
 depthEntries.sort(compareDepth);
+function deviceTile(id,local,x,y,ay=28){const index=map.urbanRefs?.get(id+':'+local),tile=index===undefined?null:graphics.catalog[index];if(!tile)return false;ctx.drawImage(tile.image,tile.sx,tile.sy,tile.tw,tile.th,Math.round(x-16),Math.round(y-ay),tile.tw,tile.th);return true;}
 for(const item of depthEntries){
   const x=item.x,y=item.y;
   switch(item.type){
     case 'building':{const e=item.ref,left=(e.x-e.width/2)/T,top=(e.y-e.height)/T;for(const name of ['structures','details']){const layer=map.graphicLayers.find(l=>l.name===name);ctx.save();ctx.globalAlpha*=layer.opacity;for(let dy=0;dy<e.height/T;dy++)for(let dx=0;dx<e.width/T;dx++){const index=layer.tiles[top+dy][left+dx];if(index===null)continue;let tile=graphics.catalog[index];if(e.state==='on'&&tile.id==='lumen_openings_04'){const pair={4:5,9:11,14:3}[tile.localId];if(pair!==undefined&&!(e.preset==='LUM-BLD-02'&&dx===0&&dy===3))tile=graphics.catalog[map.urbanRefs.get(tile.id+':'+pair)];}ctx.drawImage(tile.image,tile.sx,tile.sy,tile.tw,tile.th,(left+dx)*T,(top+dy)*T,T,T);}ctx.restore();}const details=map.graphicLayers.find(l=>l.name==='details');const fix=(px,py,expectedId,expectedLocal,sourceId,sourceLocal,sx,sy)=>{const index=details.tiles[top+Math.floor(py/T)][left+Math.floor(px/T)];const original=graphics.catalog[index];if(!original||original.id!==expectedId||original.localId!==expectedLocal)return;const source=graphics.catalog[map.urbanRefs.get(sourceId+':'+sourceLocal)];ctx.save();ctx.globalAlpha*=details.opacity;ctx.drawImage(source.image,source.sx+sx,source.sy+sy,1,1,left*T+px,top*T+py,1,1);ctx.restore();};if(e.state==='off'){const patch={'LUM-BLD-01':[36,'lumen_building_extras_06',0],'LUM-BLD-05':[45,'lumen_roofs_05',15],'LUM-BLD-06':[77,'lumen_roofs_05',15]}[e.preset];if(patch)fix(111,patch[0],patch[1],patch[2],'lumen_facades_03',0,0,4);}if(e.state==='on'){const patches={'LUM-BLD-01':[[152,151,1]],'LUM-BLD-05':[[74,51,2],[84,51,2]]}[e.preset];if(patches)for(const [px,py,id] of patches)fix(px,py,'lumen_building_extras_06',id,'lumen_building_extras_06',4,22,11);}if(e.preset==='LUM-BLD-01'){ctx.fillStyle='#63d7e9';ctx.font='bold 12px monospace';ctx.fillText('OFICINA 9',left*T+20,top*T+e.height-40);}break;}
     case 'urban':{const e=item.ref;let id=e.localId;if(e.atlasId==='lumen_urban_equipment_07b'&&[2,3,4,5].includes(id))id=(id<4?2:4)+(e.state==='on'?0:1);if(e.atlasId==='lumen_urban_tall_07c'&&[0,1,4,5].includes(id))id=(id<2?0:4)+(e.state==='on'?0:1);const tile=graphics.catalog[map.urbanRefs.get(e.atlasId+':'+id)];ctx.drawImage(tile.image,tile.sx,tile.sy,tile.tw,tile.th,e.x-e.width/2,e.y-e.height,e.width,e.height);break;}
     case 'facade':{const e=item.ref,layer=map.graphicLayers.find(l=>l.name==='structures'),left=(e.x-e.width/2)/T,row=(e.y-e.height)/T;ctx.save();ctx.globalAlpha*=layer.opacity;for(let n=0;n<e.width/T;n++){const tile=graphics.catalog[layer.tiles[row][left+n]];ctx.drawImage(tile.image,tile.sx,tile.sy,tile.tw,tile.th,(left+n)*T,row*T,T,T);}ctx.restore();break;}
-    case 'tree':propTree(x,y);break;
-    case 'crate':propBox(x,y);break;
-    case 'lamp':propLamp(x,y);break;
-    case 'panel':propConsole(x,y);break;
+    case 'tree':{
+      // Historical tree entities retain their position and depth anchor; only
+      // the experimental entry replaces their procedural artwork.
+      const variant=((Math.floor(x/T)*3+Math.floor(y/T)*5)%8+8)%8;
+      const blocked=map.collision?.[Math.floor((y+12)/T)]?.[Math.floor(x/T)]===true;
+      const atlas=blocked?'lumen_urban_trees_10c':'lumen_ground_vegetation_10a';
+      const index=ARTISTIC?map.urbanRefs?.get(atlas+':'+variant):undefined;
+      const tile=index===undefined?null:graphics.catalog[index];
+      if(tile){if(blocked)ctx.drawImage(tile.image,tile.sx,tile.sy,tile.tw,tile.th,x-32,y+12-90,64,96);
+        else ctx.drawImage(tile.image,tile.sx,tile.sy,tile.tw,tile.th,x-16,y-16,32,32);}
+      else propTree(x,y);
+      break;}
+    case 'crate':if(!deviceTile('lumen_urban_props_07a',x<34*T?8:9,x,y+6))propBox(x,y);break;
+    case 'lamp':if(!deviceTile('lumen_urban_tall_07c',0,x,y+2,61))propLamp(x,y);break;
+    case 'checkpoint':
+      map.drawDevice('checkpoint',x,y+10,game.time);
+      break;
+    case 'panel':{
+      if(!map.drawDevice){propConsole(x,y);break;}
+      if(item.ref==='panel_1'){
+        const mode=game.gateOpen?'success':game.gateStun>game.time?'processing':'ready';
+        map.drawDevice(mode,x,y+9,game.time-game.player.empAt);
+      }else deviceTile('lumen_interactive_terminals_11a',({panel_0:2,panel_2:1,panel_3:7})[item.ref]??0,x,y+9);
+      break;}
     case 'npc':{px(npc.x-14,npc.y-38,28,30,'#673d6c');px(npc.x-11,npc.y-37,22,10,'#df9c79');px(npc.x-15,npc.y-42,30,9,'#2b1c3d');px(npc.x-6,npc.y-22,12,19,'#8e64b8');ctx.fillStyle='#fff';ctx.font='10px monospace';ctx.fillText('MAIA',npc.x-13,npc.y-52);
 break;}
     case 'gate':{if(!game.gateOpen){ctx.globalAlpha=.45+.25*Math.sin(game.time*8);px(bar.x-13,bar.y-22,26,44,game.gateStun>game.time?'#81ecff':'#e54cbb');ctx.globalAlpha=1;px(bar.x-14,bar.y-23,28,6,'#3a183b');}
 break;}
-    case 'switch':{propConsole(sw.x,sw.y+7);if(game.gateStun>game.time&&!game.gateOpen){ctx.strokeStyle='#7aeefc';ctx.lineWidth=3;ctx.strokeRect(sw.x-17,sw.y-28,34,38);}
+    case 'switch':{const state=game.gateOpen?'activated':game.gateStun>game.time?'available':'powered';const im=typeof ARTISTIC!=='undefined'&&ARTISTIC?assets[switchImages[state]]:null;if(im&&im.naturalWidth===32&&im.naturalHeight===32)ctx.drawImage(im,sw.x-16,sw.y+16-28,32,32);else if(!deviceTile('lumen_interactive_terminals_11a',4,sw.x,sw.y+16))propConsole(sw.x,sw.y+7);if(game.gateStun>game.time&&!game.gateOpen){ctx.strokeStyle='#7aeefc';ctx.lineWidth=3;ctx.strokeRect(sw.x-17,sw.y-15,34,38);}
 break;}
-    case 'archive':{if(!game.archive){px(ar.x-14,ar.y-12,28,20,'#173750');px(ar.x-11,ar.y-10,22,14,'#88dbec');px(ar.x-5,ar.y-7,15,3,'#223f53');}
+    case 'archive':{if(!game.archive&&!deviceTile('lumen_collectibles_11c',2,ar.x,ar.y+8,23)){px(ar.x-14,ar.y-12,28,20,'#173750');px(ar.x-11,ar.y-10,22,14,'#88dbec');px(ar.x-5,ar.y-7,15,3,'#223f53');}
 break;}
-    case 'exit':{px(ex.x-26,ex.y-35,52,52,game.phase>=3?'#1b6c7c':'#64324e');px(ex.x-21,ex.y-31,42,44,'#12263a');px(ex.x-17,ex.y-30,34,5,game.phase>=3?'#69e8f4':'#e26cb5');ctx.fillStyle='#c8eef2';ctx.font='bold 14px monospace';ctx.fillText('DOCAS',ex.x-24,ex.y-44);
+    case 'exit':{
+      if(map.drawDevice){
+        map.drawDevice(game.phase>=3?'active':'locked',x,y+17);
+        ctx.fillStyle='#c8eef2';ctx.font='bold 14px monospace';ctx.fillText('DOCAS',x-22,y-78);
+        break;
+      }
+      px(ex.x-26,ex.y-35,52,52,game.phase>=3?'#1b6c7c':'#64324e');px(ex.x-21,ex.y-31,42,44,'#12263a');px(ex.x-17,ex.y-30,34,5,game.phase>=3?'#69e8f4':'#e26cb5');ctx.fillStyle='#c8eef2';ctx.font='bold 14px monospace';ctx.fillText('DOCAS',ex.x-24,ex.y-44);
 break;}
-    case 'cell':{if(!game.upgrades){px(cell.x-10,cell.y-17,20,23,'#2a5478');px(cell.x-7,cell.y-15,14,17,'#76e6fb');ctx.fillStyle='#fff2aa';ctx.font='bold 14px monospace';ctx.fillText('⚡',cell.x-7,cell.y-1);}
+    case 'cell':{const indicator=!game.upgrades&&ARTISTIC&&assets[collectibleIndicator];if(indicator&&indicator.naturalWidth===128&&indicator.naturalHeight===32){const frame=Math.floor(game.time*1000/140)%4;ctx.drawImage(indicator,frame*32,0,32,32,cell.x-16,cell.y+6-27,32,32);}else if(!game.upgrades&&!deviceTile('lumen_collectibles_11c',14,cell.x,cell.y+6,27)){px(cell.x-10,cell.y-17,20,23,'#2a5478');px(cell.x-7,cell.y-15,14,17,'#76e6fb');ctx.fillStyle='#fff2aa';ctx.font='bold 14px monospace';ctx.fillText('⚡',cell.x-7,cell.y-1);}
 break;}
     case 'enemy':{let e=item.ref;if(e.stun>game.time){ctx.fillStyle='#67ebf5';ctx.beginPath();ctx.arc(e.x,e.y-15,28,0,Math.PI*2);ctx.strokeStyle='#42d8ec';ctx.lineWidth=2;ctx.stroke();}ctx.globalAlpha=e.hitUntil>game.time?.75:1;let pose=e.type==='drone'?(e.pose??0):e.hitUntil>game.time?4:e.type==='dog'&&e.actionUntil>game.time?3:e.moving?[1,2,1,0][Math.floor(e.frame)%4]:0;let name=`assets/sprites/${e.type}_${pose}.png`;ctx.save();if(e.type!=='drone'&&e.facing<0){ctx.translate(e.x,0);ctx.scale(-1,1);drawImage(name,0,e.y+18,80,90);}else drawImage(name,e.x,e.y+18+(e.type==='drone'?Math.sin(game.time*3+e.phase)*2:0),80,90);ctx.restore();ctx.globalAlpha=1;if(e.hp<e.maxhp){px(e.x-15,e.y-35,30,4,'#1e1630');px(e.x-14,e.y-34,28*e.hp/e.maxhp,2,'#fa5b82');}break;}
     case 'player':{const anim=(game.time-pl.empAt<.45?'pem':game.time-pl.dodgeAt<.25?'dodge':game.time-pl.attackAt<.28?'attack':pl.walkTimer>0?'walk':'idle'),duration={pem:.45,dodge:.25,attack:.28},fi=anim==='idle'?undefined:anim==='walk'?Math.floor(pl.walkTimer)%4:Math.min(3,Math.floor(Math.max(0,game.time-({pem:pl.empAt,dodge:pl.dodgeAt,attack:pl.attackAt}[anim]))/duration[anim]*4));
@@ -250,6 +315,15 @@ async function boot(){
     collision=preparedCollision;map=world.map;graphics=preparedGraphics;
     if(map.entities){map.facadeCells=new Set();map.buildingCells=new Set();for(const e of map.entities.filter(e=>e.type==='facade'||e.type==='building')){const row=(e.y-e.height)/T,left=(e.x-e.width/2)/T;for(let dy=0;dy<e.height/T;dy++)for(let n=0;n<e.width/T;n++){const key=(row+dy)*map.width+left+n;map.facadeCells.add(key);if(e.type==='building')map.buildingCells.add(key);}}map.urbanRefs=new Map(graphics.catalog.map((t,i)=>[t.id+':'+t.localId,i]));map.depthOffsets=Object.create(null);for(const e of map.entities){const kind=e.type==='spawn'?'player':e.type;map.depthOffsets[kind+'|'+e.x.toFixed(5)+'|'+e.y.toFixed(5)]=e.depthOffset;}}
     for(const [src,im] of loaded)assets[src]=im;
+    if(ARTISTIC){
+      for(const [name,w,h,,,count=1] of Object.values(devices)){
+        const im=assets[devicePath(name)];
+        if(!im || (im.naturalWidth!==undefined && (im.naturalWidth!==w*count || im.naturalHeight!==h)))
+          throw Error('Sprite T11 inv?lido: '+name);
+      }
+      map.panelIds=map.entities.filter(e=>e.type==='panel').map(e=>e.id);
+      map.drawDevice=drawDevice;
+    }
     tilesImage=imageRegistry.get('lumen');
     assets[world.imageUrl]=tilesImage;
     game=newState();

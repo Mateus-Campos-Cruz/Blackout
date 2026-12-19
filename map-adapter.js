@@ -209,7 +209,19 @@
     'tilesets/lumen/lumen_building_extras_06.tsj': Object.freeze({ id: 'lumen_building_extras_06', name: 'lumen_building_extras_06', image: 'lumen_building_extras_06.png', count: 8 }),
     'tilesets/lumen/lumen_urban_props_07a.tsj': Object.freeze({ id: 'lumen_urban_props_07a', name: 'lumen_urban_props_07a', image: 'lumen_urban_props_07a.png', count: 16 }),
     'tilesets/lumen/lumen_urban_equipment_07b.tsj': Object.freeze({ id: 'lumen_urban_equipment_07b', name: 'lumen_urban_equipment_07b', image: 'lumen_urban_equipment_07b.png', count: 16 }),
-    'tilesets/lumen/lumen_urban_tall_07c.tsj': Object.freeze({ id: 'lumen_urban_tall_07c', name: 'lumen_urban_tall_07c', image: 'lumen_urban_tall_07c.png', count: 8, height: 64 })
+    'tilesets/lumen/lumen_urban_tall_07c.tsj': Object.freeze({ id: 'lumen_urban_tall_07c', name: 'lumen_urban_tall_07c', image: 'lumen_urban_tall_07c.png', count: 8, height: 64 }),
+    'tilesets/lumen/lumen_signage_08b.tsj': Object.freeze({id:'lumen_signage_08b',name:'lumen_signage_08b',image:'lumen_signage_08b.png',count:16}),
+    'tilesets/lumen/lumen_neon_08c.tsj': Object.freeze({id:'lumen_neon_08c',name:'lumen_neon_08c',image:'lumen_neon_08c.png',count:16}),
+    'tilesets/lumen/lumen_interactive_terminals_11a.tsj': Object.freeze({id:'lumen_interactive_terminals_11a',name:'lumen_interactive_terminals_11a',image:'lumen_interactive_terminals_11a.png',count:16}),
+    'tilesets/lumen/lumen_collectibles_11c.tsj': Object.freeze({id:'lumen_collectibles_11c',name:'lumen_collectibles_11c',image:'lumen_collectibles_11c.png',count:16}),
+    'tilesets/lumen/lumen_signs_08a.tsj': Object.freeze({id:'lumen_signs_08a',name:'lumen_signs_08a',image:'lumen_signs_08a.png',count:32,columns:8}),
+    'tilesets/lumen/lumen_industrial_pipes_09a.tsj': Object.freeze({id:'lumen_industrial_pipes_09a',name:'lumen_industrial_pipes_09a',image:'lumen_industrial_pipes_09a.png',count:16}),
+    'tilesets/lumen/lumen_industrial_fences_09b.tsj': Object.freeze({id:'lumen_industrial_fences_09b',name:'lumen_industrial_fences_09b',image:'lumen_industrial_fences_09b.png',count:16}),
+    'tilesets/lumen/lumen_ground_vegetation_10a.tsj': Object.freeze({id:'lumen_ground_vegetation_10a',name:'lumen_ground_vegetation_10a',image:'lumen_ground_vegetation_10a.png',count:16}),
+    'tilesets/lumen/lumen_urban_plants_10b.tsj': Object.freeze({id:'lumen_urban_plants_10b',name:'lumen_urban_plants_10b',image:'lumen_urban_plants_10b.png',count:16}),
+    'tilesets/lumen/lumen_invasive_vegetation_10d.tsj': Object.freeze({id:'lumen_invasive_vegetation_10d',name:'lumen_invasive_vegetation_10d',image:'lumen_invasive_vegetation_10d.png',count:16}),
+    'tilesets/lumen/lumen_energy_equipment_09c.tsj': Object.freeze({id:'lumen_energy_equipment_09c',name:'lumen_energy_equipment_09c',image:'lumen_energy_equipment_09c.png',count:64,columns:8}),
+    'tilesets/lumen/lumen_urban_trees_10c.tsj': Object.freeze({id:'lumen_urban_trees_10c',name:'lumen_urban_trees_10c',image:'lumen_urban_trees_10c.png',count:8,width:64,height:96})
   });
 
   function freezeJSON(value) {
@@ -225,7 +237,7 @@
       'tilesets experimentais inválidos.');
     const root = new URL('assets/world/', baseUrl);
     const refs = map.tilesets;
-    check(refs.length >= 2 && refs.length <= 12, 'quantidade de tilesets experimentais inválida.');
+    check(refs.length >= 2 && refs.length <= 24, 'quantidade de tilesets experimentais inválida.');
     const seen = new Set(), registry = [];
     for (const ref of refs) {
       check(ref && typeof ref.source === 'string' &&
@@ -244,11 +256,11 @@
       const ts = descriptors[source];
       check(ts && typeof ts === 'object' && ts.type === 'tileset' &&
         ts.name === (physical ? 'collision' : known.name) &&
-        ts.tilewidth === 32 && ts.tileheight === (known?.height || 32) &&
+        ts.tilewidth === (known?.width || 32) && ts.tileheight === (known?.height || 32) &&
         Number.isSafeInteger(ts.tilecount) && ts.tilecount > 0 && ts.tilecount <= 4096 &&
         Number.isSafeInteger(ts.columns) && ts.columns > 0 && ts.columns <= ts.tilecount && ts.columns <= 256 &&
         Number.isSafeInteger(ts.imagewidth) && Number.isSafeInteger(ts.imageheight) &&
-        ts.imagewidth === ts.columns * 32 &&
+        ts.imagewidth === ts.columns * ts.tilewidth &&
         ts.imageheight === Math.ceil(ts.tilecount / ts.columns) * ts.tileheight &&
         (ts.margin ?? 0) === 0 && (ts.spacing ?? 0) === 0 &&
         !ts.tileoffset && !ts.tiles && !ts.transformations &&
@@ -258,7 +270,7 @@
         validateTileset(ts, new URL(source, root).href, root, true);
         check(ts.tilecount === 1 && ts.columns === 1, 'tileset Collision inválido.');
       } else if (known.count !== undefined) {
-        check(ts.tilecount === known.count && ts.columns === 4 && ts.imagewidth === 128 && ts.imageheight === (known.count / 4) * (known.height || 32),
+        check(ts.tilecount === known.count && ts.columns === (known.columns || 4) && ts.imagewidth === (known.columns || 4)*(known.width || 32) && ts.imageheight === (known.count / (known.columns || 4)) * (known.height || 32),
           'dimensões ou contagem inválidas no atlas artístico: ' + identity);
       } else if (identity === 'lumen') {
         check(ts.tilecount === VISUAL_COUNT && ts.columns === VISUAL_COUNT, 'tileset terrain inválido.');
@@ -274,7 +286,7 @@
       registry.push(imageDescriptor({
         id: identity, name: ts.name, type: physical ? 'logical' : 'graphic',
         source, imageUrl: image, firstgid: ref.firstgid, tilecount: ts.tilecount,
-        columns: ts.columns, tilewidth: 32, tileheight: ts.tileheight,
+        columns: ts.columns, tilewidth: ts.tilewidth, tileheight: ts.tileheight,
         imagewidth: ts.imagewidth, imageheight: ts.imageheight, margin: 0, spacing: 0,
         properties: freezeJSON(JSON.parse(JSON.stringify(ts.properties ?? [])))
       }));
@@ -316,7 +328,7 @@
       const tile = ranges.find(t => gid >= t.firstgid && gid < t.firstgid + t.tilecount);
       check(tile && tile.type === type, 'GID fora do intervalo autorizado: ' + gid);
       const localId = gid - tile.firstgid;
-      check(type !== 'graphic' || tile.tileheight === 32, 'sprite vertical não pode ocupar camada de tiles.');
+      check(type !== 'graphic' || (tile.tilewidth === 32 && tile.tileheight === 32), 'sprite de dimensões especiais não pode ocupar camada de tiles.');
       return type === 'graphic' ? offsets.get(tile.id) + localId : localId;
     }
     const graphicLayers = Object.freeze(map.layers.filter(layer => layer.type === 'tilelayer' && layer.name !== 'Collision').map(layer => {
@@ -347,7 +359,8 @@
         check(!claimed.has(key)&&mask[y]?.[x]&&t&&(dy===h-1?t.tilesetId==='lumen_facades_03':t.tilesetId==='lumen_roofs_05'&&t.localId<12),'construção incompatível com a física ou tiles.');
         if(dy===h-1)check(dx===0?t.localId===6:dx===w-1?t.localId===7:t.localId!==6&&t.localId!==7,'extremidade de construção inválida.');
         const di=details.tiles[y][x],overlay=di===null?null:catalog[di];
-        if(overlay)check(overlay.tilesetId==='lumen_building_extras_06'||(dy===h-1&&overlay.tilesetId==='lumen_openings_04')||(dy<h-1&&overlay.tilesetId==='lumen_roofs_05'&&overlay.localId>=12),'sobreposição de construção inválida.');
+        if(overlay)check(overlay.tilesetId==='lumen_building_extras_06'||(dy===h-1&&overlay.tilesetId==='lumen_openings_04')||(dy<h-1&&(['lumen_signage_08b','lumen_neon_08c','lumen_signs_08a'].includes(overlay.tilesetId)||(overlay.tilesetId==='lumen_roofs_05'&&overlay.localId>=12))),'sobreposição de construção inválida.');
+        if(overlay?.tilesetId==='lumen_signs_08a'){const even=overlay.localId%2===0,otherX=x+(even?1:-1),other=catalog[details.tiles[y]?.[otherX]];check((even?dx<w-1:dx>0)&&other?.tilesetId==='lumen_signs_08a'&&other.localId===overlay.localId+(even?1:-1),'metades de letreiro incompatíveis.');}
         claimed.add(key);buildingClaims.add(key);
       }
     }
@@ -356,9 +369,19 @@
       check(decorative||mask[y]?.[x],'objeto urbano sólido requer célula bloqueada.');
     }
     for(const layer of graphicLayers)for(let y=0;y<layer.height;y++)for(let x=0;x<layer.width;x++){const i=layer.tiles[y][x],t=i===null?null:catalog[i],key=y*map.width+x;if(!t)continue;
-      if(t.tilesetId==='lumen_facades_03')check(layer.name==='structures'&&claimed.has(key),'tile T03 sem fachada correspondente.');
-      if(['lumen_openings_04','lumen_roofs_05','lumen_building_extras_06'].includes(t.tilesetId))check(buildingClaims.has(key)&&(layer.name==='structures'||layer.name==='details'),'tile arquitetônico fora de construção.');
-      if(t.tilesetId.startsWith('lumen_urban_'))check(false,'objeto urbano deve usar entidade gráfica.');
+      if(t.tilesetId==='lumen_facades_03')check((layer.name==='structures'&&claimed.has(key))||(layer.name==='terrain'&&mask[y][x]&&!claimed.has(key)),'tile T03 fora da máscara bloqueada ou sem fachada correspondente.');
+      if(t.tilesetId==='lumen_roofs_05')check((buildingClaims.has(key)&&(layer.name==='structures'||layer.name==='details'))||(layer.name==='terrain'&&mask[y][x]&&!claimed.has(key)&&t.localId<12),'tile de telhado fora da máscara bloqueada ou construção.');
+      if(['lumen_openings_04','lumen_building_extras_06'].includes(t.tilesetId))check(buildingClaims.has(key)&&(layer.name==='structures'||layer.name==='details'),'tile arquitetônico fora de construção.');
+      if(['lumen_signage_08b','lumen_neon_08c','lumen_signs_08a'].includes(t.tilesetId))check(buildingClaims.has(key)&&layer.name==='details','sinalização fora de construção.');
+      if(['lumen_interactive_terminals_11a','lumen_collectibles_11c'].includes(t.tilesetId))check(false,'dispositivo reservado à renderização das entidades existentes.');
+      if(['lumen_industrial_pipes_09a','lumen_industrial_fences_09b','lumen_urban_plants_10b','lumen_invasive_vegetation_10d'].includes(t.tilesetId))check(layer.name==='details'&&mask[y][x]&&!claimed.has(key),'objeto ambiental sólido fora da máscara bloqueada.');
+      if(t.tilesetId==='lumen_energy_equipment_09c'){
+        check(layer.name==='details'&&mask[y][x]&&!claimed.has(key),'equipamento fora da máscara bloqueada.');
+        const dx=t.localId%2,dy=Math.floor(t.localId/8)%2,left=x-dx,top=y-dy,base=t.localId-dx-dy*8;
+        for(let by=0;by<2;by++)for(let bx=0;bx<2;bx++){const other=catalog[layer.tiles[top+by]?.[left+bx]];check(other?.tilesetId===t.tilesetId&&other.localId===base+by*8+bx,'equipamento 64x64 incompleto.');}
+      }
+      if(t.tilesetId==='lumen_ground_vegetation_10a')check(layer.name==='details'&&!claimed.has(key),'vegetação rasteira fora de details.');
+      if(['lumen_urban_props_07a','lumen_urban_equipment_07b','lumen_urban_tall_07c'].includes(t.tilesetId))check(false,'objeto urbano deve usar entidade gráfica.');
     }
     return Object.freeze({ experimental: true, tilesets: Object.freeze(registry),
       tileCatalog: Object.freeze(catalog), graphicLayers,
@@ -387,9 +410,11 @@
     const sources = ['lumen.tsj', 'collision.tsj',
       'tilesets/lumen/lumen_terrain_01.tsj', 'tilesets/lumen/lumen_terrain_02.tsj',
       'tilesets/lumen/lumen_terrain_02_completion.tsj', 'tilesets/lumen/lumen_facades_03.tsj',
-      'tilesets/lumen/lumen_openings_04.tsj', 'tilesets/lumen/lumen_roofs_05.tsj', 'tilesets/lumen/lumen_building_extras_06.tsj', 'tilesets/lumen/lumen_urban_props_07a.tsj', 'tilesets/lumen/lumen_urban_equipment_07b.tsj', 'tilesets/lumen/lumen_urban_tall_07c.tsj'];
+      'tilesets/lumen/lumen_openings_04.tsj', 'tilesets/lumen/lumen_roofs_05.tsj', 'tilesets/lumen/lumen_building_extras_06.tsj', 'tilesets/lumen/lumen_urban_props_07a.tsj', 'tilesets/lumen/lumen_urban_equipment_07b.tsj', 'tilesets/lumen/lumen_urban_tall_07c.tsj',
+      'tilesets/lumen/lumen_signage_08b.tsj','tilesets/lumen/lumen_neon_08c.tsj','tilesets/lumen/lumen_interactive_terminals_11a.tsj','tilesets/lumen/lumen_collectibles_11c.tsj','tilesets/lumen/lumen_signs_08a.tsj',
+      'tilesets/lumen/lumen_industrial_pipes_09a.tsj','tilesets/lumen/lumen_industrial_fences_09b.tsj','tilesets/lumen/lumen_ground_vegetation_10a.tsj','tilesets/lumen/lumen_urban_plants_10b.tsj','tilesets/lumen/lumen_invasive_vegetation_10d.tsj','tilesets/lumen/lumen_energy_equipment_09c.tsj','tilesets/lumen/lumen_urban_trees_10c.tsj'];
     // Both published catalog versions are exact allowlists; neither falls back on error.
-    const activeSources = Array.isArray(map.tilesets) && map.tilesets.length === 6 ? sources.slice(0,6) : sources;
+    const activeSources = Array.isArray(map.tilesets) && [6,12,24].includes(map.tilesets.length) ? sources.slice(0,map.tilesets.length) : sources;
     check(Array.isArray(map.tilesets) && map.tilesets.length === activeSources.length &&
       map.tilesets.every(ref => ref && activeSources.includes(ref.source)) &&
       new Set(map.tilesets.map(ref => ref.source)).size === activeSources.length,

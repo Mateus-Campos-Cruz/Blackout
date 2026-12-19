@@ -1,0 +1,14 @@
+{
+  "type": "tileset",
+  "version": "1.10",
+  "name": "lumen_energy_equipment_09c",
+  "tilewidth": 32,
+  "tileheight": 32,
+  "tilecount": 64,
+  "columns": 8,
+  "margin": 0,
+  "spacing": 0,
+  "image": "lumen_energy_equipment_09c.png",
+  "imagewidth": 256,
+  "imageheight": 256
+}

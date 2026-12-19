@@ -7,7 +7,7 @@ test('catálogo urbano registra os seis atlas e dimensões originais',async()=>{
 });
 test('seis construções especiais, 15 modulares e 32 objetos preservam entidades e máscara anteriores',async()=>{
  const m=await readMultiMap(file),before=await readMultiMap(file,JSON.parse(fs.readFileSync(path.join(root,'tests/fixtures/lumen_artistic_007a.tmj'))));
- assert.equal(m.entities.filter(e=>e.type==='building'&&/^building_0[1-6]$/.test(e.id)).length,6);assert.equal(m.entities.filter(e=>e.type==='building'&&/^district_/.test(e.id)).length,15);assert.equal(m.entities.filter(e=>e.type==='urban').length,32);
+ assert.equal(m.entities.filter(e=>e.type==='building'&&/^building_0[1-6]$/.test(e.id)).length,6);assert.equal(m.entities.filter(e=>e.type==='building'&&/^district_/.test(e.id)).length,15);assert.equal(m.entities.filter(e=>e.type==='urban'&&!e.id.startsWith('urban_tree_10c_')).length,32);
  assert.deepEqual(m.entities.filter(e=>!['building','urban'].includes(e.type)),before.entities);assert.deepEqual(m.collision,before.collision);assert.equal(m.collision.flat().filter(Boolean).length,1107);
  assert.equal(m.entities.filter(e=>e.type==='urban'&&e.height===64).length,6);
 });

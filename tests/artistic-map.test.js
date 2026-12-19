@@ -22,8 +22,8 @@ test('mapa permanente preserva 2816 células, cinco camadas e cinco tilesets',as
  assert.deepEqual(clone(a.collision),clone(b.collision));assert.equal(a.collision.flat().filter(Boolean).length,1107);
  assert.deepEqual(Array.from(a.graphicLayers,x=>x.name),['terrain','details','structures','foreground']);
  assert(a.graphicLayers[1].tiles.flat().some(v=>v!==null));
- assert.equal(a.graphicLayers[2].tiles.flat().filter(v=>v!==null).length,446);assert.equal(a.graphicLayers[3].tiles.flat().every(v=>v===null),true);assert.equal(a.collisionLayer.visible,false);
- assert.deepEqual(Array.from(m.tilesets,x=>x.firstgid),[1,15,16,32,48,56,72,88,104,112,128,144]);assert.equal(a.tilesets.length,12);
+ assert.equal(a.graphicLayers[2].tiles.flat().filter(v=>v!==null).length,478);assert.equal(a.graphicLayers[3].tiles.flat().every(v=>v===null),true);assert.equal(a.collisionLayer.visible,false);
+ assert.deepEqual(Array.from(m.tilesets,x=>x.firstgid),[1,15,16,32,48,56,72,88,104,112,128,144,152,168,184,200,216,248,264,280,296,312,328,392]);assert.equal(a.tilesets.length,24);
  const model=physics.create({width:64,height:44,collision:a.collision});assert(model.isSolid(34,18,{gateOpen:false}));assert(!model.isSolid(34,18,{gateOpen:true}));
 });
 test('PNG e TSJ reais são validados e identidades locais são distintas',async()=>{
