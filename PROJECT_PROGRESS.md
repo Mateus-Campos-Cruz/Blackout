@@ -16,6 +16,12 @@ Droide da oficina: ativação opcional com E autorizada pelo diretor. Circulaç�
 
 Ajuste posterior do áudio: ganho aumentado e envelope sustentado, confirmação sonora ao ligar após o navegador liberar AudioContext, mantendo a cadência de 30 segundos. Sete testes direcionados e síntese real no Chrome aprovados (pico 0,120; RMS 0,0441; sem clipping); suítes completas não repetidas nesse ajuste.
 
+Revisão posterior ao commit `b5838a4`: corrigidas também as faixas do cruzamento inferior, seguindo o padrão das superiores e com desembarques em calçadas livres. Oito tiles antigos retirados e oito reposicionados/orientados; somente Details da cópia 010 mudou. Passaram seis testes direcionados, sete verificações Chrome e sete round trips Tiled. Capturas reais energizado/apagão no relatório; sem novo commit ou push.
+
+Primeiro enigma de programação acrescentado à 010 por solicitação do diretor: o droide informa `let Robot = true;`; o computador `panel_1` recebe o nome pelo input e abre a barreira. Telinhas abaixo do minimapa, ↑/↓ escolhem letras, E confirma, L apaga, Esc fecha. Consultar e ligar/desligar o droide são opções separadas. Mundo pausado na interface; L não dispara laser durante a entrada. Saves existentes preservados; 009/oficial mantêm PEM + laser. Validação: 191 JS, 50 Python, Chrome 010 7/7, regressão 009 8/8 e regressão oficial com 91 verificações e campanha. [Relatório para continuidade](docs/PROGRAMACAO_BARREIRA.md). Sem novo commit ou push.
+
+Versionamento das atualizações de faixas inferiores e do enigma de programação autorizado pelo diretor. Seleção técnica conferida, mantendo pessoais, originais artísticos e evidências intermediárias fora do commit. Testes já aprovados não repetidos para o envio.
+
 [Relatório e capturas](docs/IMPLEMENTACAO_010.md), [planta revisada](docs/PLANTA_RUA9_010.md), [arquivos técnicos](docs/010_VERSION_FILES.txt). Versionamento autorizado pelo diretor em 20/12/2026; 011 e 012 não iniciadas.
 
 ## Implementação 009 — aprovada e encerrada para o protótipo experimental

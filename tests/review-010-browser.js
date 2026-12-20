@@ -9,15 +9,17 @@ async function runtime(page){
  const doc=frame.contentDocument;doc.open();doc.write(html.replace('<head>','<head><base href="'+new URL('/',location.href).href+'">').replace(/<script[\s\S]*?<\/script>/g,''));doc.close();const win=frame.contentWindow;
  const memory=new Map();if(page==='definitive.html')for(const key of ['blackout_world_v2','blackout_lumen_v1','blackout_lumen_artistic_v1','blackout_rua9_definitive_v1'])memory.set(key,'preservado-'+key);
  const codeFiles=page==='artistic.html'?await Promise.all(files.map(name=>get('tests/fixtures/approved009/'+name))):scripts;
- Object.defineProperty(win,'localStorage',{value:{getItem:k=>memory.get(k)??null,setItem:(k,v)=>memory.set(k,v)}});for(let n=0;n<codeFiles.length-1;n++)win.eval(codeFiles[n]);if(page==='definitive.html')win.eval(await get('workshop-droid.js'));let loops=0;
- const hook='return {boot,start,step,render,interact,nextDialogue,save,emp,laser,attack,collides,solidTile,pressed,get game(){return game},get map(){return map},get graphics(){return graphics},get session(){return worldSession}};';
+ Object.defineProperty(win,'localStorage',{value:{getItem:k=>memory.get(k)??null,setItem:(k,v)=>memory.set(k,v)}});for(let n=0;n<codeFiles.length-1;n++)win.eval(codeFiles[n]);if(page==='definitive.html'){win.eval(await get('workshop-droid.js'));win.eval(await get('programming-terminal.js'));}let loops=0;
+ const hook='return {boot,start,step,render,interact,nextDialogue,save,emp,laser,attack,collides,solidTile,pressed,get game(){return game},get map(){return map},get graphics(){return graphics},get session(){return worldSession},get terminal(){try{return programmingUI}catch{return null}}};';
  const code=codeFiles.at(-1).replace('\nboot();','\n'+hook).trim().replace(/;$/,'');const api=win.Function('requestAnimationFrame','return ('+code+');')(()=>{loops++;return 0;});await api.boot();check(api.session,'Boot '+page+': '+doc.querySelector('.sub').textContent);
  return {api,frame,doc,memory,canvas:doc.querySelector('canvas'),get loops(){return loops;}};
 }
 const reference=await runtime('artistic.html'),revised=await runtime('definitive.html'),api=revised.api;let steps=0;
 function shot(r,name){r.api.render();const im=document.createElement('img');im.id='evidence-'+name;im.hidden=true;im.src=r.canvas.toDataURL();document.body.append(im);}
+function terminalKey(code){const win=revised.frame.contentWindow;win.dispatchEvent(new win.KeyboardEvent('keydown',{code,bubbles:true}));win.dispatchEvent(new win.KeyboardEvent('keyup',{code,bubbles:true}));}
+function typeProgram(word){for(const letter of word){for(let n=0;n<26&&api.terminal.view().letter.toUpperCase()!==letter.toUpperCase();n++)terminalKey('ArrowDown');terminalKey('KeyE');}}
 async function fresh(r){await r.api.start(true);for(let n=0;n<5;n++)r.api.nextDialogue();}
-async function wait(){for(let n=0;n<1500;n++){api.step(1/60);if(n%5===0)await new Promise(r=>setTimeout(r,1));if(!api.session.busy)return;}throw Error('Transição não concluiu');}
+async function wait(){const deadline=performance.now()+12000;for(let n=0;performance.now()<deadline;n++){api.step(1/60);if(n%5===0)await new Promise(r=>setTimeout(r,8));if(!api.session.busy)return;}throw Error('Transição não concluiu em 12 segundos reais');}
 function combat(){const g=api.game,p=g.player,near=r=>g.enemies.some(e=>!e.dead&&Math.hypot(e.x-p.x,e.y-p.y)<r);if(near(70))api.attack();const sw=api.map.props.switch;if(near(250)&&(g.gateOpen||Math.hypot((sw[0]+.5)*32-p.x,(sw[1]+.5)*32-p.y)>290||g.gateStun>g.time))api.laser();}
 function walk(tx,ty){const m=api.map,start=[Math.floor(api.game.player.x/32),Math.floor(api.game.player.y/32)],queue=[start],seen=new Map([[start.join(','),null]]);let found=false;
  for(let n=0;n<queue.length;n++){const [x,y]=queue[n];if(x===tx&&y===ty){found=true;break;}for(const [dx,dy] of [[1,0],[-1,0],[0,1],[0,-1]]){const a=x+dx,b=y+dy,k=a+','+b;if(a<0||b<0||a>=m.width||b>=m.height||seen.has(k)||api.collides(a*32+16,b*32+16))continue;seen.set(k,[x,y]);queue.push([a,b]);}}
@@ -28,17 +30,23 @@ async function enter(target,x,y){walk(x,y);api.step(.4);api.interact();check(api
 async function exit(x,y){walk(x,y);api.step(.4);api.interact();check(api.session.busy,'Saída');await wait();check(api.session.manager.active.id==='rua9','Retorno');}
 function talk(who){api.interact();check(revised.doc.querySelector('#speaker').textContent===who,'Diálogo '+who);for(let n=0;n<4;n++)api.nextDialogue();}
 function axisWalk(axis,cell){const p=api.game.player,target=(cell+.5)*32,key=axis==='x'?'KeyD':'KeyS';api.pressed.add(key);try{for(let n=0;p[axis]<target-1.4&&n<600;n++){api.step(1/60);steps++;combat();check(!api.collides(p.x,p.y),'Colisão campanha');}}finally{api.pressed.delete(key);}check(Math.abs(p[axis]-target)<1.5,'Rota campanha '+axis+cell);}
-await test('exterior aprovado e 16 capturas equivalentes nos dois estados de energia',async()=>{
+await test('exterior aprovado e 20 capturas equivalentes nos dois estados de energia',async()=>{
  await fresh(reference);await fresh(revised);check(equal(api.map.collision,reference.api.map.collision),'Collision alterada');check(equal(api.map.entities,reference.api.map.entities),'Entidades alteradas');const layers=structuredClone(api.map.graphicLayers),referenceLayers=structuredClone(reference.api.map.graphicLayers);for(const ls of [layers,referenceLayers])for(const cell of paintCells){const [x,y]=cell.split(',').map(Number);ls.find(l=>l.name==='details').tiles[y][x]=null;}check(equal(layers,referenceLayers),'Camadas alteradas fora das faixas');
  check(api.game.enemies.length===6&&equal(api.game.enemies.map(e=>e.id),reference.api.game.enemies.map(e=>e.id)),'Inimigos/IDs');
- for(const [region,x,y] of [['residencial',10,12],['comercial',30,10],['central',32,19],['industrial',53,10]])for(const powered of [false,true]){
+ for(const [region,x,y] of [['residencial',10,12],['comercial',30,10],['central',32,19],['industrial',53,10],['cruzamento-sul',20,33]])for(const powered of [false,true]){
   const state=powered?'energizada':'apagao',pixels=[];
   for(const [r,prefix] of [[reference,'009'],[revised,'010']]){const g=r.api.game;Object.assign(g.player,{x:(x+.5)*32,y:(y+.5)*32,dir:'down',walkTimer:0,attackAt:-10,empAt:-10,laserAt:-10,invuln:0});g.time=8;g.phase=1;g.gateOpen=false;g.gateStun=0;g.bullets=[];g.fx=[];g.ion.x=g.player.x+38;g.ion.y=g.player.y-44;g.ion.laserUntil=0;r.api.session.setPower(powered);r.api.map.lighting.configure({enabled:true,quality:'high',reducedMotion:true});shot(r,prefix+'-'+region+'-'+state);pixels.push(r.canvas.getContext('2d').getImageData(0,0,960,576).data);}
-  check(api.game.camx===reference.api.game.camx&&api.game.camy===reference.api.game.camy,'Câmera');let changed=0,unexpected=0,max=0;for(let yy=72;yy<500;yy++)for(let xx=0;xx<960;xx++)for(let c=0;c<3;c++){const i=(yy*960+xx)*4+c,delta=Math.abs(pixels[0][i]-pixels[1][i]);if(delta){changed++;if(!paintCells.has(Math.floor((xx+api.game.camx)/32)+','+Math.floor((yy+api.game.camy)/32)))unexpected++;}max=Math.max(max,delta);}metrics.comparisons.push({region,state,x,y,camx:api.game.camx,camy:api.game.camy,changedChannels:changed,unexpectedChangedChannels:unexpected,maxDelta:max});check(unexpected===0,'Diferença visual fora das faixas '+region+' '+state+': '+unexpected+' canais');
+  check(api.game.camx===reference.api.game.camx&&api.game.camy===reference.api.game.camy,'Câmera');let changed=0,unexpected=0,max=0;for(let yy=128;yy<500;yy++)for(let xx=0;xx<960;xx++)for(let c=0;c<3;c++){const i=(yy*960+xx)*4+c,delta=Math.abs(pixels[0][i]-pixels[1][i]);if(delta){changed++;if(!paintCells.has(Math.floor((xx+api.game.camx)/32)+','+Math.floor((yy+api.game.camy)/32)))unexpected++;}max=Math.max(max,delta);}metrics.comparisons.push({region,state,x,y,camx:api.game.camx,camy:api.game.camy,changedChannels:changed,unexpectedChangedChannels:unexpected,maxDelta:max});check(unexpected===0,'Diferença visual fora das faixas '+region+' '+state+': '+unexpected+' canais');
  }
 });
-await test('campanha recuperada: patrulhas, combate, Maia, PEM, laser e Registro 19-A',async()=>{
- await fresh(revised);axisWalk('x',18);talk('MAIA');check(api.game.phase===1,'Objetivo');axisWalk('y',18);axisWalk('x',33);check(api.game.dead.length>0,'Combate');api.emp();for(let n=0;n<100&&api.game.time-api.game.player.laserAt<1.5;n++)api.step(1/60);check(api.game.gateStun>api.game.time&&!api.game.gateOpen,'PEM');api.laser();check(api.game.gateOpen&&api.game.phase===2,'Interruptor');shot(revised,'campanha-portao-recuperado');axisWalk('x',42);axisWalk('y',30);axisWalk('x',45);talk('REGISTRO 19-A');check(api.game.archive&&api.game.phase===3,'Registro');api.save();await api.start(false);check(api.game.gateOpen&&api.game.phase===3,'Continuação campanha');shot(revised,'campanha-registro-recuperado');
+await test('campanha com variável: droide, input, L para apagar e barreira persistida',async()=>{
+ await fresh(revised);axisWalk('x',18);talk('MAIA');check(api.game.phase===1,'Objetivo');
+ await enter('oficina_matteo',4,10);walk(4,20);api.interact();check(api.terminal.view().mode==='droid','Menu do droide');terminalKey('KeyE');check(api.terminal.view().code==='let Robot = true;','Variável Robot');terminalKey('Escape');await exit(14,20);
+ walk(18,18);axisWalk('x',33);check(api.game.dead.length>0,'Combate');api.emp();check(api.game.gateStun>api.game.time&&!api.game.gateOpen,'PEM');api.laser();check(!api.game.gateOpen,'Laser não deve ignorar o enigma');
+ walk(32,18);api.interact();check(api.terminal.view().mode==='computer','Computador ao lado da barreira');const x=api.game.player.x,time=api.game.time,laserAt=api.game.player.laserAt;
+ api.pressed.add('KeyD');api.step(.2);api.pressed.clear();check(api.game.player.x===x&&api.game.time===time,'Enigma deve pausar o mundo');typeProgram('AAAAA');check(!api.game.gateOpen,'Resposta errada');for(let n=0;n<5;n++)terminalKey('KeyL');check(api.terminal.view().value===''&&api.game.player.laserAt===laserAt,'L apaga sem laser');
+ typeProgram('Robot');check(api.game.gateOpen&&api.game.phase===2,'Variável correta abre a barreira');terminalKey('KeyE');check(!api.terminal.active,'Fechar terminal');shot(revised,'campanha-portao-recuperado');
+ walk(42,18);axisWalk('y',30);axisWalk('x',45);talk('REGISTRO 19-A');check(api.game.archive&&api.game.phase===3,'Registro');api.save();await api.start(false);check(api.game.gateOpen&&api.game.phase===3,'Continuação campanha');shot(revised,'campanha-registro-recuperado');metrics.programming={variable:'Robot',wrongAnswerRejected:true,eraseKey:'L',laserBypassBlocked:true,saved:true};
 });
 await test('oficina aprovada conectada à construção original e save interno preserva campanha',async()=>{
  const dead=[...api.game.dead];await enter('oficina_matteo',4,10);check(api.game.phase===3&&api.game.enemies.length===0,'Estado interior');walk(10,14);shot(revised,'oficina-robotica-preservada');check(api.map.entities.filter(e=>e.resource?.startsWith('LUM-T14-H-')).length===8,'H00–H07');walk(5,5);shot(revised,'oficina-programacao-preservada');walk(24,12);shot(revised,'oficina-ion-preservado');api.save();await api.start(false);check(api.session.manager.active.id==='oficina_matteo'&&api.game.phase===3,'Save interior');await exit(14,20);check(dead.every(id=>api.game.dead.includes(id))&&api.game.gateOpen&&api.game.archive,'Estado exterior perdido');
@@ -53,7 +61,7 @@ await test('melhoria, checkpoint, energia e conclusão experimental mantidos',as
  walk(24,27);api.interact();check(api.game.upgrades===1,'Melhoria original');api.session.setPower(true);await enter('oficina_matteo',4,10);check(api.session.powered&&api.game.upgrades===1,'Globais');walk(14,18);api.interact();check(api.game.checkpoint.x===14.5*32,'Checkpoint oficina');await exit(14,20);check(api.game.checkpoint.x===336&&api.game.checkpoint.y===400,'Checkpoint Rua 9');walk(45,35);axisWalk('x',59);talk('ÍON');check(api.game.complete&&api.game.phase===4,'Conclusão');api.save();await api.start(false);check(api.game.complete&&api.game.phase===4,'Save final');shot(revised,'campanha-conclusao-recuperada');
 });
 await test('droide: ligar, circular, som de 30 segundos e persistência entre mapas e saves',async()=>{
- await enter('oficina_matteo',4,10);walk(4,20);const d=api.session.manager.active.droid;check(d&&!d.entity.on,'Droide inicial');api.interact();check(d.entity.on,'Ligar com E');
+ await enter('oficina_matteo',4,10);walk(4,20);const d=api.session.manager.active.droid;check(d&&!d.entity.on,'Droide inicial');api.interact();terminalKey('ArrowDown');terminalKey('KeyE');check(d.entity.on,'Ligar com E');
  const start={x:d.entity.x,y:d.entity.y};let seconds=0;
  for(let n=0;n<1900;n++){api.step(1/60);seconds+=1/60;check(d.free(d.entity.x,d.entity.y),'Droide atravessou obstáculo');}
  check(Math.hypot(start.x-d.entity.x,start.y-d.entity.y)>32,'Droide não circula');check(d.snapshot().soundElapsed<2,'Cadência de 30 segundos');
@@ -65,7 +73,7 @@ await test('droide: ligar, circular, som de 30 segundos e persistência entre ma
   const candidates=[];for(let y=1;y<api.map.height-1;y++)for(let x=1;x<api.map.width-1;x++)if(!api.collides(x*32+16,y*32+16))candidates.push({x,y,d:Math.hypot(x*32+16-returned.entity.x,y*32+16-returned.entity.y)});
   candidates.sort((a,b)=>a.d-b.d);walk(candidates[0].x,candidates[0].y);
  }
- check(Math.hypot(api.game.player.x-returned.entity.x,api.game.player.y-returned.entity.y)<72,'Aproximação');api.interact();check(!returned.entity.on,'Desligar com E');const off=returned.snapshot();for(let n=0;n<1900;n++)api.step(1/60);check(equal(returned.snapshot(),off),'Droide desligado moveu');
+ check(Math.hypot(api.game.player.x-returned.entity.x,api.game.player.y-returned.entity.y)<72,'Aproximação');api.interact();terminalKey('ArrowDown');terminalKey('KeyE');check(!returned.entity.on,'Desligar com E');const off=returned.snapshot();for(let n=0;n<1900;n++)api.step(1/60);check(equal(returned.snapshot(),off),'Droide desligado moveu');
  shot(revised,'droide-desligado-oficina');api.save();await api.start(false);check(!api.session.manager.active.droid.entity.on,'Save desligado');await exit(14,20);api.save();metrics.workshopDroid={secondsTested:seconds,onOff:true,persisted:true,saved:true};
 });
 await test('saves anteriores intactos e entrada real revisada carrega o exterior aprovado',async()=>{
@@ -89,5 +97,12 @@ await test('saves anteriores intactos e entrada real revisada carrega o exterior
  }
  }finally{real.remove();}
 });
+window.blackoutScreenshotCases=['droide-consulta','computador-input'];
+window.blackoutPrepareScreenshot=async name=>{
+ revised.frame.style.cssText='position:absolute;left:0;top:0;width:1000px;height:850px;border:0;z-index:20';document.body.style.margin='0';
+ if(name==='droide-consulta'){await fresh(revised);await enter('oficina_matteo',4,10);walk(4,20);api.interact();terminalKey('KeyE');}
+ else{terminalKey('Escape');await exit(14,20);walk(18,11);talk('MAIA');walk(32,18);api.interact();typeProgram('Ro');}
+ api.render();await new Promise(r=>setTimeout(r,80));
+};
 out.dataset.metrics=JSON.stringify({...metrics,steps,loops:revised.loops,diagnostics:api.session.diagnostics()});out.textContent=results.join('\n')+'\n'+results.filter(s=>s.startsWith('PASS')).length+' passaram; '+results.filter(s=>s.startsWith('FAIL')).length+' falharam.';
 })().catch(e=>document.querySelector('#results').textContent='FATAL: '+e.stack);

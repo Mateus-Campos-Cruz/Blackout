@@ -37,7 +37,7 @@ horizontal=[gid('tilesets/lumen/lumen_terrain_02_completion.tsj',i) for i in (6,
 vertical=gid('tilesets/lumen/lumen_terrain_01.tsj',13)
 removed=[];paint=[]
 for i,g in enumerate(details):
- if g in horizontal:removed.append([i%64,i//64]);details[i]=0
+ if g in horizontal or g==vertical:removed.append([i%64,i//64]);details[i]=0
 # Mark the approaches, outside the intersection, across asphalt from curb to curb.
 # Pedestrians move E/W on vertical roads; their zebra bars run N/S (T01-13).
 for xs in ([19,20],[42]):
@@ -46,6 +46,12 @@ for xs in ([19,20],[42]):
 # Pedestrians move N/S on the main road; zebra bars run E/W (C01-06/07).
 for x in (16,23,39,45):
  for y in (16,17):paint.append(dict(x=x,y=y,orientation='north_south',gid=horizontal[y-16]))
+# Match the northern layout at the southwest junction. The southern crossing
+# uses row 35: row 36 would lead straight into the existing residential wall.
+for y in (29,35):
+ for x in (19,20):paint.append(dict(x=x,y=y,orientation='east_west',gid=vertical))
+for x in (16,23):
+ for y in (32,33):paint.append(dict(x=x,y=y,orientation='north_south',gid=horizontal[y-32]))
 for p in paint:
  i=p['y']*64+p['x'];assert not collision[i] and not details[i]
  assert terrain[i] in [gid('tilesets/lumen/lumen_terrain_01.tsj',n) for n in range(4)],'Crosswalk must be on asphalt'

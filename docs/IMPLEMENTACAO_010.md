@@ -141,6 +141,22 @@ Validação direcionada: sete testes do droide aprovados e síntese Web Audio re
 
 [Teste de áudio](../tests/droid-audio-browser.html) e [medições](010-revisao-droide/audio-metrics.json). Para conferir no jogo, recarregar com Ctrl+F5 e desligar/ligar o droide com E: o sinal de ativação deve tocar sem esperar 30 segundos.
 
+## Revisão posterior — faixas do cruzamento inferior
+
+Após o versionamento `b5838a4`, o diretor solicitou aplicar o padrão das faixas superiores ao cruzamento sudoeste. Foram retirados os oito tiles antigos das colunas 18 e 22, linhas 31–34, que se prolongavam sobre as bordas. As quatro travessias agora ficam nas aproximações: colunas 16 e 23 nas linhas 32–33 para pedestres norte-sul; colunas 19–20 nas linhas 29 e 35 para pedestres leste-oeste. A linha 35 foi usada ao sul porque a linha 36 conduziria à parede residencial existente.
+
+São oito tiles novos de pintura nessa revisão; o plano consolidado passa a registrar 22 removidos e 22 aplicados, incluindo a correção superior anterior. Nenhuma outra camada, entidade, porta, salvamento ou célula Collision foi alterada. O mapa original da 009 e os interiores aprovados permanecem intactos. Sem novo commit ou push nesta correção.
+
+Validação direcionada: seis testes JavaScript, seis mapas operacionais, sete verificações Chrome e sete round trips Tiled aprovados. As comparações agora cobrem também o cruzamento inferior, em apagão e energizado, e confirmam zero diferenças fora das células de pintura documentadas. Não foi necessário repetir as suítes completas para essa edição gráfica localizada.
+
+Evidências reais: [antes energizado](010-faixas-sul/009-cruzamento-sul-energizada.png), [depois energizado](010-faixas-sul/010-cruzamento-sul-energizada.png), [antes apagão](010-faixas-sul/009-cruzamento-sul-apagao.png), [depois apagão](010-faixas-sul/010-cruzamento-sul-apagao.png) e [métricas](010-faixas-sul/metrics.json).
+
+## Enigma de programação acrescentado pelo diretor
+
+O primeiro exercício está integrado à entrada 010: o droide informa a variável `Robot`, e o computador existente ao lado da barreira recebe seu nome pelo input. As duas interações abrem uma telinha abaixo do minimapa. ↑/↓ escolhem letras; E confirma; L apaga; Esc fecha. A consulta fica separada do controle de ligar/desligar o droide. O mundo pausa durante a interface, impedindo ataques ou dano acidental.
+
+Na 010, o código correto substitui PEM + laser como requisito de abertura desta barreira, reutilizando seu estado persistente. As entradas anteriores mantêm a regra original. A variável não é executada como código arbitrário. Não houve edição de mapa, física, atlas ou identidades. Passaram 191 JS, 50 Python, Chrome da revisão 7/7, regressão 009 8/8 e oficial com 91 verificações e campanha. [Relatório detalhado para continuidade](PROGRAMACAO_BARREIRA.md), [consulta](010-programacao/droide-consulta.png) e [input](010-programacao/computador-input.png). Versionamento das atualizações autorizado pelo diretor.
+
 ## Acesso e arquivos técnicos
 
 Com o servidor local ativo, abrir [definitive.html](http://localhost:8000/definitive.html). Iniciar a campanha na Rua 9; para a oficina, aproximar-se da entrada 4,9 pela calçada 4,10 e usar **E**. **P** salva; **M** abre o mapa ativo. Os demais acessos constam da tabela acima. A 009 permanece em [artistic.html](http://localhost:8000/artistic.html).

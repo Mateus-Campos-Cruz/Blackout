@@ -57,6 +57,38 @@
     [
       43,
       18
+    ],
+    [
+      18,
+      31
+    ],
+    [
+      22,
+      31
+    ],
+    [
+      18,
+      32
+    ],
+    [
+      22,
+      32
+    ],
+    [
+      18,
+      33
+    ],
+    [
+      22,
+      33
+    ],
+    [
+      18,
+      34
+    ],
+    [
+      22,
+      34
     ]
   ],
   "paint": [
@@ -141,6 +173,54 @@
     {
       "x": 45,
       "y": 17,
+      "orientation": "north_south",
+      "gid": 55
+    },
+    {
+      "x": 19,
+      "y": 29,
+      "orientation": "east_west",
+      "gid": 29
+    },
+    {
+      "x": 20,
+      "y": 29,
+      "orientation": "east_west",
+      "gid": 29
+    },
+    {
+      "x": 19,
+      "y": 35,
+      "orientation": "east_west",
+      "gid": 29
+    },
+    {
+      "x": 20,
+      "y": 35,
+      "orientation": "east_west",
+      "gid": 29
+    },
+    {
+      "x": 16,
+      "y": 32,
+      "orientation": "north_south",
+      "gid": 54
+    },
+    {
+      "x": 16,
+      "y": 33,
+      "orientation": "north_south",
+      "gid": 55
+    },
+    {
+      "x": 23,
+      "y": 32,
+      "orientation": "north_south",
+      "gid": 54
+    },
+    {
+      "x": 23,
+      "y": 33,
       "orientation": "north_south",
       "gid": 55
     }

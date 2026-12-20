@@ -13,8 +13,9 @@ test('crosswalk correction changes only documented paint on free asphalt, preser
  const approved=read('lumen_artistic.tmj'),revised=read('rua9_review_010.tmj'),plan=read('definitive/crosswalks.json');
  const allowed=new Set([...plan.removed,...plan.paint.map(p=>[p.x,p.y])].map(([x,y])=>y*64+x));
  const base=approved.layers.find(l=>l.name==='details'),details=revised.layers.find(l=>l.name==='details'),terrain=revised.layers.find(l=>l.name==='terrain'),collision=revised.layers.find(l=>l.name==='Collision');
- assert.equal(plan.paint.length,14);assert.equal(plan.removed.length,14);
- for(const p of plan.paint){const i=p.y*64+p.x;assert.equal(collision.data[i],0);assert(terrain.data[i]>=16&&terrain.data[i]<=19);assert.equal(details.data[i],p.gid);assert.equal(p.gid,p.orientation==='east_west'?29:p.y===16?54:55);}
+ assert.equal(plan.paint.length,22);assert.equal(plan.removed.length,22);
+ for(const p of plan.paint){const i=p.y*64+p.x;assert.equal(collision.data[i],0);assert(terrain.data[i]>=16&&terrain.data[i]<=19);assert.equal(details.data[i],p.gid);assert.equal(p.gid,p.orientation==='east_west'?29:p.y%16===0?54:55);}
+ for(const y of [29,35])for(const x of [18,21])assert.equal(collision.data[y*64+x],0,'Southern crossing must reach free curb cells');
  for(let i=0;i<base.data.length;i++)if(!allowed.has(i))assert.equal(details.data[i],base.data[i]);
  details.data=base.data;assert.deepEqual(revised,approved);
 });

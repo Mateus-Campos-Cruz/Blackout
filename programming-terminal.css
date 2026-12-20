@@ -1,0 +1,12 @@
+#programming-terminal{position:absolute;top:36%;right:1.5%;width:38%;z-index:7;padding:12px;background:#081722f5;border:2px solid #62d8e4;box-shadow:4px 4px 0 #172d42;color:#e8f7ff;font-size:clamp(10px,1.2vw,14px)}
+#programming-terminal header{padding:0 0 7px;border-bottom:1px solid #365568;font-size:11px;letter-spacing:1px;color:#83eaf2}
+#programming-terminal header button{padding:0 6px;font-size:18px}
+#programming-terminal pre{margin:12px 0;color:#b6f0d3;white-space:pre-wrap;font:inherit;line-height:1.5}
+#programming-terminal .terminal-options{white-space:pre-wrap;line-height:2;color:#f2d59b}
+#programming-terminal p{margin:9px 0;line-height:1.4}
+#programming-terminal .terminal-input{color:#ffe4a5}
+#programming-terminal .terminal-message{min-height:2.8em;color:#c0d6e8}
+#programming-terminal .terminal-buttons{display:flex;flex-wrap:wrap;gap:5px}
+#programming-terminal .terminal-buttons button{padding:7px;font-size:10px}
+#programming-terminal small{display:block;margin-top:8px;color:#96b2c8;font-size:9px}
+@media(max-width:750px){#programming-terminal{top:35%;width:47%;padding:7px;font-size:10px}#programming-terminal header{font-size:9px}#programming-terminal pre{margin:5px 0;line-height:1.25}#programming-terminal p{margin:4px 0}#programming-terminal .terminal-buttons button{padding:4px;font-size:8px}}

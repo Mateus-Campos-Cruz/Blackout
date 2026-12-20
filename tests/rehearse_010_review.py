@@ -5,13 +5,13 @@ from rehearse_promotion import ROOT,CHROME,serve
 def main():
     dest=Path(sys.argv[1]);dest.mkdir(parents=True,exist_ok=True)
     with tempfile.TemporaryDirectory(prefix='blackout-010-review-') as profile,serve(ROOT) as server:
-        for name in ('artistic.html','definitive.html','workshop-droid.js','world-maps.js','world-manager.js','world-state.js','world-session.js','tests/review-010-browser.html','tests/review-010-browser.js'):server.files['/'+name]=ROOT/name
+        for name in ('artistic.html','definitive.html','workshop-droid.js','programming-terminal.js','programming-terminal.css','world-maps.js','world-manager.js','world-state.js','world-session.js','tests/review-010-browser.html','tests/review-010-browser.js'):server.files['/'+name]=ROOT/name
         server.requests=set();server.overrides={};server.fail_once=set();server.delayed=set()
         # The visual reference uses the approved commit's runtime, not the modified renderer.
         for name in ('collision.js','tiled-entities.js','map-adapter.js','tileset-images.js','lighting.js','world-maps.js','world-manager.js','world-state.js','world-session.js','game.js'):
             key='/tests/fixtures/approved009/'+name;server.files[key]=ROOT/name
             server.overrides[key]=subprocess.run(['git','show','6aa3ff5:'+name],cwd=ROOT,capture_output=True,check=True).stdout
-        run=subprocess.run(['node',str(ROOT/'tests/chrome-real.js'),str(CHROME),profile,f'http://127.0.0.1:{server.server_port}/tests/review-010-browser.html'],capture_output=True,encoding='utf8',errors='replace',timeout=110)
+        run=subprocess.run(['node',str(ROOT/'tests/chrome-real.js'),str(CHROME),profile,f'http://127.0.0.1:{server.server_port}/tests/review-010-browser.html',str(dest.resolve())],capture_output=True,encoding='utf8',errors='replace',timeout=110)
         if run.returncode:raise RuntimeError(run.stderr[-4000:])
         match=re.search(r'<pre id="results"([^>]*)>(.*?)</pre>',run.stdout,re.S)
         if not match:raise RuntimeError(run.stdout[:1000])
