@@ -1,0 +1,14 @@
+{
+  "type": "tileset",
+  "version": "1.10",
+  "name": "lumen_interior_doors_13c",
+  "tilewidth": 32,
+  "tileheight": 64,
+  "tilecount": 12,
+  "columns": 4,
+  "margin": 0,
+  "spacing": 0,
+  "image": "lumen_interior_doors_13c.png",
+  "imagewidth": 128,
+  "imageheight": 192
+}

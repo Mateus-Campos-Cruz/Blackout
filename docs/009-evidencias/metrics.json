@@ -1,0 +1,136 @@
+{
+  "loads": 1,
+  "transitions": 26,
+  "cancelled": 0,
+  "lastLoadMs": 206,
+  "lastTransitionMs": 0.20000004768371582,
+  "active": "rua9",
+  "cached": [
+    "residencia_demo",
+    "rua9"
+  ],
+  "pending": 0,
+  "images": 22,
+  "busy": false,
+  "states": {
+    "rua9": {
+      "entities": {
+        "archive": {
+          "collected": true
+        },
+        "cell": {
+          "collected": false
+        },
+        "enemy_0": {
+          "dead": true
+        },
+        "enemy_1": {
+          "dead": false
+        },
+        "enemy_2": {
+          "dead": true
+        },
+        "enemy_3": {
+          "dead": true
+        },
+        "enemy_4": {
+          "dead": true
+        },
+        "enemy_5": {
+          "dead": false
+        },
+        "gate": {
+          "open": true
+        },
+        "switch": {
+          "on": true
+        }
+      },
+      "checkpoint": {
+        "x": 336,
+        "y": 400
+      }
+    },
+    "residencia_demo": {
+      "entities": {
+        "door_00": {
+          "open": true
+        },
+        "door_01": {
+          "open": true
+        },
+        "door_02": {
+          "open": true
+        },
+        "door_03": {
+          "open": true
+        },
+        "door_04": {
+          "open": true
+        },
+        "door_05": {
+          "open": true
+        },
+        "luz_residencial": {
+          "on": true
+        },
+        "caixa_visitante": {
+          "collected": false
+        }
+      },
+      "checkpoint": {
+        "x": 336,
+        "y": 432
+      }
+    }
+  },
+  "measurements": {
+    "heapSamples": [
+      11437773,
+      11571565,
+      10136973,
+      10277737,
+      10402185,
+      10533981
+    ],
+    "cacheSamples": [
+      {
+        "images": 22,
+        "contexts": 2,
+        "activationMs": 1.2999999523162842,
+        "loadMs": 206
+      },
+      {
+        "images": 22,
+        "contexts": 2,
+        "activationMs": 0.2999999523162842,
+        "loadMs": 206
+      },
+      {
+        "images": 22,
+        "contexts": 2,
+        "activationMs": 0.19999992847442627,
+        "loadMs": 206
+      },
+      {
+        "images": 22,
+        "contexts": 2,
+        "activationMs": 0.2999999523162842,
+        "loadMs": 206
+      },
+      {
+        "images": 22,
+        "contexts": 2,
+        "activationMs": 0.2999999523162842,
+        "loadMs": 206
+      },
+      {
+        "images": 22,
+        "contexts": 2,
+        "activationMs": 0.20000004768371582,
+        "loadMs": 206
+      }
+    ]
+  },
+  "animationLoops": 1
+}

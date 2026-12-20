@@ -1,0 +1,12 @@
+/* Atomic scene preparation, bounded context cache and shared image promises. */
+(function(root,factory){const api=factory();if(typeof module==='object'&&module.exports)module.exports=api;else root.BlackoutWorld=api;})(globalThis,()=>{
+'use strict';
+function create({catalog,load,activate,maxCached=2}){
+ const cache=new Map(),pending=new Map(),stats={loads:0,transitions:0,cancelled:0,lastLoadMs:0,lastTransitionMs:0};let active=null,generation=0;
+ async function prepare(id){if(!catalog.maps.has(id))throw Error('Mapa desconhecido');if(cache.has(id))return cache.get(id);if(pending.has(id))return pending.get(id);const begin=performance.now();const promise=Promise.resolve().then(()=>load(catalog.maps.get(id))).then(context=>{if(!context?.map||!context.arrivals)throw Error('Cenário incompleto');context.id=id;cache.set(id,context);stats.loads++;stats.lastLoadMs=performance.now()-begin;return context;}).finally(()=>pending.delete(id));pending.set(id,promise);return promise;}
+ async function enter(id,spawn){const token=++generation,begin=performance.now(),next=await prepare(id);if(token!==generation){stats.cancelled++;return false;}const point=next.arrivals.get(spawn);if(!point)throw Error('Ponto de chegada inexistente');await activate(next,point,active);active=next;stats.transitions++;stats.lastTransitionMs=performance.now()-begin;cache.delete(id);cache.set(id,next);while(cache.size>maxCached){const key=[...cache.keys()].find(k=>k!==active.id);cache.get(key).map.lighting?.dispose?.();cache.delete(key);}return true;}
+ return {prepare,enter,cancel(){generation++;},seed(id,context){context.id=id;cache.set(id,context);active=context;},get active(){return active;},diagnostics(){return {...stats,active:active?.id,cached:[...cache.keys()],pending:pending.size};}};
+}
+function io(base='assets/world/',fetcher=fetch,ImageClass=Image){const images=new Map();return {async json(p){const r=await fetcher(base+p);if(!r.ok)throw Error('Falha ao carregar '+p);return r.json();},async image(p,w,h){const url=base+p;if(!images.has(url))images.set(url,new Promise((resolve,reject)=>{const im=new ImageClass();im.onload=()=>im.naturalWidth===w&&im.naturalHeight===h?resolve(im):reject(Error('Dimensões de imagem inválidas: '+p));im.onerror=()=>reject(Error('Imagem indisponível: '+p));im.src=url;}).catch(e=>{images.delete(url);throw e;}));return images.get(url);},get imageCount(){return images.size;}};}
+return {create,io};
+});

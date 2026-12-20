@@ -11,6 +11,8 @@
   const frame=document.createElement('iframe');frame.style.cssText='position:absolute;left:-10000px;width:960px;height:576px';document.body.append(frame);
   const doc=frame.contentDocument;doc.open();doc.write(html.replace('<head>',`<head><base href="${base}">`).replace(/<script[\s\S]*?<\/script>/g,''));doc.close();
   frame.contentWindow.confirm=()=>true;
+  // Preserve the pre-009 campaign regression host; world traversal has its own real-browser suite.
+  delete doc.documentElement.dataset.blackoutWorld;
   const storage={getItem:k=>memory.get(k)??null,setItem:(k,v)=>memory.set(k,String(v))};
   const hook='return {boot,start,step,render,interact,nextDialogue,emp,laser,attack,dodge,save,restore,solidTile,collides,pressed,get game(){return game},get map(){return map}};';
   check(code.includes('\nboot();'),'ponto de instrumentação mudou');

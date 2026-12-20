@@ -1,0 +1,14 @@
+{
+  "type": "tileset",
+  "version": "1.10",
+  "name": "lumen_interior_floors_13a",
+  "tilewidth": 32,
+  "tileheight": 32,
+  "tilecount": 16,
+  "columns": 4,
+  "margin": 0,
+  "spacing": 0,
+  "image": "lumen_interior_floors_13a.png",
+  "imagewidth": 128,
+  "imageheight": 128
+}

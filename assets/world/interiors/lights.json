@@ -1,0 +1,396 @@
+{
+  "rules": [
+    {
+      "source": "lumen_interior_personal_props_13f",
+      "rect": [
+        64,
+        64,
+        32,
+        32
+      ],
+      "crop": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "mask": "lumen_t13_f_14_emissive.png",
+      "points": [
+        [
+          16.0,
+          7.5
+        ]
+      ],
+      "color": "#ddae44",
+      "radius": 34,
+      "intensity": 0.38
+    },
+    {
+      "source": "lumen_interior_personal_props_13f",
+      "rect": [
+        96,
+        64,
+        32,
+        32
+      ],
+      "crop": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "mask": "lumen_t13_f_15_emissive.png",
+      "points": [
+        [
+          16.0,
+          13.0
+        ]
+      ],
+      "color": "#ddae44",
+      "radius": 50,
+      "intensity": 0.52
+    },
+    {
+      "source": "lumen_interior_technology_13g",
+      "rect": [
+        32,
+        0,
+        32,
+        32
+      ],
+      "crop": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "mask": "lumen_t13_g_01_emissive.png",
+      "points": [
+        [
+          16.0,
+          9.5
+        ]
+      ],
+      "color": "#5499a3",
+      "radius": 13,
+      "intensity": 0.12
+    },
+    {
+      "source": "lumen_interior_technology_13g",
+      "rect": [
+        96,
+        0,
+        32,
+        32
+      ],
+      "crop": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "mask": "lumen_t13_g_03_emissive.png",
+      "points": [
+        [
+          15.5,
+          15.0
+        ]
+      ],
+      "color": "#ddae44",
+      "radius": 64,
+      "intensity": 0.58
+    },
+    {
+      "source": "lumen_interior_technology_13g",
+      "rect": [
+        0,
+        32,
+        32,
+        32
+      ],
+      "crop": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "mask": "lumen_t13_g_04_emissive.png",
+      "points": [
+        [
+          15.5,
+          15.5
+        ]
+      ],
+      "color": "#c5bbc0",
+      "radius": 78,
+      "intensity": 0.58
+    },
+    {
+      "source": "lumen_interior_technology_13g",
+      "rect": [
+        32,
+        32,
+        32,
+        32
+      ],
+      "crop": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "mask": "lumen_t13_g_05_emissive.png",
+      "points": [
+        [
+          16.0,
+          15.0
+        ]
+      ],
+      "color": "#ddae44",
+      "radius": 55,
+      "intensity": 0.48
+    },
+    {
+      "source": "lumen_interior_technology_13g",
+      "rect": [
+        64,
+        32,
+        32,
+        32
+      ],
+      "crop": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "mask": "lumen_t13_g_06_emissive.png",
+      "points": [
+        [
+          16.0,
+          15.5
+        ]
+      ],
+      "color": "#5499a3",
+      "radius": 13,
+      "intensity": 0.13
+    },
+    {
+      "source": "lumen_interior_technology_13g",
+      "rect": [
+        96,
+        32,
+        32,
+        32
+      ],
+      "crop": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "mask": "lumen_t13_g_07_emissive.png",
+      "points": [
+        [
+          19.0,
+          11.0
+        ]
+      ],
+      "color": "#5499a3",
+      "radius": 8,
+      "intensity": 0.08
+    },
+    {
+      "source": "lumen_interior_technology_13g",
+      "rect": [
+        0,
+        64,
+        32,
+        32
+      ],
+      "crop": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "mask": "lumen_t13_g_08_emissive.png",
+      "points": [
+        [
+          16.0,
+          16.0
+        ]
+      ],
+      "color": "#ddae44",
+      "radius": 8,
+      "intensity": 0.08
+    },
+    {
+      "source": "lumen_interior_technology_13g",
+      "rect": [
+        32,
+        64,
+        32,
+        32
+      ],
+      "crop": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "mask": "lumen_t13_g_09_emissive.png",
+      "points": [
+        [
+          15.5,
+          13.5
+        ]
+      ],
+      "color": "#5499a3",
+      "radius": 21,
+      "intensity": 0.19
+    },
+    {
+      "source": "lumen_interior_technology_13g",
+      "rect": [
+        64,
+        64,
+        32,
+        32
+      ],
+      "crop": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "mask": "lumen_t13_g_10_emissive.png",
+      "points": [
+        [
+          16.5,
+          16.5
+        ]
+      ],
+      "color": "#5499a3",
+      "radius": 31,
+      "intensity": 0.23
+    },
+    {
+      "source": "lumen_interior_technology_13g",
+      "rect": [
+        0,
+        96,
+        32,
+        32
+      ],
+      "crop": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "mask": "lumen_t13_g_12_emissive.png",
+      "points": [
+        [
+          17.0,
+          18.5
+        ]
+      ],
+      "color": "#36d7da",
+      "radius": 20,
+      "intensity": 0.21
+    },
+    {
+      "source": "lumen_interior_technology_13g",
+      "rect": [
+        32,
+        96,
+        32,
+        32
+      ],
+      "crop": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "mask": "lumen_t13_g_13_emissive.png",
+      "points": [
+        [
+          16.0,
+          13.0
+        ]
+      ],
+      "color": "#c95966",
+      "radius": 35,
+      "intensity": 0.34
+    },
+    {
+      "source": "lumen_interior_technology_13g",
+      "rect": [
+        64,
+        96,
+        32,
+        32
+      ],
+      "crop": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "mask": "lumen_t13_g_14_emissive.png",
+      "points": [
+        [
+          16.0,
+          15.5
+        ]
+      ],
+      "color": "#ddae44",
+      "radius": 25,
+      "intensity": 0.23
+    },
+    {
+      "source": "lumen_interior_technology_13g",
+      "rect": [
+        96,
+        96,
+        32,
+        32
+      ],
+      "crop": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "mask": "lumen_t13_g_15_emissive.png",
+      "points": [
+        [
+          16.0,
+          15.5
+        ]
+      ],
+      "color": "#36d7da",
+      "radius": 25,
+      "intensity": 0.23
+    }
+  ],
+  "masks": [
+    "lumen_t13_f_14_emissive.png",
+    "lumen_t13_f_15_emissive.png",
+    "lumen_t13_g_01_emissive.png",
+    "lumen_t13_g_03_emissive.png",
+    "lumen_t13_g_04_emissive.png",
+    "lumen_t13_g_05_emissive.png",
+    "lumen_t13_g_06_emissive.png",
+    "lumen_t13_g_07_emissive.png",
+    "lumen_t13_g_08_emissive.png",
+    "lumen_t13_g_09_emissive.png",
+    "lumen_t13_g_10_emissive.png",
+    "lumen_t13_g_12_emissive.png",
+    "lumen_t13_g_13_emissive.png",
+    "lumen_t13_g_14_emissive.png",
+    "lumen_t13_g_15_emissive.png"
+  ]
+}

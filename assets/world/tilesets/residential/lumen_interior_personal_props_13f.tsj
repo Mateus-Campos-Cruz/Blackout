@@ -1,0 +1,14 @@
+{
+  "type": "tileset",
+  "version": "1.10",
+  "name": "lumen_interior_personal_props_13f",
+  "tilewidth": 32,
+  "tileheight": 32,
+  "tilecount": 24,
+  "columns": 6,
+  "margin": 0,
+  "spacing": 0,
+  "image": "lumen_interior_personal_props_13f.png",
+  "imagewidth": 192,
+  "imageheight": 128
+}

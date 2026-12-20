@@ -1,0 +1,112 @@
+{
+  "type": "map",
+  "version": "1.10",
+  "orientation": "orthogonal",
+  "renderorder": "right-down",
+  "infinite": false,
+  "width": 64,
+  "height": 44,
+  "tilewidth": 32,
+  "tileheight": 32,
+  "nextlayerid": 2,
+  "nextobjectid": 4,
+  "layers": [
+    {
+      "id": 1,
+      "name": "Entities",
+      "type": "objectgroup",
+      "x": 0,
+      "y": 0,
+      "opacity": 1,
+      "visible": true,
+      "objects": [
+        {
+          "id": 1,
+          "name": "inicio",
+          "type": "arrival",
+          "point": true,
+          "x": 336,
+          "y": 400,
+          "width": 0,
+          "height": 0,
+          "properties": [
+            {
+              "name": "direction",
+              "type": "string",
+              "value": "down"
+            },
+            {
+              "name": "ionX",
+              "type": "int",
+              "value": 24
+            },
+            {
+              "name": "ionY",
+              "type": "int",
+              "value": -40
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "name": "retorno_residencia",
+          "type": "arrival",
+          "point": true,
+          "x": 784,
+          "y": 336,
+          "width": 0,
+          "height": 0,
+          "properties": [
+            {
+              "name": "direction",
+              "type": "string",
+              "value": "down"
+            },
+            {
+              "name": "ionX",
+              "type": "int",
+              "value": 0
+            },
+            {
+              "name": "ionY",
+              "type": "int",
+              "value": 32
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "name": "entrada_residencia",
+          "type": "portal",
+          "point": true,
+          "x": 784,
+          "y": 304,
+          "width": 0,
+          "height": 0,
+          "properties": [
+            {
+              "name": "targetMap",
+              "type": "string",
+              "value": "residencia_demo"
+            },
+            {
+              "name": "targetSpawn",
+              "type": "string",
+              "value": "entrada_principal"
+            },
+            {
+              "name": "interaction",
+              "type": "string",
+              "value": "manual"
+            },
+            {
+              "name": "enabled",
+              "type": "bool",
+              "value": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

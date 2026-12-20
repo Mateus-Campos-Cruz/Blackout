@@ -1,0 +1,14 @@
+{
+  "type": "tileset",
+  "version": "1.10",
+  "name": "lumen_interior_utilities_13e",
+  "tilewidth": 64,
+  "tileheight": 64,
+  "tilecount": 16,
+  "columns": 4,
+  "margin": 0,
+  "spacing": 0,
+  "image": "lumen_interior_utilities_13e.png",
+  "imagewidth": 256,
+  "imageheight": 256
+}

@@ -1,5 +1,19 @@
 # BLACKOUT — progresso
 
+## Implementação 009 — aprovada e encerrada para o protótipo experimental
+
+O diretor aprovou manualmente a 009 e confirmou o funcionamento de todos os recursos testados. A etapa está encerrada para o protótipo experimental, incluindo a revisão visual e o apagão compartilhado. A documentação e a seleção de 88 arquivos técnicos foram conferidas para o commit e push autorizados, com a mensagem `Conclui implementacao 009 de multiplos mapas e interiores`. Neste encerramento não foram repetidas as suítes já aprovadas; permanecem as ressalvas técnicas e de desempenho registradas no relatório.
+
+Revisão manual solicitada: removidas sete luminárias circulares, corrigida a visibilidade das camadas residenciais e aplicada paleta clara às paredes, sem editar atlas originais. Energia compartilhada entre cidade e residência, iniciada em apagão e persistida no save v2 compatível. LUZ continua diagnóstico; Íon, emergência e dispositivos da campanha mantêm funcionamento independente. Após a revisão: 175 testes JS, 45 Python e 8 verificações Chrome aprovados; round trip residencial/conexões aprovado. Collision e identidades restantes preservadas. [Capturas atualizadas](docs/009-revisao-visual/residencia-apagao.png).
+
+Base `8ea8c56` (008 aprovada/versionada). Gerenciamento de mapas, catálogo controlado, portais Tiled manuais, preparação atômica, cache, persistência local por identidade e save experimental v2 com migração v1 preservando a origem. A entrada artística conecta Rua 9 a uma residência de 21 × 15 com sala, quarto, cozinha, banheiro, corredor e serviço, usando os sete atlas T13, âncoras nativas, estados de portas e emissividade da 008. Não é a residência canônica de Matteo e Bruny.
+
+Validação nesta execução: 175 testes JavaScript e 45 Python aprovados; 8 verificações Chrome 009 após a revisão, incluindo visita residencial durante a campanha completa, save no interior, continuação, reentrada e energia compartilhada. Regressões oficial (91 verificações e campanha) e artística/008 (9 verificações) aprovadas durante a integração anterior à revisão visual. Round trips Tiled oficial, artístico, residencial e de conexões sem divergências. As 2.816 células da Rua 9 e os arquivos dos mapas anteriores permaneceram intactos.
+
+Preparação residencial medida na revisão final em 184,1 ms; ativações em cache de 0,3–0,6 ms, além do fade de 240 ms por metade. Dois contextos, 22 imagens compartilhadas e um ciclo de animação no ensaio. Preservadas as ressalvas de desempenho da 008 e a incompatibilidade artística do portão urbano. Aprovação manual registrada e versionamento autorizado somente para a seleção técnica. A 010 não foi iniciada.
+
+Relatório, capturas, limites e seleção técnica: [IMPLEMENTACAO_009](docs/IMPLEMENTACAO_009.md), [contrato Tiled](docs/MAPAS_E_PORTAIS.md) e [arquivos para versionamento](docs/009_VERSION_FILES.txt).
+
 ## Implementação 002 — integração operacional com Tiled
 
 ### Concluído

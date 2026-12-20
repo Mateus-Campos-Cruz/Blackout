@@ -21,7 +21,7 @@ function rayRect(x,y,dx,dy,r){
   return near;
 }
 function architecturalWalls(map,graphics){
-  const result=[],claimed=new Set();
+  const result=[...(map.visualOccluders||[])],claimed=new Set();
   for(const e of map.entities||[])if(e.type==='building'||e.type==='facade'){
     result.push({x:e.x-e.width/2,y:e.y-e.height,w:e.width,h:e.height});
     for(let y=(e.y-e.height)/32;y<e.y/32;y++)for(let x=(e.x-e.width/2)/32;x<(e.x+e.width/2)/32;x++)claimed.add(y*map.width+x);
@@ -101,7 +101,7 @@ function create({map,graphics,assets,pack,width=960,height=576,document=root.doc
   const anims=new Map(config.animations.map(a=>[a.id,a])),walls=architecturalWalls(map,graphics);
   const make=(w=width,h=height)=>{const c=document.createElement('canvas');c.width=w;c.height=h;c.getContext('2d').imageSmoothingEnabled=false;return c};
   const lightMap=make(),emission=make(),glowMap=make(),lit=lightMap.getContext('2d'),em=emission.getContext('2d'),glow=glowMap.getContext('2d');
-  const tinted=new Map(),polygons=new Map(),pool=[],stats={};
+  const tinted=new Map(),polygons=new Map(),pool=[],stats={},unlitMasks=new WeakMap();
   let ctx,native,game,camx=0,camy=0,owner=null,collecting=false,previousTime=0,epoch=null,frame=0,fresh=false,needsRefresh=false,hasEmission=false;
   const sources=new Map(),active=[],staticAtmosphere=[],sourceOverrides=new Map();
   let bufferScale=1;
@@ -164,6 +164,16 @@ function create({map,graphics,assets,pack,width=960,height=576,document=root.doc
     if(!list)return;
     for(const rule of list){
       if(rule.owner&&owner?.preset!==rule.owner)continue;
+      // Grid power is shared by the experimental world. Campaign devices and
+      // emergency/candle light remain independent; diagnostic LUZ is separate.
+      const domestic=rule.source.startsWith('lumen_interior_');
+      const independent=domestic?(rule.source==='lumen_interior_personal_props_13f'&&rule.rect[0]===64&&rule.rect[1]===64)||(rule.source==='lumen_interior_technology_13g'&&rule.rect[1]===96&&[32,64].includes(rule.rect[0])):!['lumen_openings_04','lumen_urban_equipment_07b','lumen_urban_tall_07c','lumen_signs_08a','lumen_signage_08b','lumen_neon_08c','lumen_industrial_pipes_09a','lumen_energy_equipment_09c'].includes(rule.source);
+      if(game.cityPowered===false&&!independent){
+        let dark=unlitMasks.get(rule);
+        if(!dark){const [cx,cy,cw,ch]=rule.crop;dark=make(cw,ch);const dc=dark.getContext('2d');if(rule.mask)dc.drawImage(images[rule.mask],cx,cy,cw,ch,0,0,cw,ch);else{const r=tile(rule.overlay);dc.drawImage(images[r.family],...r.rect_xywh,0,0,cw,ch);}dc.globalCompositeOperation='source-in';dc.fillStyle='#26303b';dc.fillRect(0,0,cw,ch);unlitMasks.set(rule,dark);}
+        native.call(ctx,dark,0,0,dark.width,dark.height,x,y,dark.width/sw*w,dark.height/sh*h);
+        continue;
+      }
       const [cx,cy,cw,ch]=rule.crop,dx=x,dy=y;
       let id=rule.overlay;
       if(rule.animation&&!settings.reducedMotion){
@@ -254,7 +264,7 @@ function create({map,graphics,assets,pack,width=960,height=576,document=root.doc
     const g=map.props.gate;
     if(!game.gateOpen)source('gate',(g[0]+.5)*32,(g[1]+.5)*32,game.gateStun>game.time?'#36d7da':'#c95966',65,.42,'LUM-T12-A-04');
     const cp=game.checkpoint;
-    source('checkpoint',cp.x-6,cp.y,'#36d7da',70,.32,'LUM-T12-A-03');
+    if(!map.interior)source('checkpoint',cp.x-6,cp.y,'#36d7da',70,.32,'LUM-T12-A-03');
     if(game.time-game.player.empAt>=0&&game.time-game.player.empAt<.05&&previousTime<=game.player.empAt)
       event('fragmentos_energia',game.player.x,game.player.y,game.player.empAt);
     if(game.ion.laserUntil>game.time&&previousTime<=game.player.laserAt&&game.ion.laserTo)
@@ -325,6 +335,8 @@ function create({map,graphics,assets,pack,width=960,height=576,document=root.doc
     previousTime=game.time;
   }
   const api={begin,ground,setOwner,finish,configure,settings,stats,walls,
+    reset(){sources.clear();polygons.clear();pool.length=0;active.length=0;epoch=null;previousTime=0;needsRefresh=true;},
+    dispose(){sources.clear();polygons.clear();pool.length=0;active.length=0;tinted.clear();for(const c of [lightMap,emission,glowMap]){c.width=1;c.height=1;}},
     setSource(key,values){
       if(typeof key!=='string')throw Error('Identidade luminosa inv?lida');
       const override={};

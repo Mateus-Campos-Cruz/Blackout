@@ -119,6 +119,16 @@ Blackout/
 
 Os scripts de geração de imagens exigem **Pillow**; ele não é necessário para jogar. Consulte [o pipeline de arte](docs/ASSET_PIPELINE.md) antes de regenerar os arquivos: `create_assets.py` é o pipeline original e pode sobrescrever sprites atualizados. Para a direção técnica futura, veja [o documento de continuidade](docs/PROMPT_CODEX_ANTIGRAVITY.md).
 
+## Residência experimental e múltiplos mapas — 009
+
+Em `artistic.html`, a entrada residencial na rua ao norte do início (célula 24,9; pixels 784,304) permite entrar com **E**, explorar sala, quarto, cozinha e banheiro e retornar pela porta inferior. Use **P** para salvar dentro da residência e **CONTINUAR** para retomar nesse cenário. O aviso de interação aparece próximo à entrada. Os gráficos são os atlas nativos LUM-T13, com portas, profundidade e iluminação própria.
+
+A demonstração não define a casa canônica de Matteo e Bruny. A entrada oficial, a física da Rua 9 e o save oficial permanecem preservados. O save experimental v1 é migrado para `blackout_world_v2` sem apagar a origem. Consulte o [relatório 009](docs/IMPLEMENTACAO_009.md) e o [contrato de mapas e portais no Tiled](docs/MAPAS_E_PORTAIS.md).
+
+A cidade e a residência começam em apagão e compartilham o controle **APAGÃO / ENERGIA LIGADA**, com estado salvo. **LUZ** é apenas diagnóstico. A revisão remove as luminárias circulares e apresenta paredes claras; Íon, emergência e dispositivos da campanha preservam seu funcionamento.
+
+Para servir localmente: `./scripts/serve-game.ps1`; abra `http://localhost:8000/artistic.html`. A 009 foi aprovada manualmente e encerrada para o protótipo experimental, com as ressalvas técnicas e de desempenho documentadas preservadas.
+
 ## Arte e referências
 
 Os materiais em `reference/` registram estudos visuais e conceitos do projeto. As pranchas geradas por IA são referências e seus recortes ainda não representam uma entrega final de produção.

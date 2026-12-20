@@ -1,0 +1,155 @@
+{
+  "version": 1,
+  "initial": "rua9",
+  "transitionMs": 240,
+  "maps": [
+    {
+      "id": "rua9",
+      "name": "Lúmen / Rua 9",
+      "kind": "artistic",
+      "file": "lumen_artistic.tmj",
+      "connections": "rua9_connections.tmj",
+      "width": 64,
+      "height": 44,
+      "tileSize": 32,
+      "arrivals": [
+        "inicio",
+        "retorno_residencia"
+      ],
+      "dependencies": [
+        "lighting"
+      ]
+    },
+    {
+      "id": "residencia_demo",
+      "name": "Residência experimental",
+      "kind": "residential",
+      "file": "residence_demo.tmj",
+      "width": 21,
+      "height": 15,
+      "tileSize": 32,
+      "arrivals": [
+        "entrada_principal",
+        "retorno_quarto"
+      ],
+      "dependencies": [
+        "lighting",
+        "t13"
+      ],
+      "tilesets": [
+        {
+          "source": "tilesets/residential/lumen_interior_floors_13a.tsj",
+          "type": "tileset",
+          "version": "1.10",
+          "name": "lumen_interior_floors_13a",
+          "tilewidth": 32,
+          "tileheight": 32,
+          "tilecount": 16,
+          "columns": 4,
+          "margin": 0,
+          "spacing": 0,
+          "image": "lumen_interior_floors_13a.png",
+          "imagewidth": 128,
+          "imageheight": 128
+        },
+        {
+          "source": "tilesets/residential/lumen_interior_walls_13b.tsj",
+          "type": "tileset",
+          "version": "1.10",
+          "name": "lumen_interior_walls_13b",
+          "tilewidth": 32,
+          "tileheight": 32,
+          "tilecount": 32,
+          "columns": 8,
+          "margin": 0,
+          "spacing": 0,
+          "image": "lumen_interior_walls_13b.png",
+          "imagewidth": 256,
+          "imageheight": 128
+        },
+        {
+          "source": "tilesets/residential/lumen_interior_doors_13c.tsj",
+          "type": "tileset",
+          "version": "1.10",
+          "name": "lumen_interior_doors_13c",
+          "tilewidth": 32,
+          "tileheight": 64,
+          "tilecount": 12,
+          "columns": 4,
+          "margin": 0,
+          "spacing": 0,
+          "image": "lumen_interior_doors_13c.png",
+          "imagewidth": 128,
+          "imageheight": 192
+        },
+        {
+          "source": "tilesets/residential/lumen_interior_furniture_13d.tsj",
+          "type": "tileset",
+          "version": "1.10",
+          "name": "lumen_interior_furniture_13d",
+          "tilewidth": 64,
+          "tileheight": 64,
+          "tilecount": 16,
+          "columns": 4,
+          "margin": 0,
+          "spacing": 0,
+          "image": "lumen_interior_furniture_13d.png",
+          "imagewidth": 256,
+          "imageheight": 256
+        },
+        {
+          "source": "tilesets/residential/lumen_interior_utilities_13e.tsj",
+          "type": "tileset",
+          "version": "1.10",
+          "name": "lumen_interior_utilities_13e",
+          "tilewidth": 64,
+          "tileheight": 64,
+          "tilecount": 16,
+          "columns": 4,
+          "margin": 0,
+          "spacing": 0,
+          "image": "lumen_interior_utilities_13e.png",
+          "imagewidth": 256,
+          "imageheight": 256
+        },
+        {
+          "source": "tilesets/residential/lumen_interior_personal_props_13f.tsj",
+          "type": "tileset",
+          "version": "1.10",
+          "name": "lumen_interior_personal_props_13f",
+          "tilewidth": 32,
+          "tileheight": 32,
+          "tilecount": 24,
+          "columns": 6,
+          "margin": 0,
+          "spacing": 0,
+          "image": "lumen_interior_personal_props_13f.png",
+          "imagewidth": 192,
+          "imageheight": 128
+        },
+        {
+          "source": "tilesets/residential/lumen_interior_technology_13g.tsj",
+          "type": "tileset",
+          "version": "1.10",
+          "name": "lumen_interior_technology_13g",
+          "tilewidth": 32,
+          "tileheight": 32,
+          "tilecount": 16,
+          "columns": 4,
+          "margin": 0,
+          "spacing": 0,
+          "image": "lumen_interior_technology_13g.png",
+          "imagewidth": 128,
+          "imageheight": 128
+        }
+      ],
+      "lighting": {
+        "ambient": "#89828a",
+        "opacity": 0.48,
+        "intensity": 1.2
+      },
+      "resources": "interiors/resources.json",
+      "lights": "interiors/lights.json"
+    }
+  ]
+}
