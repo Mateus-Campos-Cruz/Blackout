@@ -119,6 +119,14 @@ Blackout/
 
 Os scripts de geração de imagens exigem **Pillow**; ele não é necessário para jogar. Consulte [o pipeline de arte](docs/ASSET_PIPELINE.md) antes de regenerar os arquivos: `create_assets.py` é o pipeline original e pode sobrescrever sprites atualizados. Para a direção técnica futura, veja [o documento de continuidade](docs/PROMPT_CODEX_ANTIGRAVITY.md).
 
+## Rua 9 aprovada com interiores — revisão 010
+
+Abra **[localhost:8000/definitive.html](http://localhost:8000/definitive.html)** para jogar a campanha na Rua 9 aprovada da 009 e visitar os interiores da 010. Construções, placas, vegetação, inimigos e dispositivos foram preservados. A correção solicitada das faixas de pedestre está somente na cópia da revisão; o mapa artístico anterior permanece intacto.
+
+A partida começa na Rua 9. Para entrar na oficina, siga à entrada da fachada noroeste (célula 4,9) e pressione **E** pela calçada (4,10). Mercado (28,9), eletrônicos (33,9), residência (24,9) e depósito (52,9) também possuem entradas funcionais. **P** salva; **M** abre o mapa ativo; ENERGIA alterna os estados para avaliação. O namespace desta revisão preserva os saves anteriores.
+
+A oficina mantém os interiores aprovados, LUM-T14-H, humanoides desligados e plataforma de Íon. O pequeno droide começa desligado no canto inferior esquerdo: aproxime-se e use **E** para ligar/desligar. Ao ligar, emite um sinal de confirmação; depois circula e emite sons eletrônicos a cada 30 segundos ativos; sair, voltar e continuar preservam seu estado. O prólogo não é executado; terceiro andar da vela e enquadramento narrativo permanecem preparação documentada. A integração revisada está pronta para avaliação manual. Consulte [relatório, limites e comparações do Canvas](docs/IMPLEMENTACAO_010.md). A versão aprovada da 009 continua em **[artistic.html](http://localhost:8000/artistic.html)**.
+
 ## Residência experimental e múltiplos mapas — 009
 
 Em `artistic.html`, a entrada residencial na rua ao norte do início (célula 24,9; pixels 784,304) permite entrar com **E**, explorar sala, quarto, cozinha e banheiro e retornar pela porta inferior. Use **P** para salvar dentro da residência e **CONTINUAR** para retomar nesse cenário. O aviso de interação aparece próximo à entrada. Os gráficos são os atlas nativos LUM-T13, com portas, profundidade e iluminação própria.

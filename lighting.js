@@ -168,7 +168,7 @@ function create({map,graphics,assets,pack,width=960,height=576,document=root.doc
       // emergency/candle light remain independent; diagnostic LUZ is separate.
       const domestic=rule.source.startsWith('lumen_interior_');
       const independent=domestic?(rule.source==='lumen_interior_personal_props_13f'&&rule.rect[0]===64&&rule.rect[1]===64)||(rule.source==='lumen_interior_technology_13g'&&rule.rect[1]===96&&[32,64].includes(rule.rect[0])):!['lumen_openings_04','lumen_urban_equipment_07b','lumen_urban_tall_07c','lumen_signs_08a','lumen_signage_08b','lumen_neon_08c','lumen_industrial_pipes_09a','lumen_energy_equipment_09c'].includes(rule.source);
-      if(game.cityPowered===false&&!independent){
+      if(game.cityPowered===false&&(rule.power==='grid'||(rule.power!=='independent'&&!independent))){
         let dark=unlitMasks.get(rule);
         if(!dark){const [cx,cy,cw,ch]=rule.crop;dark=make(cw,ch);const dc=dark.getContext('2d');if(rule.mask)dc.drawImage(images[rule.mask],cx,cy,cw,ch,0,0,cw,ch);else{const r=tile(rule.overlay);dc.drawImage(images[r.family],...r.rect_xywh,0,0,cw,ch);}dc.globalCompositeOperation='source-in';dc.fillStyle='#26303b';dc.fillRect(0,0,cw,ch);unlitMasks.set(rule,dark);}
         native.call(ctx,dark,0,0,dark.width,dark.height,x,y,dark.width/sw*w,dark.height/sh*h);

@@ -402,11 +402,13 @@
     return loadWorld('tiled', options, 'tiled-terrain');
   }
 
-  // Explicit, fixed scenario: no URL-supplied filenames or descriptor overrides.
-  async function loadArtistic(options = {}) {
+  // Explicit fixed entries: no URL-supplied filenames or descriptor overrides.
+  function loadArtistic(options = {}) { return loadArtisticWorld('lumen_artistic.tmj', options); }
+  function loadReviewedArtistic(options = {}) { return loadArtisticWorld('rua9_review_010.tmj', options); }
+  async function loadArtisticWorld(filename, options = {}) {
     const root = new URL('assets/world/', options.baseUrl || document.baseURI);
     const fetcher = options.fetcher || fetch;
-    const map = await read(new URL('lumen_artistic.tmj', root).href, fetcher);
+    const map = await read(new URL(filename, root).href, fetcher);
     const sources = ['lumen.tsj', 'collision.tsj',
       'tilesets/lumen/lumen_terrain_01.tsj', 'tilesets/lumen/lumen_terrain_02.tsj',
       'tilesets/lumen/lumen_terrain_02_completion.tsj', 'tilesets/lumen/lumen_facades_03.tsj',
@@ -487,6 +489,6 @@
     return convertLayers(map, ts, legacy, tsUrl, root, logicalTileset);
   }
 
-  window.BlackoutMaps = Object.freeze({ load, loadTerrain, loadArtistic, validateLegacy, convertTiled, convertExperimental, inspectStructure,
+  window.BlackoutMaps = Object.freeze({ load, loadTerrain, loadArtistic, loadReviewedArtistic, validateLegacy, convertTiled, convertExperimental, inspectStructure,
     isValidatedImageDescriptor: value => validImageDescriptors.has(value) });
 })();

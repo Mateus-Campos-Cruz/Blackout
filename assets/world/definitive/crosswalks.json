@@ -1,0 +1,149 @@
+{
+  "reference": "lumen_artistic.tmj",
+  "map": "rua9_review_010.tmj",
+  "removed": [
+    [
+      18,
+      15
+    ],
+    [
+      19,
+      15
+    ],
+    [
+      20,
+      15
+    ],
+    [
+      21,
+      15
+    ],
+    [
+      41,
+      15
+    ],
+    [
+      42,
+      15
+    ],
+    [
+      43,
+      15
+    ],
+    [
+      18,
+      18
+    ],
+    [
+      19,
+      18
+    ],
+    [
+      20,
+      18
+    ],
+    [
+      21,
+      18
+    ],
+    [
+      41,
+      18
+    ],
+    [
+      42,
+      18
+    ],
+    [
+      43,
+      18
+    ]
+  ],
+  "paint": [
+    {
+      "x": 19,
+      "y": 13,
+      "orientation": "east_west",
+      "gid": 29
+    },
+    {
+      "x": 20,
+      "y": 13,
+      "orientation": "east_west",
+      "gid": 29
+    },
+    {
+      "x": 19,
+      "y": 20,
+      "orientation": "east_west",
+      "gid": 29
+    },
+    {
+      "x": 20,
+      "y": 20,
+      "orientation": "east_west",
+      "gid": 29
+    },
+    {
+      "x": 42,
+      "y": 13,
+      "orientation": "east_west",
+      "gid": 29
+    },
+    {
+      "x": 42,
+      "y": 20,
+      "orientation": "east_west",
+      "gid": 29
+    },
+    {
+      "x": 16,
+      "y": 16,
+      "orientation": "north_south",
+      "gid": 54
+    },
+    {
+      "x": 16,
+      "y": 17,
+      "orientation": "north_south",
+      "gid": 55
+    },
+    {
+      "x": 23,
+      "y": 16,
+      "orientation": "north_south",
+      "gid": 54
+    },
+    {
+      "x": 23,
+      "y": 17,
+      "orientation": "north_south",
+      "gid": 55
+    },
+    {
+      "x": 39,
+      "y": 16,
+      "orientation": "north_south",
+      "gid": 54
+    },
+    {
+      "x": 39,
+      "y": 17,
+      "orientation": "north_south",
+      "gid": 55
+    },
+    {
+      "x": 45,
+      "y": 16,
+      "orientation": "north_south",
+      "gid": 54
+    },
+    {
+      "x": 45,
+      "y": 17,
+      "orientation": "north_south",
+      "gid": 55
+    }
+  ],
+  "collisionChanged": false
+}

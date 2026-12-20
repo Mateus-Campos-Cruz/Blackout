@@ -1,0 +1,15 @@
+<!doctype html><html lang="pt-BR"><meta charset="utf-8"><title>Som do droide — Web Audio real</title>
+<pre id="results"></pre><script src="../workshop-droid.js"></script><script>
+(async()=>{
+ const out=document.querySelector('#results');
+ try{
+  const audio=new OfflineAudioContext(1,88200,44100);
+  if(!BlackoutWorkshopDroid.chirp(audio))throw Error('Síntese não iniciada');
+  const buffer=await audio.startRendering(),samples=buffer.getChannelData(0);
+  let sum=0,peak=0;for(const sample of samples){sum+=sample*sample;peak=Math.max(peak,Math.abs(sample));}
+  const rms=Math.sqrt(sum/samples.length);if(peak<.1||peak>.2||rms<.035)throw Error('Sinal baixo ou fora do limite: '+JSON.stringify({rms,peak}));
+  out.dataset.metrics=JSON.stringify({sampleRate:buffer.sampleRate,seconds:buffer.duration,rms,peak});
+  out.textContent='PASS áudio sintetizado no Chrome: sinal audível, sem clipping\n1 passaram; 0 falharam.';
+ }catch(e){out.textContent='FATAL: '+e.stack;}
+})();
+</script></html>

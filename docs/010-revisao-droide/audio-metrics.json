@@ -1,0 +1,8 @@
+{
+  "engine": "Chrome OfflineAudioContext",
+  "sampleRate": 44100,
+  "seconds": 2,
+  "rms": 0.04409969134913496,
+  "peak": 0.11999998986721039,
+  "clipping": false
+}

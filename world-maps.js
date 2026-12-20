@@ -5,19 +5,20 @@ const fail=s=>{throw Error(s)},id=s=>typeof s==='string'&&/^[a-z][a-z0-9_]{0,63}
 function path(s){if(typeof s!=='string'||!/^[-a-zA-Z0-9_/]+\.(tmj|tsj|json|png)$/.test(s)||s.split('/').some(p=>p==='..'||p==='.'||!p))fail('Referência de arquivo inválida');return s;}
 function catalog(raw){
  if(raw?.version!==1||!Array.isArray(raw.maps)||!raw.maps.length||raw.maps.length>32)fail('Catálogo inválido');
- const maps=new Map();for(const d of raw.maps){if(!id(d.id)||maps.has(d.id)||!['artistic','residential'].includes(d.kind)||!Number.isInteger(d.width)||!Number.isInteger(d.height)||d.width<3||d.height<3||d.width>256||d.height>256||d.tileSize!==32)fail('Descritor inválido');path(d.file);if(d.connections)path(d.connections);if(d.resources)path(d.resources);if(d.lights)path(d.lights);if(!Array.isArray(d.arrivals)||new Set(d.arrivals).size!==d.arrivals.length||d.arrivals.some(x=>!id(x)))fail('Chegadas inválidas');for(const t of d.tilesets||[]){path(t.source);path(t.image);}maps.set(d.id,d);}
+ const maps=new Map();for(const d of raw.maps){if(!id(d.id)||maps.has(d.id)||!['artistic','residential','composed'].includes(d.kind)||!Number.isInteger(d.width)||!Number.isInteger(d.height)||d.width<3||d.height<3||d.width>256||d.height>256||d.tileSize!==32)fail('Descritor inválido');path(d.file);if(d.connections)path(d.connections);if(d.resources)path(d.resources);if(d.lights)path(d.lights);if(!Array.isArray(d.arrivals)||new Set(d.arrivals).size!==d.arrivals.length||d.arrivals.some(x=>!id(x)))fail('Chegadas inválidas');for(const t of d.tilesets||[]){path(t.source);path(t.image);}maps.set(d.id,d);}
  if(!maps.has(raw.initial)||!Number.isFinite(raw.transitionMs)||raw.transitionMs<0||raw.transitionMs>2000)fail('Entrada do catálogo inválida');return {maps,initial:raw.initial,transitionMs:raw.transitionMs};
 }
 function objects(tmj,d,c){
  if(tmj.width!==d.width||tmj.height!==d.height||tmj.tilewidth!==32||tmj.tileheight!==32||tmj.orientation!=='orthogonal'||tmj.infinite)fail('Dimensões do mapa incompatíveis');
  const layers=tmj.layers.filter(l=>l.type==='objectgroup');if(layers.length!==1||layers[0].name!=='Entities'||['x','y','offsetx','offsety'].some(k=>(layers[0][k]||0)!==0))fail('Entities ausente ou deslocada');
  const ids=new Set(),names=new Set();return layers[0].objects.map(o=>{
-  if(!Number.isSafeInteger(o.id)||o.id<=0||ids.has(o.id)||!id(o.name)||names.has(o.name)||!['arrival','portal','prop','door','toggle','collectible'].includes(o.type)||!Number.isFinite(o.x)||!Number.isFinite(o.y)||o.x<0||o.y<0||o.x>d.width*32||o.y>d.height*32||o.rotation)fail('Objeto inválido');ids.add(o.id);names.add(o.name);
+  const allowed=['arrival','portal','prop','door','toggle','collectible',...(d.exploration?['anchor','poi','checkpoint']:[])];
+  if(!Number.isSafeInteger(o.id)||o.id<=0||ids.has(o.id)||!id(o.name)||names.has(o.name)||!allowed.includes(o.type)||!Number.isFinite(o.x)||!Number.isFinite(o.y)||o.x<0||o.y<0||o.x>d.width*32||o.y>d.height*32||o.rotation)fail('Objeto inválido');ids.add(o.id);names.add(o.name);
   const p=Object.create(null);for(const x of o.properties||[]){if(Object.hasOwn(p,x.name)||['__proto__','constructor','prototype'].includes(x.name))fail('Propriedade duplicada/insegura');p[x.name]=x.value;}
   const e={...o,...p,id:o.name,tiledId:o.id};
   if(o.type==='portal'&&(!c.maps.has(e.targetMap)||!c.maps.get(e.targetMap).arrivals.includes(e.targetSpawn)||e.interaction!=='manual'||typeof e.enabled!=='boolean'))fail('Destino de portal inválido');
   if(o.type==='arrival'&&(!d.arrivals.includes(e.id)||!['up','down','left','right'].includes(e.direction)||![e.ionX,e.ionY].every(Number.isFinite)||Math.abs(e.ionX)>96||Math.abs(e.ionY)>96))fail('Chegada inválida');
-  for(const k of ['open','on','collected'])if(e[k]!==undefined&&typeof e[k]!=='boolean')fail('Estado inicial inválido');
+  for(const k of ['open','on','collected','requiresPower','controlsPower','environmentOnly'])if(e[k]!==undefined&&typeof e[k]!=='boolean')fail('Estado inicial inválido');
   return e;
  });
 }
@@ -36,10 +37,12 @@ async function residential(d,c,io){
  const firstArrival=entities.find(e=>e.type==='arrival'&&e.id===d.arrivals[0]);if(!firstArrival)fail('Chegada inicial ausente');
  const start=[firstArrival.x/32-.5,firstArrival.y/32-.5];
  const props={start,checkpoint:start,npc:[-100,-100],gate:[-100,-100],switch:[-100,-100],archive:[-100,-100],exit:[-100,-100],cell:[-100,-100],trees:[],lamps:[],crates:[],panels:[]};
- const map={width:d.width,height:d.height,collision:mask,graphicLayers:layers,entities,props,interior:true,resourceMap,visualOccluders:[]};
+ const map={width:d.width,height:d.height,collision:mask,graphicLayers:layers,entities,props,interior:true,resourceMap,visualOccluders:[],exploration:d.exploration===true,environment:d.environment||'interior',displayName:d.name,urbanRefs:new Map(catalog.map((t,i)=>[t.id+':'+t.localId,i]))};
  const arrivalMap=arrivals(entities,d,mask);
- for(let y=0;y<d.height;y++)for(let x=0;x<d.width;x++)if(layers.find(l=>l.name==='structures').tiles[y][x]!==null)map.visualOccluders.push({x:x*32,y:y*32,w:32,h:32});
- const lights=await io.json(d.lights);const masks={};for(const rule of lights.rules)masks[rule.mask]=await io.image('interiors/'+path(rule.mask),rule.crop[2],rule.crop[3]);
+ if(d.occluders?.length){for(const r of d.occluders){if(![r.x,r.y,r.w,r.h].every(Number.isFinite)||r.x<0||r.y<0||r.w<=0||r.h<=0||r.x+r.w>d.width*32||r.y+r.h>d.height*32)fail('Oclusor inválido');map.visualOccluders.push({...r});}}
+ else for(let y=0;y<d.height;y++)for(let x=0;x<d.width;x++)if(layers.find(l=>l.name==='structures').tiles[y][x]!==null)map.visualOccluders.push({x:x*32,y:y*32,w:32,h:32});
+ for(const e of entities.filter(e=>e.resourceInfo?.offSprite))e.offImage=await io.image(path(e.resourceInfo.offSprite),e.width,e.height);
+ const lights=await io.json(d.lights),maskDirectory=d.lights.slice(0,d.lights.lastIndexOf('/')+1);const masks={};for(const rule of lights.rules)masks[rule.mask]=await io.image(maskDirectory+path(rule.mask),rule.crop[2],rule.crop[3]);
  return {map,graphics:{catalog,terrain:layers.find(l=>l.name==='terrain'),gateFloor:catalog[0]},arrivals:arrivalMap,entities,lights,masks,images};
 }
 return {catalog,path,objects,arrivals,free,residential};

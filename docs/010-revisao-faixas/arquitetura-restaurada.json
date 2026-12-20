@@ -1,0 +1,514 @@
+{
+  "reference": "6aa3ff5 / assets/world/lumen_artistic.tmj",
+  "mapSha256": "42d72a05db7698b37b8a4ae6fc96b9fa0ff1bb54d885f8b1d1751c54c5c12a36",
+  "buildings": [
+    {
+      "id": "building_01",
+      "tiledId": 43,
+      "preset": "LUM-BLD-01",
+      "position": [
+        64,
+        96
+      ],
+      "size": [
+        192,
+        160
+      ],
+      "nativeSize": [
+        192,
+        160
+      ],
+      "scale": [
+        1,
+        1
+      ],
+      "state": "on"
+    },
+    {
+      "id": "building_02",
+      "tiledId": 44,
+      "preset": "LUM-BLD-02",
+      "position": [
+        736,
+        160
+      ],
+      "size": [
+        128,
+        128
+      ],
+      "nativeSize": [
+        128,
+        128
+      ],
+      "scale": [
+        1,
+        1
+      ],
+      "state": "off"
+    },
+    {
+      "id": "building_03",
+      "tiledId": 45,
+      "preset": "LUM-BLD-03",
+      "position": [
+        896,
+        160
+      ],
+      "size": [
+        160,
+        128
+      ],
+      "nativeSize": [
+        160,
+        128
+      ],
+      "scale": [
+        1,
+        1
+      ],
+      "state": "on"
+    },
+    {
+      "id": "building_04",
+      "tiledId": 46,
+      "preset": "LUM-BLD-04",
+      "position": [
+        1056,
+        160
+      ],
+      "size": [
+        128,
+        128
+      ],
+      "nativeSize": [
+        128,
+        128
+      ],
+      "scale": [
+        1,
+        1
+      ],
+      "state": "off"
+    },
+    {
+      "id": "building_05",
+      "tiledId": 47,
+      "preset": "LUM-BLD-05",
+      "position": [
+        1408,
+        160
+      ],
+      "size": [
+        160,
+        128
+      ],
+      "nativeSize": [
+        160,
+        128
+      ],
+      "scale": [
+        1,
+        1
+      ],
+      "state": "on"
+    },
+    {
+      "id": "building_06",
+      "tiledId": 48,
+      "preset": "LUM-BLD-06",
+      "position": [
+        1600,
+        128
+      ],
+      "size": [
+        192,
+        160
+      ],
+      "nativeSize": [
+        192,
+        160
+      ],
+      "scale": [
+        1,
+        1
+      ],
+      "state": "off"
+    },
+    {
+      "id": "district_01",
+      "tiledId": 81,
+      "preset": "LUM-BLD-02",
+      "position": [
+        288,
+        96
+      ],
+      "size": [
+        128,
+        128
+      ],
+      "nativeSize": [
+        128,
+        128
+      ],
+      "scale": [
+        1,
+        1
+      ],
+      "state": "off"
+    },
+    {
+      "id": "district_02",
+      "tiledId": 82,
+      "preset": "LUM-BLD-04",
+      "position": [
+        416,
+        96
+      ],
+      "size": [
+        128,
+        128
+      ],
+      "nativeSize": [
+        128,
+        128
+      ],
+      "scale": [
+        1,
+        1
+      ],
+      "state": "off"
+    },
+    {
+      "id": "district_03",
+      "tiledId": 83,
+      "preset": "LUM-BLD-02",
+      "position": [
+        64,
+        640
+      ],
+      "size": [
+        128,
+        128
+      ],
+      "nativeSize": [
+        128,
+        128
+      ],
+      "scale": [
+        1,
+        1
+      ],
+      "state": "off"
+    },
+    {
+      "id": "district_04",
+      "tiledId": 84,
+      "preset": "LUM-BLD-02",
+      "position": [
+        192,
+        640
+      ],
+      "size": [
+        128,
+        128
+      ],
+      "nativeSize": [
+        128,
+        128
+      ],
+      "scale": [
+        1,
+        1
+      ],
+      "state": "off"
+    },
+    {
+      "id": "district_05",
+      "tiledId": 85,
+      "preset": "LUM-BLD-04",
+      "position": [
+        320,
+        640
+      ],
+      "size": [
+        128,
+        128
+      ],
+      "nativeSize": [
+        128,
+        128
+      ],
+      "scale": [
+        1,
+        1
+      ],
+      "state": "off"
+    },
+    {
+      "id": "district_06",
+      "tiledId": 86,
+      "preset": "LUM-BLD-02",
+      "position": [
+        64,
+        832
+      ],
+      "size": [
+        128,
+        128
+      ],
+      "nativeSize": [
+        128,
+        128
+      ],
+      "scale": [
+        1,
+        1
+      ],
+      "state": "off"
+    },
+    {
+      "id": "district_07",
+      "tiledId": 87,
+      "preset": "LUM-BLD-03",
+      "position": [
+        192,
+        832
+      ],
+      "size": [
+        160,
+        128
+      ],
+      "nativeSize": [
+        160,
+        128
+      ],
+      "scale": [
+        1,
+        1
+      ],
+      "state": "on"
+    },
+    {
+      "id": "district_08",
+      "tiledId": 88,
+      "preset": "LUM-BLD-05",
+      "position": [
+        1376,
+        736
+      ],
+      "size": [
+        160,
+        128
+      ],
+      "nativeSize": [
+        160,
+        128
+      ],
+      "scale": [
+        1,
+        1
+      ],
+      "state": "on"
+    },
+    {
+      "id": "district_09",
+      "tiledId": 89,
+      "preset": "LUM-BLD-05",
+      "position": [
+        1536,
+        736
+      ],
+      "size": [
+        160,
+        128
+      ],
+      "nativeSize": [
+        160,
+        128
+      ],
+      "scale": [
+        1,
+        1
+      ],
+      "state": "on"
+    },
+    {
+      "id": "district_10",
+      "tiledId": 90,
+      "preset": "LUM-BLD-06",
+      "position": [
+        1696,
+        704
+      ],
+      "size": [
+        192,
+        160
+      ],
+      "nativeSize": [
+        192,
+        160
+      ],
+      "scale": [
+        1,
+        1
+      ],
+      "state": "off"
+    },
+    {
+      "id": "district_11",
+      "tiledId": 91,
+      "preset": "LUM-BLD-06",
+      "position": [
+        64,
+        1184
+      ],
+      "size": [
+        192,
+        160
+      ],
+      "nativeSize": [
+        192,
+        160
+      ],
+      "scale": [
+        1,
+        1
+      ],
+      "state": "off"
+    },
+    {
+      "id": "district_12",
+      "tiledId": 92,
+      "preset": "LUM-BLD-03",
+      "position": [
+        256,
+        1216
+      ],
+      "size": [
+        160,
+        128
+      ],
+      "nativeSize": [
+        160,
+        128
+      ],
+      "scale": [
+        1,
+        1
+      ],
+      "state": "on"
+    },
+    {
+      "id": "district_13",
+      "tiledId": 93,
+      "preset": "LUM-BLD-02",
+      "position": [
+        448,
+        1216
+      ],
+      "size": [
+        128,
+        128
+      ],
+      "nativeSize": [
+        128,
+        128
+      ],
+      "scale": [
+        1,
+        1
+      ],
+      "state": "off"
+    },
+    {
+      "id": "district_14",
+      "tiledId": 94,
+      "preset": "LUM-BLD-06",
+      "position": [
+        736,
+        1184
+      ],
+      "size": [
+        192,
+        160
+      ],
+      "nativeSize": [
+        192,
+        160
+      ],
+      "scale": [
+        1,
+        1
+      ],
+      "state": "off"
+    },
+    {
+      "id": "district_15",
+      "tiledId": 95,
+      "preset": "LUM-BLD-03",
+      "position": [
+        928,
+        1216
+      ],
+      "size": [
+        160,
+        128
+      ],
+      "nativeSize": [
+        160,
+        128
+      ],
+      "scale": [
+        1,
+        1
+      ],
+      "state": "on"
+    },
+    {
+      "id": "extension_01",
+      "tiledId": 100,
+      "preset": "LUM-BLD-02",
+      "position": [
+        1152,
+        832
+      ],
+      "size": [
+        128,
+        128
+      ],
+      "nativeSize": [
+        128,
+        128
+      ],
+      "scale": [
+        1,
+        1
+      ],
+      "state": "off"
+    },
+    {
+      "id": "extension_02",
+      "tiledId": 101,
+      "preset": "LUM-BLD-02",
+      "position": [
+        1152,
+        1152
+      ],
+      "size": [
+        128,
+        128
+      ],
+      "nativeSize": [
+        128,
+        128
+      ],
+      "scale": [
+        1,
+        1
+      ],
+      "state": "off"
+    }
+  ],
+  "collisionCells": 2816,
+  "physicalChanges": 0
+}

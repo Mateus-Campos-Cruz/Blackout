@@ -1,0 +1,476 @@
+{
+  "type": "map",
+  "version": "1.10",
+  "orientation": "orthogonal",
+  "renderorder": "right-down",
+  "infinite": false,
+  "width": 64,
+  "height": 44,
+  "tilewidth": 32,
+  "tileheight": 32,
+  "nextlayerid": 2,
+  "nextobjectid": 15,
+  "layers": [
+    {
+      "id": 1,
+      "name": "Entities",
+      "type": "objectgroup",
+      "x": 0,
+      "y": 0,
+      "opacity": 1,
+      "visible": true,
+      "objects": [
+        {
+          "id": 1,
+          "name": "inicio",
+          "type": "arrival",
+          "point": true,
+          "x": 336,
+          "y": 400,
+          "width": 0,
+          "height": 0,
+          "properties": [
+            {
+              "name": "direction",
+              "type": "string",
+              "value": "down"
+            },
+            {
+              "name": "ionX",
+              "type": "int",
+              "value": 24
+            },
+            {
+              "name": "ionY",
+              "type": "int",
+              "value": -40
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "name": "retorno_residencia",
+          "type": "arrival",
+          "point": true,
+          "x": 784,
+          "y": 336,
+          "width": 0,
+          "height": 0,
+          "properties": [
+            {
+              "name": "direction",
+              "type": "string",
+              "value": "down"
+            },
+            {
+              "name": "ionX",
+              "type": "int",
+              "value": 0
+            },
+            {
+              "name": "ionY",
+              "type": "int",
+              "value": 32
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "name": "entrada_residencia",
+          "type": "portal",
+          "point": true,
+          "x": 784,
+          "y": 304,
+          "width": 0,
+          "height": 0,
+          "properties": [
+            {
+              "name": "targetMap",
+              "type": "string",
+              "value": "residencia_demo"
+            },
+            {
+              "name": "targetSpawn",
+              "type": "string",
+              "value": "entrada_principal"
+            },
+            {
+              "name": "interaction",
+              "type": "string",
+              "value": "manual"
+            },
+            {
+              "name": "enabled",
+              "type": "bool",
+              "value": true
+            }
+          ]
+        },
+        {
+          "id": 4,
+          "name": "retorno_oficina",
+          "type": "arrival",
+          "point": true,
+          "x": 144.0,
+          "y": 336.0,
+          "width": 0,
+          "height": 0,
+          "rotation": 0,
+          "visible": true,
+          "properties": [
+            {
+              "name": "direction",
+              "type": "string",
+              "value": "down"
+            },
+            {
+              "name": "ionX",
+              "type": "int",
+              "value": 24
+            },
+            {
+              "name": "ionY",
+              "type": "int",
+              "value": -32
+            }
+          ]
+        },
+        {
+          "id": 5,
+          "name": "retorno_mercado",
+          "type": "arrival",
+          "point": true,
+          "x": 912.0,
+          "y": 336.0,
+          "width": 0,
+          "height": 0,
+          "rotation": 0,
+          "visible": true,
+          "properties": [
+            {
+              "name": "direction",
+              "type": "string",
+              "value": "down"
+            },
+            {
+              "name": "ionX",
+              "type": "int",
+              "value": 24
+            },
+            {
+              "name": "ionY",
+              "type": "int",
+              "value": -32
+            }
+          ]
+        },
+        {
+          "id": 6,
+          "name": "retorno_eletronica",
+          "type": "arrival",
+          "point": true,
+          "x": 1072.0,
+          "y": 336.0,
+          "width": 0,
+          "height": 0,
+          "rotation": 0,
+          "visible": true,
+          "properties": [
+            {
+              "name": "direction",
+              "type": "string",
+              "value": "down"
+            },
+            {
+              "name": "ionX",
+              "type": "int",
+              "value": 24
+            },
+            {
+              "name": "ionY",
+              "type": "int",
+              "value": -32
+            }
+          ]
+        },
+        {
+          "id": 7,
+          "name": "retorno_deposito",
+          "type": "arrival",
+          "point": true,
+          "x": 1680.0,
+          "y": 336.0,
+          "width": 0,
+          "height": 0,
+          "rotation": 0,
+          "visible": true,
+          "properties": [
+            {
+              "name": "direction",
+              "type": "string",
+              "value": "down"
+            },
+            {
+              "name": "ionX",
+              "type": "int",
+              "value": 24
+            },
+            {
+              "name": "ionY",
+              "type": "int",
+              "value": -32
+            }
+          ]
+        },
+        {
+          "id": 8,
+          "name": "entrada_oficina",
+          "type": "portal",
+          "point": true,
+          "x": 144.0,
+          "y": 304.0,
+          "width": 0,
+          "height": 0,
+          "rotation": 0,
+          "visible": true,
+          "properties": [
+            {
+              "name": "targetMap",
+              "type": "string",
+              "value": "oficina_matteo"
+            },
+            {
+              "name": "targetSpawn",
+              "type": "string",
+              "value": "entrada"
+            },
+            {
+              "name": "interaction",
+              "type": "string",
+              "value": "manual"
+            },
+            {
+              "name": "enabled",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "buildingRef",
+              "type": "string",
+              "value": "building_01"
+            }
+          ]
+        },
+        {
+          "id": 9,
+          "name": "entrada_mercado",
+          "type": "portal",
+          "point": true,
+          "x": 912.0,
+          "y": 304.0,
+          "width": 0,
+          "height": 0,
+          "rotation": 0,
+          "visible": true,
+          "properties": [
+            {
+              "name": "targetMap",
+              "type": "string",
+              "value": "mercado"
+            },
+            {
+              "name": "targetSpawn",
+              "type": "string",
+              "value": "entrada"
+            },
+            {
+              "name": "interaction",
+              "type": "string",
+              "value": "manual"
+            },
+            {
+              "name": "enabled",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "buildingRef",
+              "type": "string",
+              "value": "building_03"
+            }
+          ]
+        },
+        {
+          "id": 10,
+          "name": "entrada_eletronica",
+          "type": "portal",
+          "point": true,
+          "x": 1072.0,
+          "y": 304.0,
+          "width": 0,
+          "height": 0,
+          "rotation": 0,
+          "visible": true,
+          "properties": [
+            {
+              "name": "targetMap",
+              "type": "string",
+              "value": "eletronica"
+            },
+            {
+              "name": "targetSpawn",
+              "type": "string",
+              "value": "entrada"
+            },
+            {
+              "name": "interaction",
+              "type": "string",
+              "value": "manual"
+            },
+            {
+              "name": "enabled",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "buildingRef",
+              "type": "string",
+              "value": "building_04"
+            }
+          ]
+        },
+        {
+          "id": 11,
+          "name": "entrada_deposito",
+          "type": "portal",
+          "point": true,
+          "x": 1680.0,
+          "y": 304.0,
+          "width": 0,
+          "height": 0,
+          "rotation": 0,
+          "visible": true,
+          "properties": [
+            {
+              "name": "targetMap",
+              "type": "string",
+              "value": "deposito"
+            },
+            {
+              "name": "targetSpawn",
+              "type": "string",
+              "value": "entrada"
+            },
+            {
+              "name": "interaction",
+              "type": "string",
+              "value": "manual"
+            },
+            {
+              "name": "enabled",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "buildingRef",
+              "type": "string",
+              "value": "building_06"
+            }
+          ]
+        },
+        {
+          "id": 12,
+          "name": "janela_oficina_exterior",
+          "type": "anchor",
+          "point": true,
+          "x": 176,
+          "y": 240,
+          "width": 0,
+          "height": 0,
+          "rotation": 0,
+          "visible": true,
+          "properties": [
+            {
+              "name": "role",
+              "type": "string",
+              "value": "window_view"
+            },
+            {
+              "name": "buildingRef",
+              "type": "string",
+              "value": "building_01"
+            },
+            {
+              "name": "heading",
+              "type": "string",
+              "value": "south"
+            }
+          ]
+        },
+        {
+          "id": 13,
+          "name": "vela_terceiro_andar",
+          "type": "anchor",
+          "point": true,
+          "x": 144,
+          "y": 752,
+          "width": 0,
+          "height": 0,
+          "rotation": 0,
+          "visible": true,
+          "properties": [
+            {
+              "name": "role",
+              "type": "string",
+              "value": "future_candle"
+            },
+            {
+              "name": "buildingRef",
+              "type": "string",
+              "value": "district_03"
+            },
+            {
+              "name": "floor",
+              "type": "int",
+              "value": 3
+            },
+            {
+              "name": "active",
+              "type": "bool",
+              "value": false
+            }
+          ]
+        },
+        {
+          "id": 14,
+          "name": "impacto_oficina_exterior",
+          "type": "anchor",
+          "point": true,
+          "x": 192,
+          "y": 144,
+          "width": 0,
+          "height": 0,
+          "rotation": 0,
+          "visible": true,
+          "properties": [
+            {
+              "name": "role",
+              "type": "string",
+              "value": "future_roof_impact"
+            },
+            {
+              "name": "buildingRef",
+              "type": "string",
+              "value": "building_01"
+            },
+            {
+              "name": "active",
+              "type": "bool",
+              "value": false
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

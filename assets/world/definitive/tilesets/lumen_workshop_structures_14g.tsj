@@ -1,0 +1,14 @@
+{
+  "type": "tileset",
+  "version": "1.10",
+  "name": "lumen_workshop_structures_14g",
+  "tilewidth": 64,
+  "tileheight": 96,
+  "tilecount": 8,
+  "columns": 4,
+  "margin": 0,
+  "spacing": 0,
+  "image": "lumen_workshop_structures_14g.png",
+  "imagewidth": 256,
+  "imageheight": 192
+}

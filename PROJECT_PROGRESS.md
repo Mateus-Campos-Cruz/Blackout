@@ -1,5 +1,23 @@
 # BLACKOUT — progresso
 
+## Implementação 010 — revisão da Rua 9, pronta para avaliação manual
+
+O diretor aprovou os interiores e rejeitou o exterior redesenhado. A revisão em `definitive.html` recupera a planta e a composição aprovadas da 009 (commit `6aa3ff5`): 23 edifícios em escala nativa, sinalização, vegetação, infraestrutura, 101 entidades e seis inimigos. As 2.816 células físicas permanecem intactas (1.709 livres / 1.107 bloqueadas). Após pedido específico, as faixas de pedestre foram corrigidas nas aproximações dos cruzamentos: 14 tiles removidos e 14 reposicionados/orientados, exclusivamente em Details de uma cópia separada `rua9_review_010.tmj`. `artistic.html` e a entrada oficial permanecem preservadas.
+
+Os cinco interiores aprovados e seus recursos permanecem intactos: 99 hashes conferidos. Oficina, mercado, eletrônicos, residência e depósito usam as fachadas existentes, com entradas/retornos em overlay Tiled separado. A oficina mantém T14-H, humanoides/droide desligados, robótica e plataforma de Íon. Foram restaurados Maia, patrulhas, combate, portão, PEM, laser, Registro 19-A, melhoria, checkpoints e conclusão experimental. Save `blackout_rua9_010_revision_v1`, sem apagar ou importar coordenadas dos saves anteriores; energia continua compartilhada.
+
+Validação final: 187 testes JavaScript e 50 Python; seis mapas operacionais; sete round trips Tiled com reimportação; Chrome da revisão 7/7, campanha completa e visitas/saves nos cinco interiores. Regressões anteriores nesta revisão: 009 8/8, artística/008 9/9 e oficial 91 verificações, boot, imagens e campanha. Comparações reais do Canvas usam o runtime congelado da 009 em quatro regiões e dois estados de energia: zero diferenças fora das células de pintura autorizadas. Antes dessa correção, a área comparada era integralmente idêntica.
+
+A vela do terceiro andar permanece uma âncora futura inativa no edifício residencial existente; a leitura explícita dos pavimentos e o enquadramento dependem de tratamento artístico autorizado. Mantidas as ressalvas do portão, oclusão e desempenho/mobile. Prólogo e novos NPCs não implementados. A integração aguarda aprovação estética manual.
+
+Correção após relato de imagem fixa no CONTINUAR: intervalo de quadro nunca negativo, eliminando erro no laser de Íon que encerrava a animação. A 010 permite exploração após concluir a demonstração, preservando o estado concluído e os saves. Testados no Chrome o botão CONTINUAR e movimento real em saves em andamento e concluídos; 6/6 e 181 testes JS aprovados.
+
+Droide da oficina: ativação opcional com E autorizada pelo diretor. Circulação por piso livre, desvio de Matteo/móveis/portas, som eletrônico original a cada 30 segundos ativos e persistência de ligado/desligado, posição e intervalo ao trocar de mapa ou continuar. Simulação suspensa fora da oficina, sem editar Collision, atlas ou interiores. Humanoides permanecem inativos. Validação do acréscimo: 187 JS, 50 Python e Chrome 7/7; capturas e ressalvas no relatório.
+
+Ajuste posterior do áudio: ganho aumentado e envelope sustentado, confirmação sonora ao ligar após o navegador liberar AudioContext, mantendo a cadência de 30 segundos. Sete testes direcionados e síntese real no Chrome aprovados (pico 0,120; RMS 0,0441; sem clipping); suítes completas não repetidas nesse ajuste.
+
+[Relatório e capturas](docs/IMPLEMENTACAO_010.md), [planta revisada](docs/PLANTA_RUA9_010.md), [arquivos técnicos](docs/010_VERSION_FILES.txt). Versionamento autorizado pelo diretor em 20/12/2026; 011 e 012 não iniciadas.
+
 ## Implementação 009 — aprovada e encerrada para o protótipo experimental
 
 O diretor aprovou manualmente a 009 e confirmou o funcionamento de todos os recursos testados. A etapa está encerrada para o protótipo experimental, incluindo a revisão visual e o apagão compartilhado. A documentação e a seleção de 88 arquivos técnicos foram conferidas para o commit e push autorizados, com a mensagem `Conclui implementacao 009 de multiplos mapas e interiores`. Neste encerramento não foram repetidas as suítes já aprovadas; permanecem as ressalvas técnicas e de desempenho registradas no relatório.

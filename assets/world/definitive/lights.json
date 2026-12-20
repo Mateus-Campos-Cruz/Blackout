@@ -1,0 +1,680 @@
+{
+  "rules": [
+    {
+      "source": "lumen_commercial_furniture_14b",
+      "rect": [
+        64,
+        0,
+        64,
+        64
+      ],
+      "crop": [
+        0,
+        0,
+        64,
+        64
+      ],
+      "mask": "emission_lum-t14-b-01.png",
+      "points": [
+        [
+          31.5,
+          20.0
+        ]
+      ],
+      "color": "#5499a3",
+      "radius": 32,
+      "intensity": 0.24,
+      "power": "grid"
+    },
+    {
+      "source": "lumen_commercial_furniture_14b",
+      "rect": [
+        64,
+        64,
+        64,
+        64
+      ],
+      "crop": [
+        0,
+        0,
+        64,
+        64
+      ],
+      "mask": "emission_lum-t14-b-05.png",
+      "points": [
+        [
+          19.5,
+          27.5
+        ]
+      ],
+      "color": "#5499a3",
+      "radius": 32,
+      "intensity": 0.24,
+      "power": "grid"
+    },
+    {
+      "source": "lumen_commercial_furniture_14b",
+      "rect": [
+        128,
+        64,
+        64,
+        64
+      ],
+      "crop": [
+        0,
+        0,
+        64,
+        64
+      ],
+      "mask": "emission_lum-t14-b-06.png",
+      "points": [
+        [
+          31.5,
+          23.0
+        ]
+      ],
+      "color": "#5499a3",
+      "radius": 32,
+      "intensity": 0.24,
+      "power": "grid"
+    },
+    {
+      "source": "lumen_commercial_furniture_14b",
+      "rect": [
+        192,
+        64,
+        64,
+        64
+      ],
+      "crop": [
+        0,
+        0,
+        64,
+        64
+      ],
+      "mask": "emission_lum-t14-b-07.png",
+      "points": [
+        [
+          32.5,
+          35.5
+        ]
+      ],
+      "color": "#5499a3",
+      "radius": 32,
+      "intensity": 0.24,
+      "power": "grid"
+    },
+    {
+      "source": "lumen_commercial_furniture_14b",
+      "rect": [
+        0,
+        128,
+        64,
+        64
+      ],
+      "crop": [
+        0,
+        0,
+        64,
+        64
+      ],
+      "mask": "emission_lum-t14-b-08.png",
+      "points": [
+        [
+          44.0,
+          20.5
+        ]
+      ],
+      "color": "#5499a3",
+      "radius": 32,
+      "intensity": 0.24,
+      "power": "grid"
+    },
+    {
+      "source": "lumen_commercial_furniture_14b",
+      "rect": [
+        0,
+        192,
+        64,
+        64
+      ],
+      "crop": [
+        0,
+        0,
+        64,
+        64
+      ],
+      "mask": "emission_lum-t14-b-12.png",
+      "points": [
+        [
+          31.5,
+          21.0
+        ]
+      ],
+      "color": "#5499a3",
+      "radius": 32,
+      "intensity": 0.24,
+      "power": "grid"
+    },
+    {
+      "source": "lumen_matteo_workshop_14c",
+      "rect": [
+        0,
+        0,
+        64,
+        64
+      ],
+      "crop": [
+        0,
+        0,
+        64,
+        64
+      ],
+      "mask": "emission_lum-t14-c-00.png",
+      "points": [
+        [
+          30.0,
+          27.0
+        ]
+      ],
+      "color": "#5499a3",
+      "radius": 45,
+      "intensity": 0.34,
+      "power": "grid"
+    },
+    {
+      "source": "lumen_matteo_workshop_14c",
+      "rect": [
+        64,
+        0,
+        64,
+        64
+      ],
+      "crop": [
+        0,
+        0,
+        64,
+        64
+      ],
+      "mask": "emission_lum-t14-c-01.png",
+      "points": [
+        [
+          31.5,
+          19.0
+        ]
+      ],
+      "color": "#5499a3",
+      "radius": 45,
+      "intensity": 0.34,
+      "power": "grid"
+    },
+    {
+      "source": "lumen_matteo_workshop_14c",
+      "rect": [
+        128,
+        0,
+        64,
+        64
+      ],
+      "crop": [
+        0,
+        0,
+        64,
+        64
+      ],
+      "mask": "emission_lum-t14-c-02.png",
+      "points": [
+        [
+          33.5,
+          32.5
+        ]
+      ],
+      "color": "#5499a3",
+      "radius": 45,
+      "intensity": 0.34,
+      "power": "grid"
+    },
+    {
+      "source": "lumen_matteo_workshop_14c",
+      "rect": [
+        192,
+        0,
+        64,
+        64
+      ],
+      "crop": [
+        0,
+        0,
+        64,
+        64
+      ],
+      "mask": "emission_lum-t14-c-03.png",
+      "points": [
+        [
+          48.5,
+          15.0
+        ]
+      ],
+      "color": "#5499a3",
+      "radius": 45,
+      "intensity": 0.34,
+      "power": "grid"
+    },
+    {
+      "source": "lumen_matteo_workshop_14c",
+      "rect": [
+        0,
+        64,
+        64,
+        64
+      ],
+      "crop": [
+        0,
+        0,
+        64,
+        64
+      ],
+      "mask": "emission_lum-t14-c-04.png",
+      "points": [
+        [
+          47.5,
+          28.0
+        ]
+      ],
+      "color": "#5499a3",
+      "radius": 45,
+      "intensity": 0.34,
+      "power": "grid"
+    },
+    {
+      "source": "lumen_matteo_workshop_14c",
+      "rect": [
+        64,
+        64,
+        64,
+        64
+      ],
+      "crop": [
+        0,
+        0,
+        64,
+        64
+      ],
+      "mask": "emission_lum-t14-c-05.png",
+      "points": [
+        [
+          33.0,
+          21.5
+        ]
+      ],
+      "color": "#5499a3",
+      "radius": 45,
+      "intensity": 0.34,
+      "power": "grid"
+    },
+    {
+      "source": "lumen_matteo_workshop_14c",
+      "rect": [
+        128,
+        64,
+        64,
+        64
+      ],
+      "crop": [
+        0,
+        0,
+        64,
+        64
+      ],
+      "mask": "emission_lum-t14-c-06.png",
+      "points": [
+        [
+          31.5,
+          31.5
+        ]
+      ],
+      "color": "#5499a3",
+      "radius": 45,
+      "intensity": 0.34,
+      "power": "grid"
+    },
+    {
+      "source": "lumen_matteo_workshop_14c",
+      "rect": [
+        192,
+        64,
+        64,
+        64
+      ],
+      "crop": [
+        0,
+        0,
+        64,
+        64
+      ],
+      "mask": "emission_lum-t14-c-07.png",
+      "points": [
+        [
+          31.5,
+          34.0
+        ]
+      ],
+      "color": "#5499a3",
+      "radius": 45,
+      "intensity": 0.34,
+      "power": "grid"
+    },
+    {
+      "source": "lumen_matteo_workshop_14c",
+      "rect": [
+        192,
+        192,
+        64,
+        64
+      ],
+      "crop": [
+        0,
+        0,
+        64,
+        64
+      ],
+      "mask": "emission_lum-t14-c-15.png",
+      "points": [
+        [
+          19.0,
+          32.5
+        ]
+      ],
+      "color": "#5499a3",
+      "radius": 45,
+      "intensity": 0.34,
+      "power": "grid"
+    },
+    {
+      "source": "lumen_industrial_equipment_14d",
+      "rect": [
+        0,
+        0,
+        64,
+        64
+      ],
+      "crop": [
+        0,
+        0,
+        64,
+        64
+      ],
+      "mask": "emission_lum-t14-d-00.png",
+      "points": [
+        [
+          48.0,
+          32.5
+        ]
+      ],
+      "color": "#ddae44",
+      "radius": 45,
+      "intensity": 0.34,
+      "power": "grid"
+    },
+    {
+      "source": "lumen_industrial_equipment_14d",
+      "rect": [
+        64,
+        64,
+        64,
+        64
+      ],
+      "crop": [
+        0,
+        0,
+        64,
+        64
+      ],
+      "mask": "emission_lum-t14-d-05.png",
+      "points": [
+        [
+          32.0,
+          45.5
+        ]
+      ],
+      "color": "#5499a3",
+      "radius": 45,
+      "intensity": 0.34,
+      "power": "grid"
+    },
+    {
+      "source": "lumen_industrial_equipment_14d",
+      "rect": [
+        192,
+        64,
+        64,
+        64
+      ],
+      "crop": [
+        0,
+        0,
+        64,
+        64
+      ],
+      "mask": "emission_lum-t14-d-07.png",
+      "points": [
+        [
+          30.5,
+          26.5
+        ]
+      ],
+      "color": "#ddae44",
+      "radius": 45,
+      "intensity": 0.34,
+      "power": "grid"
+    },
+    {
+      "source": "lumen_industrial_equipment_14d",
+      "rect": [
+        128,
+        192,
+        64,
+        64
+      ],
+      "crop": [
+        0,
+        0,
+        64,
+        64
+      ],
+      "mask": "emission_lum-t14-d-14.png",
+      "points": [
+        [
+          31.5,
+          25.5
+        ]
+      ],
+      "color": "#5499a3",
+      "radius": 45,
+      "intensity": 0.34,
+      "power": "grid"
+    },
+    {
+      "source": "lumen_interior_infrastructure_14f",
+      "rect": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "crop": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "mask": "emission_lum-t14-f-00.png",
+      "points": [
+        [
+          16.0,
+          17.0
+        ]
+      ],
+      "color": "#5499a3",
+      "radius": 32,
+      "intensity": 0.24,
+      "power": "grid"
+    },
+    {
+      "source": "lumen_interior_infrastructure_14f",
+      "rect": [
+        0,
+        96,
+        32,
+        32
+      ],
+      "crop": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "mask": "emission_lum-t14-f-12.png",
+      "points": [
+        [
+          15.5,
+          14.5
+        ]
+      ],
+      "color": "#b8eff0",
+      "radius": 76,
+      "intensity": 0.65,
+      "power": "grid"
+    },
+    {
+      "source": "lumen_interior_infrastructure_14f",
+      "rect": [
+        32,
+        96,
+        32,
+        32
+      ],
+      "crop": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "mask": "emission_lum-t14-f-13.png",
+      "points": [
+        [
+          15.5,
+          14.5
+        ]
+      ],
+      "color": "#ddae44",
+      "radius": 76,
+      "intensity": 0.65,
+      "power": "grid"
+    },
+    {
+      "source": "lumen_interior_infrastructure_14f",
+      "rect": [
+        64,
+        96,
+        32,
+        32
+      ],
+      "crop": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "mask": "emission_lum-t14-f-14.png",
+      "points": [
+        [
+          16.0,
+          13.5
+        ]
+      ],
+      "color": "#c95966",
+      "radius": 32,
+      "intensity": 0.24,
+      "power": "independent"
+    },
+    {
+      "source": "lumen_workshop_structures_14g",
+      "rect": [
+        128,
+        0,
+        64,
+        96
+      ],
+      "crop": [
+        0,
+        0,
+        64,
+        96
+      ],
+      "mask": "emission_lum-t14-g-02.png",
+      "points": [
+        [
+          18.0,
+          44.5
+        ]
+      ],
+      "color": "#5499a3",
+      "radius": 45,
+      "intensity": 0.34,
+      "power": "grid"
+    },
+    {
+      "source": "lumen_workshop_structures_14g",
+      "rect": [
+        0,
+        96,
+        64,
+        96
+      ],
+      "crop": [
+        0,
+        0,
+        64,
+        96
+      ],
+      "mask": "emission_lum-t14-g-04.png",
+      "points": [
+        [
+          29.5,
+          63.5
+        ]
+      ],
+      "color": "#5499a3",
+      "radius": 45,
+      "intensity": 0.34,
+      "power": "grid"
+    },
+    {
+      "source": "lumen_robotics_assembly_14h",
+      "rect": [
+        64,
+        96,
+        64,
+        96
+      ],
+      "crop": [
+        0,
+        0,
+        64,
+        96
+      ],
+      "mask": "emission_lum-t14-h-05.png",
+      "points": [
+        [
+          31.0,
+          41.0
+        ]
+      ],
+      "color": "#5499a3",
+      "radius": 45,
+      "intensity": 0.34,
+      "power": "grid"
+    }
+  ]
+}
