@@ -1,0 +1,139 @@
+{
+  "pngs": 2158,
+  "jsons": 12,
+  "atlas_count": 27,
+  "mask_atlases": 216,
+  "counts": {
+    "hover": 64,
+    "flight": 64,
+    "laser": 64,
+    "turning": 232,
+    "interaction": 74,
+    "energy": 384,
+    "vfx": 45
+  },
+  "clips": {
+    "hover": 8,
+    "flight": 8,
+    "turning": 45,
+    "laser": 8,
+    "interaction": 14,
+    "energy": 64,
+    "vfx": 7
+  },
+  "body_frames": 882,
+  "unique_body": 481,
+  "legacy_unique": 4,
+  "atlas_cells": 927,
+  "visual_width": [
+    41,
+    68
+  ],
+  "visual_height": [
+    20,
+    52
+  ],
+  "minimum_transparent_margin_px": 6,
+  "role_frames": {
+    "beak": 830,
+    "wings": 840,
+    "tail": 840,
+    "components": 837,
+    "eyes": 735,
+    "laser_charge": 95,
+    "interaction": 60
+  },
+  "temporal_steps": {
+    "hover": 64,
+    "flight": 64,
+    "turning": 187,
+    "laser": 56,
+    "interaction": 64,
+    "energy": 344,
+    "vfx": 38
+  },
+  "identical_steps": {
+    "hover": 0,
+    "flight": 0,
+    "turning": 1,
+    "laser": 0,
+    "interaction": 2,
+    "energy": 8,
+    "vfx": 0
+  },
+  "max_tip_delta_px": {
+    "hover": 3.0,
+    "flight": 2.24,
+    "turning": 16.4,
+    "laser": 2.24,
+    "interaction": 13.04,
+    "energy": 7.28
+  },
+  "max_changed_pixels": {
+    "hover": 1348,
+    "flight": 1303,
+    "turning": 1528,
+    "laser": 1323,
+    "interaction": 1344,
+    "energy": 1373,
+    "vfx": 205
+  },
+  "animated_previews": {
+    "02_HOVER.webp": {
+      "frames": 8,
+      "duration_ms": 800,
+      "size": [
+        1200,
+        834
+      ]
+    },
+    "03_VOO.webp": {
+      "frames": 8,
+      "duration_ms": 640,
+      "size": [
+        1200,
+        834
+      ]
+    },
+    "04_MANOBRAS.webp": {
+      "frames": 12,
+      "duration_ms": 1185,
+      "size": [
+        900,
+        740
+      ]
+    },
+    "05_LASER.webp": {
+      "frames": 8,
+      "duration_ms": 905,
+      "size": [
+        1232,
+        1040
+      ]
+    },
+    "06_INTERACAO.webp": {
+      "frames": 37,
+      "duration_ms": 4270,
+      "size": [
+        1232,
+        1040
+      ]
+    },
+    "07_ENERGIA.webp": {
+      "frames": 6,
+      "duration_ms": 1030,
+      "size": [
+        1200,
+        834
+      ]
+    },
+    "08_ACOMPANHAMENTO.webp": {
+      "frames": 64,
+      "duration_ms": 5760,
+      "size": [
+        768,
+        576
+      ]
+    }
+  }
+}

@@ -1,0 +1,1019 @@
+{
+  "reference_files": {
+    "ion_refs_a01/image(20261221-221625).webp": {
+      "package": "originals/references/image(20261221-221625).webp",
+      "sha256": "8081376d1f65019723aa6809fa88cad95e73d5cba39984b1078454debf75b0ae"
+    },
+    "ion_refs_a01/ion_concept_sprite_sheet.webp": {
+      "package": "originals/references/ion_concept_sprite_sheet.webp",
+      "sha256": "b414af3821f14cb3f6c9976ef73d7342df0bce96e0add20b91619eaf5d7d9585"
+    },
+    "ion_refs_a01/repo/ion_hover_6.png": {
+      "package": "originals/legacy/ion_hover_6.png",
+      "sha256": "0306aa6d37407db7746e10fb38d17850b7336e85f1c819c08a2c53b682ef24c5"
+    },
+    "ion_refs_a01/repo/ion_hover_3.png": {
+      "package": "originals/legacy/ion_hover_3.png",
+      "sha256": "170006df9402838de77d8bee229d6a0cc9b97f3685214a10da97f7268b3bf64b"
+    },
+    "ion_refs_a01/repo/ion_hover_2.png": {
+      "package": "originals/legacy/ion_hover_2.png",
+      "sha256": "b9a719406a733947bbc708fa0dce5109752c1b58248236b2b2604cdad966d56d"
+    },
+    "ion_refs_a01/repo/ion_hover_7.png": {
+      "package": "originals/legacy/ion_hover_7.png",
+      "sha256": "75dbff07ba568e54b1e7339c634f4a614b5811b632ee9aed6f691dc2e2da1d2a"
+    },
+    "ion_refs_a01/repo/ion_laser_0.png": {
+      "package": "originals/legacy/ion_laser_0.png",
+      "sha256": "0306aa6d37407db7746e10fb38d17850b7336e85f1c819c08a2c53b682ef24c5"
+    },
+    "ion_refs_a01/repo/ion_laser_1.png": {
+      "package": "originals/legacy/ion_laser_1.png",
+      "sha256": "75dbff07ba568e54b1e7339c634f4a614b5811b632ee9aed6f691dc2e2da1d2a"
+    },
+    "ion_refs_a01/repo/ion_scan_0.png": {
+      "package": "originals/legacy/ion_scan_0.png",
+      "sha256": "0306aa6d37407db7746e10fb38d17850b7336e85f1c819c08a2c53b682ef24c5"
+    },
+    "ion_refs_a01/repo/ion_hover_0.png": {
+      "package": "originals/legacy/ion_hover_0.png",
+      "sha256": "0306aa6d37407db7746e10fb38d17850b7336e85f1c819c08a2c53b682ef24c5"
+    },
+    "ion_refs_a01/repo/ion_laser_5.png": {
+      "package": "originals/legacy/ion_laser_5.png",
+      "sha256": "75dbff07ba568e54b1e7339c634f4a614b5811b632ee9aed6f691dc2e2da1d2a"
+    },
+    "ion_refs_a01/repo/ion_scan_7.png": {
+      "package": "originals/legacy/ion_scan_7.png",
+      "sha256": "75dbff07ba568e54b1e7339c634f4a614b5811b632ee9aed6f691dc2e2da1d2a"
+    },
+    "ion_refs_a01/repo/ion_scan_5.png": {
+      "package": "originals/legacy/ion_scan_5.png",
+      "sha256": "75dbff07ba568e54b1e7339c634f4a614b5811b632ee9aed6f691dc2e2da1d2a"
+    },
+    "ion_refs_a01/repo/ion_scan_3.png": {
+      "package": "originals/legacy/ion_scan_3.png",
+      "sha256": "170006df9402838de77d8bee229d6a0cc9b97f3685214a10da97f7268b3bf64b"
+    },
+    "ion_refs_a01/repo/ion_hover_1.png": {
+      "package": "originals/legacy/ion_hover_1.png",
+      "sha256": "75dbff07ba568e54b1e7339c634f4a614b5811b632ee9aed6f691dc2e2da1d2a"
+    },
+    "ion_refs_a01/repo/ion_scan_4.png": {
+      "package": "originals/legacy/ion_scan_4.png",
+      "sha256": "b9a719406a733947bbc708fa0dce5109752c1b58248236b2b2604cdad966d56d"
+    },
+    "ion_refs_a01/repo/ion_laser_4.png": {
+      "package": "originals/legacy/ion_laser_4.png",
+      "sha256": "b9a719406a733947bbc708fa0dce5109752c1b58248236b2b2604cdad966d56d"
+    },
+    "ion_refs_a01/repo/ion_hover_5.png": {
+      "package": "originals/legacy/ion_hover_5.png",
+      "sha256": "75dbff07ba568e54b1e7339c634f4a614b5811b632ee9aed6f691dc2e2da1d2a"
+    },
+    "ion_refs_a01/repo/ion_scan_2.png": {
+      "package": "originals/legacy/ion_scan_2.png",
+      "sha256": "b9a719406a733947bbc708fa0dce5109752c1b58248236b2b2604cdad966d56d"
+    },
+    "ion_refs_a01/repo/ion_laser_2.png": {
+      "package": "originals/legacy/ion_laser_2.png",
+      "sha256": "b9a719406a733947bbc708fa0dce5109752c1b58248236b2b2604cdad966d56d"
+    },
+    "ion_refs_a01/repo/ion_scan_1.png": {
+      "package": "originals/legacy/ion_scan_1.png",
+      "sha256": "75dbff07ba568e54b1e7339c634f4a614b5811b632ee9aed6f691dc2e2da1d2a"
+    },
+    "ion_refs_a01/repo/ion_scan_6.png": {
+      "package": "originals/legacy/ion_scan_6.png",
+      "sha256": "0306aa6d37407db7746e10fb38d17850b7336e85f1c819c08a2c53b682ef24c5"
+    },
+    "ion_refs_a01/repo/ion_laser_7.png": {
+      "package": "originals/legacy/ion_laser_7.png",
+      "sha256": "75dbff07ba568e54b1e7339c634f4a614b5811b632ee9aed6f691dc2e2da1d2a"
+    },
+    "ion_refs_a01/repo/ion_hover_4.png": {
+      "package": "originals/legacy/ion_hover_4.png",
+      "sha256": "b9a719406a733947bbc708fa0dce5109752c1b58248236b2b2604cdad966d56d"
+    },
+    "ion_refs_a01/repo/ion_laser_3.png": {
+      "package": "originals/legacy/ion_laser_3.png",
+      "sha256": "170006df9402838de77d8bee229d6a0cc9b97f3685214a10da97f7268b3bf64b"
+    },
+    "ion_refs_a01/repo/ion_laser_6.png": {
+      "package": "originals/legacy/ion_laser_6.png",
+      "sha256": "0306aa6d37407db7746e10fb38d17850b7336e85f1c819c08a2c53b682ef24c5"
+    }
+  },
+  "concept_size": [
+    1448,
+    1086
+  ],
+  "concept_rows": [
+    "front hover",
+    "side hover",
+    "side flight",
+    "directional maneuver",
+    "scan",
+    "charge",
+    "beam",
+    "terminal",
+    "return",
+    "impairment/recovery"
+  ],
+  "extracted": [
+    {
+      "background": "dominant connected alpha >=145; remove halo/trails; native nearest; cool palette cleanup",
+      "column": 1,
+      "new_anchor": [
+        40,
+        36
+      ],
+      "row": 10,
+      "scale": 0.47,
+      "source_beak_xy": [
+        174,
+        1032
+      ],
+      "source_rect_xyxy": [
+        89,
+        981,
+        194,
+        1061
+      ],
+      "source_shoulder_xy": [
+        146,
+        1029
+      ]
+    },
+    {
+      "background": "dominant connected alpha >=145; remove halo/trails; native nearest; cool palette cleanup",
+      "column": 1,
+      "new_anchor": [
+        40,
+        36
+      ],
+      "row": 2,
+      "scale": 0.47,
+      "source_beak_xy": [
+        193,
+        205
+      ],
+      "source_rect_xyxy": [
+        88,
+        135,
+        195,
+        245
+      ],
+      "source_shoulder_xy": [
+        158,
+        208
+      ]
+    },
+    {
+      "background": "dominant connected alpha >=145; remove halo/trails; native nearest; cool palette cleanup",
+      "column": 1,
+      "new_anchor": [
+        40,
+        36
+      ],
+      "row": 3,
+      "scale": 0.47,
+      "source_beak_xy": [
+        205,
+        304
+      ],
+      "source_rect_xyxy": [
+        87,
+        268,
+        207,
+        333
+      ],
+      "source_shoulder_xy": [
+        171,
+        304
+      ]
+    },
+    {
+      "background": "dominant connected alpha >=145; remove halo/trails; native nearest; cool palette cleanup",
+      "column": 1,
+      "new_anchor": [
+        40,
+        36
+      ],
+      "row": 6,
+      "scale": 0.52,
+      "source_beak_xy": [
+        179,
+        615
+      ],
+      "source_rect_xyxy": [
+        83,
+        577,
+        180,
+        649
+      ],
+      "source_shoulder_xy": [
+        145,
+        618
+      ]
+    },
+    {
+      "background": "dominant connected alpha >=145; remove halo/trails; native nearest; cool palette cleanup",
+      "column": 1,
+      "new_anchor": [
+        40,
+        36
+      ],
+      "row": 8,
+      "scale": 0.55,
+      "source_beak_xy": [
+        148,
+        802
+      ],
+      "source_rect_xyxy": [
+        67,
+        763,
+        149,
+        841
+      ],
+      "source_shoulder_xy": [
+        122,
+        811
+      ]
+    },
+    {
+      "background": "dominant connected alpha >=145; remove halo/trails; native nearest; cool palette cleanup",
+      "column": 1,
+      "new_anchor": [
+        40,
+        36
+      ],
+      "row": 9,
+      "scale": 0.47,
+      "source_beak_xy": [
+        158,
+        894
+      ],
+      "source_rect_xyxy": [
+        53,
+        883,
+        161,
+        941
+      ],
+      "source_shoulder_xy": [
+        124,
+        905
+      ]
+    },
+    {
+      "background": "dominant connected alpha >=145; remove halo/trails; native nearest; cool palette cleanup",
+      "column": 2,
+      "new_anchor": [
+        40,
+        36
+      ],
+      "row": 10,
+      "scale": 0.47,
+      "source_beak_xy": [
+        345,
+        1031
+      ],
+      "source_rect_xyxy": [
+        259,
+        1007,
+        349,
+        1066
+      ],
+      "source_shoulder_xy": [
+        306,
+        1035
+      ]
+    },
+    {
+      "background": "dominant connected alpha >=145; remove halo/trails; native nearest; cool palette cleanup",
+      "column": 2,
+      "new_anchor": [
+        40,
+        36
+      ],
+      "row": 10,
+      "scale": 0.5,
+      "source_beak_xy": [
+        345,
+        1031
+      ],
+      "source_rect_xyxy": [
+        259,
+        1007,
+        349,
+        1066
+      ],
+      "source_shoulder_xy": [
+        306,
+        1035
+      ]
+    },
+    {
+      "background": "dominant connected alpha >=145; remove halo/trails; native nearest; cool palette cleanup",
+      "column": 2,
+      "new_anchor": [
+        40,
+        36
+      ],
+      "row": 2,
+      "scale": 0.47,
+      "source_beak_xy": [
+        367,
+        202
+      ],
+      "source_rect_xyxy": [
+        269,
+        134,
+        369,
+        240
+      ],
+      "source_shoulder_xy": [
+        333,
+        202
+      ]
+    },
+    {
+      "background": "dominant connected alpha >=145; remove halo/trails; native nearest; cool palette cleanup",
+      "column": 2,
+      "new_anchor": [
+        40,
+        36
+      ],
+      "row": 3,
+      "scale": 0.47,
+      "source_beak_xy": [
+        375,
+        303
+      ],
+      "source_rect_xyxy": [
+        264,
+        270,
+        377,
+        333
+      ],
+      "source_shoulder_xy": [
+        341,
+        303
+      ]
+    },
+    {
+      "background": "dominant connected alpha >=145; remove halo/trails; native nearest; cool palette cleanup",
+      "column": 2,
+      "new_anchor": [
+        40,
+        36
+      ],
+      "row": 4,
+      "scale": 0.47,
+      "source_beak_xy": [
+        299,
+        363
+      ],
+      "source_rect_xyxy": [
+        195,
+        360,
+        302,
+        450
+      ],
+      "source_shoulder_xy": [
+        270,
+        393
+      ]
+    },
+    {
+      "background": "dominant connected alpha >=145; remove halo/trails; native nearest; cool palette cleanup",
+      "column": 2,
+      "new_anchor": [
+        40,
+        36
+      ],
+      "row": 6,
+      "scale": 0.52,
+      "source_beak_xy": [
+        347,
+        615
+      ],
+      "source_rect_xyxy": [
+        254,
+        576,
+        348,
+        649
+      ],
+      "source_shoulder_xy": [
+        313,
+        619
+      ]
+    },
+    {
+      "background": "dominant connected alpha >=145; remove halo/trails; native nearest; cool palette cleanup",
+      "column": 2,
+      "new_anchor": [
+        40,
+        36
+      ],
+      "row": 9,
+      "scale": 0.47,
+      "source_beak_xy": [
+        366,
+        901
+      ],
+      "source_rect_xyxy": [
+        266,
+        872,
+        368,
+        931
+      ],
+      "source_shoulder_xy": [
+        328,
+        900
+      ]
+    },
+    {
+      "background": "dominant connected alpha >=145; remove halo/trails; native nearest; cool palette cleanup",
+      "column": 3,
+      "new_anchor": [
+        40,
+        36
+      ],
+      "row": 10,
+      "scale": 0.47,
+      "source_beak_xy": [
+        511,
+        1040
+      ],
+      "source_rect_xyxy": [
+        419,
+        1013,
+        514,
+        1058
+      ],
+      "source_shoulder_xy": [
+        470,
+        1037
+      ]
+    },
+    {
+      "background": "dominant connected alpha >=145; remove halo/trails; native nearest; cool palette cleanup",
+      "column": 3,
+      "new_anchor": [
+        40,
+        36
+      ],
+      "row": 2,
+      "scale": 0.47,
+      "source_beak_xy": [
+        542,
+        200
+      ],
+      "source_rect_xyxy": [
+        430,
+        159,
+        544,
+        235
+      ],
+      "source_shoulder_xy": [
+        505,
+        202
+      ]
+    },
+    {
+      "background": "dominant connected alpha >=145; remove halo/trails; native nearest; cool palette cleanup",
+      "column": 3,
+      "new_anchor": [
+        40,
+        36
+      ],
+      "row": 3,
+      "scale": 0.47,
+      "source_beak_xy": [
+        559,
+        302
+      ],
+      "source_rect_xyxy": [
+        452,
+        272,
+        561,
+        332
+      ],
+      "source_shoulder_xy": [
+        526,
+        303
+      ]
+    },
+    {
+      "background": "dominant connected alpha >=145; remove halo/trails; native nearest; cool palette cleanup",
+      "column": 3,
+      "new_anchor": [
+        40,
+        36
+      ],
+      "row": 4,
+      "scale": 0.47,
+      "source_beak_xy": [
+        444,
+        363
+      ],
+      "source_rect_xyxy": [
+        344,
+        360,
+        445,
+        440
+      ],
+      "source_shoulder_xy": [
+        417,
+        392
+      ]
+    },
+    {
+      "background": "dominant connected alpha >=145; remove halo/trails; native nearest; cool palette cleanup",
+      "column": 3,
+      "new_anchor": [
+        40,
+        36
+      ],
+      "row": 9,
+      "scale": 0.47,
+      "source_beak_xy": [
+        549,
+        919
+      ],
+      "source_rect_xyxy": [
+        453,
+        870,
+        551,
+        941
+      ],
+      "source_shoulder_xy": [
+        515,
+        916
+      ]
+    },
+    {
+      "background": "dominant connected alpha >=145; remove halo/trails; native nearest; cool palette cleanup",
+      "column": 4,
+      "new_anchor": [
+        40,
+        36
+      ],
+      "row": 10,
+      "scale": 0.47,
+      "source_beak_xy": [
+        681,
+        1044
+      ],
+      "source_rect_xyxy": [
+        583,
+        1016,
+        685,
+        1058
+      ],
+      "source_shoulder_xy": [
+        644,
+        1038
+      ]
+    },
+    {
+      "background": "dominant connected alpha >=145; remove halo/trails; native nearest; cool palette cleanup",
+      "column": 4,
+      "new_anchor": [
+        40,
+        36
+      ],
+      "row": 10,
+      "scale": 0.5,
+      "source_beak_xy": [
+        681,
+        1044
+      ],
+      "source_rect_xyxy": [
+        583,
+        1016,
+        685,
+        1058
+      ],
+      "source_shoulder_xy": [
+        644,
+        1038
+      ]
+    },
+    {
+      "background": "dominant connected alpha >=145; remove halo/trails; native nearest; cool palette cleanup",
+      "column": 4,
+      "new_anchor": [
+        40,
+        36
+      ],
+      "row": 2,
+      "scale": 0.47,
+      "source_beak_xy": [
+        710,
+        193
+      ],
+      "source_rect_xyxy": [
+        599,
+        170,
+        712,
+        235
+      ],
+      "source_shoulder_xy": [
+        670,
+        199
+      ]
+    },
+    {
+      "background": "dominant connected alpha >=145; remove halo/trails; native nearest; cool palette cleanup",
+      "column": 4,
+      "new_anchor": [
+        40,
+        36
+      ],
+      "row": 3,
+      "scale": 0.47,
+      "source_beak_xy": [
+        744,
+        303
+      ],
+      "source_rect_xyxy": [
+        638,
+        274,
+        746,
+        333
+      ],
+      "source_shoulder_xy": [
+        714,
+        304
+      ]
+    },
+    {
+      "background": "dominant connected alpha >=145; remove halo/trails; native nearest; cool palette cleanup",
+      "column": 4,
+      "new_anchor": [
+        40,
+        36
+      ],
+      "row": 9,
+      "scale": 0.47,
+      "source_beak_xy": [
+        697,
+        930
+      ],
+      "source_rect_xyxy": [
+        608,
+        883,
+        702,
+        948
+      ],
+      "source_shoulder_xy": [
+        666,
+        925
+      ]
+    },
+    {
+      "background": "dominant connected alpha >=145; remove halo/trails; native nearest; cool palette cleanup",
+      "column": 5,
+      "new_anchor": [
+        40,
+        36
+      ],
+      "row": 10,
+      "scale": 0.48,
+      "source_beak_xy": [
+        808,
+        1031
+      ],
+      "source_rect_xyxy": [
+        751,
+        1009,
+        866,
+        1058
+      ],
+      "source_shoulder_xy": [
+        808,
+        1040
+      ]
+    },
+    {
+      "background": "dominant connected alpha >=145; remove halo/trails; native nearest; cool palette cleanup",
+      "column": 5,
+      "new_anchor": [
+        40,
+        36
+      ],
+      "row": 2,
+      "scale": 0.47,
+      "source_beak_xy": [
+        874,
+        192
+      ],
+      "source_rect_xyxy": [
+        771,
+        178,
+        875,
+        240
+      ],
+      "source_shoulder_xy": [
+        838,
+        203
+      ]
+    },
+    {
+      "background": "dominant connected alpha >=145; remove halo/trails; native nearest; cool palette cleanup",
+      "column": 5,
+      "new_anchor": [
+        40,
+        36
+      ],
+      "row": 3,
+      "scale": 0.47,
+      "source_beak_xy": [
+        964,
+        304
+      ],
+      "source_rect_xyxy": [
+        857,
+        273,
+        965,
+        333
+      ],
+      "source_shoulder_xy": [
+        931,
+        304
+      ]
+    },
+    {
+      "background": "dominant connected alpha >=145; remove halo/trails; native nearest; cool palette cleanup",
+      "column": 5,
+      "new_anchor": [
+        40,
+        36
+      ],
+      "row": 9,
+      "scale": 0.47,
+      "source_beak_xy": [
+        837,
+        918
+      ],
+      "source_rect_xyxy": [
+        775,
+        884,
+        872,
+        953
+      ],
+      "source_shoulder_xy": [
+        832,
+        922
+      ]
+    },
+    {
+      "background": "dominant connected alpha >=145; remove halo/trails; native nearest; cool palette cleanup",
+      "column": 6,
+      "new_anchor": [
+        40,
+        36
+      ],
+      "row": 10,
+      "scale": 0.48,
+      "source_beak_xy": [
+        982,
+        1028
+      ],
+      "source_rect_xyxy": [
+        913,
+        1000,
+        1050,
+        1064
+      ],
+      "source_shoulder_xy": [
+        982,
+        1030
+      ]
+    },
+    {
+      "background": "dominant connected alpha >=145; remove halo/trails; native nearest; cool palette cleanup",
+      "column": 6,
+      "new_anchor": [
+        40,
+        36
+      ],
+      "row": 2,
+      "scale": 0.47,
+      "source_beak_xy": [
+        1043,
+        202
+      ],
+      "source_rect_xyxy": [
+        933,
+        165,
+        1044,
+        241
+      ],
+      "source_shoulder_xy": [
+        1003,
+        207
+      ]
+    },
+    {
+      "background": "dominant connected alpha >=145; remove halo/trails; native nearest; cool palette cleanup",
+      "column": 6,
+      "new_anchor": [
+        40,
+        36
+      ],
+      "row": 3,
+      "scale": 0.47,
+      "source_beak_xy": [
+        1179,
+        303
+      ],
+      "source_rect_xyxy": [
+        1070,
+        272,
+        1181,
+        333
+      ],
+      "source_shoulder_xy": [
+        1145,
+        304
+      ]
+    },
+    {
+      "background": "dominant connected alpha >=145; remove halo/trails; native nearest; cool palette cleanup",
+      "column": 7,
+      "new_anchor": [
+        40,
+        36
+      ],
+      "row": 10,
+      "scale": 0.48,
+      "source_beak_xy": [
+        1152,
+        1020
+      ],
+      "source_rect_xyxy": [
+        1083,
+        995,
+        1220,
+        1063
+      ],
+      "source_shoulder_xy": [
+        1152,
+        1026
+      ]
+    },
+    {
+      "background": "dominant connected alpha >=145; remove halo/trails; native nearest; cool palette cleanup",
+      "column": 7,
+      "new_anchor": [
+        40,
+        36
+      ],
+      "row": 2,
+      "scale": 0.47,
+      "source_beak_xy": [
+        1203,
+        200
+      ],
+      "source_rect_xyxy": [
+        1100,
+        140,
+        1204,
+        237
+      ],
+      "source_shoulder_xy": [
+        1171,
+        205
+      ]
+    },
+    {
+      "background": "dominant connected alpha >=145; remove halo/trails; native nearest; cool palette cleanup",
+      "column": 7,
+      "new_anchor": [
+        40,
+        36
+      ],
+      "row": 3,
+      "scale": 0.47,
+      "source_beak_xy": [
+        1368,
+        303
+      ],
+      "source_rect_xyxy": [
+        1255,
+        271,
+        1370,
+        333
+      ],
+      "source_shoulder_xy": [
+        1335,
+        303
+      ]
+    },
+    {
+      "background": "dominant connected alpha >=145; remove halo/trails; native nearest; cool palette cleanup",
+      "column": 7,
+      "new_anchor": [
+        40,
+        36
+      ],
+      "row": 4,
+      "scale": 0.47,
+      "source_beak_xy": [
+        1001,
+        367
+      ],
+      "source_rect_xyxy": [
+        999,
+        363,
+        1098,
+        439
+      ],
+      "source_shoulder_xy": [
+        1029,
+        393
+      ]
+    },
+    {
+      "background": "dominant connected alpha >=145; remove halo/trails; native nearest; cool palette cleanup",
+      "column": 8,
+      "new_anchor": [
+        40,
+        36
+      ],
+      "row": 10,
+      "scale": 0.48,
+      "source_beak_xy": [
+        1322,
+        1018
+      ],
+      "source_rect_xyxy": [
+        1252,
+        989,
+        1393,
+        1059
+      ],
+      "source_shoulder_xy": [
+        1322,
+        1021
+      ]
+    },
+    {
+      "background": "dominant connected alpha >=145; remove halo/trails; native nearest; cool palette cleanup",
+      "column": 8,
+      "new_anchor": [
+        40,
+        36
+      ],
+      "row": 2,
+      "scale": 0.47,
+      "source_beak_xy": [
+        1355,
+        199
+      ],
+      "source_rect_xyxy": [
+        1257,
+        133,
+        1356,
+        237
+      ],
+      "source_shoulder_xy": [
+        1320,
+        201
+      ]
+    },
+    {
+      "background": "dominant connected alpha >=145; remove halo/trails; native nearest; cool palette cleanup",
+      "column": 8,
+      "new_anchor": [
+        40,
+        36
+      ],
+      "row": 4,
+      "scale": 0.47,
+      "source_beak_xy": [
+        1145,
+        369
+      ],
+      "source_rect_xyxy": [
+        1143,
+        365,
+        1245,
+        443
+      ],
+      "source_shoulder_xy": [
+        1173,
+        394
+      ]
+    }
+  ],
+  "legacy_dimensions": [
+    72,
+    58
+  ],
+  "legacy_unique_frames": 4
+}

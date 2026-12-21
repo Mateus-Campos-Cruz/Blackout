@@ -1,0 +1,9 @@
+game.js
+lighting.js
+tools/generate_ion_clips.py
+tests/prologue-browser.js
+assets/sprites/ion-a01/
+docs/IMPLEMENTACAO_ION_A01.md
+docs/ION_A01_VERSION_FILES.txt
+docs/ion-a01-capturas/
+art/lumen/ION-A01/ (pacote artístico original, verificar seleção antes do versionamento)

@@ -1,0 +1,8858 @@
+{
+  "package": "ION-A01",
+  "version": "1.0",
+  "suggested_only": true,
+  "blend": "additive",
+  "entries": {
+    "HOV_N_00": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "HOV_N_01": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "HOV_N_02": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "HOV_N_03": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "HOV_N_04": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "HOV_N_05": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "HOV_N_06": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "HOV_N_07": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "HOV_NE_00": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "HOV_NE_01": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "HOV_NE_02": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "HOV_NE_03": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "HOV_NE_04": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "HOV_NE_05": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "HOV_NE_06": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "HOV_NE_07": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "HOV_E_00": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "HOV_E_01": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "HOV_E_02": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "HOV_E_03": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "HOV_E_04": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "HOV_E_05": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "HOV_E_06": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "HOV_E_07": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "HOV_SE_00": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "HOV_SE_01": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "HOV_SE_02": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "HOV_SE_03": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "HOV_SE_04": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "HOV_SE_05": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "HOV_SE_06": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "HOV_SE_07": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "HOV_S_00": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "HOV_S_01": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "HOV_S_02": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "HOV_S_03": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "HOV_S_04": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "HOV_S_05": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "HOV_S_06": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "HOV_S_07": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "HOV_SW_00": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "HOV_SW_01": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "HOV_SW_02": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "HOV_SW_03": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "HOV_SW_04": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "HOV_SW_05": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "HOV_SW_06": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "HOV_SW_07": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "HOV_W_00": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "HOV_W_01": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "HOV_W_02": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "HOV_W_03": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "HOV_W_04": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "HOV_W_05": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "HOV_W_06": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "HOV_W_07": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "HOV_NW_00": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "HOV_NW_01": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "HOV_NW_02": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "HOV_NW_03": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "HOV_NW_04": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "HOV_NW_05": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "HOV_NW_06": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "HOV_NW_07": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "FLY_N_00": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "FLY_N_01": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "FLY_N_02": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "FLY_N_03": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "FLY_N_04": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "FLY_N_05": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "FLY_N_06": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "FLY_N_07": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "FLY_NE_00": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "FLY_NE_01": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "FLY_NE_02": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "FLY_NE_03": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "FLY_NE_04": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "FLY_NE_05": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "FLY_NE_06": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "FLY_NE_07": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "FLY_E_00": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "FLY_E_01": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "FLY_E_02": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "FLY_E_03": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "FLY_E_04": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "FLY_E_05": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "FLY_E_06": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "FLY_E_07": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "FLY_SE_00": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "FLY_SE_01": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "FLY_SE_02": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "FLY_SE_03": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "FLY_SE_04": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "FLY_SE_05": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "FLY_SE_06": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "FLY_SE_07": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "FLY_S_00": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "FLY_S_01": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "FLY_S_02": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "FLY_S_03": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "FLY_S_04": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "FLY_S_05": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "FLY_S_06": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "FLY_S_07": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "FLY_SW_00": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "FLY_SW_01": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "FLY_SW_02": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "FLY_SW_03": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "FLY_SW_04": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "FLY_SW_05": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "FLY_SW_06": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "FLY_SW_07": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "FLY_W_00": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "FLY_W_01": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "FLY_W_02": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "FLY_W_03": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "FLY_W_04": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "FLY_W_05": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "FLY_W_06": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "FLY_W_07": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "FLY_NW_00": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "FLY_NW_01": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "FLY_NW_02": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "FLY_NW_03": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "FLY_NW_04": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "FLY_NW_05": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "FLY_NW_06": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "FLY_NW_07": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "LASER_N_00": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.48,
+      "energy_dependency": true
+    },
+    "LASER_N_01": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.48,
+      "energy_dependency": true
+    },
+    "LASER_N_02": {
+      "origin": [
+        48,
+        18
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.528,
+      "energy_dependency": true
+    },
+    "LASER_N_03": {
+      "origin": [
+        48,
+        18
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.586,
+      "energy_dependency": true
+    },
+    "LASER_N_04": {
+      "origin": [
+        48,
+        18
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.624,
+      "energy_dependency": true
+    },
+    "LASER_N_05": {
+      "origin": [
+        48,
+        18
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.566,
+      "energy_dependency": true
+    },
+    "LASER_N_06": {
+      "origin": [
+        48,
+        18
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.48,
+      "energy_dependency": true
+    },
+    "LASER_N_07": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.48,
+      "energy_dependency": true
+    },
+    "LASER_NE_00": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.48,
+      "energy_dependency": true
+    },
+    "LASER_NE_01": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.48,
+      "energy_dependency": true
+    },
+    "LASER_NE_02": {
+      "origin": [
+        60,
+        25
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.528,
+      "energy_dependency": true
+    },
+    "LASER_NE_03": {
+      "origin": [
+        60,
+        25
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.586,
+      "energy_dependency": true
+    },
+    "LASER_NE_04": {
+      "origin": [
+        60,
+        25
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.624,
+      "energy_dependency": true
+    },
+    "LASER_NE_05": {
+      "origin": [
+        60,
+        25
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.566,
+      "energy_dependency": true
+    },
+    "LASER_NE_06": {
+      "origin": [
+        62,
+        24
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.48,
+      "energy_dependency": true
+    },
+    "LASER_NE_07": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.48,
+      "energy_dependency": true
+    },
+    "LASER_E_00": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.48,
+      "energy_dependency": true
+    },
+    "LASER_E_01": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.48,
+      "energy_dependency": true
+    },
+    "LASER_E_02": {
+      "origin": [
+        64,
+        38
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.528,
+      "energy_dependency": true
+    },
+    "LASER_E_03": {
+      "origin": [
+        64,
+        38
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.586,
+      "energy_dependency": true
+    },
+    "LASER_E_04": {
+      "origin": [
+        64,
+        38
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.624,
+      "energy_dependency": true
+    },
+    "LASER_E_05": {
+      "origin": [
+        64,
+        38
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.566,
+      "energy_dependency": true
+    },
+    "LASER_E_06": {
+      "origin": [
+        65,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.48,
+      "energy_dependency": true
+    },
+    "LASER_E_07": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.48,
+      "energy_dependency": true
+    },
+    "LASER_SE_00": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.48,
+      "energy_dependency": true
+    },
+    "LASER_SE_01": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.48,
+      "energy_dependency": true
+    },
+    "LASER_SE_02": {
+      "origin": [
+        61,
+        39
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.528,
+      "energy_dependency": true
+    },
+    "LASER_SE_03": {
+      "origin": [
+        61,
+        39
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.586,
+      "energy_dependency": true
+    },
+    "LASER_SE_04": {
+      "origin": [
+        61,
+        39
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.624,
+      "energy_dependency": true
+    },
+    "LASER_SE_05": {
+      "origin": [
+        61,
+        39
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.566,
+      "energy_dependency": true
+    },
+    "LASER_SE_06": {
+      "origin": [
+        61,
+        39
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.48,
+      "energy_dependency": true
+    },
+    "LASER_SE_07": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.48,
+      "energy_dependency": true
+    },
+    "LASER_S_00": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.48,
+      "energy_dependency": true
+    },
+    "LASER_S_01": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.48,
+      "energy_dependency": true
+    },
+    "LASER_S_02": {
+      "origin": [
+        48,
+        38
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.528,
+      "energy_dependency": true
+    },
+    "LASER_S_03": {
+      "origin": [
+        48,
+        38
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.586,
+      "energy_dependency": true
+    },
+    "LASER_S_04": {
+      "origin": [
+        48,
+        38
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.624,
+      "energy_dependency": true
+    },
+    "LASER_S_05": {
+      "origin": [
+        48,
+        38
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.566,
+      "energy_dependency": true
+    },
+    "LASER_S_06": {
+      "origin": [
+        48,
+        38
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.48,
+      "energy_dependency": true
+    },
+    "LASER_S_07": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.48,
+      "energy_dependency": true
+    },
+    "LASER_SW_00": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.48,
+      "energy_dependency": true
+    },
+    "LASER_SW_01": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.48,
+      "energy_dependency": true
+    },
+    "LASER_SW_02": {
+      "origin": [
+        35,
+        39
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.528,
+      "energy_dependency": true
+    },
+    "LASER_SW_03": {
+      "origin": [
+        35,
+        39
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.586,
+      "energy_dependency": true
+    },
+    "LASER_SW_04": {
+      "origin": [
+        35,
+        39
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.624,
+      "energy_dependency": true
+    },
+    "LASER_SW_05": {
+      "origin": [
+        35,
+        39
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.566,
+      "energy_dependency": true
+    },
+    "LASER_SW_06": {
+      "origin": [
+        35,
+        39
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.48,
+      "energy_dependency": true
+    },
+    "LASER_SW_07": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.48,
+      "energy_dependency": true
+    },
+    "LASER_W_00": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.48,
+      "energy_dependency": true
+    },
+    "LASER_W_01": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.48,
+      "energy_dependency": true
+    },
+    "LASER_W_02": {
+      "origin": [
+        32,
+        38
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.528,
+      "energy_dependency": true
+    },
+    "LASER_W_03": {
+      "origin": [
+        32,
+        38
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.586,
+      "energy_dependency": true
+    },
+    "LASER_W_04": {
+      "origin": [
+        32,
+        38
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.624,
+      "energy_dependency": true
+    },
+    "LASER_W_05": {
+      "origin": [
+        32,
+        38
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.566,
+      "energy_dependency": true
+    },
+    "LASER_W_06": {
+      "origin": [
+        31,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.48,
+      "energy_dependency": true
+    },
+    "LASER_W_07": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.48,
+      "energy_dependency": true
+    },
+    "LASER_NW_00": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.48,
+      "energy_dependency": true
+    },
+    "LASER_NW_01": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.48,
+      "energy_dependency": true
+    },
+    "LASER_NW_02": {
+      "origin": [
+        35,
+        27
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.528,
+      "energy_dependency": true
+    },
+    "LASER_NW_03": {
+      "origin": [
+        35,
+        27
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.586,
+      "energy_dependency": true
+    },
+    "LASER_NW_04": {
+      "origin": [
+        35,
+        27
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.624,
+      "energy_dependency": true
+    },
+    "LASER_NW_05": {
+      "origin": [
+        35,
+        27
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.566,
+      "energy_dependency": true
+    },
+    "LASER_NW_06": {
+      "origin": [
+        35,
+        27
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.48,
+      "energy_dependency": true
+    },
+    "LASER_NW_07": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.48,
+      "energy_dependency": true
+    },
+    "TURN_N_NW_00": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "TURN_N_NW_01": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "TURN_N_NW_02": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "TURN_N_NW_03": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "TURN_N_NE_00": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "TURN_N_NE_01": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "TURN_N_NE_02": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "TURN_N_NE_03": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "TURN_NE_N_00": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "TURN_NE_N_01": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "TURN_NE_N_02": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "TURN_NE_N_03": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "TURN_NE_E_00": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "TURN_NE_E_01": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "TURN_NE_E_02": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "TURN_NE_E_03": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "TURN_E_NE_00": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "TURN_E_NE_01": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "TURN_E_NE_02": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "TURN_E_NE_03": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "TURN_E_SE_00": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "TURN_E_SE_01": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "TURN_E_SE_02": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "TURN_E_SE_03": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "TURN_SE_E_00": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "TURN_SE_E_01": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "TURN_SE_E_02": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "TURN_SE_E_03": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "TURN_SE_S_00": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "TURN_SE_S_01": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "TURN_SE_S_02": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "TURN_SE_S_03": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "TURN_S_SE_00": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "TURN_S_SE_01": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "TURN_S_SE_02": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "TURN_S_SE_03": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "TURN_S_SW_00": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "TURN_S_SW_01": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "TURN_S_SW_02": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "TURN_S_SW_03": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "TURN_SW_S_00": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "TURN_SW_S_01": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "TURN_SW_S_02": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "TURN_SW_S_03": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "TURN_SW_W_00": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "TURN_SW_W_01": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "TURN_SW_W_02": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "TURN_SW_W_03": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "TURN_W_SW_00": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "TURN_W_SW_01": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "TURN_W_SW_02": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "TURN_W_SW_03": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "TURN_W_NW_00": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "TURN_W_NW_01": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "TURN_W_NW_02": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "TURN_W_NW_03": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "TURN_NW_W_00": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "TURN_NW_W_01": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "TURN_NW_W_02": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "TURN_NW_W_03": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "TURN_NW_N_00": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "TURN_NW_N_01": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "TURN_NW_N_02": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "TURN_NW_N_03": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "C_FRONT_SIDE_00": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "C_FRONT_SIDE_01": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "C_FRONT_SIDE_02": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "C_FRONT_SIDE_03": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "C_FRONT_SIDE_04": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "C_FRONT_SIDE_05": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "C_SIDE_FRONT_00": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "C_SIDE_FRONT_01": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "C_SIDE_FRONT_02": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "C_SIDE_FRONT_03": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "C_SIDE_FRONT_04": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "C_SIDE_FRONT_05": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "C_CHANGE_00": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "C_CHANGE_01": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "C_CHANGE_02": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "C_CHANGE_03": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "C_CHANGE_04": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "C_CHANGE_05": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "C_CHANGE_06": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "C_CHANGE_07": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "C_LEFT_00": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "C_LEFT_01": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "C_LEFT_02": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "C_LEFT_03": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "C_LEFT_04": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "C_LEFT_05": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "C_RIGHT_00": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "C_RIGHT_01": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "C_RIGHT_02": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "C_RIGHT_03": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "C_RIGHT_04": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "C_RIGHT_05": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "C_ACCEL_N_00": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "C_ACCEL_N_01": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "C_ACCEL_N_02": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "C_ACCEL_N_03": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "C_ACCEL_N_04": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "C_ACCEL_N_05": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "C_BRAKE_N_00": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "C_BRAKE_N_01": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "C_BRAKE_N_02": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "C_BRAKE_N_03": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "C_BRAKE_N_04": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "C_BRAKE_N_05": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "C_HOVER_N_00": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "C_HOVER_N_01": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "C_HOVER_N_02": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "C_HOVER_N_03": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "C_HOVER_N_04": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "C_ACCEL_NE_00": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "C_ACCEL_NE_01": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "C_ACCEL_NE_02": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "C_ACCEL_NE_03": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "C_ACCEL_NE_04": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "C_ACCEL_NE_05": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "C_BRAKE_NE_00": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "C_BRAKE_NE_01": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "C_BRAKE_NE_02": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "C_BRAKE_NE_03": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "C_BRAKE_NE_04": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "C_BRAKE_NE_05": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "C_HOVER_NE_00": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "C_HOVER_NE_01": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "C_HOVER_NE_02": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "C_HOVER_NE_03": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "C_HOVER_NE_04": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "C_ACCEL_E_00": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "C_ACCEL_E_01": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "C_ACCEL_E_02": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "C_ACCEL_E_03": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "C_ACCEL_E_04": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "C_ACCEL_E_05": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "C_BRAKE_E_00": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "C_BRAKE_E_01": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "C_BRAKE_E_02": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "C_BRAKE_E_03": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "C_BRAKE_E_04": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "C_BRAKE_E_05": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "C_HOVER_E_00": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "C_HOVER_E_01": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "C_HOVER_E_02": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "C_HOVER_E_03": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "C_HOVER_E_04": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "C_ACCEL_SE_00": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "C_ACCEL_SE_01": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "C_ACCEL_SE_02": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "C_ACCEL_SE_03": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "C_ACCEL_SE_04": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "C_ACCEL_SE_05": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "C_BRAKE_SE_00": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "C_BRAKE_SE_01": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "C_BRAKE_SE_02": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "C_BRAKE_SE_03": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "C_BRAKE_SE_04": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "C_BRAKE_SE_05": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "C_HOVER_SE_00": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "C_HOVER_SE_01": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "C_HOVER_SE_02": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "C_HOVER_SE_03": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "C_HOVER_SE_04": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "C_ACCEL_S_00": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "C_ACCEL_S_01": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "C_ACCEL_S_02": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "C_ACCEL_S_03": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "C_ACCEL_S_04": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "C_ACCEL_S_05": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "C_BRAKE_S_00": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "C_BRAKE_S_01": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "C_BRAKE_S_02": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "C_BRAKE_S_03": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "C_BRAKE_S_04": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "C_BRAKE_S_05": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "C_HOVER_S_00": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "C_HOVER_S_01": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "C_HOVER_S_02": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "C_HOVER_S_03": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "C_HOVER_S_04": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "C_ACCEL_SW_00": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "C_ACCEL_SW_01": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "C_ACCEL_SW_02": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "C_ACCEL_SW_03": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "C_ACCEL_SW_04": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "C_ACCEL_SW_05": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "C_BRAKE_SW_00": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "C_BRAKE_SW_01": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "C_BRAKE_SW_02": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "C_BRAKE_SW_03": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "C_BRAKE_SW_04": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "C_BRAKE_SW_05": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "C_HOVER_SW_00": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "C_HOVER_SW_01": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "C_HOVER_SW_02": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "C_HOVER_SW_03": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "C_HOVER_SW_04": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "C_ACCEL_W_00": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "C_ACCEL_W_01": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "C_ACCEL_W_02": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "C_ACCEL_W_03": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "C_ACCEL_W_04": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "C_ACCEL_W_05": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "C_BRAKE_W_00": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "C_BRAKE_W_01": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "C_BRAKE_W_02": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "C_BRAKE_W_03": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "C_BRAKE_W_04": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "C_BRAKE_W_05": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "C_HOVER_W_00": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "C_HOVER_W_01": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "C_HOVER_W_02": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "C_HOVER_W_03": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "C_HOVER_W_04": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "C_ACCEL_NW_00": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "C_ACCEL_NW_01": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "C_ACCEL_NW_02": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "C_ACCEL_NW_03": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "C_ACCEL_NW_04": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "C_ACCEL_NW_05": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "C_BRAKE_NW_00": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "C_BRAKE_NW_01": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "C_BRAKE_NW_02": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "C_BRAKE_NW_03": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "C_BRAKE_NW_04": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "C_BRAKE_NW_05": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "C_HOVER_NW_00": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "C_HOVER_NW_01": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "C_HOVER_NW_02": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "C_HOVER_NW_03": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "C_HOVER_NW_04": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "INT_E_0_00": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.48,
+      "energy_dependency": true
+    },
+    "INT_E_0_01": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.48,
+      "energy_dependency": true
+    },
+    "INT_E_0_02": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.48,
+      "energy_dependency": true
+    },
+    "INT_E_0_03": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.48,
+      "energy_dependency": true
+    },
+    "INT_E_0_04": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.48,
+      "energy_dependency": true
+    },
+    "INT_E_1_00": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.48,
+      "energy_dependency": true
+    },
+    "INT_E_1_01": {
+      "origin": [
+        64,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.48,
+      "energy_dependency": true
+    },
+    "INT_E_1_02": {
+      "origin": [
+        62,
+        35
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.528,
+      "energy_dependency": true
+    },
+    "INT_E_1_03": {
+      "origin": [
+        66,
+        39
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.48,
+      "energy_dependency": true
+    },
+    "INT_E_1_04": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.48,
+      "energy_dependency": true
+    },
+    "INT_E_2_00": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.48,
+      "energy_dependency": true
+    },
+    "INT_E_2_01": {
+      "origin": [
+        62,
+        35
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.518,
+      "energy_dependency": true
+    },
+    "INT_E_2_02": {
+      "origin": [
+        66,
+        39
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.566,
+      "energy_dependency": true
+    },
+    "INT_E_2_03": {
+      "origin": [
+        62,
+        35
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.576,
+      "energy_dependency": true
+    },
+    "INT_E_2_04": {
+      "origin": [
+        62,
+        35
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.528,
+      "energy_dependency": true
+    },
+    "INT_E_3_00": {
+      "origin": [
+        62,
+        35
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.528,
+      "energy_dependency": true
+    },
+    "INT_E_3_01": {
+      "origin": [
+        64,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.547,
+      "energy_dependency": true
+    },
+    "INT_E_3_02": {
+      "origin": [
+        62,
+        35
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.557,
+      "energy_dependency": true
+    },
+    "INT_E_3_03": {
+      "origin": [
+        66,
+        39
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.538,
+      "energy_dependency": true
+    },
+    "INT_E_3_04": {
+      "origin": [
+        62,
+        35
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.528,
+      "energy_dependency": true
+    },
+    "INT_E_3_05": {
+      "origin": [
+        64,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.514,
+      "energy_dependency": true
+    },
+    "INT_E_4_00": {
+      "origin": [
+        62,
+        35
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.504,
+      "energy_dependency": true
+    },
+    "INT_E_4_01": {
+      "origin": [
+        62,
+        35
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.605,
+      "energy_dependency": true
+    },
+    "INT_E_4_02": {
+      "origin": [
+        64,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.557,
+      "energy_dependency": true
+    },
+    "INT_E_4_03": {
+      "origin": [
+        62,
+        35
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.48,
+      "energy_dependency": true
+    },
+    "INT_E_4_04": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.48,
+      "energy_dependency": true
+    },
+    "INT_E_5_00": {
+      "origin": [
+        62,
+        35
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.48,
+      "energy_dependency": true
+    },
+    "INT_E_5_01": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.48,
+      "energy_dependency": true
+    },
+    "INT_E_5_02": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.48,
+      "energy_dependency": true
+    },
+    "INT_E_5_03": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.48,
+      "energy_dependency": true
+    },
+    "INT_E_5_04": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.48,
+      "energy_dependency": true
+    },
+    "INT_E_6_00": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.48,
+      "energy_dependency": true
+    },
+    "INT_E_6_01": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.48,
+      "energy_dependency": true
+    },
+    "INT_E_6_02": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.48,
+      "energy_dependency": true
+    },
+    "INT_E_6_03": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.48,
+      "energy_dependency": true
+    },
+    "INT_E_6_04": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.48,
+      "energy_dependency": true
+    },
+    "INT_E_6_05": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.48,
+      "energy_dependency": true
+    },
+    "INT_W_0_00": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.48,
+      "energy_dependency": true
+    },
+    "INT_W_0_01": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.48,
+      "energy_dependency": true
+    },
+    "INT_W_0_02": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.48,
+      "energy_dependency": true
+    },
+    "INT_W_0_03": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.48,
+      "energy_dependency": true
+    },
+    "INT_W_0_04": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.48,
+      "energy_dependency": true
+    },
+    "INT_W_1_00": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.48,
+      "energy_dependency": true
+    },
+    "INT_W_1_01": {
+      "origin": [
+        32,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.48,
+      "energy_dependency": true
+    },
+    "INT_W_1_02": {
+      "origin": [
+        34,
+        35
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.528,
+      "energy_dependency": true
+    },
+    "INT_W_1_03": {
+      "origin": [
+        30,
+        39
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.48,
+      "energy_dependency": true
+    },
+    "INT_W_1_04": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.48,
+      "energy_dependency": true
+    },
+    "INT_W_2_00": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.48,
+      "energy_dependency": true
+    },
+    "INT_W_2_01": {
+      "origin": [
+        34,
+        35
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.518,
+      "energy_dependency": true
+    },
+    "INT_W_2_02": {
+      "origin": [
+        30,
+        39
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.566,
+      "energy_dependency": true
+    },
+    "INT_W_2_03": {
+      "origin": [
+        34,
+        35
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.576,
+      "energy_dependency": true
+    },
+    "INT_W_2_04": {
+      "origin": [
+        34,
+        35
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.528,
+      "energy_dependency": true
+    },
+    "INT_W_3_00": {
+      "origin": [
+        34,
+        35
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.528,
+      "energy_dependency": true
+    },
+    "INT_W_3_01": {
+      "origin": [
+        32,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.547,
+      "energy_dependency": true
+    },
+    "INT_W_3_02": {
+      "origin": [
+        34,
+        35
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.557,
+      "energy_dependency": true
+    },
+    "INT_W_3_03": {
+      "origin": [
+        30,
+        39
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.538,
+      "energy_dependency": true
+    },
+    "INT_W_3_04": {
+      "origin": [
+        34,
+        35
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.528,
+      "energy_dependency": true
+    },
+    "INT_W_3_05": {
+      "origin": [
+        32,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.514,
+      "energy_dependency": true
+    },
+    "INT_W_4_00": {
+      "origin": [
+        34,
+        35
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.504,
+      "energy_dependency": true
+    },
+    "INT_W_4_01": {
+      "origin": [
+        34,
+        35
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.605,
+      "energy_dependency": true
+    },
+    "INT_W_4_02": {
+      "origin": [
+        32,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.557,
+      "energy_dependency": true
+    },
+    "INT_W_4_03": {
+      "origin": [
+        34,
+        35
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.48,
+      "energy_dependency": true
+    },
+    "INT_W_4_04": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.48,
+      "energy_dependency": true
+    },
+    "INT_W_5_00": {
+      "origin": [
+        34,
+        35
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.48,
+      "energy_dependency": true
+    },
+    "INT_W_5_01": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.48,
+      "energy_dependency": true
+    },
+    "INT_W_5_02": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.48,
+      "energy_dependency": true
+    },
+    "INT_W_5_03": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.48,
+      "energy_dependency": true
+    },
+    "INT_W_5_04": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.48,
+      "energy_dependency": true
+    },
+    "INT_W_6_00": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.48,
+      "energy_dependency": true
+    },
+    "INT_W_6_01": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.48,
+      "energy_dependency": true
+    },
+    "INT_W_6_02": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.48,
+      "energy_dependency": true
+    },
+    "INT_W_6_03": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.48,
+      "energy_dependency": true
+    },
+    "INT_W_6_04": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.48,
+      "energy_dependency": true
+    },
+    "INT_W_6_05": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.48,
+      "energy_dependency": true
+    },
+    "EN_0_N_00": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "EN_0_N_01": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "EN_0_N_02": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "EN_0_N_03": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "EN_0_N_04": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "EN_0_N_05": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "EN_0_NE_00": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "EN_0_NE_01": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "EN_0_NE_02": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "EN_0_NE_03": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "EN_0_NE_04": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "EN_0_NE_05": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "EN_0_E_00": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "EN_0_E_01": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "EN_0_E_02": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "EN_0_E_03": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "EN_0_E_04": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "EN_0_E_05": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "EN_0_SE_00": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "EN_0_SE_01": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "EN_0_SE_02": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "EN_0_SE_03": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "EN_0_SE_04": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "EN_0_SE_05": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "EN_0_S_00": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "EN_0_S_01": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "EN_0_S_02": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "EN_0_S_03": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "EN_0_S_04": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "EN_0_S_05": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "EN_0_SW_00": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "EN_0_SW_01": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "EN_0_SW_02": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "EN_0_SW_03": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "EN_0_SW_04": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "EN_0_SW_05": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "EN_0_W_00": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "EN_0_W_01": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "EN_0_W_02": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "EN_0_W_03": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "EN_0_W_04": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "EN_0_W_05": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "EN_0_NW_00": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "EN_0_NW_01": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "EN_0_NW_02": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "EN_0_NW_03": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "EN_0_NW_04": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "EN_0_NW_05": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "EN_1_N_00": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.333,
+      "energy_dependency": true
+    },
+    "EN_1_N_01": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.349,
+      "energy_dependency": true
+    },
+    "EN_1_N_02": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.371,
+      "energy_dependency": true
+    },
+    "EN_1_N_03": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.384,
+      "energy_dependency": true
+    },
+    "EN_1_N_04": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.365,
+      "energy_dependency": true
+    },
+    "EN_1_N_05": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.346,
+      "energy_dependency": true
+    },
+    "EN_1_NE_00": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.333,
+      "energy_dependency": true
+    },
+    "EN_1_NE_01": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.349,
+      "energy_dependency": true
+    },
+    "EN_1_NE_02": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.371,
+      "energy_dependency": true
+    },
+    "EN_1_NE_03": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.384,
+      "energy_dependency": true
+    },
+    "EN_1_NE_04": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.365,
+      "energy_dependency": true
+    },
+    "EN_1_NE_05": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.346,
+      "energy_dependency": true
+    },
+    "EN_1_E_00": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.333,
+      "energy_dependency": true
+    },
+    "EN_1_E_01": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.349,
+      "energy_dependency": true
+    },
+    "EN_1_E_02": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.371,
+      "energy_dependency": true
+    },
+    "EN_1_E_03": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.384,
+      "energy_dependency": true
+    },
+    "EN_1_E_04": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.365,
+      "energy_dependency": true
+    },
+    "EN_1_E_05": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.346,
+      "energy_dependency": true
+    },
+    "EN_1_SE_00": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.333,
+      "energy_dependency": true
+    },
+    "EN_1_SE_01": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.349,
+      "energy_dependency": true
+    },
+    "EN_1_SE_02": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.371,
+      "energy_dependency": true
+    },
+    "EN_1_SE_03": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.384,
+      "energy_dependency": true
+    },
+    "EN_1_SE_04": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.365,
+      "energy_dependency": true
+    },
+    "EN_1_SE_05": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.346,
+      "energy_dependency": true
+    },
+    "EN_1_S_00": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.333,
+      "energy_dependency": true
+    },
+    "EN_1_S_01": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.349,
+      "energy_dependency": true
+    },
+    "EN_1_S_02": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.371,
+      "energy_dependency": true
+    },
+    "EN_1_S_03": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.384,
+      "energy_dependency": true
+    },
+    "EN_1_S_04": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.365,
+      "energy_dependency": true
+    },
+    "EN_1_S_05": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.346,
+      "energy_dependency": true
+    },
+    "EN_1_SW_00": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.333,
+      "energy_dependency": true
+    },
+    "EN_1_SW_01": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.349,
+      "energy_dependency": true
+    },
+    "EN_1_SW_02": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.371,
+      "energy_dependency": true
+    },
+    "EN_1_SW_03": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.384,
+      "energy_dependency": true
+    },
+    "EN_1_SW_04": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.365,
+      "energy_dependency": true
+    },
+    "EN_1_SW_05": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.346,
+      "energy_dependency": true
+    },
+    "EN_1_W_00": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.333,
+      "energy_dependency": true
+    },
+    "EN_1_W_01": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.349,
+      "energy_dependency": true
+    },
+    "EN_1_W_02": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.371,
+      "energy_dependency": true
+    },
+    "EN_1_W_03": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.384,
+      "energy_dependency": true
+    },
+    "EN_1_W_04": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.365,
+      "energy_dependency": true
+    },
+    "EN_1_W_05": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.346,
+      "energy_dependency": true
+    },
+    "EN_1_NW_00": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.333,
+      "energy_dependency": true
+    },
+    "EN_1_NW_01": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.349,
+      "energy_dependency": true
+    },
+    "EN_1_NW_02": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.371,
+      "energy_dependency": true
+    },
+    "EN_1_NW_03": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.384,
+      "energy_dependency": true
+    },
+    "EN_1_NW_04": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.365,
+      "energy_dependency": true
+    },
+    "EN_1_NW_05": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.346,
+      "energy_dependency": true
+    },
+    "EN_2_N_00": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "EN_2_N_01": {
+      "origin": [
+        48,
+        18
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.336,
+      "energy_dependency": true
+    },
+    "EN_2_N_02": {
+      "origin": [
+        48,
+        18
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.352,
+      "energy_dependency": true
+    },
+    "EN_2_N_03": {
+      "origin": [
+        48,
+        19
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.371,
+      "energy_dependency": true
+    },
+    "EN_2_N_04": {
+      "origin": [
+        48,
+        20
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.394,
+      "energy_dependency": true
+    },
+    "EN_2_N_05": {
+      "origin": [
+        48,
+        20
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.406,
+      "energy_dependency": true
+    },
+    "EN_2_NE_00": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "EN_2_NE_01": {
+      "origin": [
+        62,
+        24
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.336,
+      "energy_dependency": true
+    },
+    "EN_2_NE_02": {
+      "origin": [
+        60,
+        25
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.352,
+      "energy_dependency": true
+    },
+    "EN_2_NE_03": {
+      "origin": [
+        60,
+        26
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.371,
+      "energy_dependency": true
+    },
+    "EN_2_NE_04": {
+      "origin": [
+        60,
+        27
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.394,
+      "energy_dependency": true
+    },
+    "EN_2_NE_05": {
+      "origin": [
+        62,
+        26
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.406,
+      "energy_dependency": true
+    },
+    "EN_2_E_00": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "EN_2_E_01": {
+      "origin": [
+        64,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.336,
+      "energy_dependency": true
+    },
+    "EN_2_E_02": {
+      "origin": [
+        66,
+        39
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.352,
+      "energy_dependency": true
+    },
+    "EN_2_E_03": {
+      "origin": [
+        67,
+        37
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.371,
+      "energy_dependency": true
+    },
+    "EN_2_E_04": {
+      "origin": [
+        65,
+        35
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.394,
+      "energy_dependency": true
+    },
+    "EN_2_E_05": {
+      "origin": [
+        66,
+        37
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.406,
+      "energy_dependency": true
+    },
+    "EN_2_SE_00": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "EN_2_SE_01": {
+      "origin": [
+        61,
+        39
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.336,
+      "energy_dependency": true
+    },
+    "EN_2_SE_02": {
+      "origin": [
+        61,
+        39
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.352,
+      "energy_dependency": true
+    },
+    "EN_2_SE_03": {
+      "origin": [
+        61,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.371,
+      "energy_dependency": true
+    },
+    "EN_2_SE_04": {
+      "origin": [
+        61,
+        41
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.394,
+      "energy_dependency": true
+    },
+    "EN_2_SE_05": {
+      "origin": [
+        61,
+        41
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.406,
+      "energy_dependency": true
+    },
+    "EN_2_S_00": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "EN_2_S_01": {
+      "origin": [
+        48,
+        38
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.336,
+      "energy_dependency": true
+    },
+    "EN_2_S_02": {
+      "origin": [
+        48,
+        38
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.352,
+      "energy_dependency": true
+    },
+    "EN_2_S_03": {
+      "origin": [
+        48,
+        38
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.371,
+      "energy_dependency": true
+    },
+    "EN_2_S_04": {
+      "origin": [
+        48,
+        38
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.394,
+      "energy_dependency": true
+    },
+    "EN_2_S_05": {
+      "origin": [
+        48,
+        38
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.406,
+      "energy_dependency": true
+    },
+    "EN_2_SW_00": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "EN_2_SW_01": {
+      "origin": [
+        35,
+        39
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.336,
+      "energy_dependency": true
+    },
+    "EN_2_SW_02": {
+      "origin": [
+        35,
+        39
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.352,
+      "energy_dependency": true
+    },
+    "EN_2_SW_03": {
+      "origin": [
+        35,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.371,
+      "energy_dependency": true
+    },
+    "EN_2_SW_04": {
+      "origin": [
+        35,
+        41
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.394,
+      "energy_dependency": true
+    },
+    "EN_2_SW_05": {
+      "origin": [
+        35,
+        41
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.406,
+      "energy_dependency": true
+    },
+    "EN_2_W_00": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "EN_2_W_01": {
+      "origin": [
+        32,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.336,
+      "energy_dependency": true
+    },
+    "EN_2_W_02": {
+      "origin": [
+        30,
+        39
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.352,
+      "energy_dependency": true
+    },
+    "EN_2_W_03": {
+      "origin": [
+        29,
+        37
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.371,
+      "energy_dependency": true
+    },
+    "EN_2_W_04": {
+      "origin": [
+        31,
+        35
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.394,
+      "energy_dependency": true
+    },
+    "EN_2_W_05": {
+      "origin": [
+        30,
+        37
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.406,
+      "energy_dependency": true
+    },
+    "EN_2_NW_00": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "EN_2_NW_01": {
+      "origin": [
+        35,
+        27
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.336,
+      "energy_dependency": true
+    },
+    "EN_2_NW_02": {
+      "origin": [
+        35,
+        27
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.352,
+      "energy_dependency": true
+    },
+    "EN_2_NW_03": {
+      "origin": [
+        35,
+        28
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.371,
+      "energy_dependency": true
+    },
+    "EN_2_NW_04": {
+      "origin": [
+        35,
+        29
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.394,
+      "energy_dependency": true
+    },
+    "EN_2_NW_05": {
+      "origin": [
+        35,
+        29
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.406,
+      "energy_dependency": true
+    },
+    "EN_3_N_00": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.23,
+      "energy_dependency": true
+    },
+    "EN_3_N_01": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.218,
+      "energy_dependency": true
+    },
+    "EN_3_N_02": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.202,
+      "energy_dependency": true
+    },
+    "EN_3_N_03": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.189,
+      "energy_dependency": true
+    },
+    "EN_3_N_04": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.205,
+      "energy_dependency": true
+    },
+    "EN_3_N_05": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.221,
+      "energy_dependency": true
+    },
+    "EN_3_NE_00": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.23,
+      "energy_dependency": true
+    },
+    "EN_3_NE_01": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.218,
+      "energy_dependency": true
+    },
+    "EN_3_NE_02": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.202,
+      "energy_dependency": true
+    },
+    "EN_3_NE_03": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.189,
+      "energy_dependency": true
+    },
+    "EN_3_NE_04": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.205,
+      "energy_dependency": true
+    },
+    "EN_3_NE_05": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.221,
+      "energy_dependency": true
+    },
+    "EN_3_E_00": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.23,
+      "energy_dependency": true
+    },
+    "EN_3_E_01": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.218,
+      "energy_dependency": true
+    },
+    "EN_3_E_02": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.202,
+      "energy_dependency": true
+    },
+    "EN_3_E_03": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.189,
+      "energy_dependency": true
+    },
+    "EN_3_E_04": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.205,
+      "energy_dependency": true
+    },
+    "EN_3_E_05": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.221,
+      "energy_dependency": true
+    },
+    "EN_3_SE_00": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.23,
+      "energy_dependency": true
+    },
+    "EN_3_SE_01": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.218,
+      "energy_dependency": true
+    },
+    "EN_3_SE_02": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.202,
+      "energy_dependency": true
+    },
+    "EN_3_SE_03": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.189,
+      "energy_dependency": true
+    },
+    "EN_3_SE_04": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.205,
+      "energy_dependency": true
+    },
+    "EN_3_SE_05": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.221,
+      "energy_dependency": true
+    },
+    "EN_3_S_00": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.23,
+      "energy_dependency": true
+    },
+    "EN_3_S_01": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.218,
+      "energy_dependency": true
+    },
+    "EN_3_S_02": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.202,
+      "energy_dependency": true
+    },
+    "EN_3_S_03": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.189,
+      "energy_dependency": true
+    },
+    "EN_3_S_04": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.205,
+      "energy_dependency": true
+    },
+    "EN_3_S_05": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.221,
+      "energy_dependency": true
+    },
+    "EN_3_SW_00": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.23,
+      "energy_dependency": true
+    },
+    "EN_3_SW_01": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.218,
+      "energy_dependency": true
+    },
+    "EN_3_SW_02": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.202,
+      "energy_dependency": true
+    },
+    "EN_3_SW_03": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.189,
+      "energy_dependency": true
+    },
+    "EN_3_SW_04": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.205,
+      "energy_dependency": true
+    },
+    "EN_3_SW_05": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.221,
+      "energy_dependency": true
+    },
+    "EN_3_W_00": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.23,
+      "energy_dependency": true
+    },
+    "EN_3_W_01": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.218,
+      "energy_dependency": true
+    },
+    "EN_3_W_02": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.202,
+      "energy_dependency": true
+    },
+    "EN_3_W_03": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.189,
+      "energy_dependency": true
+    },
+    "EN_3_W_04": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.205,
+      "energy_dependency": true
+    },
+    "EN_3_W_05": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.221,
+      "energy_dependency": true
+    },
+    "EN_3_NW_00": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.23,
+      "energy_dependency": true
+    },
+    "EN_3_NW_01": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.218,
+      "energy_dependency": true
+    },
+    "EN_3_NW_02": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.202,
+      "energy_dependency": true
+    },
+    "EN_3_NW_03": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.189,
+      "energy_dependency": true
+    },
+    "EN_3_NW_04": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.205,
+      "energy_dependency": true
+    },
+    "EN_3_NW_05": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.221,
+      "energy_dependency": true
+    },
+    "EN_4_N_00": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.298,
+      "energy_dependency": true
+    },
+    "EN_4_N_01": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.173,
+      "energy_dependency": true
+    },
+    "EN_4_N_02": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.256,
+      "energy_dependency": true
+    },
+    "EN_4_N_03": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.125,
+      "energy_dependency": true
+    },
+    "EN_4_N_04": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.211,
+      "energy_dependency": true
+    },
+    "EN_4_N_05": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.16,
+      "energy_dependency": true
+    },
+    "EN_4_NE_00": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.298,
+      "energy_dependency": true
+    },
+    "EN_4_NE_01": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.173,
+      "energy_dependency": true
+    },
+    "EN_4_NE_02": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.256,
+      "energy_dependency": true
+    },
+    "EN_4_NE_03": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.125,
+      "energy_dependency": true
+    },
+    "EN_4_NE_04": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.211,
+      "energy_dependency": true
+    },
+    "EN_4_NE_05": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.16,
+      "energy_dependency": true
+    },
+    "EN_4_E_00": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.298,
+      "energy_dependency": true
+    },
+    "EN_4_E_01": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.173,
+      "energy_dependency": true
+    },
+    "EN_4_E_02": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.256,
+      "energy_dependency": true
+    },
+    "EN_4_E_03": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.125,
+      "energy_dependency": true
+    },
+    "EN_4_E_04": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.211,
+      "energy_dependency": true
+    },
+    "EN_4_E_05": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.16,
+      "energy_dependency": true
+    },
+    "EN_4_SE_00": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.298,
+      "energy_dependency": true
+    },
+    "EN_4_SE_01": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.173,
+      "energy_dependency": true
+    },
+    "EN_4_SE_02": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.256,
+      "energy_dependency": true
+    },
+    "EN_4_SE_03": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.125,
+      "energy_dependency": true
+    },
+    "EN_4_SE_04": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.211,
+      "energy_dependency": true
+    },
+    "EN_4_SE_05": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.16,
+      "energy_dependency": true
+    },
+    "EN_4_S_00": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.298,
+      "energy_dependency": true
+    },
+    "EN_4_S_01": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.173,
+      "energy_dependency": true
+    },
+    "EN_4_S_02": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.256,
+      "energy_dependency": true
+    },
+    "EN_4_S_03": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.125,
+      "energy_dependency": true
+    },
+    "EN_4_S_04": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.211,
+      "energy_dependency": true
+    },
+    "EN_4_S_05": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.16,
+      "energy_dependency": true
+    },
+    "EN_4_SW_00": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.298,
+      "energy_dependency": true
+    },
+    "EN_4_SW_01": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.173,
+      "energy_dependency": true
+    },
+    "EN_4_SW_02": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.256,
+      "energy_dependency": true
+    },
+    "EN_4_SW_03": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.125,
+      "energy_dependency": true
+    },
+    "EN_4_SW_04": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.211,
+      "energy_dependency": true
+    },
+    "EN_4_SW_05": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.16,
+      "energy_dependency": true
+    },
+    "EN_4_W_00": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.298,
+      "energy_dependency": true
+    },
+    "EN_4_W_01": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.173,
+      "energy_dependency": true
+    },
+    "EN_4_W_02": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.256,
+      "energy_dependency": true
+    },
+    "EN_4_W_03": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.125,
+      "energy_dependency": true
+    },
+    "EN_4_W_04": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.211,
+      "energy_dependency": true
+    },
+    "EN_4_W_05": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.16,
+      "energy_dependency": true
+    },
+    "EN_4_NW_00": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.298,
+      "energy_dependency": true
+    },
+    "EN_4_NW_01": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.173,
+      "energy_dependency": true
+    },
+    "EN_4_NW_02": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.256,
+      "energy_dependency": true
+    },
+    "EN_4_NW_03": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.125,
+      "energy_dependency": true
+    },
+    "EN_4_NW_04": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.211,
+      "energy_dependency": true
+    },
+    "EN_4_NW_05": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.16,
+      "energy_dependency": true
+    },
+    "EN_5_N_00": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.144,
+      "energy_dependency": true
+    },
+    "EN_5_N_01": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.176,
+      "energy_dependency": true
+    },
+    "EN_5_N_02": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.218,
+      "energy_dependency": true
+    },
+    "EN_5_N_03": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.256,
+      "energy_dependency": true
+    },
+    "EN_5_N_04": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.298,
+      "energy_dependency": true
+    },
+    "EN_5_N_05": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "EN_5_NE_00": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.144,
+      "energy_dependency": true
+    },
+    "EN_5_NE_01": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.176,
+      "energy_dependency": true
+    },
+    "EN_5_NE_02": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.218,
+      "energy_dependency": true
+    },
+    "EN_5_NE_03": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.256,
+      "energy_dependency": true
+    },
+    "EN_5_NE_04": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.298,
+      "energy_dependency": true
+    },
+    "EN_5_NE_05": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "EN_5_E_01": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.176,
+      "energy_dependency": true
+    },
+    "EN_5_E_02": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.218,
+      "energy_dependency": true
+    },
+    "EN_5_E_03": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.256,
+      "energy_dependency": true
+    },
+    "EN_5_E_04": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.298,
+      "energy_dependency": true
+    },
+    "EN_5_E_05": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "EN_5_SE_00": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.144,
+      "energy_dependency": true
+    },
+    "EN_5_SE_01": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.176,
+      "energy_dependency": true
+    },
+    "EN_5_SE_02": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.218,
+      "energy_dependency": true
+    },
+    "EN_5_SE_03": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.256,
+      "energy_dependency": true
+    },
+    "EN_5_SE_04": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.298,
+      "energy_dependency": true
+    },
+    "EN_5_SE_05": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "EN_5_S_00": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.144,
+      "energy_dependency": true
+    },
+    "EN_5_S_01": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.176,
+      "energy_dependency": true
+    },
+    "EN_5_S_02": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.218,
+      "energy_dependency": true
+    },
+    "EN_5_S_03": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.256,
+      "energy_dependency": true
+    },
+    "EN_5_S_04": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.298,
+      "energy_dependency": true
+    },
+    "EN_5_S_05": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "EN_5_SW_00": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.144,
+      "energy_dependency": true
+    },
+    "EN_5_SW_01": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.176,
+      "energy_dependency": true
+    },
+    "EN_5_SW_02": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.218,
+      "energy_dependency": true
+    },
+    "EN_5_SW_03": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.256,
+      "energy_dependency": true
+    },
+    "EN_5_SW_04": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.298,
+      "energy_dependency": true
+    },
+    "EN_5_SW_05": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "EN_5_W_01": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.176,
+      "energy_dependency": true
+    },
+    "EN_5_W_02": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.218,
+      "energy_dependency": true
+    },
+    "EN_5_W_03": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.256,
+      "energy_dependency": true
+    },
+    "EN_5_W_04": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.298,
+      "energy_dependency": true
+    },
+    "EN_5_W_05": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "EN_5_NW_00": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.144,
+      "energy_dependency": true
+    },
+    "EN_5_NW_01": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.176,
+      "energy_dependency": true
+    },
+    "EN_5_NW_02": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.218,
+      "energy_dependency": true
+    },
+    "EN_5_NW_03": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.256,
+      "energy_dependency": true
+    },
+    "EN_5_NW_04": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.298,
+      "energy_dependency": true
+    },
+    "EN_5_NW_05": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "EN_6_N_00": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.272,
+      "energy_dependency": true
+    },
+    "EN_6_N_01": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.198,
+      "energy_dependency": true
+    },
+    "EN_6_N_02": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.128,
+      "energy_dependency": true
+    },
+    "EN_6_NE_00": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.272,
+      "energy_dependency": true
+    },
+    "EN_6_NE_01": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.198,
+      "energy_dependency": true
+    },
+    "EN_6_NE_02": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.128,
+      "energy_dependency": true
+    },
+    "EN_6_E_00": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.272,
+      "energy_dependency": true
+    },
+    "EN_6_E_01": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.198,
+      "energy_dependency": true
+    },
+    "EN_6_E_02": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.128,
+      "energy_dependency": true
+    },
+    "EN_6_SE_00": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.272,
+      "energy_dependency": true
+    },
+    "EN_6_SE_01": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.198,
+      "energy_dependency": true
+    },
+    "EN_6_SE_02": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.128,
+      "energy_dependency": true
+    },
+    "EN_6_S_00": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.272,
+      "energy_dependency": true
+    },
+    "EN_6_S_01": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.198,
+      "energy_dependency": true
+    },
+    "EN_6_S_02": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.128,
+      "energy_dependency": true
+    },
+    "EN_6_SW_00": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.272,
+      "energy_dependency": true
+    },
+    "EN_6_SW_01": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.198,
+      "energy_dependency": true
+    },
+    "EN_6_SW_02": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.128,
+      "energy_dependency": true
+    },
+    "EN_6_W_00": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.272,
+      "energy_dependency": true
+    },
+    "EN_6_W_01": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.198,
+      "energy_dependency": true
+    },
+    "EN_6_W_02": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.128,
+      "energy_dependency": true
+    },
+    "EN_6_NW_00": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.272,
+      "energy_dependency": true
+    },
+    "EN_6_NW_01": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.198,
+      "energy_dependency": true
+    },
+    "EN_6_NW_02": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.128,
+      "energy_dependency": true
+    },
+    "EN_7_N_02": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.154,
+      "energy_dependency": true
+    },
+    "EN_7_N_03": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.234,
+      "energy_dependency": true
+    },
+    "EN_7_N_04": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.298,
+      "energy_dependency": true
+    },
+    "EN_7_N_05": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "EN_7_NE_02": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.154,
+      "energy_dependency": true
+    },
+    "EN_7_NE_03": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.234,
+      "energy_dependency": true
+    },
+    "EN_7_NE_04": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.298,
+      "energy_dependency": true
+    },
+    "EN_7_NE_05": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "EN_7_E_02": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.154,
+      "energy_dependency": true
+    },
+    "EN_7_E_03": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.234,
+      "energy_dependency": true
+    },
+    "EN_7_E_04": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.298,
+      "energy_dependency": true
+    },
+    "EN_7_E_05": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "EN_7_SE_02": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.154,
+      "energy_dependency": true
+    },
+    "EN_7_SE_03": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.234,
+      "energy_dependency": true
+    },
+    "EN_7_SE_04": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.298,
+      "energy_dependency": true
+    },
+    "EN_7_SE_05": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "EN_7_S_02": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.154,
+      "energy_dependency": true
+    },
+    "EN_7_S_03": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.234,
+      "energy_dependency": true
+    },
+    "EN_7_S_04": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.298,
+      "energy_dependency": true
+    },
+    "EN_7_S_05": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "EN_7_SW_02": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.154,
+      "energy_dependency": true
+    },
+    "EN_7_SW_03": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.234,
+      "energy_dependency": true
+    },
+    "EN_7_SW_04": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.298,
+      "energy_dependency": true
+    },
+    "EN_7_SW_05": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "EN_7_W_02": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.154,
+      "energy_dependency": true
+    },
+    "EN_7_W_03": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.234,
+      "energy_dependency": true
+    },
+    "EN_7_W_04": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.298,
+      "energy_dependency": true
+    },
+    "EN_7_W_05": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "EN_7_NW_02": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.154,
+      "energy_dependency": true
+    },
+    "EN_7_NW_03": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.234,
+      "energy_dependency": true
+    },
+    "EN_7_NW_04": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.298,
+      "energy_dependency": true
+    },
+    "EN_7_NW_05": {
+      "origin": [
+        48,
+        40
+      ],
+      "color": "#11d9ef",
+      "radius_px": 20,
+      "intensity": 0.32,
+      "energy_dependency": true
+    },
+    "V_CHARGE_00": {
+      "origin": [
+        16,
+        16
+      ],
+      "color": "#11d9ef",
+      "radius_px": 12,
+      "intensity": 0.48,
+      "energy_dependency": true
+    },
+    "V_CHARGE_01": {
+      "origin": [
+        16,
+        16
+      ],
+      "color": "#11d9ef",
+      "radius_px": 12,
+      "intensity": 0.48,
+      "energy_dependency": true
+    },
+    "V_CHARGE_02": {
+      "origin": [
+        16,
+        16
+      ],
+      "color": "#11d9ef",
+      "radius_px": 12,
+      "intensity": 0.48,
+      "energy_dependency": true
+    },
+    "V_CHARGE_03": {
+      "origin": [
+        16,
+        16
+      ],
+      "color": "#11d9ef",
+      "radius_px": 12,
+      "intensity": 0.48,
+      "energy_dependency": true
+    },
+    "V_CHARGE_04": {
+      "origin": [
+        16,
+        16
+      ],
+      "color": "#11d9ef",
+      "radius_px": 12,
+      "intensity": 0.48,
+      "energy_dependency": true
+    },
+    "V_CHARGE_05": {
+      "origin": [
+        16,
+        16
+      ],
+      "color": "#11d9ef",
+      "radius_px": 12,
+      "intensity": 0.48,
+      "energy_dependency": true
+    },
+    "V_MUZZLE_00": {
+      "origin": [
+        16,
+        16
+      ],
+      "color": "#11d9ef",
+      "radius_px": 12,
+      "intensity": 0.48,
+      "energy_dependency": true
+    },
+    "V_MUZZLE_01": {
+      "origin": [
+        16,
+        16
+      ],
+      "color": "#11d9ef",
+      "radius_px": 12,
+      "intensity": 0.48,
+      "energy_dependency": true
+    },
+    "V_MUZZLE_02": {
+      "origin": [
+        16,
+        16
+      ],
+      "color": "#11d9ef",
+      "radius_px": 12,
+      "intensity": 0.48,
+      "energy_dependency": true
+    },
+    "V_MUZZLE_03": {
+      "origin": [
+        16,
+        16
+      ],
+      "color": "#11d9ef",
+      "radius_px": 12,
+      "intensity": 0.48,
+      "energy_dependency": true
+    },
+    "V_MUZZLE_04": {
+      "origin": [
+        16,
+        16
+      ],
+      "color": "#11d9ef",
+      "radius_px": 12,
+      "intensity": 0.48,
+      "energy_dependency": true
+    },
+    "V_MUZZLE_05": {
+      "origin": [
+        16,
+        16
+      ],
+      "color": "#11d9ef",
+      "radius_px": 12,
+      "intensity": 0.48,
+      "energy_dependency": true
+    },
+    "V_SCAN_00": {
+      "origin": [
+        16,
+        16
+      ],
+      "color": "#11d9ef",
+      "radius_px": 12,
+      "intensity": 0.48,
+      "energy_dependency": true
+    },
+    "V_SCAN_01": {
+      "origin": [
+        16,
+        16
+      ],
+      "color": "#11d9ef",
+      "radius_px": 12,
+      "intensity": 0.48,
+      "energy_dependency": true
+    },
+    "V_SCAN_02": {
+      "origin": [
+        16,
+        16
+      ],
+      "color": "#11d9ef",
+      "radius_px": 12,
+      "intensity": 0.48,
+      "energy_dependency": true
+    },
+    "V_SCAN_03": {
+      "origin": [
+        16,
+        16
+      ],
+      "color": "#11d9ef",
+      "radius_px": 12,
+      "intensity": 0.48,
+      "energy_dependency": true
+    },
+    "V_SCAN_04": {
+      "origin": [
+        16,
+        16
+      ],
+      "color": "#11d9ef",
+      "radius_px": 12,
+      "intensity": 0.48,
+      "energy_dependency": true
+    },
+    "V_SCAN_05": {
+      "origin": [
+        16,
+        16
+      ],
+      "color": "#11d9ef",
+      "radius_px": 12,
+      "intensity": 0.48,
+      "energy_dependency": true
+    },
+    "V_LINK_00": {
+      "origin": [
+        16,
+        16
+      ],
+      "color": "#11d9ef",
+      "radius_px": 12,
+      "intensity": 0.48,
+      "energy_dependency": true
+    },
+    "V_LINK_01": {
+      "origin": [
+        16,
+        16
+      ],
+      "color": "#11d9ef",
+      "radius_px": 12,
+      "intensity": 0.48,
+      "energy_dependency": true
+    },
+    "V_LINK_02": {
+      "origin": [
+        16,
+        16
+      ],
+      "color": "#11d9ef",
+      "radius_px": 12,
+      "intensity": 0.48,
+      "energy_dependency": true
+    },
+    "V_LINK_03": {
+      "origin": [
+        16,
+        16
+      ],
+      "color": "#11d9ef",
+      "radius_px": 12,
+      "intensity": 0.48,
+      "energy_dependency": true
+    },
+    "V_LINK_04": {
+      "origin": [
+        16,
+        16
+      ],
+      "color": "#11d9ef",
+      "radius_px": 12,
+      "intensity": 0.48,
+      "energy_dependency": true
+    },
+    "V_LINK_05": {
+      "origin": [
+        16,
+        16
+      ],
+      "color": "#11d9ef",
+      "radius_px": 12,
+      "intensity": 0.48,
+      "energy_dependency": true
+    },
+    "V_DATA_00": {
+      "origin": [
+        16,
+        16
+      ],
+      "color": "#11d9ef",
+      "radius_px": 12,
+      "intensity": 0.48,
+      "energy_dependency": true
+    },
+    "V_DATA_01": {
+      "origin": [
+        16,
+        16
+      ],
+      "color": "#11d9ef",
+      "radius_px": 12,
+      "intensity": 0.48,
+      "energy_dependency": true
+    },
+    "V_DATA_02": {
+      "origin": [
+        16,
+        16
+      ],
+      "color": "#11d9ef",
+      "radius_px": 12,
+      "intensity": 0.48,
+      "energy_dependency": true
+    },
+    "V_DATA_03": {
+      "origin": [
+        16,
+        16
+      ],
+      "color": "#11d9ef",
+      "radius_px": 12,
+      "intensity": 0.48,
+      "energy_dependency": true
+    },
+    "V_DATA_04": {
+      "origin": [
+        16,
+        16
+      ],
+      "color": "#11d9ef",
+      "radius_px": 12,
+      "intensity": 0.48,
+      "energy_dependency": true
+    },
+    "V_DATA_05": {
+      "origin": [
+        16,
+        16
+      ],
+      "color": "#11d9ef",
+      "radius_px": 12,
+      "intensity": 0.48,
+      "energy_dependency": true
+    },
+    "V_OK_00": {
+      "origin": [
+        16,
+        16
+      ],
+      "color": "#11d9ef",
+      "radius_px": 12,
+      "intensity": 0.48,
+      "energy_dependency": true
+    },
+    "V_OK_01": {
+      "origin": [
+        16,
+        16
+      ],
+      "color": "#11d9ef",
+      "radius_px": 12,
+      "intensity": 0.48,
+      "energy_dependency": true
+    },
+    "V_OK_02": {
+      "origin": [
+        16,
+        16
+      ],
+      "color": "#11d9ef",
+      "radius_px": 12,
+      "intensity": 0.48,
+      "energy_dependency": true
+    },
+    "V_OK_03": {
+      "origin": [
+        16,
+        16
+      ],
+      "color": "#11d9ef",
+      "radius_px": 12,
+      "intensity": 0.48,
+      "energy_dependency": true
+    },
+    "V_OK_04": {
+      "origin": [
+        16,
+        16
+      ],
+      "color": "#11d9ef",
+      "radius_px": 12,
+      "intensity": 0.48,
+      "energy_dependency": true
+    },
+    "V_OK_05": {
+      "origin": [
+        16,
+        16
+      ],
+      "color": "#11d9ef",
+      "radius_px": 12,
+      "intensity": 0.48,
+      "energy_dependency": true
+    },
+    "V_INTERFERENCE_00": {
+      "origin": [
+        16,
+        16
+      ],
+      "color": "#11d9ef",
+      "radius_px": 12,
+      "intensity": 0.48,
+      "energy_dependency": true
+    },
+    "V_INTERFERENCE_01": {
+      "origin": [
+        16,
+        16
+      ],
+      "color": "#11d9ef",
+      "radius_px": 12,
+      "intensity": 0.48,
+      "energy_dependency": true
+    },
+    "V_INTERFERENCE_02": {
+      "origin": [
+        16,
+        16
+      ],
+      "color": "#11d9ef",
+      "radius_px": 12,
+      "intensity": 0.48,
+      "energy_dependency": true
+    },
+    "V_INTERFERENCE_03": {
+      "origin": [
+        16,
+        16
+      ],
+      "color": "#11d9ef",
+      "radius_px": 12,
+      "intensity": 0.48,
+      "energy_dependency": true
+    },
+    "V_INTERFERENCE_04": {
+      "origin": [
+        16,
+        16
+      ],
+      "color": "#11d9ef",
+      "radius_px": 12,
+      "intensity": 0.48,
+      "energy_dependency": true
+    },
+    "V_INTERFERENCE_05": {
+      "origin": [
+        16,
+        16
+      ],
+      "color": "#11d9ef",
+      "radius_px": 12,
+      "intensity": 0.48,
+      "energy_dependency": true
+    },
+    "BEAM_2": {
+      "origin": [
+        0,
+        4
+      ],
+      "color": "#11d9ef",
+      "radius_px": 12,
+      "intensity": 0.48,
+      "energy_dependency": true
+    },
+    "BEAM_4": {
+      "origin": [
+        0,
+        4
+      ],
+      "color": "#11d9ef",
+      "radius_px": 12,
+      "intensity": 0.48,
+      "energy_dependency": true
+    },
+    "BEAM_6": {
+      "origin": [
+        0,
+        4
+      ],
+      "color": "#11d9ef",
+      "radius_px": 12,
+      "intensity": 0.48,
+      "energy_dependency": true
+    }
+  }
+}

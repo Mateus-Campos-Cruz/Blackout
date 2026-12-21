@@ -14,6 +14,14 @@ const dirs=['down','right','up','left'];
 const allSpritePaths=[];
 for(let d of dirs){allSpritePaths.push(spriteKey('mateus',d,'idle'));for(let a of ['walk','attack','dodge','pem'])for(let i=0;i<4;i++)allSpritePaths.push(spriteKey('mateus',d,a,i));}
 for(let i=0;i<8;i++)for(let a of ['hover','laser','scan'])allSpritePaths.push(`assets/sprites/ion_${a}_${i}.png`);
+const ionDirections=['N','NE','E','SE','S','SW','W','NW'];
+const ionAtlas=a=>`assets/sprites/ion-a01/ion_${a}_8dir.png`;
+for(const a of ['hover','flight','laser'])allSpritePaths.push(ionAtlas(a),`assets/sprites/ion-a01/ion_${a}_8dir_union.png`);
+for(const group of ['turning_00','turning_01','maneuvers_00','maneuvers_01','maneuvers_02','maneuvers_03'])for(const suffix of ['', '_union'])allSpritePaths.push(`assets/sprites/ion-a01/ion_${group}${suffix}.png`);
+let ionClips={};
+const ionLaserAnchors=[[48,18],[60,25],[64,38],[61,39],[48,38],[35,39],[32,38],[35,27]];
+function ionDirection(dx,dy){return (Math.round(Math.atan2(dy,dx)/(Math.PI/4))+2+8)%8;}
+function ionFrame(ms,durations){let t=((ms%durations.reduce((a,b)=>a+b,0))+durations.reduce((a,b)=>a+b,0))%durations.reduce((a,b)=>a+b,0);for(let i=0;i<durations.length;i++){if(t<durations[i])return i;t-=durations[i];}return 0;}
 for(let ch of ['drone','dog','humanoid'])for(let i=0;i<5;i++)allSpritePaths.push(`assets/sprites/${ch}_${i}.png`);
 const collectibleIndicator='assets/sprites/environment/lumen_t11_collectible_indicator.png';
 const switchImages=Object.freeze(Object.fromEntries(['powered','available','activated'].map(state=>[state,`assets/sprites/environment/lumen_interactive_terminals_11a_04_${state}.png`])));
@@ -89,7 +97,7 @@ let dx=0,dy=0;if(pressed.has('KeyA')||pressed.has('ArrowLeft'))dx--;if(pressed.h
 let norm=Math.hypot(dx,dy);if(norm>0){dx/=norm;dy/=norm;p.dir=Math.abs(dx)>Math.abs(dy)?(dx>0?'right':'left'):(dy>0?'down':'up');p.walkTimer+=dt*8;moveObj(p,dx,dy,dt,g.time<p.dodgeUntil?440:166);if(Math.random()<.025)particle(p.x,p.y+9,'#6e7186',1,20);}else p.walkTimer=0;
 // Íon orbits Matteo's shoulder according to his facing, with the same eased hover follow.
 const ionOffset={right:[38,-44],down:[44,38],left:[-38,44],up:[-44,-38]}[p.dir]||[38,-44];
-let desired={x:p.x+ionOffset[0],y:p.y+ionOffset[1]+Math.sin(g.time*3)*5},z=Math.min(1,dt*5);if(!campaign||campaign.ionActive){g.ion.x+=(desired.x-g.ion.x)*z;g.ion.y+=(desired.y-g.ion.y)*z;}
+let desired={x:p.x+ionOffset[0],y:p.y+ionOffset[1]+Math.sin(g.time*3)*5},z=1-Math.exp(-dt*5);if(!campaign||campaign.ionActive){const ion=g.ion,dx=(desired.x-ion.x)*z,dy=(desired.y-ion.y)*z;ion.x+=dx;ion.y+=dy;ion.speed=Math.hypot(dx,dy)/Math.max(dt,.0001);const moving=ion.moving?ion.speed>10:ion.speed>20;if(moving!==!!ion.moving){ion.moving=moving;ion.motionAt=g.time;ion.motionClip=`C_${moving?'ACCEL':'BRAKE'}_${ionDirections[ion.direction??4]}`;}if(ion.speed>18){const next=ionDirection(dx,dy);if(ion.direction===undefined){ion.direction=next;ion.turnAt=g.time;}else if(next!==ion.direction&&g.time-(ion.turnAt??0)>.37){const delta=(next-ion.direction+8)%8;ion.previousDirection=ion.direction;ion.direction=(ion.direction+(delta<=4?1:7))%8;ion.turnAt=g.time;}}}
 // The 010 evaluation remains explorable after the demonstration; its campaign stays complete.
 if(g.complete)return;
 for(let e of g.enemies){if(e.dead||e.narrative)continue;let distance=dist(e,p),vx=0,vy=0;if(e.stun>g.time){}else if(distance<250){let angle=Math.atan2(p.y-e.y,p.x-e.x);if(distance>(e.type==='drone'?120:45)){vx=Math.cos(angle);vy=Math.sin(angle)}if(g.time>e.attackAt&&(e.type==='drone'?distance<210:distance<54)){e.attackAt=g.time+(e.type==='drone'?2.4:1.1);e.actionUntil=g.time+.2;if(e.type==='drone'){let len=Math.max(1,distance);g.bullets.push({x:e.x,y:e.y,vx:(p.x-e.x)/len*195,vy:(p.y-e.y)/len*195,t:2.1});particle(e.x,e.y,'#fc568e',4,40);}else if(p.invuln<g.time){p.hp--;p.invuln=g.time+.85;shake=.14;particle(p.x,p.y,'#f96d93',10,75);beep(95,.13)}}}else{let a=g.time*.9+e.phase;vx=Math.cos(a)*.55;vy=Math.sin(a)*.55;}let oldX=e.x,oldY=e.y;if(e.stun<g.time)moveObj(e,vx,vy,dt,e.type==='dog'?80:52,10,9);if(e.type==='drone')e.pose=dronePose(e.x-oldX,e.y-oldY);if(Math.abs(vx)>.05)e.facing=vx<0?-1:1;e.moving=Math.hypot(vx,vy)>.05;e.frame=(e.frame+dt*5)%4;}
@@ -312,8 +320,17 @@ break;}
   }
 }
 for(let b of game.bullets){ctx.fillStyle='#ff6a93';ctx.beginPath();ctx.arc(b.x,b.y,5,0,Math.PI*2);ctx.fill();}
-const ion=game.ion;let a=ion.laserUntil>game.time?'laser':game.time<ion.scanUntil?'scan':'hover';let bird=`assets/sprites/ion_${a}_${Math.floor(game.time*(a==='hover'?10:17))%8}.png`;if(!hideActors&&(!campaign||campaign.ionActive))drawImage(bird,ion.x,ion.y+11,a==='laser'?72:65,58);
-if(ion.laserUntil>game.time){let k=(ion.laserUntil-game.time)/.2;ctx.strokeStyle='#47e8ff';ctx.lineWidth=2+4*k;ctx.beginPath();ctx.moveTo(ion.laserFrom.x,ion.laserFrom.y-10);ctx.lineTo(ion.laserTo.x,ion.laserTo.y-8);ctx.stroke();}
+const ion=game.ion;let a=ion.laserUntil>game.time?'laser':game.time<ion.scanUntil?'scan':'hover';let bird=`assets/sprites/ion_${a}_${Math.floor(game.time*(a==='hover'?10:17))%8}.png`;
+const firing=ion.laserUntil>game.time, recovering=ion.laserUntil>0&&game.time<ion.laserUntil+.245;
+const ready=!firing&&!recovering&&game.time-pl.laserAt>=1.5&&(!campaign||campaign.allows('laser'))&&!game.complete;
+const aim=ready?game.enemies.filter(e=>!e.dead&&dist(pl,e)<275&&!isLineBlocked(ion.x,ion.y,e.x,e.y)).sort((x,y)=>dist(pl,x)-dist(pl,y))[0]:null;
+if(aim?.id!==ion.preparingTarget){ion.preparingTarget=aim?.id;ion.prepareAt=game.time;}
+const preparing=!!aim&&game.time-ion.prepareAt<.46;
+const pose=firing||recovering||preparing?'laser':ion.speed>12?'flight':'hover',target=firing||recovering?ion.laserTo:aim,direction=target?ionDirection(target.x-ion.x,target.y-ion.y):(ion.direction??4),atlas=assets[ionAtlas(pose)];
+const frame=pose==='laser'?(preparing?ionFrame((game.time-ion.prepareAt)*1000,[110,100,120,130]):firing?(game.time>ion.laserUntil-.12?5:4):(game.time<ion.laserUntil+.115?6:7)):ionFrame(game.time*1000,pose==='flight'?[85,75,75,80,85,80,75,85]:[100,95,90,100,105,105,100,105]);
+let clipName=ion.motionClip,clipAge=(game.time-(ion.motionAt??-10))*1000;if(ion.previousDirection!==undefined&&game.time-ion.turnAt<.37){clipName=`TURN_${ionDirections[ion.previousDirection]}_${ionDirections[ion.direction]}`;clipAge=(game.time-ion.turnAt)*1000;}const clip=pose!=='laser'?ionClips[clipName]:null,clipTotal=clip?.durations.reduce((x,y)=>x+y,0)||0;let source=atlas,sx=frame*96,sy=direction*80,maskPath=`assets/sprites/ion-a01/ion_${pose}_8dir_union.png`;if(clip&&clipAge>=0&&clipAge<clipTotal){const i=ionFrame(clipAge,clip.durations),[id,cx,cy]=clip.frames[i];source=assets[`assets/sprites/ion-a01/${id}.png`]||atlas;sx=cx;sy=cy;maskPath=`assets/sprites/ion-a01/${id}_union.png`;}
+if(!hideActors&&(!campaign||campaign.ionActive)){if(source){const x=Math.round(ion.x-48),y=Math.round(ion.y-58);ctx.drawImage(source,sx,sy,96,80,x,y,96,80);map.lighting?.spriteEmission?.(assets[maskPath],sx,sy,96,80,x,y,96,80);}else drawImage(bird,ion.x,ion.y+11,a==='laser'?72:65,58);}
+if(ion.laserUntil>game.time){let k=(ion.laserUntil-game.time)/.2;ctx.strokeStyle='#47e8ff';ctx.lineWidth=2+4*k;ctx.beginPath();const anchor=ionLaserAnchors[direction];ctx.moveTo(ion.x-48+anchor[0],ion.y-58+anchor[1]);ctx.lineTo(ion.laserTo.x,ion.laserTo.y-8);ctx.stroke();}
 for(let fx of game.fx){ctx.globalAlpha=Math.max(0,fx.t/fx.max);if(fx.kind==='ring'){ctx.strokeStyle=fx.type==='emp'?'#73f4fd':fx.type==='stun'?'#b1faff':'#f7c770';ctx.lineWidth=fx.type==='emp'?4:3;ctx.beginPath();ctx.arc(fx.x,fx.y,fx.radius*(1-fx.t/fx.max)+8,0,Math.PI*2);ctx.stroke();}else px(fx.x,fx.y,3,3,fx.color);ctx.globalAlpha=1;}
 // Interaction marker and guidance.
 for(let [pos,condition] of [[npc,true],[ar,game.phase>=2],[ex,game.phase>=3],[cell,!game.upgrades]])if(condition&&dist(pl,pos)<80){px(pos.x-10,pos.y-67,20,19,'#12243e');ctx.font='bold 13px monospace';ctx.fillStyle='#79e6f7';ctx.fillText('E',pos.x-4,pos.y-52);}
@@ -344,6 +361,7 @@ function moveStick(ev){let r=stickEl.getBoundingClientRect(),cx=r.left+r.width/2
 stickEl.addEventListener('pointerdown',e=>{stickPid=e.pointerId;stickEl.setPointerCapture(e.pointerId);moveStick(e)});stickEl.addEventListener('pointermove',e=>{if(e.pointerId===stickPid)moveStick(e)});for(let ev of ['pointerup','pointercancel','lostpointercapture'])stickEl.addEventListener(ev,e=>{if(stickPid===null||e.pointerId===stickPid){stickPid=null;joy.x=0;joy.y=0;knob.style.transform='translate(0,0)'}});
 for(let b of document.querySelectorAll('[data-act]'))b.addEventListener('pointerdown',e=>{e.preventDefault();let a=b.dataset.act;if(a==='attack')attack();if(a==='emp')emp();if(a==='laser')laser();if(a==='dodge')dodge();if(a==='interact')interact();if(a==='save')save();if(a==='mode'&&game&&(!campaign||campaign.allows('focus'))){game.player.mode=1-game.player.mode;toast(game.player.mode?'PEM concentrado':'PEM amplo')}});
 async function boot(){
+  if(typeof fetch==='function')try{const response=await fetch('assets/sprites/ion-a01/clips.json');if(response.ok)ionClips=await response.json();}catch(error){console.warn('Animações de transição de Íon indisponíveis',error);}
   $('#new-game').disabled=$('#continue-game').disabled=true;
   try{
     const source=new URLSearchParams(location.search).get('map')||'tiled';

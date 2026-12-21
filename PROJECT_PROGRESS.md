@@ -1,5 +1,9 @@
 # BLACKOUT — progresso
 
+## Refinamento ION-A01 — para avaliação manual
+
+Atlas direcionais de voo e laser integrados, com direção pelo movimento de Íon, quadros de aceleração, frenagem e curvas, feixe ancorado e máscaras no sistema de iluminação. A preparação é apresentada ao identificar um alvo, mantendo o disparo imediato. Ensaio integrado e oito direções em Chrome passaram em sete grupos. GIFs e limitações estão em [IMPLEMENTACAO_ION_A01.md](docs/IMPLEMENTACAO_ION_A01.md). A aprovação estética permanece com o diretor.
+
 ## Implementação 014 ? Ato I: Docas de Ferrugem
 
 A região portuária DOC-T01 está integrada em `campaign.html` e pronta para avaliação manual. O pacote original de arte está preservado e seus 439 hashes passaram. O mapa independente 64 ? 44 usa nove atlas, três armazéns com âncoras nativas, água animada, máscara emissiva, pátios de contêineres, trilhos, cais e Collision. O exterior oficial de Lúmen não foi editado; portais de ida e volta usam o gerenciador existente.

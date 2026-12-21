@@ -253,6 +253,16 @@ function create({map,graphics,assets,pack,width=960,height=576,document=root.doc
     ctx.restore();stats.reflections=count;
   }
   function setOwner(e){owner=e||null}
+  const spriteEmissionCache=new WeakMap();
+  function spriteEmission(mask,sx,sy,sw,sh,x,y,w,h){
+    if(!settings.enabled||settings.emissive===false||!mask)return;
+    let frames=spriteEmissionCache.get(mask);if(!frames){frames=new Map();spriteEmissionCache.set(mask,frames);}
+    const key=[sx,sy,sw,sh].join(',');let colored=frames.get(key);
+    if(!colored){colored=make(sw,sh);const color=colored.getContext('2d');color.drawImage(mask,sx,sy,sw,sh,0,0,sw,sh);color.globalCompositeOperation='source-in';color.fillStyle='#37c9f3';color.fillRect(0,0,sw,sh);frames.set(key,colored);}
+    em.save();em.setTransform(ctx.getTransform());em.globalAlpha=ctx.globalAlpha*.55;
+    em.globalCompositeOperation='source-over';em.drawImage(colored,0,0,sw,sh,x,y,w,h);em.restore();
+    hasEmission=true;stats.emissions++;
+  }
   function dynamics(){
     const ion=game.ion,empAge=game.time-game.player.empAt,emp=empAge>=0?Math.max(0,1-empAge/.48):0;
     if(ion.active!==false)source('ion',ion.x,ion.y-5,'#56dfe9',ion.laserUntil>game.time?155:112,.78,'LUM-T12-A-00');
@@ -334,7 +344,7 @@ function create({map,graphics,assets,pack,width=960,height=576,document=root.doc
     stats.ms=performance.now()-stats.start;stats.sources=sources.size;stats.cachedMasks=tinted.size;
     previousTime=game.time;
   }
-  const api={begin,ground,setOwner,finish,configure,settings,stats,walls,
+  const api={begin,ground,setOwner,spriteEmission,finish,configure,settings,stats,walls,
     reset(){sources.clear();polygons.clear();pool.length=0;active.length=0;epoch=null;previousTime=0;needsRefresh=true;},
     dispose(){sources.clear();polygons.clear();pool.length=0;active.length=0;tinted.clear();for(const c of [lightMap,emission,glowMap]){c.width=1;c.height=1;}},
     setSource(key,values){

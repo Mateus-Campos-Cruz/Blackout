@@ -1,0 +1,138 @@
+{
+  "package": "ION-A01",
+  "version": "1.0",
+  "order": [
+    "N",
+    "NE",
+    "E",
+    "SE",
+    "S",
+    "SW",
+    "W",
+    "NW"
+  ],
+  "axes": "x right, y down",
+  "entries": {
+    "N": {
+      "vector": [
+        0,
+        -1
+      ],
+      "angle_deg": -90,
+      "hover": "HOV_N",
+      "flight": "FLY_N",
+      "laser": "LASER_N",
+      "turn_left": "TURN_N_NW",
+      "turn_right": "TURN_N_NE",
+      "acceleration": "C_ACCEL_N",
+      "deceleration": "C_BRAKE_N",
+      "return_hover": "C_HOVER_N"
+    },
+    "NE": {
+      "vector": [
+        1,
+        -1
+      ],
+      "angle_deg": -45,
+      "hover": "HOV_NE",
+      "flight": "FLY_NE",
+      "laser": "LASER_NE",
+      "turn_left": "TURN_NE_N",
+      "turn_right": "TURN_NE_E",
+      "acceleration": "C_ACCEL_NE",
+      "deceleration": "C_BRAKE_NE",
+      "return_hover": "C_HOVER_NE"
+    },
+    "E": {
+      "vector": [
+        1,
+        0
+      ],
+      "angle_deg": 0,
+      "hover": "HOV_E",
+      "flight": "FLY_E",
+      "laser": "LASER_E",
+      "turn_left": "TURN_E_NE",
+      "turn_right": "TURN_E_SE",
+      "acceleration": "C_ACCEL_E",
+      "deceleration": "C_BRAKE_E",
+      "return_hover": "C_HOVER_E"
+    },
+    "SE": {
+      "vector": [
+        1,
+        1
+      ],
+      "angle_deg": 45,
+      "hover": "HOV_SE",
+      "flight": "FLY_SE",
+      "laser": "LASER_SE",
+      "turn_left": "TURN_SE_E",
+      "turn_right": "TURN_SE_S",
+      "acceleration": "C_ACCEL_SE",
+      "deceleration": "C_BRAKE_SE",
+      "return_hover": "C_HOVER_SE"
+    },
+    "S": {
+      "vector": [
+        0,
+        1
+      ],
+      "angle_deg": 90,
+      "hover": "HOV_S",
+      "flight": "FLY_S",
+      "laser": "LASER_S",
+      "turn_left": "TURN_S_SE",
+      "turn_right": "TURN_S_SW",
+      "acceleration": "C_ACCEL_S",
+      "deceleration": "C_BRAKE_S",
+      "return_hover": "C_HOVER_S"
+    },
+    "SW": {
+      "vector": [
+        -1,
+        1
+      ],
+      "angle_deg": 135,
+      "hover": "HOV_SW",
+      "flight": "FLY_SW",
+      "laser": "LASER_SW",
+      "turn_left": "TURN_SW_S",
+      "turn_right": "TURN_SW_W",
+      "acceleration": "C_ACCEL_SW",
+      "deceleration": "C_BRAKE_SW",
+      "return_hover": "C_HOVER_SW"
+    },
+    "W": {
+      "vector": [
+        -1,
+        0
+      ],
+      "angle_deg": 180,
+      "hover": "HOV_W",
+      "flight": "FLY_W",
+      "laser": "LASER_W",
+      "turn_left": "TURN_W_SW",
+      "turn_right": "TURN_W_NW",
+      "acceleration": "C_ACCEL_W",
+      "deceleration": "C_BRAKE_W",
+      "return_hover": "C_HOVER_W"
+    },
+    "NW": {
+      "vector": [
+        -1,
+        -1
+      ],
+      "angle_deg": 225,
+      "hover": "HOV_NW",
+      "flight": "FLY_NW",
+      "laser": "LASER_NW",
+      "turn_left": "TURN_NW_W",
+      "turn_right": "TURN_NW_N",
+      "acceleration": "C_ACCEL_NW",
+      "deceleration": "C_BRAKE_NW",
+      "return_hover": "C_HOVER_NW"
+    }
+  },
+  "direction_selection": "nearest of eight angle sectors, atan2(dy,dx), zero velocity keep previous. Use vector to target for attack. No follow/AI code included."
+}

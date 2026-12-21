@@ -1,0 +1,14 @@
+{
+  "color": "#47e8ff",
+  "duration_ms": 200,
+  "width_px": "2+4*k; k=remaining/0.2",
+  "existing_renderer": "Canvas line; game.js legacy verified",
+  "recommended_origin": "new beak tip (world)",
+  "endpoint": "existing target controlled by game",
+  "optional_segment_files": [
+    "vfx/laser/segment_2px.png",
+    "vfx/laser/segment_4px.png",
+    "vfx/laser/segment_6px.png"
+  ],
+  "note": "Referência raster opcional; preserve a linha procedural original, sua cor, duração e lógica. Não substituir a habilidade."
+}

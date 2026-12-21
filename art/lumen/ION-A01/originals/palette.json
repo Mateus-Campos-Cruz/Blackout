@@ -1,0 +1,17 @@
+{
+  "dorsal": [
+    "#101426",
+    "#292c49",
+    "#434668",
+    "#686c92",
+    "#9c96b7",
+    "#c8c2dd",
+    "#f0def0",
+    "#172f53",
+    "#11d9ef",
+    "#b3f9ff",
+    "#087fa7",
+    "#effeff"
+  ],
+  "selection": "visible cyan only; pale non-cyan armor excluded"
+}

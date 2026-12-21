@@ -1,0 +1,87 @@
+[
+  {
+    "file": "LUM-T14/atlas/lumen_commercial_surfaces_14a.png",
+    "sha256": "9e3afa6396b25c127a86e40ebb2f1a9bd01288a726d6eafe253c5a4807835373",
+    "role": "preview reference"
+  },
+  {
+    "file": "LUM-T14/atlas/lumen_matteo_workshop_14c.png",
+    "sha256": "ee7f6b93748caf2621e3b79b0ce225db59e2bb93e329d0e1cd646ffeed11111d",
+    "role": "preview reference"
+  },
+  {
+    "file": "ref_unpacked/BLACKOUT_LUM-T11_v1.0/art/lumen/LUM-T11/tiles/LUM-T11-D/lumen_interactive_stations_11d_03.png",
+    "sha256": "00b528abb2931e313d2ba5672b37f2ab41a8d3ac1c9fa48f44f77d1030951991",
+    "role": "preview reference"
+  },
+  {
+    "file": "t16_refs/mateus_down_idle.png",
+    "sha256": "0826aeb088b2f8152843ef0e22ffe866815cc0510e3e6f05f85f7534af20b294",
+    "role": "preview reference"
+  },
+  {
+    "file": "t16_refs/mateus_down_walk_0.png",
+    "sha256": "27f9c573a27cbbb3e7f4702bc0f32244a83b49e29a2b2675f3b0df1e40e8a503",
+    "role": "preview reference"
+  },
+  {
+    "file": "t16_refs/mateus_down_walk_1.png",
+    "sha256": "97eea4446377382c5550995a10a78ef010826c4d66a7986de72694a448caa658",
+    "role": "preview reference"
+  },
+  {
+    "file": "t16_refs/mateus_left_idle.png",
+    "sha256": "b442289f5c66e240d1541d29b83f0ee7036420161c9dad2f97a75453d0673bd0",
+    "role": "preview reference"
+  },
+  {
+    "file": "t16_refs/mateus_left_walk_0.png",
+    "sha256": "1f33e42c39bc924809134eb058881d879c363d3faa996a8b45f83b0c372d4dea",
+    "role": "preview reference"
+  },
+  {
+    "file": "t16_refs/mateus_left_walk_1.png",
+    "sha256": "5b95ae6f30b241d9520966232bffa8a7259124ab57560a466184968f5cad4b3f",
+    "role": "preview reference"
+  },
+  {
+    "file": "t16_refs/mateus_up_idle.png",
+    "sha256": "e65e6624a3debd4d19cb10fb0e1c7632d807f7d7fafb5342b8e84c3c92430504",
+    "role": "preview reference"
+  },
+  {
+    "file": "t16_refs/mateus_up_walk_0.png",
+    "sha256": "52e6ddf097691f78163ff5b4e0b16a48423e6ae10bbe37077246b41353aa7059",
+    "role": "preview reference"
+  },
+  {
+    "file": "t16_refs/mateus_up_walk_1.png",
+    "sha256": "c5f93f2b00f968e617d0f07c58d8656a31f06e4abf6d8951baac64e4c1db951f",
+    "role": "preview reference"
+  },
+  {
+    "file": "t16_refs/mateus_right_idle.png",
+    "sha256": "2bb2083a163e4586ea4269512e743ecbc3cb87b2e9805770afa4607dd4750cab",
+    "role": "preview reference"
+  },
+  {
+    "file": "t16_refs/mateus_right_walk_0.png",
+    "sha256": "4ed474b60879742082d18d751f4e6cc5a9812e32cea3c9a2b3361674330eb7b9",
+    "role": "preview reference"
+  },
+  {
+    "file": "t16_refs/mateus_right_walk_1.png",
+    "sha256": "217ba52be1a991c645c624ffe2e66bf483538e1abe7fd7b905ec3c7b51470a94",
+    "role": "preview reference"
+  },
+  {
+    "file": "ion_refs_a01/repo_game.js",
+    "sha256": "be84c4cad9bb52e71a728e0b49f9a0a3f769889a0d96c84aa8a47ee7a421b672",
+    "role": "read-only rendering/prologue reference"
+  },
+  {
+    "file": "ion_refs_a01/repo_campaign-session.js",
+    "sha256": "78b3971f95dbf8c01e60d535511b0a886629923cef3a725f1a8093c5fb484e8b",
+    "role": "read-only rendering/prologue reference"
+  }
+]
