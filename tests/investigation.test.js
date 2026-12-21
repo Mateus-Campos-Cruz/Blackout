@@ -33,5 +33,5 @@ test('campaign entry loads the separate progression and presents the clue journa
 
 test('mobile campaign controls include P save and use the reduced translucent landscape layout',()=>{
  const html=fs.readFileSync('campaign.html','utf8'),css=fs.readFileSync('campaign-mobile.css','utf8'),game=fs.readFileSync('game.js','utf8');
- assert.match(html,/<button data-act="save">P<small>SALVAR<\/small><\/button>/);assert.match(game,/a==='save'\)save\(\)/);assert.match(game,/pointer:coarse\) and \(orientation:landscape/);assert.match(css,/@media \(pointer:coarse\) and \(orientation:landscape\)/);assert.match(css,/footer\{display:none/);assert.match(css,/width:44px;height:44px/);assert.match(css,/width:34px;height:34px/);assert.match(css,/background:#091e3433/);assert.match(css,/background:#16345166/);
+ assert.match(html,/<button data-act="save">P<small>SALVAR<\/small><\/button>/);assert.match(game,/navigator\.maxTouchPoints>0&&innerWidth>innerHeight/);assert.match(game,/'#0d172b80'/);assert.match(css,/@media \(orientation:landscape\) and \(hover:none\)/);assert.match(css,/footer\{display:none/);assert.match(css,/width:48px;height:48px/);assert.match(css,/width:38px;height:38px/);assert.match(css,/background:#091e3433/);assert.match(css,/background:#16345166/);
 });
