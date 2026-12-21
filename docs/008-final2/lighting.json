@@ -1,0 +1,752 @@
+{
+  "residencial": {
+    "stats": {
+      "start": 3686.5,
+      "lights": 15,
+      "emissions": 14,
+      "particles": 2,
+      "walls": 105,
+      "reflections": 8,
+      "ms": 4.100000023841858,
+      "sources": 51,
+      "cachedMasks": 30,
+      "settings": {
+        "ambient": "#434f76",
+        "opacity": 0.88,
+        "intensity": 1.6,
+        "occlusion": true,
+        "maxLights": 48,
+        "maxAtmosphere": 8,
+        "quality": "high",
+        "enabled": true,
+        "reducedMotion": false
+      },
+      "visible": [
+        {
+          "key": "ion",
+          "x": 374,
+          "y": 351,
+          "intensity": 0.78
+        },
+        {
+          "key": "lumen_urban_tall_07c|800,314|0",
+          "x": 816,
+          "y": 325,
+          "intensity": 0.4939303666296027
+        },
+        {
+          "key": "lumen_urban_tall_07c|512,442|0",
+          "x": 528,
+          "y": 453,
+          "intensity": 0.4428660941552387
+        },
+        {
+          "key": "lumen_urban_tall_07c|960,538|0",
+          "x": 976,
+          "y": 549,
+          "intensity": 0.43281132034609543
+        },
+        {
+          "key": "lumen_urban_tall_07c|224,346|0",
+          "x": 240,
+          "y": 357,
+          "intensity": 0.41604118222643277
+        },
+        {
+          "key": "lumen_signs_08a|96,96|0",
+          "x": 114,
+          "y": 112,
+          "intensity": 0.4
+        },
+        {
+          "key": "lumen_signs_08a|128,96|0",
+          "x": 142,
+          "y": 112,
+          "intensity": 0.4
+        },
+        {
+          "key": "lumen_signs_08a|928,160|0",
+          "x": 948,
+          "y": 176,
+          "intensity": 0.4
+        },
+        {
+          "key": "lumen_signs_08a|960,160|0",
+          "x": 975,
+          "y": 176,
+          "intensity": 0.4
+        },
+        {
+          "key": "checkpoint",
+          "x": 330,
+          "y": 400,
+          "intensity": 0.32
+        },
+        {
+          "key": "lumen_interactive_terminals_11a|640,387|0",
+          "x": 656,
+          "y": 403,
+          "intensity": 0.3
+        },
+        {
+          "key": "lumen_t11_checkpoint_activation|304,349|0",
+          "x": 330,
+          "y": 400,
+          "intensity": 0.3
+        },
+        {
+          "key": "lumen_openings_04|96,224|0",
+          "x": 112,
+          "y": 239,
+          "intensity": 0.29
+        },
+        {
+          "key": "lumen_openings_04|160,224|0",
+          "x": 176,
+          "y": 239,
+          "intensity": 0.29
+        },
+        {
+          "key": "lumen_openings_04|960,256|0",
+          "x": 975.5,
+          "y": 271.5,
+          "intensity": 0.26
+        }
+      ]
+    }
+  },
+  "comercial": {
+    "stats": {
+      "start": 3774.7999999523163,
+      "lights": 14,
+      "emissions": 15,
+      "particles": 2,
+      "walls": 105,
+      "reflections": 9,
+      "ms": 4.899999976158142,
+      "sources": 51,
+      "cachedMasks": 30,
+      "settings": {
+        "ambient": "#434f76",
+        "opacity": 0.88,
+        "intensity": 1.6,
+        "occlusion": true,
+        "maxLights": 48,
+        "maxAtmosphere": 8,
+        "quality": "high",
+        "enabled": true,
+        "reducedMotion": false
+      },
+      "visible": [
+        {
+          "key": "ion",
+          "x": 1014,
+          "y": 287,
+          "intensity": 0.78
+        },
+        {
+          "key": "lumen_urban_tall_07c|1440,378|0",
+          "x": 1456,
+          "y": 389,
+          "intensity": 0.5193036124567991
+        },
+        {
+          "key": "lumen_urban_tall_07c|800,314|0",
+          "x": 816,
+          "y": 325,
+          "intensity": 0.4939303666296027
+        },
+        {
+          "key": "lumen_int_03_available|1008,515|0",
+          "x": 1039,
+          "y": 582,
+          "intensity": 0.45
+        },
+        {
+          "key": "lumen_urban_tall_07c|512,442|0",
+          "x": 528,
+          "y": 453,
+          "intensity": 0.4428660941552387
+        },
+        {
+          "key": "lumen_urban_tall_07c|960,538|0",
+          "x": 976,
+          "y": 549,
+          "intensity": 0.43281132034609543
+        },
+        {
+          "key": "gate",
+          "x": 1104,
+          "y": 592,
+          "intensity": 0.42
+        },
+        {
+          "key": "lumen_urban_tall_07c|1280,346|0",
+          "x": 1296,
+          "y": 357,
+          "intensity": 0.4198077925233712
+        },
+        {
+          "key": "lumen_signs_08a|928,160|0",
+          "x": 948,
+          "y": 176,
+          "intensity": 0.4
+        },
+        {
+          "key": "lumen_signs_08a|960,160|0",
+          "x": 975,
+          "y": 176,
+          "intensity": 0.4
+        },
+        {
+          "key": "lumen_interactive_terminals_11a|640,387|0",
+          "x": 656,
+          "y": 403,
+          "intensity": 0.3
+        },
+        {
+          "key": "lumen_interactive_terminals_11a|1376,547|0",
+          "x": 1391,
+          "y": 562,
+          "intensity": 0.3
+        },
+        {
+          "key": "lumen_energy_equipment_09c|1440,96|0",
+          "x": 1458,
+          "y": 113,
+          "intensity": 0.3
+        },
+        {
+          "key": "lumen_openings_04|960,256|0",
+          "x": 975.5,
+          "y": 271.5,
+          "intensity": 0.26
+        }
+      ]
+    }
+  },
+  "industrial": {
+    "stats": {
+      "start": 3846,
+      "lights": 11,
+      "emissions": 25,
+      "particles": 3,
+      "walls": 105,
+      "reflections": 5,
+      "ms": 4.600000023841858,
+      "sources": 51,
+      "cachedMasks": 30,
+      "settings": {
+        "ambient": "#434f76",
+        "opacity": 0.88,
+        "intensity": 1.6,
+        "occlusion": true,
+        "maxLights": 48,
+        "maxAtmosphere": 8,
+        "quality": "high",
+        "enabled": true,
+        "reducedMotion": false
+      },
+      "visible": [
+        {
+          "key": "ion",
+          "x": 1750,
+          "y": 287,
+          "intensity": 0.78
+        },
+        {
+          "key": "lumen_urban_tall_07c|1440,378|0",
+          "x": 1456,
+          "y": 389,
+          "intensity": 0.5193036124567991
+        },
+        {
+          "key": "lumen_int_03_available|1008,515|0",
+          "x": 1039,
+          "y": 582,
+          "intensity": 0.45
+        },
+        {
+          "key": "lumen_urban_tall_07c|960,538|0",
+          "x": 976,
+          "y": 549,
+          "intensity": 0.43281132034609543
+        },
+        {
+          "key": "gate",
+          "x": 1104,
+          "y": 592,
+          "intensity": 0.42
+        },
+        {
+          "key": "lumen_urban_tall_07c|1280,346|0",
+          "x": 1296,
+          "y": 357,
+          "intensity": 0.4198077925233712
+        },
+        {
+          "key": "lumen_interactive_terminals_11a|1376,547|0",
+          "x": 1391,
+          "y": 562,
+          "intensity": 0.3
+        },
+        {
+          "key": "lumen_energy_equipment_09c|1440,96|0",
+          "x": 1458,
+          "y": 113,
+          "intensity": 0.3
+        },
+        {
+          "key": "lumen_energy_equipment_09c|1536,64|0",
+          "x": 1567,
+          "y": 93,
+          "intensity": 0.3
+        },
+        {
+          "key": "lumen_energy_equipment_09c|1568,64|0",
+          "x": 1583,
+          "y": 93,
+          "intensity": 0.3
+        },
+        {
+          "key": "lumen_energy_equipment_09c|1696,64|0",
+          "x": 1710,
+          "y": 91,
+          "intensity": 0.3
+        }
+      ]
+    }
+  },
+  "apagada": {
+    "stats": {
+      "start": 3920,
+      "lights": 21,
+      "emissions": 25,
+      "particles": 6,
+      "walls": 105,
+      "reflections": 20,
+      "ms": 4.100000023841858,
+      "sources": 51,
+      "cachedMasks": 32,
+      "settings": {
+        "ambient": "#434f76",
+        "opacity": 0.88,
+        "intensity": 1.6,
+        "occlusion": true,
+        "maxLights": 48,
+        "maxAtmosphere": 8,
+        "quality": "high",
+        "enabled": true,
+        "reducedMotion": false
+      },
+      "visible": [
+        {
+          "key": "ion",
+          "x": 1270,
+          "y": 767,
+          "intensity": 0.78
+        },
+        {
+          "key": "lumen_urban_tall_07c|736,986|0",
+          "x": 752,
+          "y": 997,
+          "intensity": 0.5196297512378105
+        },
+        {
+          "key": "lumen_urban_tall_07c|1760,1114|0",
+          "x": 1776,
+          "y": 1125,
+          "intensity": 0.5179948256113185
+        },
+        {
+          "key": "lumen_int_03_available|1008,515|0",
+          "x": 1039,
+          "y": 582,
+          "intensity": 0.45
+        },
+        {
+          "key": "lumen_urban_tall_07c|960,538|0",
+          "x": 976,
+          "y": 549,
+          "intensity": 0.43281132034609543
+        },
+        {
+          "key": "lumen_urban_tall_07c|960,922|0",
+          "x": 976,
+          "y": 933,
+          "intensity": 0.43281132034609543
+        },
+        {
+          "key": "gate",
+          "x": 1104,
+          "y": 592,
+          "intensity": 0.42
+        },
+        {
+          "key": "lumen_urban_tall_07c|1600,922|0",
+          "x": 1616,
+          "y": 933,
+          "intensity": 0.41608559114634874
+        },
+        {
+          "key": "lumen_interactive_terminals_11a|1376,547|0",
+          "x": 1391,
+          "y": 562,
+          "intensity": 0.3
+        },
+        {
+          "key": "lumen_collectibles_11c|1440,961|0",
+          "x": 1449,
+          "y": 976,
+          "intensity": 0.3
+        },
+        {
+          "key": "lumen_energy_equipment_09c|1632,640|0",
+          "x": 1640,
+          "y": 671,
+          "intensity": 0.3
+        },
+        {
+          "key": "lumen_interactive_terminals_11a|1600,1123|0",
+          "x": 1617,
+          "y": 1138,
+          "intensity": 0.3
+        },
+        {
+          "key": "lumen_industrial_pipes_09a|1408,704|0",
+          "x": 1423.5,
+          "y": 716.5,
+          "intensity": 0.22
+        },
+        {
+          "key": "lumen_industrial_pipes_09a|1440,704|0",
+          "x": 1455.5,
+          "y": 716.5,
+          "intensity": 0.22
+        },
+        {
+          "key": "lumen_industrial_pipes_09a|1472,704|0",
+          "x": 1487.5,
+          "y": 716.5,
+          "intensity": 0.22
+        },
+        {
+          "key": "lumen_industrial_pipes_09a|1504,704|0",
+          "x": 1519.5,
+          "y": 716.5,
+          "intensity": 0.22
+        },
+        {
+          "key": "lumen_industrial_pipes_09a|1536,704|0",
+          "x": 1551.5,
+          "y": 716.5,
+          "intensity": 0.22
+        },
+        {
+          "key": "lumen_industrial_pipes_09a|1568,704|0",
+          "x": 1583.5,
+          "y": 716.5,
+          "intensity": 0.22
+        },
+        {
+          "key": "lumen_industrial_pipes_09a|1600,704|0",
+          "x": 1615.5,
+          "y": 716.5,
+          "intensity": 0.22
+        },
+        {
+          "key": "lumen_industrial_pipes_09a|1632,704|0",
+          "x": 1647.5,
+          "y": 716.5,
+          "intensity": 0.22
+        },
+        {
+          "key": "lumen_urban_equipment_07b|1536,640|0",
+          "x": 1556,
+          "y": 654.5,
+          "intensity": 0.12
+        }
+      ]
+    }
+  },
+  "off": {
+    "median": 3.15,
+    "samples": [
+      1.9899999976158143,
+      2.15,
+      3.15,
+      3.1699999988079073,
+      3.3350000023841857
+    ],
+    "stats": {
+      "start": 4360.299999952316,
+      "lights": 0,
+      "emissions": 0,
+      "particles": 0,
+      "walls": 105,
+      "reflections": 11,
+      "ms": 0.7000000476837158,
+      "sources": 51,
+      "cachedMasks": 32,
+      "settings": {
+        "ambient": "#434f76",
+        "opacity": 0.88,
+        "intensity": 1.6,
+        "occlusion": true,
+        "maxLights": 48,
+        "maxAtmosphere": 8,
+        "quality": "high",
+        "enabled": false,
+        "reducedMotion": false
+      },
+      "visible": [
+        {
+          "key": "ion",
+          "x": 470,
+          "y": 927,
+          "intensity": 0.78
+        },
+        {
+          "key": "lumen_urban_tall_07c|736,986|0",
+          "x": 752,
+          "y": 997,
+          "intensity": 0.5196297512378105
+        },
+        {
+          "key": "lumen_urban_tall_07c|384,1018|0",
+          "x": 400,
+          "y": 1029,
+          "intensity": 0.5182385285935709
+        },
+        {
+          "key": "lumen_urban_tall_07c|960,922|0",
+          "x": 976,
+          "y": 933,
+          "intensity": 0.43281132034609543
+        },
+        {
+          "key": "lumen_openings_04|256,928|0",
+          "x": 271.5,
+          "y": 943.5,
+          "intensity": 0.26
+        },
+        {
+          "key": "lumen_openings_04|320,1312|0",
+          "x": 335.5,
+          "y": 1327.5,
+          "intensity": 0.26
+        },
+        {
+          "key": "lumen_openings_04|992,1312|0",
+          "x": 1007.5,
+          "y": 1327.5,
+          "intensity": 0.26
+        }
+      ]
+    }
+  },
+  "high": {
+    "median": 4.589999997615815,
+    "samples": [
+      4.044999998807907,
+      4.564999997615814,
+      4.589999997615815,
+      4.625,
+      4.7650000035762785
+    ],
+    "stats": {
+      "start": 4853,
+      "lights": 11,
+      "emissions": 26,
+      "particles": 3,
+      "walls": 105,
+      "reflections": 5,
+      "ms": 4.600000023841858,
+      "sources": 12,
+      "cachedMasks": 32,
+      "settings": {
+        "ambient": "#434f76",
+        "opacity": 0.88,
+        "intensity": 1.6,
+        "occlusion": true,
+        "maxLights": 48,
+        "maxAtmosphere": 8,
+        "quality": "high",
+        "enabled": true,
+        "reducedMotion": false
+      },
+      "visible": [
+        {
+          "key": "ion",
+          "x": 1750,
+          "y": 287,
+          "intensity": 0.78
+        },
+        {
+          "key": "lumen_urban_tall_07c|1440,378|0",
+          "x": 1456,
+          "y": 389,
+          "intensity": 0.5193036124567991
+        },
+        {
+          "key": "lumen_urban_tall_07c|960,538|0",
+          "x": 976,
+          "y": 549,
+          "intensity": 0.43281132034609543
+        },
+        {
+          "key": "lumen_urban_tall_07c|1280,346|0",
+          "x": 1296,
+          "y": 357,
+          "intensity": 0.4198077925233712
+        },
+        {
+          "key": "lumen_interactive_terminals_11a|1376,547|0",
+          "x": 1391,
+          "y": 562,
+          "intensity": 0.3
+        },
+        {
+          "key": "lumen_int_03_success|1008,515|0",
+          "x": 1039,
+          "y": 582,
+          "intensity": 0.3
+        },
+        {
+          "key": "lumen_interactive_terminals_11a_04_activated|1184,580|0",
+          "x": 1199,
+          "y": 603,
+          "intensity": 0.3
+        },
+        {
+          "key": "lumen_energy_equipment_09c|1440,96|0",
+          "x": 1458,
+          "y": 113,
+          "intensity": 0.3
+        },
+        {
+          "key": "lumen_energy_equipment_09c|1536,64|0",
+          "x": 1567,
+          "y": 93,
+          "intensity": 0.3
+        },
+        {
+          "key": "lumen_energy_equipment_09c|1568,64|0",
+          "x": 1583,
+          "y": 93,
+          "intensity": 0.3
+        },
+        {
+          "key": "lumen_energy_equipment_09c|1696,64|0",
+          "x": 1710,
+          "y": 91,
+          "intensity": 0.3
+        }
+      ]
+    }
+  },
+  "low": {
+    "median": 4.664999997615814,
+    "samples": [
+      4.3,
+      4.6300000011920925,
+      4.664999997615814,
+      4.714999997615815,
+      4.7650000035762785
+    ],
+    "stats": {
+      "start": 5356,
+      "lights": 11,
+      "emissions": 26,
+      "particles": 3,
+      "walls": 105,
+      "reflections": 5,
+      "ms": 4.199999928474426,
+      "sources": 12,
+      "cachedMasks": 32,
+      "settings": {
+        "ambient": "#434f76",
+        "opacity": 0.88,
+        "intensity": 1.6,
+        "occlusion": true,
+        "maxLights": 24,
+        "maxAtmosphere": 4,
+        "quality": "low",
+        "enabled": true,
+        "reducedMotion": false
+      },
+      "visible": [
+        {
+          "key": "ion",
+          "x": 1750,
+          "y": 287,
+          "intensity": 0.78
+        },
+        {
+          "key": "lumen_urban_tall_07c|1440,378|0",
+          "x": 1456,
+          "y": 389,
+          "intensity": 0.5193036124567991
+        },
+        {
+          "key": "lumen_urban_tall_07c|960,538|0",
+          "x": 976,
+          "y": 549,
+          "intensity": 0.43281132034609543
+        },
+        {
+          "key": "lumen_urban_tall_07c|1280,346|0",
+          "x": 1296,
+          "y": 357,
+          "intensity": 0.4198077925233712
+        },
+        {
+          "key": "lumen_interactive_terminals_11a|1376,547|0",
+          "x": 1391,
+          "y": 562,
+          "intensity": 0.3
+        },
+        {
+          "key": "lumen_int_03_success|1008,515|0",
+          "x": 1039,
+          "y": 582,
+          "intensity": 0.3
+        },
+        {
+          "key": "lumen_interactive_terminals_11a_04_activated|1184,580|0",
+          "x": 1199,
+          "y": 603,
+          "intensity": 0.3
+        },
+        {
+          "key": "lumen_energy_equipment_09c|1440,96|0",
+          "x": 1458,
+          "y": 113,
+          "intensity": 0.3
+        },
+        {
+          "key": "lumen_energy_equipment_09c|1536,64|0",
+          "x": 1567,
+          "y": 93,
+          "intensity": 0.3
+        },
+        {
+          "key": "lumen_energy_equipment_09c|1568,64|0",
+          "x": 1583,
+          "y": 93,
+          "intensity": 0.3
+        },
+        {
+          "key": "lumen_energy_equipment_09c|1696,64|0",
+          "x": 1710,
+          "y": 91,
+          "intensity": 0.3
+        }
+      ]
+    }
+  },
+  "shadowProbe": {
+    "blocked": 67,
+    "unblocked": 78
+  }
+}

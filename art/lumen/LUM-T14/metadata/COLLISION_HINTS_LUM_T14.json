@@ -1,0 +1,1061 @@
+{
+  "status": "artistic_hints_only",
+  "grid_px": 32,
+  "no_map_changes": true,
+  "hints": [
+    {
+      "id": "LUM-T14-A-00",
+      "hint_rect_xywh": null,
+      "blocking_default": false,
+      "note": "Sugestão local; não é colisão efetiva. Não usar toda a caixa visual."
+    },
+    {
+      "id": "LUM-T14-A-01",
+      "hint_rect_xywh": null,
+      "blocking_default": false,
+      "note": "Sugestão local; não é colisão efetiva. Não usar toda a caixa visual."
+    },
+    {
+      "id": "LUM-T14-A-02",
+      "hint_rect_xywh": null,
+      "blocking_default": false,
+      "note": "Sugestão local; não é colisão efetiva. Não usar toda a caixa visual."
+    },
+    {
+      "id": "LUM-T14-A-03",
+      "hint_rect_xywh": null,
+      "blocking_default": false,
+      "note": "Sugestão local; não é colisão efetiva. Não usar toda a caixa visual."
+    },
+    {
+      "id": "LUM-T14-A-04",
+      "hint_rect_xywh": null,
+      "blocking_default": false,
+      "note": "Sugestão local; não é colisão efetiva. Não usar toda a caixa visual."
+    },
+    {
+      "id": "LUM-T14-A-05",
+      "hint_rect_xywh": null,
+      "blocking_default": false,
+      "note": "Sugestão local; não é colisão efetiva. Não usar toda a caixa visual."
+    },
+    {
+      "id": "LUM-T14-A-06",
+      "hint_rect_xywh": null,
+      "blocking_default": false,
+      "note": "Sugestão local; não é colisão efetiva. Não usar toda a caixa visual."
+    },
+    {
+      "id": "LUM-T14-A-07",
+      "hint_rect_xywh": null,
+      "blocking_default": false,
+      "note": "Sugestão local; não é colisão efetiva. Não usar toda a caixa visual."
+    },
+    {
+      "id": "LUM-T14-A-08",
+      "hint_rect_xywh": null,
+      "blocking_default": false,
+      "note": "Sugestão local; não é colisão efetiva. Não usar toda a caixa visual."
+    },
+    {
+      "id": "LUM-T14-A-09",
+      "hint_rect_xywh": null,
+      "blocking_default": false,
+      "note": "Sugestão local; não é colisão efetiva. Não usar toda a caixa visual."
+    },
+    {
+      "id": "LUM-T14-A-10",
+      "hint_rect_xywh": null,
+      "blocking_default": false,
+      "note": "Sugestão local; não é colisão efetiva. Não usar toda a caixa visual."
+    },
+    {
+      "id": "LUM-T14-A-11",
+      "hint_rect_xywh": null,
+      "blocking_default": false,
+      "note": "Sugestão local; não é colisão efetiva. Não usar toda a caixa visual."
+    },
+    {
+      "id": "LUM-T14-A-12",
+      "hint_rect_xywh": null,
+      "blocking_default": false,
+      "note": "Sugestão local; não é colisão efetiva. Não usar toda a caixa visual."
+    },
+    {
+      "id": "LUM-T14-A-13",
+      "hint_rect_xywh": null,
+      "blocking_default": false,
+      "note": "Sugestão local; não é colisão efetiva. Não usar toda a caixa visual."
+    },
+    {
+      "id": "LUM-T14-A-14",
+      "hint_rect_xywh": null,
+      "blocking_default": false,
+      "note": "Sugestão local; não é colisão efetiva. Não usar toda a caixa visual."
+    },
+    {
+      "id": "LUM-T14-A-15",
+      "hint_rect_xywh": null,
+      "blocking_default": false,
+      "note": "Sugestão local; não é colisão efetiva. Não usar toda a caixa visual."
+    },
+    {
+      "id": "LUM-T14-B-00",
+      "hint_rect_xywh": [
+        3,
+        51,
+        58,
+        9
+      ],
+      "blocking_default": "integration_decision",
+      "note": "Sugestão local; não é colisão efetiva. Não usar toda a caixa visual."
+    },
+    {
+      "id": "LUM-T14-B-01",
+      "hint_rect_xywh": null,
+      "blocking_default": false,
+      "note": "Sugestão local; não é colisão efetiva. Não usar toda a caixa visual."
+    },
+    {
+      "id": "LUM-T14-B-02",
+      "hint_rect_xywh": [
+        9,
+        49,
+        47,
+        9
+      ],
+      "blocking_default": "integration_decision",
+      "note": "Sugestão local; não é colisão efetiva. Não usar toda a caixa visual."
+    },
+    {
+      "id": "LUM-T14-B-03",
+      "hint_rect_xywh": [
+        5,
+        50,
+        54,
+        9
+      ],
+      "blocking_default": "integration_decision",
+      "note": "Sugestão local; não é colisão efetiva. Não usar toda a caixa visual."
+    },
+    {
+      "id": "LUM-T14-B-04",
+      "hint_rect_xywh": [
+        5,
+        50,
+        54,
+        9
+      ],
+      "blocking_default": "integration_decision",
+      "note": "Sugestão local; não é colisão efetiva. Não usar toda a caixa visual."
+    },
+    {
+      "id": "LUM-T14-B-05",
+      "hint_rect_xywh": [
+        13,
+        51,
+        39,
+        9
+      ],
+      "blocking_default": "integration_decision",
+      "note": "Sugestão local; não é colisão efetiva. Não usar toda a caixa visual."
+    },
+    {
+      "id": "LUM-T14-B-06",
+      "hint_rect_xywh": [
+        5,
+        50,
+        54,
+        9
+      ],
+      "blocking_default": "integration_decision",
+      "note": "Sugestão local; não é colisão efetiva. Não usar toda a caixa visual."
+    },
+    {
+      "id": "LUM-T14-B-07",
+      "hint_rect_xywh": null,
+      "blocking_default": false,
+      "note": "Sugestão local; não é colisão efetiva. Não usar toda a caixa visual."
+    },
+    {
+      "id": "LUM-T14-B-08",
+      "hint_rect_xywh": [
+        8,
+        48,
+        48,
+        9
+      ],
+      "blocking_default": "integration_decision",
+      "note": "Sugestão local; não é colisão efetiva. Não usar toda a caixa visual."
+    },
+    {
+      "id": "LUM-T14-B-09",
+      "hint_rect_xywh": [
+        17,
+        46,
+        31,
+        9
+      ],
+      "blocking_default": "integration_decision",
+      "note": "Sugestão local; não é colisão efetiva. Não usar toda a caixa visual."
+    },
+    {
+      "id": "LUM-T14-B-10",
+      "hint_rect_xywh": [
+        9,
+        53,
+        46,
+        9
+      ],
+      "blocking_default": "integration_decision",
+      "note": "Sugestão local; não é colisão efetiva. Não usar toda a caixa visual."
+    },
+    {
+      "id": "LUM-T14-B-11",
+      "hint_rect_xywh": [
+        8,
+        51,
+        48,
+        9
+      ],
+      "blocking_default": "integration_decision",
+      "note": "Sugestão local; não é colisão efetiva. Não usar toda a caixa visual."
+    },
+    {
+      "id": "LUM-T14-B-12",
+      "hint_rect_xywh": [
+        3,
+        51,
+        58,
+        9
+      ],
+      "blocking_default": "integration_decision",
+      "note": "Sugestão local; não é colisão efetiva. Não usar toda a caixa visual."
+    },
+    {
+      "id": "LUM-T14-B-13",
+      "hint_rect_xywh": [
+        6,
+        50,
+        52,
+        9
+      ],
+      "blocking_default": "integration_decision",
+      "note": "Sugestão local; não é colisão efetiva. Não usar toda a caixa visual."
+    },
+    {
+      "id": "LUM-T14-B-14",
+      "hint_rect_xywh": [
+        9,
+        48,
+        47,
+        9
+      ],
+      "blocking_default": "integration_decision",
+      "note": "Sugestão local; não é colisão efetiva. Não usar toda a caixa visual."
+    },
+    {
+      "id": "LUM-T14-B-15",
+      "hint_rect_xywh": [
+        5,
+        51,
+        54,
+        9
+      ],
+      "blocking_default": "integration_decision",
+      "note": "Sugestão local; não é colisão efetiva. Não usar toda a caixa visual."
+    },
+    {
+      "id": "LUM-T14-C-00",
+      "hint_rect_xywh": [
+        3,
+        51,
+        58,
+        9
+      ],
+      "blocking_default": "integration_decision",
+      "note": "Sugestão local; não é colisão efetiva. Não usar toda a caixa visual."
+    },
+    {
+      "id": "LUM-T14-C-01",
+      "hint_rect_xywh": [
+        3,
+        50,
+        58,
+        9
+      ],
+      "blocking_default": "integration_decision",
+      "note": "Sugestão local; não é colisão efetiva. Não usar toda a caixa visual."
+    },
+    {
+      "id": "LUM-T14-C-02",
+      "hint_rect_xywh": [
+        12,
+        47,
+        40,
+        9
+      ],
+      "blocking_default": "integration_decision",
+      "note": "Sugestão local; não é colisão efetiva. Não usar toda a caixa visual."
+    },
+    {
+      "id": "LUM-T14-C-03",
+      "hint_rect_xywh": [
+        4,
+        50,
+        56,
+        9
+      ],
+      "blocking_default": "integration_decision",
+      "note": "Sugestão local; não é colisão efetiva. Não usar toda a caixa visual."
+    },
+    {
+      "id": "LUM-T14-C-04",
+      "hint_rect_xywh": [
+        4,
+        50,
+        56,
+        9
+      ],
+      "blocking_default": "integration_decision",
+      "note": "Sugestão local; não é colisão efetiva. Não usar toda a caixa visual."
+    },
+    {
+      "id": "LUM-T14-C-05",
+      "hint_rect_xywh": [
+        4,
+        51,
+        56,
+        9
+      ],
+      "blocking_default": "integration_decision",
+      "note": "Sugestão local; não é colisão efetiva. Não usar toda a caixa visual."
+    },
+    {
+      "id": "LUM-T14-C-06",
+      "hint_rect_xywh": [
+        5,
+        47,
+        54,
+        9
+      ],
+      "blocking_default": "integration_decision",
+      "note": "Sugestão local; não é colisão efetiva. Não usar toda a caixa visual."
+    },
+    {
+      "id": "LUM-T14-C-07",
+      "hint_rect_xywh": [
+        1,
+        5,
+        62,
+        54
+      ],
+      "blocking_default": "integration_decision",
+      "note": "Sugestão local; não é colisão efetiva. Não usar toda a caixa visual."
+    },
+    {
+      "id": "LUM-T14-C-08",
+      "hint_rect_xywh": [
+        7,
+        51,
+        50,
+        9
+      ],
+      "blocking_default": "integration_decision",
+      "note": "Sugestão local; não é colisão efetiva. Não usar toda a caixa visual."
+    },
+    {
+      "id": "LUM-T14-C-09",
+      "hint_rect_xywh": [
+        5,
+        50,
+        55,
+        9
+      ],
+      "blocking_default": "integration_decision",
+      "note": "Sugestão local; não é colisão efetiva. Não usar toda a caixa visual."
+    },
+    {
+      "id": "LUM-T14-C-10",
+      "hint_rect_xywh": [
+        12,
+        47,
+        44,
+        9
+      ],
+      "blocking_default": "integration_decision",
+      "note": "Sugestão local; não é colisão efetiva. Não usar toda a caixa visual."
+    },
+    {
+      "id": "LUM-T14-C-11",
+      "hint_rect_xywh": [
+        12,
+        45,
+        40,
+        9
+      ],
+      "blocking_default": "integration_decision",
+      "note": "Sugestão local; não é colisão efetiva. Não usar toda a caixa visual."
+    },
+    {
+      "id": "LUM-T14-C-12",
+      "hint_rect_xywh": [
+        10,
+        44,
+        45,
+        9
+      ],
+      "blocking_default": "integration_decision",
+      "note": "Sugestão local; não é colisão efetiva. Não usar toda a caixa visual."
+    },
+    {
+      "id": "LUM-T14-C-13",
+      "hint_rect_xywh": [
+        3,
+        51,
+        58,
+        9
+      ],
+      "blocking_default": "integration_decision",
+      "note": "Sugestão local; não é colisão efetiva. Não usar toda a caixa visual."
+    },
+    {
+      "id": "LUM-T14-C-14",
+      "hint_rect_xywh": [
+        4,
+        51,
+        56,
+        9
+      ],
+      "blocking_default": "integration_decision",
+      "note": "Sugestão local; não é colisão efetiva. Não usar toda a caixa visual."
+    },
+    {
+      "id": "LUM-T14-C-15",
+      "hint_rect_xywh": [
+        10,
+        51,
+        44,
+        9
+      ],
+      "blocking_default": "integration_decision",
+      "note": "Sugestão local; não é colisão efetiva. Não usar toda a caixa visual."
+    },
+    {
+      "id": "LUM-T14-D-00",
+      "hint_rect_xywh": [
+        5,
+        48,
+        54,
+        9
+      ],
+      "blocking_default": "integration_decision",
+      "note": "Sugestão local; não é colisão efetiva. Não usar toda a caixa visual."
+    },
+    {
+      "id": "LUM-T14-D-01",
+      "hint_rect_xywh": [
+        7,
+        47,
+        52,
+        9
+      ],
+      "blocking_default": "integration_decision",
+      "note": "Sugestão local; não é colisão efetiva. Não usar toda a caixa visual."
+    },
+    {
+      "id": "LUM-T14-D-02",
+      "hint_rect_xywh": [
+        4,
+        47,
+        56,
+        9
+      ],
+      "blocking_default": "integration_decision",
+      "note": "Sugestão local; não é colisão efetiva. Não usar toda a caixa visual."
+    },
+    {
+      "id": "LUM-T14-D-03",
+      "hint_rect_xywh": [
+        7,
+        47,
+        51,
+        9
+      ],
+      "blocking_default": "integration_decision",
+      "note": "Sugestão local; não é colisão efetiva. Não usar toda a caixa visual."
+    },
+    {
+      "id": "LUM-T14-D-04",
+      "hint_rect_xywh": [
+        12,
+        51,
+        41,
+        9
+      ],
+      "blocking_default": "integration_decision",
+      "note": "Sugestão local; não é colisão efetiva. Não usar toda a caixa visual."
+    },
+    {
+      "id": "LUM-T14-D-05",
+      "hint_rect_xywh": [
+        14,
+        51,
+        37,
+        9
+      ],
+      "blocking_default": "integration_decision",
+      "note": "Sugestão local; não é colisão efetiva. Não usar toda a caixa visual."
+    },
+    {
+      "id": "LUM-T14-D-06",
+      "hint_rect_xywh": [
+        15,
+        46,
+        35,
+        9
+      ],
+      "blocking_default": "integration_decision",
+      "note": "Sugestão local; não é colisão efetiva. Não usar toda a caixa visual."
+    },
+    {
+      "id": "LUM-T14-D-07",
+      "hint_rect_xywh": [
+        8,
+        47,
+        48,
+        9
+      ],
+      "blocking_default": "integration_decision",
+      "note": "Sugestão local; não é colisão efetiva. Não usar toda a caixa visual."
+    },
+    {
+      "id": "LUM-T14-D-08",
+      "hint_rect_xywh": [
+        6,
+        49,
+        52,
+        9
+      ],
+      "blocking_default": "integration_decision",
+      "note": "Sugestão local; não é colisão efetiva. Não usar toda a caixa visual."
+    },
+    {
+      "id": "LUM-T14-D-09",
+      "hint_rect_xywh": [
+        5,
+        48,
+        55,
+        9
+      ],
+      "blocking_default": "integration_decision",
+      "note": "Sugestão local; não é colisão efetiva. Não usar toda a caixa visual."
+    },
+    {
+      "id": "LUM-T14-D-10",
+      "hint_rect_xywh": [
+        9,
+        52,
+        47,
+        9
+      ],
+      "blocking_default": "integration_decision",
+      "note": "Sugestão local; não é colisão efetiva. Não usar toda a caixa visual."
+    },
+    {
+      "id": "LUM-T14-D-11",
+      "hint_rect_xywh": [
+        11,
+        52,
+        43,
+        9
+      ],
+      "blocking_default": "integration_decision",
+      "note": "Sugestão local; não é colisão efetiva. Não usar toda a caixa visual."
+    },
+    {
+      "id": "LUM-T14-D-12",
+      "hint_rect_xywh": [
+        6,
+        48,
+        53,
+        9
+      ],
+      "blocking_default": "integration_decision",
+      "note": "Sugestão local; não é colisão efetiva. Não usar toda a caixa visual."
+    },
+    {
+      "id": "LUM-T14-D-13",
+      "hint_rect_xywh": [
+        5,
+        48,
+        54,
+        9
+      ],
+      "blocking_default": "integration_decision",
+      "note": "Sugestão local; não é colisão efetiva. Não usar toda a caixa visual."
+    },
+    {
+      "id": "LUM-T14-D-14",
+      "hint_rect_xywh": [
+        11,
+        51,
+        42,
+        9
+      ],
+      "blocking_default": "integration_decision",
+      "note": "Sugestão local; não é colisão efetiva. Não usar toda a caixa visual."
+    },
+    {
+      "id": "LUM-T14-D-15",
+      "hint_rect_xywh": [
+        6,
+        47,
+        52,
+        9
+      ],
+      "blocking_default": "integration_decision",
+      "note": "Sugestão local; não é colisão efetiva. Não usar toda a caixa visual."
+    },
+    {
+      "id": "LUM-T14-E-00",
+      "hint_rect_xywh": null,
+      "blocking_default": false,
+      "note": "Sugestão local; não é colisão efetiva. Não usar toda a caixa visual."
+    },
+    {
+      "id": "LUM-T14-E-01",
+      "hint_rect_xywh": null,
+      "blocking_default": false,
+      "note": "Sugestão local; não é colisão efetiva. Não usar toda a caixa visual."
+    },
+    {
+      "id": "LUM-T14-E-02",
+      "hint_rect_xywh": null,
+      "blocking_default": false,
+      "note": "Sugestão local; não é colisão efetiva. Não usar toda a caixa visual."
+    },
+    {
+      "id": "LUM-T14-E-03",
+      "hint_rect_xywh": null,
+      "blocking_default": false,
+      "note": "Sugestão local; não é colisão efetiva. Não usar toda a caixa visual."
+    },
+    {
+      "id": "LUM-T14-E-04",
+      "hint_rect_xywh": null,
+      "blocking_default": false,
+      "note": "Sugestão local; não é colisão efetiva. Não usar toda a caixa visual."
+    },
+    {
+      "id": "LUM-T14-E-05",
+      "hint_rect_xywh": null,
+      "blocking_default": false,
+      "note": "Sugestão local; não é colisão efetiva. Não usar toda a caixa visual."
+    },
+    {
+      "id": "LUM-T14-E-06",
+      "hint_rect_xywh": null,
+      "blocking_default": false,
+      "note": "Sugestão local; não é colisão efetiva. Não usar toda a caixa visual."
+    },
+    {
+      "id": "LUM-T14-E-07",
+      "hint_rect_xywh": null,
+      "blocking_default": false,
+      "note": "Sugestão local; não é colisão efetiva. Não usar toda a caixa visual."
+    },
+    {
+      "id": "LUM-T14-E-08",
+      "hint_rect_xywh": null,
+      "blocking_default": false,
+      "note": "Sugestão local; não é colisão efetiva. Não usar toda a caixa visual."
+    },
+    {
+      "id": "LUM-T14-E-09",
+      "hint_rect_xywh": null,
+      "blocking_default": false,
+      "note": "Sugestão local; não é colisão efetiva. Não usar toda a caixa visual."
+    },
+    {
+      "id": "LUM-T14-E-10",
+      "hint_rect_xywh": null,
+      "blocking_default": false,
+      "note": "Sugestão local; não é colisão efetiva. Não usar toda a caixa visual."
+    },
+    {
+      "id": "LUM-T14-E-11",
+      "hint_rect_xywh": null,
+      "blocking_default": false,
+      "note": "Sugestão local; não é colisão efetiva. Não usar toda a caixa visual."
+    },
+    {
+      "id": "LUM-T14-E-12",
+      "hint_rect_xywh": null,
+      "blocking_default": false,
+      "note": "Sugestão local; não é colisão efetiva. Não usar toda a caixa visual."
+    },
+    {
+      "id": "LUM-T14-E-13",
+      "hint_rect_xywh": null,
+      "blocking_default": false,
+      "note": "Sugestão local; não é colisão efetiva. Não usar toda a caixa visual."
+    },
+    {
+      "id": "LUM-T14-E-14",
+      "hint_rect_xywh": null,
+      "blocking_default": false,
+      "note": "Sugestão local; não é colisão efetiva. Não usar toda a caixa visual."
+    },
+    {
+      "id": "LUM-T14-E-15",
+      "hint_rect_xywh": null,
+      "blocking_default": false,
+      "note": "Sugestão local; não é colisão efetiva. Não usar toda a caixa visual."
+    },
+    {
+      "id": "LUM-T14-E-16",
+      "hint_rect_xywh": null,
+      "blocking_default": false,
+      "note": "Sugestão local; não é colisão efetiva. Não usar toda a caixa visual."
+    },
+    {
+      "id": "LUM-T14-E-17",
+      "hint_rect_xywh": null,
+      "blocking_default": false,
+      "note": "Sugestão local; não é colisão efetiva. Não usar toda a caixa visual."
+    },
+    {
+      "id": "LUM-T14-E-18",
+      "hint_rect_xywh": null,
+      "blocking_default": false,
+      "note": "Sugestão local; não é colisão efetiva. Não usar toda a caixa visual."
+    },
+    {
+      "id": "LUM-T14-E-19",
+      "hint_rect_xywh": null,
+      "blocking_default": false,
+      "note": "Sugestão local; não é colisão efetiva. Não usar toda a caixa visual."
+    },
+    {
+      "id": "LUM-T14-E-20",
+      "hint_rect_xywh": null,
+      "blocking_default": false,
+      "note": "Sugestão local; não é colisão efetiva. Não usar toda a caixa visual."
+    },
+    {
+      "id": "LUM-T14-E-21",
+      "hint_rect_xywh": null,
+      "blocking_default": false,
+      "note": "Sugestão local; não é colisão efetiva. Não usar toda a caixa visual."
+    },
+    {
+      "id": "LUM-T14-E-22",
+      "hint_rect_xywh": null,
+      "blocking_default": false,
+      "note": "Sugestão local; não é colisão efetiva. Não usar toda a caixa visual."
+    },
+    {
+      "id": "LUM-T14-E-23",
+      "hint_rect_xywh": null,
+      "blocking_default": false,
+      "note": "Sugestão local; não é colisão efetiva. Não usar toda a caixa visual."
+    },
+    {
+      "id": "LUM-T14-F-00",
+      "hint_rect_xywh": null,
+      "blocking_default": false,
+      "note": "Sugestão local; não é colisão efetiva. Não usar toda a caixa visual."
+    },
+    {
+      "id": "LUM-T14-F-01",
+      "hint_rect_xywh": null,
+      "blocking_default": false,
+      "note": "Sugestão local; não é colisão efetiva. Não usar toda a caixa visual."
+    },
+    {
+      "id": "LUM-T14-F-02",
+      "hint_rect_xywh": null,
+      "blocking_default": false,
+      "note": "Sugestão local; não é colisão efetiva. Não usar toda a caixa visual."
+    },
+    {
+      "id": "LUM-T14-F-03",
+      "hint_rect_xywh": null,
+      "blocking_default": false,
+      "note": "Sugestão local; não é colisão efetiva. Não usar toda a caixa visual."
+    },
+    {
+      "id": "LUM-T14-F-04",
+      "hint_rect_xywh": null,
+      "blocking_default": false,
+      "note": "Sugestão local; não é colisão efetiva. Não usar toda a caixa visual."
+    },
+    {
+      "id": "LUM-T14-F-05",
+      "hint_rect_xywh": null,
+      "blocking_default": false,
+      "note": "Sugestão local; não é colisão efetiva. Não usar toda a caixa visual."
+    },
+    {
+      "id": "LUM-T14-F-06",
+      "hint_rect_xywh": null,
+      "blocking_default": false,
+      "note": "Sugestão local; não é colisão efetiva. Não usar toda a caixa visual."
+    },
+    {
+      "id": "LUM-T14-F-07",
+      "hint_rect_xywh": null,
+      "blocking_default": false,
+      "note": "Sugestão local; não é colisão efetiva. Não usar toda a caixa visual."
+    },
+    {
+      "id": "LUM-T14-F-08",
+      "hint_rect_xywh": null,
+      "blocking_default": false,
+      "note": "Sugestão local; não é colisão efetiva. Não usar toda a caixa visual."
+    },
+    {
+      "id": "LUM-T14-F-09",
+      "hint_rect_xywh": null,
+      "blocking_default": false,
+      "note": "Sugestão local; não é colisão efetiva. Não usar toda a caixa visual."
+    },
+    {
+      "id": "LUM-T14-F-10",
+      "hint_rect_xywh": null,
+      "blocking_default": false,
+      "note": "Sugestão local; não é colisão efetiva. Não usar toda a caixa visual."
+    },
+    {
+      "id": "LUM-T14-F-11",
+      "hint_rect_xywh": null,
+      "blocking_default": false,
+      "note": "Sugestão local; não é colisão efetiva. Não usar toda a caixa visual."
+    },
+    {
+      "id": "LUM-T14-F-12",
+      "hint_rect_xywh": null,
+      "blocking_default": false,
+      "note": "Sugestão local; não é colisão efetiva. Não usar toda a caixa visual."
+    },
+    {
+      "id": "LUM-T14-F-13",
+      "hint_rect_xywh": null,
+      "blocking_default": false,
+      "note": "Sugestão local; não é colisão efetiva. Não usar toda a caixa visual."
+    },
+    {
+      "id": "LUM-T14-F-14",
+      "hint_rect_xywh": null,
+      "blocking_default": false,
+      "note": "Sugestão local; não é colisão efetiva. Não usar toda a caixa visual."
+    },
+    {
+      "id": "LUM-T14-F-15",
+      "hint_rect_xywh": null,
+      "blocking_default": false,
+      "note": "Sugestão local; não é colisão efetiva. Não usar toda a caixa visual."
+    },
+    {
+      "id": "LUM-T14-G-00",
+      "hint_rect_xywh": [
+        5,
+        77,
+        54,
+        12
+      ],
+      "blocking_default": "integration_decision",
+      "note": "Sugestão local; não é colisão efetiva. Não usar toda a caixa visual."
+    },
+    {
+      "id": "LUM-T14-G-01",
+      "hint_rect_xywh": [
+        8,
+        76,
+        48,
+        12
+      ],
+      "blocking_default": "integration_decision",
+      "note": "Sugestão local; não é colisão efetiva. Não usar toda a caixa visual."
+    },
+    {
+      "id": "LUM-T14-G-02",
+      "hint_rect_xywh": [
+        9,
+        78,
+        46,
+        12
+      ],
+      "blocking_default": "integration_decision",
+      "note": "Sugestão local; não é colisão efetiva. Não usar toda a caixa visual."
+    },
+    {
+      "id": "LUM-T14-G-03",
+      "hint_rect_xywh": [
+        5,
+        77,
+        54,
+        12
+      ],
+      "blocking_default": "integration_decision",
+      "note": "Sugestão local; não é colisão efetiva. Não usar toda a caixa visual."
+    },
+    {
+      "id": "LUM-T14-G-04",
+      "hint_rect_xywh": [
+        5,
+        77,
+        54,
+        12
+      ],
+      "blocking_default": "integration_decision",
+      "note": "Sugestão local; não é colisão efetiva. Não usar toda a caixa visual."
+    },
+    {
+      "id": "LUM-T14-G-05",
+      "hint_rect_xywh": [
+        6,
+        78,
+        52,
+        12
+      ],
+      "blocking_default": "integration_decision",
+      "note": "Sugestão local; não é colisão efetiva. Não usar toda a caixa visual."
+    },
+    {
+      "id": "LUM-T14-G-06",
+      "hint_rect_xywh": [
+        5,
+        78,
+        54,
+        12
+      ],
+      "blocking_default": "integration_decision",
+      "note": "Sugestão local; não é colisão efetiva. Não usar toda a caixa visual."
+    },
+    {
+      "id": "LUM-T14-G-07",
+      "hint_rect_xywh": [
+        5,
+        78,
+        55,
+        12
+      ],
+      "blocking_default": "integration_decision",
+      "note": "Sugestão local; não é colisão efetiva. Não usar toda a caixa visual."
+    },
+    {
+      "id": "LUM-T14-H-00",
+      "hint_rect_xywh": [
+        9,
+        79,
+        47,
+        12
+      ],
+      "blocking_default": "integration_decision",
+      "note": "Sugestão local; não é colisão efetiva. Não usar toda a caixa visual."
+    },
+    {
+      "id": "LUM-T14-H-01",
+      "hint_rect_xywh": [
+        9,
+        79,
+        47,
+        12
+      ],
+      "blocking_default": "integration_decision",
+      "note": "Sugestão local; não é colisão efetiva. Não usar toda a caixa visual."
+    },
+    {
+      "id": "LUM-T14-H-02",
+      "hint_rect_xywh": [
+        9,
+        79,
+        47,
+        12
+      ],
+      "blocking_default": "integration_decision",
+      "note": "Sugestão local; não é colisão efetiva. Não usar toda a caixa visual."
+    },
+    {
+      "id": "LUM-T14-H-03",
+      "hint_rect_xywh": [
+        3,
+        79,
+        58,
+        12
+      ],
+      "blocking_default": "integration_decision",
+      "note": "Sugestão local; não é colisão efetiva. Não usar toda a caixa visual."
+    },
+    {
+      "id": "LUM-T14-H-04",
+      "hint_rect_xywh": [
+        4,
+        77,
+        56,
+        12
+      ],
+      "blocking_default": "integration_decision",
+      "note": "Sugestão local; não é colisão efetiva. Não usar toda a caixa visual."
+    },
+    {
+      "id": "LUM-T14-H-05",
+      "hint_rect_xywh": [
+        5,
+        79,
+        55,
+        12
+      ],
+      "blocking_default": "integration_decision",
+      "note": "Sugestão local; não é colisão efetiva. Não usar toda a caixa visual."
+    },
+    {
+      "id": "LUM-T14-H-06",
+      "hint_rect_xywh": [
+        5,
+        78,
+        54,
+        12
+      ],
+      "blocking_default": "integration_decision",
+      "note": "Sugestão local; não é colisão efetiva. Não usar toda a caixa visual."
+    },
+    {
+      "id": "LUM-T14-H-07",
+      "hint_rect_xywh": [
+        12,
+        74,
+        42,
+        16
+      ],
+      "blocking_default": "integration_decision",
+      "note": "Sugestão local; não é colisão efetiva. Não usar toda a caixa visual."
+    },
+    {
+      "id": "LUM-T14-X-00",
+      "hint_rect_xywh": null,
+      "blocking_default": false,
+      "note": "Sugestão local; não é colisão efetiva. Não usar toda a caixa visual."
+    },
+    {
+      "id": "LUM-T14-X-01",
+      "hint_rect_xywh": null,
+      "blocking_default": false,
+      "note": "Sugestão local; não é colisão efetiva. Não usar toda a caixa visual."
+    },
+    {
+      "id": "LUM-T14-X-02",
+      "hint_rect_xywh": null,
+      "blocking_default": false,
+      "note": "Sugestão local; não é colisão efetiva. Não usar toda a caixa visual."
+    },
+    {
+      "id": "LUM-T14-X-03",
+      "hint_rect_xywh": null,
+      "blocking_default": false,
+      "note": "Sugestão local; não é colisão efetiva. Não usar toda a caixa visual."
+    }
+  ]
+}

@@ -1,0 +1,427 @@
+{
+  "convencao": "N/S/E/W, origem superior esquerda; extremidade nomeada pelo lado fechado; cantos pelo lugar no perímetro. Assinatura de 5 pixels centrada em 15.",
+  "portas": {
+    "0": [
+      "W",
+      "E"
+    ],
+    "1": [
+      "N",
+      "S"
+    ],
+    "2": [
+      "E"
+    ],
+    "3": [
+      "W"
+    ],
+    "4": [
+      "S"
+    ],
+    "5": [
+      "N"
+    ],
+    "6": [
+      "E",
+      "S"
+    ],
+    "7": [
+      "W",
+      "S"
+    ],
+    "8": [
+      "E",
+      "N"
+    ],
+    "9": [
+      "W",
+      "N"
+    ]
+  },
+  "matriz_direcional": [
+    {
+      "de": 0,
+      "direcao": "E",
+      "para": 0,
+      "exato": true
+    },
+    {
+      "de": 0,
+      "direcao": "E",
+      "para": 3,
+      "exato": true
+    },
+    {
+      "de": 0,
+      "direcao": "E",
+      "para": 7,
+      "exato": true
+    },
+    {
+      "de": 0,
+      "direcao": "E",
+      "para": 9,
+      "exato": true
+    },
+    {
+      "de": 0,
+      "direcao": "W",
+      "para": 0,
+      "exato": true
+    },
+    {
+      "de": 0,
+      "direcao": "W",
+      "para": 2,
+      "exato": true
+    },
+    {
+      "de": 0,
+      "direcao": "W",
+      "para": 6,
+      "exato": true
+    },
+    {
+      "de": 0,
+      "direcao": "W",
+      "para": 8,
+      "exato": true
+    },
+    {
+      "de": 1,
+      "direcao": "N",
+      "para": 1,
+      "exato": true
+    },
+    {
+      "de": 1,
+      "direcao": "N",
+      "para": 4,
+      "exato": true
+    },
+    {
+      "de": 1,
+      "direcao": "N",
+      "para": 6,
+      "exato": true
+    },
+    {
+      "de": 1,
+      "direcao": "N",
+      "para": 7,
+      "exato": true
+    },
+    {
+      "de": 1,
+      "direcao": "S",
+      "para": 1,
+      "exato": true
+    },
+    {
+      "de": 1,
+      "direcao": "S",
+      "para": 5,
+      "exato": true
+    },
+    {
+      "de": 1,
+      "direcao": "S",
+      "para": 8,
+      "exato": true
+    },
+    {
+      "de": 1,
+      "direcao": "S",
+      "para": 9,
+      "exato": true
+    },
+    {
+      "de": 2,
+      "direcao": "E",
+      "para": 0,
+      "exato": true
+    },
+    {
+      "de": 2,
+      "direcao": "E",
+      "para": 3,
+      "exato": true
+    },
+    {
+      "de": 2,
+      "direcao": "E",
+      "para": 7,
+      "exato": true
+    },
+    {
+      "de": 2,
+      "direcao": "E",
+      "para": 9,
+      "exato": true
+    },
+    {
+      "de": 3,
+      "direcao": "W",
+      "para": 0,
+      "exato": true
+    },
+    {
+      "de": 3,
+      "direcao": "W",
+      "para": 2,
+      "exato": true
+    },
+    {
+      "de": 3,
+      "direcao": "W",
+      "para": 6,
+      "exato": true
+    },
+    {
+      "de": 3,
+      "direcao": "W",
+      "para": 8,
+      "exato": true
+    },
+    {
+      "de": 4,
+      "direcao": "S",
+      "para": 1,
+      "exato": true
+    },
+    {
+      "de": 4,
+      "direcao": "S",
+      "para": 5,
+      "exato": true
+    },
+    {
+      "de": 4,
+      "direcao": "S",
+      "para": 8,
+      "exato": true
+    },
+    {
+      "de": 4,
+      "direcao": "S",
+      "para": 9,
+      "exato": true
+    },
+    {
+      "de": 5,
+      "direcao": "N",
+      "para": 1,
+      "exato": true
+    },
+    {
+      "de": 5,
+      "direcao": "N",
+      "para": 4,
+      "exato": true
+    },
+    {
+      "de": 5,
+      "direcao": "N",
+      "para": 6,
+      "exato": true
+    },
+    {
+      "de": 5,
+      "direcao": "N",
+      "para": 7,
+      "exato": true
+    },
+    {
+      "de": 6,
+      "direcao": "S",
+      "para": 1,
+      "exato": true
+    },
+    {
+      "de": 6,
+      "direcao": "S",
+      "para": 5,
+      "exato": true
+    },
+    {
+      "de": 6,
+      "direcao": "S",
+      "para": 8,
+      "exato": true
+    },
+    {
+      "de": 6,
+      "direcao": "S",
+      "para": 9,
+      "exato": true
+    },
+    {
+      "de": 6,
+      "direcao": "E",
+      "para": 0,
+      "exato": true
+    },
+    {
+      "de": 6,
+      "direcao": "E",
+      "para": 3,
+      "exato": true
+    },
+    {
+      "de": 6,
+      "direcao": "E",
+      "para": 7,
+      "exato": true
+    },
+    {
+      "de": 6,
+      "direcao": "E",
+      "para": 9,
+      "exato": true
+    },
+    {
+      "de": 7,
+      "direcao": "S",
+      "para": 1,
+      "exato": true
+    },
+    {
+      "de": 7,
+      "direcao": "S",
+      "para": 5,
+      "exato": true
+    },
+    {
+      "de": 7,
+      "direcao": "S",
+      "para": 8,
+      "exato": true
+    },
+    {
+      "de": 7,
+      "direcao": "S",
+      "para": 9,
+      "exato": true
+    },
+    {
+      "de": 7,
+      "direcao": "W",
+      "para": 0,
+      "exato": true
+    },
+    {
+      "de": 7,
+      "direcao": "W",
+      "para": 2,
+      "exato": true
+    },
+    {
+      "de": 7,
+      "direcao": "W",
+      "para": 6,
+      "exato": true
+    },
+    {
+      "de": 7,
+      "direcao": "W",
+      "para": 8,
+      "exato": true
+    },
+    {
+      "de": 8,
+      "direcao": "N",
+      "para": 1,
+      "exato": true
+    },
+    {
+      "de": 8,
+      "direcao": "N",
+      "para": 4,
+      "exato": true
+    },
+    {
+      "de": 8,
+      "direcao": "N",
+      "para": 6,
+      "exato": true
+    },
+    {
+      "de": 8,
+      "direcao": "N",
+      "para": 7,
+      "exato": true
+    },
+    {
+      "de": 8,
+      "direcao": "E",
+      "para": 0,
+      "exato": true
+    },
+    {
+      "de": 8,
+      "direcao": "E",
+      "para": 3,
+      "exato": true
+    },
+    {
+      "de": 8,
+      "direcao": "E",
+      "para": 7,
+      "exato": true
+    },
+    {
+      "de": 8,
+      "direcao": "E",
+      "para": 9,
+      "exato": true
+    },
+    {
+      "de": 9,
+      "direcao": "N",
+      "para": 1,
+      "exato": true
+    },
+    {
+      "de": 9,
+      "direcao": "N",
+      "para": 4,
+      "exato": true
+    },
+    {
+      "de": 9,
+      "direcao": "N",
+      "para": 6,
+      "exato": true
+    },
+    {
+      "de": 9,
+      "direcao": "N",
+      "para": 7,
+      "exato": true
+    },
+    {
+      "de": 9,
+      "direcao": "W",
+      "para": 0,
+      "exato": true
+    },
+    {
+      "de": 9,
+      "direcao": "W",
+      "para": 2,
+      "exato": true
+    },
+    {
+      "de": 9,
+      "direcao": "W",
+      "para": 6,
+      "exato": true
+    },
+    {
+      "de": 9,
+      "direcao": "W",
+      "para": 8,
+      "exato": true
+    }
+  ]
+}

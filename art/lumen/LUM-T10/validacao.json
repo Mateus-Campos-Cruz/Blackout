@@ -1,0 +1,92 @@
+{
+  "atlas_recortes": 56,
+  "recursos": 62,
+  "componentes_recomposicao": 10,
+  "ancoras_validas": 62,
+  "conexoes_trepadeiras": 64,
+  "conexoes_composicao": 14,
+  "pngs_integros": 105,
+  "atlas_dimensoes": {
+    "A": [
+      128,
+      128
+    ],
+    "B": [
+      128,
+      128
+    ],
+    "C": [
+      256,
+      192
+    ],
+    "D": [
+      128,
+      128
+    ]
+  },
+  "atlas_anteriores_preservados": true,
+  "zips_anteriores_preservados": true,
+  "cores_opacas": 23,
+  "cores_existentes": 9,
+  "novas_cores": [
+    "#253A35",
+    "#35483F",
+    "#423932",
+    "#51443B",
+    "#59705A",
+    "#66503D",
+    "#6C5141",
+    "#789287",
+    "#909B73",
+    "#A28A58",
+    "#A47E5E",
+    "#A49B64",
+    "#B19A83",
+    "#BAA278"
+  ],
+  "recursos_com_toque_borda": [
+    "LUM-T10-D-00",
+    "LUM-T10-D-01",
+    "LUM-T10-D-02",
+    "LUM-T10-D-03",
+    "LUM-T10-D-04",
+    "LUM-T10-D-05",
+    "LUM-T10-D-06",
+    "LUM-T10-D-07",
+    "LUM-T10-D-08",
+    "LUM-T10-D-09"
+  ],
+  "originais_sha256": {
+    "LUM-T01/lumen_terrain_01.png": "7967396b2e6ba1aced5d44e1c1286f8c1a63049273a322af6a241a96dc166cf2",
+    "LUM-T02/lumen_terrain_02.png": "e7d2f243177333355d661bd4c14420f56efa044f279c0a9b845e25a53c846dad",
+    "LUM-T02-C01/lumen_terrain_02_completion.png": "7f1e126e87a5e0dda4d0ef6d8c95fbe77afe61d6d93b31cf0261db318b212d1a",
+    "LUM-T03/lumen_facades_03.png": "c59c926ea8c4640f2f9d0df0a17396bd609a2509bf3539a76a01877eddd778cf",
+    "LUM-T06/art/lumen/LUM-T06/atlas/lumen_t06_extras_atlas.png": "0e4c18922e88e65119b8401d3af18602a9ca202a91a68197943b4168c582bf23",
+    "LUM-T09/art/lumen/LUM-T09/atlas/lumen_industrial_pipes_09a_atlas.png": "1042c10fb66527c363b2456a7a8f68c47707a9f230dc1d49385b448768b69393",
+    "LUM-T09/art/lumen/LUM-T09/atlas/lumen_industrial_fences_09b_atlas.png": "6548d520b7ba77a827c06bee53cc839624f3bd71212d9aff1cb05ebf50b672b1",
+    "LUM-T09/art/lumen/LUM-T09/atlas/lumen_energy_equipment_09c_atlas.png": "134fdd3cbab13c41a6e3aa7416edce42330f5eeaf3e10ea3ee45aaec9f7a37b7",
+    "LUM-T09/art/lumen/LUM-T09/atlas/lumen_logistics_09d_atlas.png": "936c7b2d20802be78d8b8a0565af14141cca646ed812f150061a64acf10294c1",
+    "LUM-T04/art/lumen/LUM-T04/atlas/lumen_doors_windows_04_atlas.png": "6c2725ebf71c94aeeedbc82906a72705e0e8588d09a01d788614528a94d9c4b4",
+    "LUM-T05/art/lumen/LUM-T05/atlas/lumen_roofs_05_atlas.png": "a3d7c2fc8988fc0d4e8b64df2ae334f3051cfba187c67a566327c6aad986f14d",
+    "LUM-T08/art/lumen/LUM-T08/atlas/lumen_signs_08a_atlas.png": "8a975b7f09b7379a0bf86f495db885b346e53dcbe974ac981702b5114f0305a5",
+    "LUM-T08/art/lumen/LUM-T08/atlas/lumen_signage_08b_atlas.png": "37919da228b8d241e26b35e4fb4b4c6756a507bc4564cb24423ceefa740138eb",
+    "LUM-T08/art/lumen/LUM-T08/atlas/lumen_billboards_08d_atlas.png": "7b412c8a5261a781a67449fc40ad6fe23f9f0fa0840f03c6b96b119bb9562976",
+    "LUM-T08/art/lumen/LUM-T08/atlas/lumen_neon_08c_atlas.png": "abb565c91ef14bff77fedcdc4ad8a331d3f409190a14aadd3ba21a12e6a5ddd2",
+    "LUM-T07/art/lumen/LUM-T07/atlas/lumen_urban_props_07a_atlas.png": "4f2b00c495ceca02a85aa1cbc923919ad7a0c63d07d1f669af9cb6628629e619",
+    "LUM-T07/art/lumen/LUM-T07/atlas/lumen_urban_equipment_07b_atlas.png": "f691be1524e3855992bb93b71cd522873768b8b5fe2381a82ee1216c49e9529e",
+    "LUM-T07/art/lumen/LUM-T07/atlas/lumen_urban_tall_07c_atlas.png": "b5dd1bc10dc0833885fbbcd7871f2fd9a1852af7ce63e00a3586ff080fc03bdc"
+  },
+  "referencias_demo": [
+    "LUM-T01/lumen_terrain_01.png",
+    "LUM-T03/lumen_facades_03.png",
+    "LUM-T06/art/lumen/LUM-T06/buildings/LUM-BLD-01/lumen_bld_01_workshop_powered.png",
+    "LUM-T06/art/lumen/LUM-T06/buildings/LUM-BLD-02/lumen_bld_02_residence_powered.png",
+    "LUM-T06/art/lumen/LUM-T06/buildings/LUM-BLD-05/lumen_bld_05_substation_powered.png",
+    "LUM-T07/art/lumen/LUM-T07/atlas/lumen_urban_props_07a_atlas.png",
+    "LUM-T07/art/lumen/LUM-T07/atlas/lumen_urban_tall_07c_atlas.png",
+    "LUM-T08/art/lumen/LUM-T08/atlas/lumen_signs_08a_atlas.png",
+    "LUM-T09/art/lumen/LUM-T09/atlas/lumen_energy_equipment_09c_atlas.png",
+    "LUM-T09/art/lumen/LUM-T09/atlas/lumen_industrial_fences_09b_atlas.png",
+    "LUM-T09/art/lumen/LUM-T09/atlas/lumen_industrial_pipes_09a_atlas.png"
+  ]
+}

@@ -1,0 +1,268 @@
+{
+  "version": "1.0",
+  "reference_repository": "Mateus-Campos-Cruz/Blackout main tree b5838a4424c292802258d497f575f8f842d2de67",
+  "source_map": {
+    "path": "assets/world/lumen_artistic.tmj",
+    "git_blob_sha1": "05f286fd5b34e1ffff06beea8110e579bf44baec",
+    "grid_px": 32,
+    "crop_xyxy_exclusive": [
+      128,
+      128,
+      1088,
+      640
+    ],
+    "layers": [
+      "terrain",
+      "structures",
+      "details",
+      "foreground",
+      "Entities: only static GID tile objects"
+    ],
+    "renderer": "static PIL reproduction from tile data with actual PNGs; no game code, dynamic entities, custom scripted patches or lighting, not definitive export"
+  },
+  "source_tiles": [
+    {
+      "path": "assets/world/tilesets/lumen/lumen_building_extras_06.png",
+      "sha": "5cc3a56ecd90e3fc113f7277dcf43118fb65c89b",
+      "file": "lumen_building_extras_06.png"
+    },
+    {
+      "path": "assets/world/tilesets/lumen/lumen_energy_equipment_09c.png",
+      "sha": "69d821bff4a4b910fbaa9c7c75cfd24a7f8cd00a",
+      "file": "lumen_energy_equipment_09c.png"
+    },
+    {
+      "path": "assets/world/tilesets/lumen/lumen_facades_03.png",
+      "sha": "e613acf2f59d9e926eddc3c313f3bd001e7580ad",
+      "file": "lumen_facades_03.png"
+    },
+    {
+      "path": "assets/world/tilesets/lumen/lumen_ground_vegetation_10a.png",
+      "sha": "643525b90a01050a874329446591a69137ade86e",
+      "file": "lumen_ground_vegetation_10a.png"
+    },
+    {
+      "path": "assets/world/tilesets/lumen/lumen_industrial_fences_09b.png",
+      "sha": "c749a2dc7154af1a5d295df769df34319c77644b",
+      "file": "lumen_industrial_fences_09b.png"
+    },
+    {
+      "path": "assets/world/tilesets/lumen/lumen_industrial_pipes_09a.png",
+      "sha": "ab4e54d33f53127eefb688b06c5dbaa9e242f9ef",
+      "file": "lumen_industrial_pipes_09a.png"
+    },
+    {
+      "path": "assets/world/tilesets/lumen/lumen_invasive_vegetation_10d.png",
+      "sha": "07900ea9d6306b18ba25e6e894226c58d2df66d5",
+      "file": "lumen_invasive_vegetation_10d.png"
+    },
+    {
+      "path": "assets/world/tilesets/lumen/lumen_openings_04.png",
+      "sha": "b3d49b632fbd41ccdbd762e5431d9b0ebbec8e59",
+      "file": "lumen_openings_04.png"
+    },
+    {
+      "path": "assets/world/tilesets/lumen/lumen_roofs_05.png",
+      "sha": "04c00e056595d2f894105dfbae097ae8d5d95210",
+      "file": "lumen_roofs_05.png"
+    },
+    {
+      "path": "assets/world/tilesets/lumen/lumen_signage_08b.png",
+      "sha": "058cddb2f9698d34032df8c8f1dd53623752590b",
+      "file": "lumen_signage_08b.png"
+    },
+    {
+      "path": "assets/world/tilesets/lumen/lumen_signs_08a.png",
+      "sha": "653bd314842e47bfc0077155376d19a201cef942",
+      "file": "lumen_signs_08a.png"
+    },
+    {
+      "path": "assets/world/tilesets/lumen/lumen_terrain_01.png",
+      "sha": "4e4728a96318039fe4919ca3e9fae1cf39626342",
+      "file": "lumen_terrain_01.png"
+    },
+    {
+      "path": "assets/world/tilesets/lumen/lumen_terrain_02.png",
+      "sha": "38fd37ad60cfaef869b8befd47763bfec1558977",
+      "file": "lumen_terrain_02.png"
+    },
+    {
+      "path": "assets/world/tilesets/lumen/lumen_terrain_02_completion.png",
+      "sha": "3fb418ae3c1e22a06384c116a5cfb42bc54af3fb",
+      "file": "lumen_terrain_02_completion.png"
+    },
+    {
+      "path": "assets/world/tilesets/lumen/lumen_urban_equipment_07b.png",
+      "sha": "f5d401087649c073e33bbdb865d0a00d217f06df",
+      "file": "lumen_urban_equipment_07b.png"
+    },
+    {
+      "path": "assets/world/tilesets/lumen/lumen_urban_plants_10b.png",
+      "sha": "f14165ce6be1d88360f1e6d155edd0bb2a7aae4c",
+      "file": "lumen_urban_plants_10b.png"
+    },
+    {
+      "path": "assets/world/tilesets/lumen/lumen_urban_props_07a.png",
+      "sha": "cea44518404dd8fcd7b5ed7c0aa6ff24380a76c3",
+      "file": "lumen_urban_props_07a.png"
+    },
+    {
+      "path": "assets/world/tilesets/lumen/lumen_urban_tall_07c.png",
+      "sha": "14689122085a977c16c9c99d8c15941feb57b60b",
+      "file": "lumen_urban_tall_07c.png"
+    },
+    {
+      "path": "assets/world/tilesets/lumen/lumen_urban_trees_10c.png",
+      "sha": "eb20678fa8e4f2d5ed4a9129598f03913f1248ee",
+      "file": "lumen_urban_trees_10c.png"
+    },
+    {
+      "path": "assets/world/tileset.png",
+      "sha": "7785294f9d5d27b41313696ea9711276a8e13b73",
+      "file": "tileset.png"
+    }
+  ],
+  "npc_placements": [
+    {
+      "id": "NPC-01",
+      "world_anchor_px": [
+        592,
+        432
+      ],
+      "direction": "east",
+      "animation_pose": "talk",
+      "frame": 1,
+      "source_collision_cell_free": true
+    },
+    {
+      "id": "NPC-02",
+      "world_anchor_px": [
+        646,
+        434
+      ],
+      "direction": "west",
+      "animation_pose": "talk",
+      "frame": 1,
+      "source_collision_cell_free": true
+    },
+    {
+      "id": "NPC-03",
+      "world_anchor_px": [
+        430,
+        383
+      ],
+      "direction": "south",
+      "animation_pose": "walk",
+      "frame": 0,
+      "source_collision_cell_free": true
+    },
+    {
+      "id": "NPC-04",
+      "world_anchor_px": [
+        320,
+        454
+      ],
+      "direction": "east",
+      "animation_pose": "idle",
+      "frame": 0,
+      "source_collision_cell_free": true
+    },
+    {
+      "id": "NPC-07",
+      "world_anchor_px": [
+        895,
+        456
+      ],
+      "direction": "west",
+      "animation_pose": "walk",
+      "frame": 1,
+      "source_collision_cell_free": true
+    },
+    {
+      "id": "NPC-08",
+      "world_anchor_px": [
+        790,
+        413
+      ],
+      "direction": "west",
+      "animation_pose": "idle",
+      "frame": 0,
+      "source_collision_cell_free": true
+    }
+  ],
+  "interiors": [
+    {
+      "source": "LUM-T14/previews/demonstrations/03_mercado_native.png",
+      "sha256": "23acb88b9104db1fc642506cf4e2708a8892b5ce2d6d7e61afd11570562d4e23",
+      "placements": [
+        {
+          "id": "NPC-05",
+          "foot_anchor_px": [
+            61,
+            219
+          ],
+          "direction": "east",
+          "animation_pose": "talk",
+          "frame": 1
+        },
+        {
+          "id": "NPC-03",
+          "foot_anchor_px": [
+            134,
+            218
+          ],
+          "direction": "west",
+          "animation_pose": "talk",
+          "frame": 0
+        },
+        {
+          "id": "NPC-04",
+          "foot_anchor_px": [
+            238,
+            226
+          ],
+          "direction": "north",
+          "animation_pose": "idle",
+          "frame": 0
+        }
+      ]
+    },
+    {
+      "source": "LUM-T14/previews/demonstrations/04_eletronicos_native.png",
+      "sha256": "621f325c5520a76216e9de4344fb6808917c3c99dacd78a37c37539aea4bca4b",
+      "placements": [
+        {
+          "id": "NPC-06",
+          "foot_anchor_px": [
+            377,
+            211
+          ],
+          "direction": "west",
+          "animation_pose": "talk",
+          "frame": 1
+        },
+        {
+          "id": "NPC-02",
+          "foot_anchor_px": [
+            321,
+            221
+          ],
+          "direction": "east",
+          "animation_pose": "talk",
+          "frame": 1
+        },
+        {
+          "id": "NPC-08",
+          "foot_anchor_px": [
+            215,
+            246
+          ],
+          "direction": "north",
+          "animation_pose": "idle",
+          "frame": 0
+        }
+      ]
+    }
+  ],
+  "note": "Composições de prévia; nenhum NPC foi colocado no mapa real. O código, o cânone e o mapa original foram preservados."
+}

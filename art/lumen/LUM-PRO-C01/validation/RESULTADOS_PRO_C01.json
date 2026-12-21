@@ -1,0 +1,51 @@
+{
+  "package": "LUM-PRO-C01",
+  "version": "1.0",
+  "executed": [
+    {
+      "check": "Decodificação e formato",
+      "result": "PASS",
+      "detail": "60 PNGs RGBA verificados por verify() e load()."
+    },
+    {
+      "check": "Transparência real",
+      "result": "PASS",
+      "detail": "54 PNGs de runtime com alfa zero; alfa binário pixel art (máscaras inativas propositalmente vazias)."
+    },
+    {
+      "check": "Dimensões e recortes",
+      "result": "PASS",
+      "detail": "2 atlas (96×64, 256×32); 14 recortes pixel a pixel; 3 fachadas 128×256."
+    },
+    {
+      "check": "Animação e âncoras",
+      "result": "PASS",
+      "detail": "8 frames distintos, todos os 14 sprites têm mesma silhueta (511 pixels opacos), apoio [16,27], sem deslocamento; pico no frame 03; duração 1320 ms, reprodução única. GIF verificado."
+    },
+    {
+      "check": "Máscaras do dispositivo",
+      "result": "PASS",
+      "detail": "28 máscaras independentes + 4 atlas de máscara, recortes exatos; nenhum pixel emissivo fora dos pixels alterados sobre a base inativa; máscaras core/indicators sem sobreposição."
+    },
+    {
+      "check": "Fachada e vela",
+      "result": "PASS",
+      "detail": "Telhado (128×96) e base térrea (128×32) idênticos às camadas reais do mapa; 3 variantes com mesma silhueta. Máscara de janelas = 1016 pixels alterados; vela = 24 pixels de chama, exatos da máscara T13. Apagão/vela diferem somente na chama."
+    },
+    {
+      "check": "Proveniência",
+      "result": "PASS",
+      "detail": "7 arquivos de referência identificados no Git e 7 atlas/máscara conferidos com blob SHA-1 do repositório; plano de visão e entidade district_03 confirmados. PEM existente confirmado por inspeção das linhas 67 e 313; sem integração."
+    },
+    {
+      "check": "Metadados e aprovação",
+      "result": "PASS",
+      "detail": "5 JSON válidos; IDs, recortes, âncoras, emissores e referências cruzadas conferidos; approved/ vazia. Nenhum GID global novo."
+    }
+  ],
+  "pending": [
+    "Revisão estética final do diretor",
+    "Enquadramento cinematográfico e intensidade em execução real",
+    "Integração com Canvas/Tiled e eventos do prólogo"
+  ]
+}

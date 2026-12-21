@@ -1,0 +1,7 @@
+# BLACKOUT — LUM-T09 v1.0 — candidato
+
+Produção nativa por desenho de pixels, sem interpolação. Quatro atlas, grade de referência 32 px, margem e espaçamento zero. A/B: 32×32; C/D: 64×64. E: seis estruturas independentes. Os PNGs principais C/E são energizados quando aplicável; máscaras RGBA contêm somente pixels substituídos de emissão (alfa 0/255, RGB cor local, não intensidade física). As versões estáticas não precisam de máscara. Origem superior esquerda; coordenadas locais, caixas com extremo direito/inferior exclusivo. Âncoras, raios e bases são sugestões; colisões e renderização não implementadas. Para as estruturas elevadas, usar base e elevated desenergizados, depois emissive se ativo. Os portões são gráficos estáticos. N/S/E/W indicam portas de conexão; extremos nomeados pelo lado fechado. As tubulações podem ser decorativas; as cercas podem exigir colisão. Não rotacionar GIDs.
+
+Demonstrações usam terreno e construções reais T01/T06, equipamentos T07 e sinalização T08; não são capturas do jogo. As transições entre piso metálico e asfalto nas cenas são esquemáticas, sem auditoria de terreno. Os originais são as composições nativas, não imagens conceituais. approved/ vazia. Nenhum pacote anterior alterado.
+
+Limitações: estética e legibilidade precisam de aprovação humana; cercas verticais são representação ortogonal simplificada; conexões com equipamentos são visuais, não encaixes padronizados de portas; não há animação nem colisão. Não testado em Tiled/Canvas.

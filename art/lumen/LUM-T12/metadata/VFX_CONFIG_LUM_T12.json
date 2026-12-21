@@ -1,0 +1,49 @@
+{
+  "version": "1.0",
+  "sampling": "nearest",
+  "alpha": "straight (not premultiplied)",
+  "color_space": "sRGB PNG; lighting pipeline subject to engine",
+  "masks": {
+    "encoding": "white RGB, alpha intensity; zero edge",
+    "directional": "south, anchor [64,12]",
+    "apply": "tint once, scale nearest in world; do not use as opaque terrain"
+  },
+  "reflective": {
+    "encoding": "white RGB, alpha intensity",
+    "opacity_suggested": [
+      0.2,
+      0.62
+    ],
+    "mask_by_ground_material": true
+  },
+  "atmosphere": {
+    "suggested_instances_per_view": 8,
+    "randomize_start_time": true,
+    "maximum_opacity": 0.72,
+    "clip_to_world": true,
+    "no_collision": true
+  },
+  "environment": {
+    "ambient_rgb_multiplier_suggested": [
+      0.56,
+      0.61,
+      0.75
+    ],
+    "tint_suggested": {
+      "cyan": "#36D7DA",
+      "magenta": "#E44D9B",
+      "amber": "#DDAE44",
+      "emergency": "#C95966",
+      "petrol": "#2B4B6B"
+    },
+    "default_energy_off": "disable relevant emitters and emissive overlays",
+    "emergency": "separate power bus optional"
+  },
+  "accessibility": {
+    "local_effects_only": true,
+    "reduce_motion": "freeze or hide animated overlays",
+    "no_screen_flash": true,
+    "suggested_max_concurrent_emergency_pulses": 2
+  },
+  "integration": "experimental 008; no code/map modifications"
+}

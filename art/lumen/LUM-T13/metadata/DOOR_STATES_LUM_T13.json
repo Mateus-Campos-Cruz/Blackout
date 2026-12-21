@@ -1,0 +1,115 @@
+{
+  "version": "1.0",
+  "orientation_definition": "N/S = horizontal wall gap, E/W = vertical wall gap; facing defines leaf-side variant, explicit sprites",
+  "doors": [
+    {
+      "orientation": "N",
+      "gap_axis": "EW",
+      "passage_axis": "NS",
+      "gap_width_px": 32,
+      "gap_cell_rect_xywh_in_sprite": [
+        0,
+        32,
+        32,
+        32
+      ],
+      "graphic_anchor_px": [
+        16,
+        48
+      ],
+      "jamb_ids": [
+        "LUM-T13-B-30",
+        "LUM-T13-B-28"
+      ],
+      "jamb_order": "left,right",
+      "states": {
+        "fechada": "LUM-T13-C-00",
+        "parcialmente_aberta": "LUM-T13-C-04",
+        "aberta": "LUM-T13-C-08"
+      },
+      "constraints": "Jamb finishes at boundary of adjacent wall tile. Exactly 32 px between faces. No standalone pillar; graphic leaf stays within sprite footprint. Open leaf renders at edge; all passage/collision logic is engine responsibility."
+    },
+    {
+      "orientation": "E",
+      "gap_axis": "NS",
+      "passage_axis": "EW",
+      "gap_width_px": 32,
+      "gap_cell_rect_xywh_in_sprite": [
+        0,
+        32,
+        32,
+        32
+      ],
+      "graphic_anchor_px": [
+        16,
+        48
+      ],
+      "jamb_ids": [
+        "LUM-T13-B-27",
+        "LUM-T13-B-29"
+      ],
+      "jamb_order": "top,bottom",
+      "states": {
+        "fechada": "LUM-T13-C-01",
+        "parcialmente_aberta": "LUM-T13-C-05",
+        "aberta": "LUM-T13-C-09"
+      },
+      "constraints": "Jamb finishes at boundary of adjacent wall tile. Exactly 32 px between faces. No standalone pillar; graphic leaf stays within sprite footprint. Open leaf renders at edge; all passage/collision logic is engine responsibility."
+    },
+    {
+      "orientation": "S",
+      "gap_axis": "EW",
+      "passage_axis": "NS",
+      "gap_width_px": 32,
+      "gap_cell_rect_xywh_in_sprite": [
+        0,
+        32,
+        32,
+        32
+      ],
+      "graphic_anchor_px": [
+        16,
+        48
+      ],
+      "jamb_ids": [
+        "LUM-T13-B-30",
+        "LUM-T13-B-28"
+      ],
+      "jamb_order": "left,right",
+      "states": {
+        "fechada": "LUM-T13-C-02",
+        "parcialmente_aberta": "LUM-T13-C-06",
+        "aberta": "LUM-T13-C-10"
+      },
+      "constraints": "Jamb finishes at boundary of adjacent wall tile. Exactly 32 px between faces. No standalone pillar; graphic leaf stays within sprite footprint. Open leaf renders at edge; all passage/collision logic is engine responsibility."
+    },
+    {
+      "orientation": "W",
+      "gap_axis": "NS",
+      "passage_axis": "EW",
+      "gap_width_px": 32,
+      "gap_cell_rect_xywh_in_sprite": [
+        0,
+        32,
+        32,
+        32
+      ],
+      "graphic_anchor_px": [
+        16,
+        48
+      ],
+      "jamb_ids": [
+        "LUM-T13-B-27",
+        "LUM-T13-B-29"
+      ],
+      "jamb_order": "top,bottom",
+      "states": {
+        "fechada": "LUM-T13-C-03",
+        "parcialmente_aberta": "LUM-T13-C-07",
+        "aberta": "LUM-T13-C-11"
+      },
+      "constraints": "Jamb finishes at boundary of adjacent wall tile. Exactly 32 px between faces. No standalone pillar; graphic leaf stays within sprite footprint. Open leaf renders at edge; all passage/collision logic is engine responsibility."
+    }
+  ],
+  "animation": "none; explicit static graphic states only"
+}

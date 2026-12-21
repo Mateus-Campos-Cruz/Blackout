@@ -7,7 +7,7 @@ test('cânone registra vínculos, eventos recuperados e limites da atualização
  assert(s.includes('não define aparência'));assert(s.includes('condições que diferenciam os finais não foram alteradas'));
 });
 test('textos jogáveis atuais usam o cânone preservando o identificador e sprites técnicos',()=>{
- const game=read('game.js'),page=read('index.html');
+ const game=read('game.js'),page=read('index-legacy.html');
  for(const s of [game,page]){assert(!s.includes('Rua 19'));assert(!s.includes('RUA 19'));assert(!s.includes('MATEUS'));assert(s.includes('Rua 9'))}
  assert(game.includes('REGISTRO 19-A'));assert(game.includes("spriteKey('mateus'"));assert(game.includes('OFICINA 9'));
 });

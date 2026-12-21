@@ -1,0 +1,225 @@
+{
+  "version": "1.0",
+  "status": "passed",
+  "families": {
+    "A": {
+      "dimensions": [
+        128,
+        128
+      ],
+      "grid": [
+        4,
+        4
+      ],
+      "cell_px": [
+        32,
+        32
+      ],
+      "resources": 16,
+      "exact_rgba_crops": 16,
+      "alpha": "opaque intentional floors",
+      "preview_factor_nearest": 4
+    },
+    "B": {
+      "dimensions": [
+        256,
+        128
+      ],
+      "grid": [
+        8,
+        4
+      ],
+      "cell_px": [
+        32,
+        32
+      ],
+      "resources": 32,
+      "exact_rgba_crops": 32,
+      "alpha": "binary with transparent pixels",
+      "preview_factor_nearest": 4
+    },
+    "C": {
+      "dimensions": [
+        128,
+        192
+      ],
+      "grid": [
+        4,
+        3
+      ],
+      "cell_px": [
+        32,
+        64
+      ],
+      "resources": 12,
+      "exact_rgba_crops": 12,
+      "alpha": "binary with transparent pixels",
+      "preview_factor_nearest": 4
+    },
+    "D": {
+      "dimensions": [
+        256,
+        256
+      ],
+      "grid": [
+        4,
+        4
+      ],
+      "cell_px": [
+        64,
+        64
+      ],
+      "resources": 16,
+      "exact_rgba_crops": 16,
+      "alpha": "binary with transparent pixels",
+      "preview_factor_nearest": 3
+    },
+    "E": {
+      "dimensions": [
+        256,
+        256
+      ],
+      "grid": [
+        4,
+        4
+      ],
+      "cell_px": [
+        64,
+        64
+      ],
+      "resources": 16,
+      "exact_rgba_crops": 16,
+      "alpha": "binary with transparent pixels",
+      "preview_factor_nearest": 3
+    },
+    "F": {
+      "dimensions": [
+        192,
+        128
+      ],
+      "grid": [
+        6,
+        4
+      ],
+      "cell_px": [
+        32,
+        32
+      ],
+      "resources": 24,
+      "exact_rgba_crops": 24,
+      "alpha": "binary with transparent pixels",
+      "preview_factor_nearest": 4
+    },
+    "G": {
+      "dimensions": [
+        128,
+        128
+      ],
+      "grid": [
+        4,
+        4
+      ],
+      "cell_px": [
+        32,
+        32
+      ],
+      "resources": 16,
+      "exact_rgba_crops": 16,
+      "alpha": "binary with transparent pixels",
+      "preview_factor_nearest": 4
+    }
+  },
+  "tests_executed": [
+    "PNG integrity, seven atlases, 132 exact RGBA crops, binary alpha, dimensions, bounds, anchors, occupancy, no clipping D/E/F/G, master equality, nearest previews",
+    "16 floors opposite-edge exact and 3x3 reconstruction",
+    "32 walls cardinal edge compatibility and 4 door interfaces",
+    "12 unique doors matched to 4×3 alignment test; closed width 32 and open clears central section",
+    "6 wall graphs (5 demos + network), all object extents and door adjacency",
+    "15 exact source masks and 2 exact state-delta pairs; blank non-emissive cells",
+    "JSON parsing, 132 anchor/hint records, empty approved directory",
+    "Reference ZIP SHA-256 and exact historical visible RGB compatibility"
+  ],
+  "warnings": [
+    "Floors are intentionally opaque; transparent conventional sprites use binary alpha. Distinct material boundaries are intentional, not guaranteed to blend. Repeated damaged tile repeats the same crack.",
+    "Door states are graphics only; actual passability depends on game state and collision logic. Jamb ends at own cell edge.",
+    "Box E-11 front/back depth split recommendation, not engine implementation. Ceiling fixtures hidden visually in roof cutaway; emitter still evaluated.",
+    "Offline lighting is a demonstration using metadata and analytical falloff; no Tiled/Canvas test performed."
+  ],
+  "pending": [
+    "Aprovação artística",
+    "Importação no Tiled/Canvas, ordem de profundidade com personagem, colisões definitivas, passabilidade física",
+    "Validação do sistema de múltiplos mapas, luz 008, estados e desempenho"
+  ],
+  "pngs_verified": 194,
+  "floor_repeat": {
+    "tiles": 16,
+    "opposite_edge_pairs": 32,
+    "repeated_3x3_preview_exact": true
+  },
+  "wall_compatibility": {
+    "tiles": 32,
+    "connected_edge_pairwise_checks": 481,
+    "door_interfaces": 4,
+    "door_gap_width_px": 32,
+    "door_states": 12,
+    "door_test_exact": true
+  },
+  "composition_graphs": [
+    {
+      "scene": "01_sala_residencial",
+      "wall_tiles": 37,
+      "door_slots": 1,
+      "sprites": 22,
+      "graph_passed": true
+    },
+    {
+      "scene": "02_quarto",
+      "wall_tiles": 37,
+      "door_slots": 1,
+      "sprites": 21,
+      "graph_passed": true
+    },
+    {
+      "scene": "03_cozinha",
+      "wall_tiles": 37,
+      "door_slots": 1,
+      "sprites": 22,
+      "graph_passed": true
+    },
+    {
+      "scene": "04_banheiro_corredor",
+      "wall_tiles": 43,
+      "door_slots": 2,
+      "sprites": 16,
+      "graph_passed": true
+    },
+    {
+      "scene": "05_residencia_completa",
+      "wall_tiles": 108,
+      "door_slots": 6,
+      "sprites": 72,
+      "graph_passed": true
+    },
+    {
+      "scene": "teste_rede_paredes",
+      "wall_tiles": 73,
+      "door_slots": 5,
+      "sprites": 0,
+      "graph_passed": true
+    }
+  ],
+  "emissive": {
+    "individual_exact": 15,
+    "F": 2,
+    "G": 13,
+    "full_state_delta_pairs": 2,
+    "mask_atlases": 2
+  },
+  "nearest_scene_test_previews": 9,
+  "palette": {
+    "prior_visible_rgb_count": 213,
+    "T13_visible_rgb_count": 37,
+    "all_colors_in_prior_palette": true,
+    "reference_archives_sha256_verified": 13
+  }
+}

@@ -1,0 +1,3774 @@
+{
+  "coordinate_system": "local pixel anchors; world y-sort only for floor-supported sprites; surface props inherit parent",
+  "passes": [
+    "floor",
+    "wall_grid",
+    "world_y_sorted/door_y_sorted",
+    "surface_overlay (inherit parent)",
+    "wall_mounted",
+    "ceiling_overlay",
+    "dynamic light buffer (separate)"
+  ],
+  "anchors": [
+    {
+      "id": "LUM-T13-A-00",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "visual_size_px": [
+        32,
+        32
+      ],
+      "category": "ground",
+      "support_rect_xywh": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "mount": "floor",
+      "sort_policy": "separate_pass_or_inherit_parent",
+      "upper_pixels_can_occlude": false,
+      "split_required": false,
+      "suggested_split_local_y": null,
+      "notes": "Âncora no piso ou na superfície-pai. Colisão não definida."
+    },
+    {
+      "id": "LUM-T13-A-01",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "visual_size_px": [
+        32,
+        32
+      ],
+      "category": "ground",
+      "support_rect_xywh": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "mount": "floor",
+      "sort_policy": "separate_pass_or_inherit_parent",
+      "upper_pixels_can_occlude": false,
+      "split_required": false,
+      "suggested_split_local_y": null,
+      "notes": "Âncora no piso ou na superfície-pai. Colisão não definida."
+    },
+    {
+      "id": "LUM-T13-A-02",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "visual_size_px": [
+        32,
+        32
+      ],
+      "category": "ground",
+      "support_rect_xywh": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "mount": "floor",
+      "sort_policy": "separate_pass_or_inherit_parent",
+      "upper_pixels_can_occlude": false,
+      "split_required": false,
+      "suggested_split_local_y": null,
+      "notes": "Âncora no piso ou na superfície-pai. Colisão não definida."
+    },
+    {
+      "id": "LUM-T13-A-03",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "visual_size_px": [
+        32,
+        32
+      ],
+      "category": "ground",
+      "support_rect_xywh": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "mount": "floor",
+      "sort_policy": "separate_pass_or_inherit_parent",
+      "upper_pixels_can_occlude": false,
+      "split_required": false,
+      "suggested_split_local_y": null,
+      "notes": "Âncora no piso ou na superfície-pai. Colisão não definida."
+    },
+    {
+      "id": "LUM-T13-A-04",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "visual_size_px": [
+        32,
+        32
+      ],
+      "category": "ground",
+      "support_rect_xywh": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "mount": "floor",
+      "sort_policy": "separate_pass_or_inherit_parent",
+      "upper_pixels_can_occlude": false,
+      "split_required": false,
+      "suggested_split_local_y": null,
+      "notes": "Âncora no piso ou na superfície-pai. Colisão não definida."
+    },
+    {
+      "id": "LUM-T13-A-05",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "visual_size_px": [
+        32,
+        32
+      ],
+      "category": "ground",
+      "support_rect_xywh": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "mount": "floor",
+      "sort_policy": "separate_pass_or_inherit_parent",
+      "upper_pixels_can_occlude": false,
+      "split_required": false,
+      "suggested_split_local_y": null,
+      "notes": "Âncora no piso ou na superfície-pai. Colisão não definida."
+    },
+    {
+      "id": "LUM-T13-A-06",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "visual_size_px": [
+        32,
+        32
+      ],
+      "category": "ground",
+      "support_rect_xywh": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "mount": "floor",
+      "sort_policy": "separate_pass_or_inherit_parent",
+      "upper_pixels_can_occlude": false,
+      "split_required": false,
+      "suggested_split_local_y": null,
+      "notes": "Âncora no piso ou na superfície-pai. Colisão não definida."
+    },
+    {
+      "id": "LUM-T13-A-07",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "visual_size_px": [
+        32,
+        32
+      ],
+      "category": "ground",
+      "support_rect_xywh": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "mount": "floor",
+      "sort_policy": "separate_pass_or_inherit_parent",
+      "upper_pixels_can_occlude": false,
+      "split_required": false,
+      "suggested_split_local_y": null,
+      "notes": "Âncora no piso ou na superfície-pai. Colisão não definida."
+    },
+    {
+      "id": "LUM-T13-A-08",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "visual_size_px": [
+        32,
+        32
+      ],
+      "category": "ground",
+      "support_rect_xywh": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "mount": "floor",
+      "sort_policy": "separate_pass_or_inherit_parent",
+      "upper_pixels_can_occlude": false,
+      "split_required": false,
+      "suggested_split_local_y": null,
+      "notes": "Âncora no piso ou na superfície-pai. Colisão não definida."
+    },
+    {
+      "id": "LUM-T13-A-09",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "visual_size_px": [
+        32,
+        32
+      ],
+      "category": "ground",
+      "support_rect_xywh": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "mount": "floor",
+      "sort_policy": "separate_pass_or_inherit_parent",
+      "upper_pixels_can_occlude": false,
+      "split_required": false,
+      "suggested_split_local_y": null,
+      "notes": "Âncora no piso ou na superfície-pai. Colisão não definida."
+    },
+    {
+      "id": "LUM-T13-A-10",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "visual_size_px": [
+        32,
+        32
+      ],
+      "category": "ground",
+      "support_rect_xywh": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "mount": "floor",
+      "sort_policy": "separate_pass_or_inherit_parent",
+      "upper_pixels_can_occlude": false,
+      "split_required": false,
+      "suggested_split_local_y": null,
+      "notes": "Âncora no piso ou na superfície-pai. Colisão não definida."
+    },
+    {
+      "id": "LUM-T13-A-11",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "visual_size_px": [
+        32,
+        32
+      ],
+      "category": "ground",
+      "support_rect_xywh": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "mount": "floor",
+      "sort_policy": "separate_pass_or_inherit_parent",
+      "upper_pixels_can_occlude": false,
+      "split_required": false,
+      "suggested_split_local_y": null,
+      "notes": "Âncora no piso ou na superfície-pai. Colisão não definida."
+    },
+    {
+      "id": "LUM-T13-A-12",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "visual_size_px": [
+        32,
+        32
+      ],
+      "category": "ground",
+      "support_rect_xywh": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "mount": "floor",
+      "sort_policy": "separate_pass_or_inherit_parent",
+      "upper_pixels_can_occlude": false,
+      "split_required": false,
+      "suggested_split_local_y": null,
+      "notes": "Âncora no piso ou na superfície-pai. Colisão não definida."
+    },
+    {
+      "id": "LUM-T13-A-13",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "visual_size_px": [
+        32,
+        32
+      ],
+      "category": "ground",
+      "support_rect_xywh": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "mount": "floor",
+      "sort_policy": "separate_pass_or_inherit_parent",
+      "upper_pixels_can_occlude": false,
+      "split_required": false,
+      "suggested_split_local_y": null,
+      "notes": "Âncora no piso ou na superfície-pai. Colisão não definida."
+    },
+    {
+      "id": "LUM-T13-A-14",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "visual_size_px": [
+        32,
+        32
+      ],
+      "category": "ground",
+      "support_rect_xywh": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "mount": "floor",
+      "sort_policy": "separate_pass_or_inherit_parent",
+      "upper_pixels_can_occlude": false,
+      "split_required": false,
+      "suggested_split_local_y": null,
+      "notes": "Âncora no piso ou na superfície-pai. Colisão não definida."
+    },
+    {
+      "id": "LUM-T13-A-15",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "visual_size_px": [
+        32,
+        32
+      ],
+      "category": "ground",
+      "support_rect_xywh": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "mount": "floor",
+      "sort_policy": "separate_pass_or_inherit_parent",
+      "upper_pixels_can_occlude": false,
+      "split_required": false,
+      "suggested_split_local_y": null,
+      "notes": "Âncora no piso ou na superfície-pai. Colisão não definida."
+    },
+    {
+      "id": "LUM-T13-B-00",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        0,
+        8,
+        32,
+        24
+      ],
+      "visual_size_px": [
+        32,
+        16
+      ],
+      "category": "wall_grid",
+      "support_rect_xywh": [
+        8,
+        8,
+        16,
+        16
+      ],
+      "mount": "floor",
+      "sort_policy": "separate_pass_or_inherit_parent",
+      "upper_pixels_can_occlude": true,
+      "split_required": false,
+      "suggested_split_local_y": null,
+      "notes": "Objetos altos: ordenar pelo ponto de apoio; não rasterizar sombra sobre piso. Componentes de teto/parede ficam em passe próprio."
+    },
+    {
+      "id": "LUM-T13-B-01",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        0,
+        8,
+        32,
+        24
+      ],
+      "visual_size_px": [
+        32,
+        16
+      ],
+      "category": "wall_grid",
+      "support_rect_xywh": [
+        8,
+        8,
+        16,
+        16
+      ],
+      "mount": "floor",
+      "sort_policy": "separate_pass_or_inherit_parent",
+      "upper_pixels_can_occlude": true,
+      "split_required": false,
+      "suggested_split_local_y": null,
+      "notes": "Objetos altos: ordenar pelo ponto de apoio; não rasterizar sombra sobre piso. Componentes de teto/parede ficam em passe próprio."
+    },
+    {
+      "id": "LUM-T13-B-02",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        8,
+        0,
+        24,
+        32
+      ],
+      "visual_size_px": [
+        16,
+        32
+      ],
+      "category": "wall_grid",
+      "support_rect_xywh": [
+        8,
+        8,
+        16,
+        16
+      ],
+      "mount": "floor",
+      "sort_policy": "separate_pass_or_inherit_parent",
+      "upper_pixels_can_occlude": true,
+      "split_required": false,
+      "suggested_split_local_y": null,
+      "notes": "Objetos altos: ordenar pelo ponto de apoio; não rasterizar sombra sobre piso. Componentes de teto/parede ficam em passe próprio."
+    },
+    {
+      "id": "LUM-T13-B-03",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        8,
+        0,
+        24,
+        32
+      ],
+      "visual_size_px": [
+        16,
+        32
+      ],
+      "category": "wall_grid",
+      "support_rect_xywh": [
+        8,
+        8,
+        16,
+        16
+      ],
+      "mount": "floor",
+      "sort_policy": "separate_pass_or_inherit_parent",
+      "upper_pixels_can_occlude": true,
+      "split_required": false,
+      "suggested_split_local_y": null,
+      "notes": "Objetos altos: ordenar pelo ponto de apoio; não rasterizar sombra sobre piso. Componentes de teto/parede ficam em passe próprio."
+    },
+    {
+      "id": "LUM-T13-B-04",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        8,
+        0,
+        32,
+        24
+      ],
+      "visual_size_px": [
+        24,
+        24
+      ],
+      "category": "wall_grid",
+      "support_rect_xywh": [
+        8,
+        8,
+        16,
+        16
+      ],
+      "mount": "floor",
+      "sort_policy": "separate_pass_or_inherit_parent",
+      "upper_pixels_can_occlude": true,
+      "split_required": false,
+      "suggested_split_local_y": null,
+      "notes": "Objetos altos: ordenar pelo ponto de apoio; não rasterizar sombra sobre piso. Componentes de teto/parede ficam em passe próprio."
+    },
+    {
+      "id": "LUM-T13-B-05",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        8,
+        8,
+        32,
+        32
+      ],
+      "visual_size_px": [
+        24,
+        24
+      ],
+      "category": "wall_grid",
+      "support_rect_xywh": [
+        8,
+        8,
+        16,
+        16
+      ],
+      "mount": "floor",
+      "sort_policy": "separate_pass_or_inherit_parent",
+      "upper_pixels_can_occlude": true,
+      "split_required": false,
+      "suggested_split_local_y": null,
+      "notes": "Objetos altos: ordenar pelo ponto de apoio; não rasterizar sombra sobre piso. Componentes de teto/parede ficam em passe próprio."
+    },
+    {
+      "id": "LUM-T13-B-06",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        0,
+        8,
+        24,
+        32
+      ],
+      "visual_size_px": [
+        24,
+        24
+      ],
+      "category": "wall_grid",
+      "support_rect_xywh": [
+        8,
+        8,
+        16,
+        16
+      ],
+      "mount": "floor",
+      "sort_policy": "separate_pass_or_inherit_parent",
+      "upper_pixels_can_occlude": true,
+      "split_required": false,
+      "suggested_split_local_y": null,
+      "notes": "Objetos altos: ordenar pelo ponto de apoio; não rasterizar sombra sobre piso. Componentes de teto/parede ficam em passe próprio."
+    },
+    {
+      "id": "LUM-T13-B-07",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        0,
+        0,
+        24,
+        24
+      ],
+      "visual_size_px": [
+        24,
+        24
+      ],
+      "category": "wall_grid",
+      "support_rect_xywh": [
+        8,
+        8,
+        16,
+        16
+      ],
+      "mount": "floor",
+      "sort_policy": "separate_pass_or_inherit_parent",
+      "upper_pixels_can_occlude": true,
+      "split_required": false,
+      "suggested_split_local_y": null,
+      "notes": "Objetos altos: ordenar pelo ponto de apoio; não rasterizar sombra sobre piso. Componentes de teto/parede ficam em passe próprio."
+    },
+    {
+      "id": "LUM-T13-B-08",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        8,
+        0,
+        32,
+        24
+      ],
+      "visual_size_px": [
+        24,
+        24
+      ],
+      "category": "wall_grid",
+      "support_rect_xywh": [
+        8,
+        8,
+        16,
+        16
+      ],
+      "mount": "floor",
+      "sort_policy": "separate_pass_or_inherit_parent",
+      "upper_pixels_can_occlude": true,
+      "split_required": false,
+      "suggested_split_local_y": null,
+      "notes": "Objetos altos: ordenar pelo ponto de apoio; não rasterizar sombra sobre piso. Componentes de teto/parede ficam em passe próprio."
+    },
+    {
+      "id": "LUM-T13-B-09",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        8,
+        8,
+        32,
+        32
+      ],
+      "visual_size_px": [
+        24,
+        24
+      ],
+      "category": "wall_grid",
+      "support_rect_xywh": [
+        8,
+        8,
+        16,
+        16
+      ],
+      "mount": "floor",
+      "sort_policy": "separate_pass_or_inherit_parent",
+      "upper_pixels_can_occlude": true,
+      "split_required": false,
+      "suggested_split_local_y": null,
+      "notes": "Objetos altos: ordenar pelo ponto de apoio; não rasterizar sombra sobre piso. Componentes de teto/parede ficam em passe próprio."
+    },
+    {
+      "id": "LUM-T13-B-10",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        0,
+        8,
+        24,
+        32
+      ],
+      "visual_size_px": [
+        24,
+        24
+      ],
+      "category": "wall_grid",
+      "support_rect_xywh": [
+        8,
+        8,
+        16,
+        16
+      ],
+      "mount": "floor",
+      "sort_policy": "separate_pass_or_inherit_parent",
+      "upper_pixels_can_occlude": true,
+      "split_required": false,
+      "suggested_split_local_y": null,
+      "notes": "Objetos altos: ordenar pelo ponto de apoio; não rasterizar sombra sobre piso. Componentes de teto/parede ficam em passe próprio."
+    },
+    {
+      "id": "LUM-T13-B-11",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        0,
+        0,
+        24,
+        24
+      ],
+      "visual_size_px": [
+        24,
+        24
+      ],
+      "category": "wall_grid",
+      "support_rect_xywh": [
+        8,
+        8,
+        16,
+        16
+      ],
+      "mount": "floor",
+      "sort_policy": "separate_pass_or_inherit_parent",
+      "upper_pixels_can_occlude": true,
+      "split_required": false,
+      "suggested_split_local_y": null,
+      "notes": "Objetos altos: ordenar pelo ponto de apoio; não rasterizar sombra sobre piso. Componentes de teto/parede ficam em passe próprio."
+    },
+    {
+      "id": "LUM-T13-B-12",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        8,
+        0,
+        24,
+        24
+      ],
+      "visual_size_px": [
+        16,
+        24
+      ],
+      "category": "wall_grid",
+      "support_rect_xywh": [
+        8,
+        8,
+        16,
+        16
+      ],
+      "mount": "floor",
+      "sort_policy": "separate_pass_or_inherit_parent",
+      "upper_pixels_can_occlude": true,
+      "split_required": false,
+      "suggested_split_local_y": null,
+      "notes": "Objetos altos: ordenar pelo ponto de apoio; não rasterizar sombra sobre piso. Componentes de teto/parede ficam em passe próprio."
+    },
+    {
+      "id": "LUM-T13-B-13",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        8,
+        8,
+        32,
+        24
+      ],
+      "visual_size_px": [
+        24,
+        16
+      ],
+      "category": "wall_grid",
+      "support_rect_xywh": [
+        8,
+        8,
+        16,
+        16
+      ],
+      "mount": "floor",
+      "sort_policy": "separate_pass_or_inherit_parent",
+      "upper_pixels_can_occlude": true,
+      "split_required": false,
+      "suggested_split_local_y": null,
+      "notes": "Objetos altos: ordenar pelo ponto de apoio; não rasterizar sombra sobre piso. Componentes de teto/parede ficam em passe próprio."
+    },
+    {
+      "id": "LUM-T13-B-14",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        8,
+        8,
+        24,
+        32
+      ],
+      "visual_size_px": [
+        16,
+        24
+      ],
+      "category": "wall_grid",
+      "support_rect_xywh": [
+        8,
+        8,
+        16,
+        16
+      ],
+      "mount": "floor",
+      "sort_policy": "separate_pass_or_inherit_parent",
+      "upper_pixels_can_occlude": true,
+      "split_required": false,
+      "suggested_split_local_y": null,
+      "notes": "Objetos altos: ordenar pelo ponto de apoio; não rasterizar sombra sobre piso. Componentes de teto/parede ficam em passe próprio."
+    },
+    {
+      "id": "LUM-T13-B-15",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        0,
+        8,
+        24,
+        24
+      ],
+      "visual_size_px": [
+        24,
+        16
+      ],
+      "category": "wall_grid",
+      "support_rect_xywh": [
+        8,
+        8,
+        16,
+        16
+      ],
+      "mount": "floor",
+      "sort_policy": "separate_pass_or_inherit_parent",
+      "upper_pixels_can_occlude": true,
+      "split_required": false,
+      "suggested_split_local_y": null,
+      "notes": "Objetos altos: ordenar pelo ponto de apoio; não rasterizar sombra sobre piso. Componentes de teto/parede ficam em passe próprio."
+    },
+    {
+      "id": "LUM-T13-B-16",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        8,
+        0,
+        32,
+        32
+      ],
+      "visual_size_px": [
+        24,
+        32
+      ],
+      "category": "wall_grid",
+      "support_rect_xywh": [
+        8,
+        8,
+        16,
+        16
+      ],
+      "mount": "floor",
+      "sort_policy": "separate_pass_or_inherit_parent",
+      "upper_pixels_can_occlude": true,
+      "split_required": false,
+      "suggested_split_local_y": null,
+      "notes": "Objetos altos: ordenar pelo ponto de apoio; não rasterizar sombra sobre piso. Componentes de teto/parede ficam em passe próprio."
+    },
+    {
+      "id": "LUM-T13-B-17",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        0,
+        8,
+        32,
+        32
+      ],
+      "visual_size_px": [
+        32,
+        24
+      ],
+      "category": "wall_grid",
+      "support_rect_xywh": [
+        8,
+        8,
+        16,
+        16
+      ],
+      "mount": "floor",
+      "sort_policy": "separate_pass_or_inherit_parent",
+      "upper_pixels_can_occlude": true,
+      "split_required": false,
+      "suggested_split_local_y": null,
+      "notes": "Objetos altos: ordenar pelo ponto de apoio; não rasterizar sombra sobre piso. Componentes de teto/parede ficam em passe próprio."
+    },
+    {
+      "id": "LUM-T13-B-18",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        0,
+        0,
+        24,
+        32
+      ],
+      "visual_size_px": [
+        24,
+        32
+      ],
+      "category": "wall_grid",
+      "support_rect_xywh": [
+        8,
+        8,
+        16,
+        16
+      ],
+      "mount": "floor",
+      "sort_policy": "separate_pass_or_inherit_parent",
+      "upper_pixels_can_occlude": true,
+      "split_required": false,
+      "suggested_split_local_y": null,
+      "notes": "Objetos altos: ordenar pelo ponto de apoio; não rasterizar sombra sobre piso. Componentes de teto/parede ficam em passe próprio."
+    },
+    {
+      "id": "LUM-T13-B-19",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        0,
+        0,
+        32,
+        24
+      ],
+      "visual_size_px": [
+        32,
+        24
+      ],
+      "category": "wall_grid",
+      "support_rect_xywh": [
+        8,
+        8,
+        16,
+        16
+      ],
+      "mount": "floor",
+      "sort_policy": "separate_pass_or_inherit_parent",
+      "upper_pixels_can_occlude": true,
+      "split_required": false,
+      "suggested_split_local_y": null,
+      "notes": "Objetos altos: ordenar pelo ponto de apoio; não rasterizar sombra sobre piso. Componentes de teto/parede ficam em passe próprio."
+    },
+    {
+      "id": "LUM-T13-B-20",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "visual_size_px": [
+        32,
+        32
+      ],
+      "category": "wall_grid",
+      "support_rect_xywh": [
+        8,
+        8,
+        16,
+        16
+      ],
+      "mount": "floor",
+      "sort_policy": "separate_pass_or_inherit_parent",
+      "upper_pixels_can_occlude": true,
+      "split_required": false,
+      "suggested_split_local_y": null,
+      "notes": "Objetos altos: ordenar pelo ponto de apoio; não rasterizar sombra sobre piso. Componentes de teto/parede ficam em passe próprio."
+    },
+    {
+      "id": "LUM-T13-B-21",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        0,
+        8,
+        32,
+        24
+      ],
+      "visual_size_px": [
+        32,
+        16
+      ],
+      "category": "wall_grid",
+      "support_rect_xywh": [
+        8,
+        8,
+        16,
+        16
+      ],
+      "mount": "floor",
+      "sort_policy": "separate_pass_or_inherit_parent",
+      "upper_pixels_can_occlude": true,
+      "split_required": false,
+      "suggested_split_local_y": null,
+      "notes": "Objetos altos: ordenar pelo ponto de apoio; não rasterizar sombra sobre piso. Componentes de teto/parede ficam em passe próprio."
+    },
+    {
+      "id": "LUM-T13-B-22",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        8,
+        0,
+        24,
+        32
+      ],
+      "visual_size_px": [
+        16,
+        32
+      ],
+      "category": "wall_grid",
+      "support_rect_xywh": [
+        8,
+        8,
+        16,
+        16
+      ],
+      "mount": "floor",
+      "sort_policy": "separate_pass_or_inherit_parent",
+      "upper_pixels_can_occlude": true,
+      "split_required": false,
+      "suggested_split_local_y": null,
+      "notes": "Objetos altos: ordenar pelo ponto de apoio; não rasterizar sombra sobre piso. Componentes de teto/parede ficam em passe próprio."
+    },
+    {
+      "id": "LUM-T13-B-23",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        0,
+        8,
+        32,
+        24
+      ],
+      "visual_size_px": [
+        32,
+        16
+      ],
+      "category": "wall_grid",
+      "support_rect_xywh": [
+        8,
+        8,
+        16,
+        16
+      ],
+      "mount": "floor",
+      "sort_policy": "separate_pass_or_inherit_parent",
+      "upper_pixels_can_occlude": true,
+      "split_required": false,
+      "suggested_split_local_y": null,
+      "notes": "Objetos altos: ordenar pelo ponto de apoio; não rasterizar sombra sobre piso. Componentes de teto/parede ficam em passe próprio."
+    },
+    {
+      "id": "LUM-T13-B-24",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        8,
+        0,
+        24,
+        32
+      ],
+      "visual_size_px": [
+        16,
+        32
+      ],
+      "category": "wall_grid",
+      "support_rect_xywh": [
+        8,
+        8,
+        16,
+        16
+      ],
+      "mount": "floor",
+      "sort_policy": "separate_pass_or_inherit_parent",
+      "upper_pixels_can_occlude": true,
+      "split_required": false,
+      "suggested_split_local_y": null,
+      "notes": "Objetos altos: ordenar pelo ponto de apoio; não rasterizar sombra sobre piso. Componentes de teto/parede ficam em passe próprio."
+    },
+    {
+      "id": "LUM-T13-B-25",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        0,
+        8,
+        32,
+        24
+      ],
+      "visual_size_px": [
+        32,
+        16
+      ],
+      "category": "wall_grid",
+      "support_rect_xywh": [
+        8,
+        8,
+        16,
+        16
+      ],
+      "mount": "floor",
+      "sort_policy": "separate_pass_or_inherit_parent",
+      "upper_pixels_can_occlude": true,
+      "split_required": false,
+      "suggested_split_local_y": null,
+      "notes": "Objetos altos: ordenar pelo ponto de apoio; não rasterizar sombra sobre piso. Componentes de teto/parede ficam em passe próprio."
+    },
+    {
+      "id": "LUM-T13-B-26",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        0,
+        8,
+        32,
+        24
+      ],
+      "visual_size_px": [
+        32,
+        16
+      ],
+      "category": "wall_grid",
+      "support_rect_xywh": [
+        8,
+        8,
+        16,
+        16
+      ],
+      "mount": "floor",
+      "sort_policy": "separate_pass_or_inherit_parent",
+      "upper_pixels_can_occlude": true,
+      "split_required": false,
+      "suggested_split_local_y": null,
+      "notes": "Objetos altos: ordenar pelo ponto de apoio; não rasterizar sombra sobre piso. Componentes de teto/parede ficam em passe próprio."
+    },
+    {
+      "id": "LUM-T13-B-27",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        8,
+        0,
+        24,
+        32
+      ],
+      "visual_size_px": [
+        16,
+        32
+      ],
+      "category": "wall_grid",
+      "support_rect_xywh": [
+        8,
+        8,
+        16,
+        16
+      ],
+      "mount": "floor",
+      "sort_policy": "separate_pass_or_inherit_parent",
+      "upper_pixels_can_occlude": true,
+      "split_required": false,
+      "suggested_split_local_y": null,
+      "notes": "Objetos altos: ordenar pelo ponto de apoio; não rasterizar sombra sobre piso. Componentes de teto/parede ficam em passe próprio."
+    },
+    {
+      "id": "LUM-T13-B-28",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        0,
+        8,
+        32,
+        24
+      ],
+      "visual_size_px": [
+        32,
+        16
+      ],
+      "category": "wall_grid",
+      "support_rect_xywh": [
+        8,
+        8,
+        16,
+        16
+      ],
+      "mount": "floor",
+      "sort_policy": "separate_pass_or_inherit_parent",
+      "upper_pixels_can_occlude": true,
+      "split_required": false,
+      "suggested_split_local_y": null,
+      "notes": "Objetos altos: ordenar pelo ponto de apoio; não rasterizar sombra sobre piso. Componentes de teto/parede ficam em passe próprio."
+    },
+    {
+      "id": "LUM-T13-B-29",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        8,
+        0,
+        24,
+        32
+      ],
+      "visual_size_px": [
+        16,
+        32
+      ],
+      "category": "wall_grid",
+      "support_rect_xywh": [
+        8,
+        8,
+        16,
+        16
+      ],
+      "mount": "floor",
+      "sort_policy": "separate_pass_or_inherit_parent",
+      "upper_pixels_can_occlude": true,
+      "split_required": false,
+      "suggested_split_local_y": null,
+      "notes": "Objetos altos: ordenar pelo ponto de apoio; não rasterizar sombra sobre piso. Componentes de teto/parede ficam em passe próprio."
+    },
+    {
+      "id": "LUM-T13-B-30",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        0,
+        8,
+        32,
+        24
+      ],
+      "visual_size_px": [
+        32,
+        16
+      ],
+      "category": "wall_grid",
+      "support_rect_xywh": [
+        8,
+        8,
+        16,
+        16
+      ],
+      "mount": "floor",
+      "sort_policy": "separate_pass_or_inherit_parent",
+      "upper_pixels_can_occlude": true,
+      "split_required": false,
+      "suggested_split_local_y": null,
+      "notes": "Objetos altos: ordenar pelo ponto de apoio; não rasterizar sombra sobre piso. Componentes de teto/parede ficam em passe próprio."
+    },
+    {
+      "id": "LUM-T13-B-31",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        8,
+        0,
+        24,
+        32
+      ],
+      "visual_size_px": [
+        16,
+        32
+      ],
+      "category": "wall_grid",
+      "support_rect_xywh": [
+        8,
+        8,
+        16,
+        16
+      ],
+      "mount": "floor",
+      "sort_policy": "separate_pass_or_inherit_parent",
+      "upper_pixels_can_occlude": true,
+      "split_required": false,
+      "suggested_split_local_y": null,
+      "notes": "Objetos altos: ordenar pelo ponto de apoio; não rasterizar sombra sobre piso. Componentes de teto/parede ficam em passe próprio."
+    },
+    {
+      "id": "LUM-T13-C-00",
+      "anchor_px": [
+        16,
+        48
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        0,
+        26,
+        32,
+        56
+      ],
+      "visual_size_px": [
+        32,
+        30
+      ],
+      "category": "door_y_sorted",
+      "support_rect_xywh": [
+        0,
+        32,
+        32,
+        32
+      ],
+      "mount": "floor",
+      "sort_policy": "sort_by_anchor_world_y",
+      "upper_pixels_can_occlude": true,
+      "split_required": false,
+      "suggested_split_local_y": null,
+      "notes": "Objetos altos: ordenar pelo ponto de apoio; não rasterizar sombra sobre piso. Componentes de teto/parede ficam em passe próprio."
+    },
+    {
+      "id": "LUM-T13-C-01",
+      "anchor_px": [
+        16,
+        48
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        8,
+        32,
+        24,
+        64
+      ],
+      "visual_size_px": [
+        16,
+        32
+      ],
+      "category": "door_y_sorted",
+      "support_rect_xywh": [
+        0,
+        32,
+        32,
+        32
+      ],
+      "mount": "floor",
+      "sort_policy": "sort_by_anchor_world_y",
+      "upper_pixels_can_occlude": true,
+      "split_required": false,
+      "suggested_split_local_y": null,
+      "notes": "Objetos altos: ordenar pelo ponto de apoio; não rasterizar sombra sobre piso. Componentes de teto/parede ficam em passe próprio."
+    },
+    {
+      "id": "LUM-T13-C-02",
+      "anchor_px": [
+        16,
+        48
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        0,
+        26,
+        32,
+        56
+      ],
+      "visual_size_px": [
+        32,
+        30
+      ],
+      "category": "door_y_sorted",
+      "support_rect_xywh": [
+        0,
+        32,
+        32,
+        32
+      ],
+      "mount": "floor",
+      "sort_policy": "sort_by_anchor_world_y",
+      "upper_pixels_can_occlude": true,
+      "split_required": false,
+      "suggested_split_local_y": null,
+      "notes": "Objetos altos: ordenar pelo ponto de apoio; não rasterizar sombra sobre piso. Componentes de teto/parede ficam em passe próprio."
+    },
+    {
+      "id": "LUM-T13-C-03",
+      "anchor_px": [
+        16,
+        48
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        8,
+        32,
+        24,
+        64
+      ],
+      "visual_size_px": [
+        16,
+        32
+      ],
+      "category": "door_y_sorted",
+      "support_rect_xywh": [
+        0,
+        32,
+        32,
+        32
+      ],
+      "mount": "floor",
+      "sort_policy": "sort_by_anchor_world_y",
+      "upper_pixels_can_occlude": true,
+      "split_required": false,
+      "suggested_split_local_y": null,
+      "notes": "Objetos altos: ordenar pelo ponto de apoio; não rasterizar sombra sobre piso. Componentes de teto/parede ficam em passe próprio."
+    },
+    {
+      "id": "LUM-T13-C-04",
+      "anchor_px": [
+        16,
+        48
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        0,
+        22,
+        20,
+        56
+      ],
+      "visual_size_px": [
+        20,
+        34
+      ],
+      "category": "door_y_sorted",
+      "support_rect_xywh": [
+        0,
+        32,
+        32,
+        32
+      ],
+      "mount": "floor",
+      "sort_policy": "sort_by_anchor_world_y",
+      "upper_pixels_can_occlude": true,
+      "split_required": false,
+      "suggested_split_local_y": null,
+      "notes": "Objetos altos: ordenar pelo ponto de apoio; não rasterizar sombra sobre piso. Componentes de teto/parede ficam em passe próprio."
+    },
+    {
+      "id": "LUM-T13-C-05",
+      "anchor_px": [
+        16,
+        48
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        8,
+        32,
+        25,
+        64
+      ],
+      "visual_size_px": [
+        17,
+        32
+      ],
+      "category": "door_y_sorted",
+      "support_rect_xywh": [
+        0,
+        32,
+        32,
+        32
+      ],
+      "mount": "floor",
+      "sort_policy": "sort_by_anchor_world_y",
+      "upper_pixels_can_occlude": true,
+      "split_required": false,
+      "suggested_split_local_y": null,
+      "notes": "Objetos altos: ordenar pelo ponto de apoio; não rasterizar sombra sobre piso. Componentes de teto/parede ficam em passe próprio."
+    },
+    {
+      "id": "LUM-T13-C-06",
+      "anchor_px": [
+        16,
+        48
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        12,
+        30,
+        32,
+        62
+      ],
+      "visual_size_px": [
+        20,
+        32
+      ],
+      "category": "door_y_sorted",
+      "support_rect_xywh": [
+        0,
+        32,
+        32,
+        32
+      ],
+      "mount": "floor",
+      "sort_policy": "sort_by_anchor_world_y",
+      "upper_pixels_can_occlude": true,
+      "split_required": false,
+      "suggested_split_local_y": null,
+      "notes": "Objetos altos: ordenar pelo ponto de apoio; não rasterizar sombra sobre piso. Componentes de teto/parede ficam em passe próprio."
+    },
+    {
+      "id": "LUM-T13-C-07",
+      "anchor_px": [
+        16,
+        48
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        7,
+        32,
+        24,
+        64
+      ],
+      "visual_size_px": [
+        17,
+        32
+      ],
+      "category": "door_y_sorted",
+      "support_rect_xywh": [
+        0,
+        32,
+        32,
+        32
+      ],
+      "mount": "floor",
+      "sort_policy": "sort_by_anchor_world_y",
+      "upper_pixels_can_occlude": true,
+      "split_required": false,
+      "suggested_split_local_y": null,
+      "notes": "Objetos altos: ordenar pelo ponto de apoio; não rasterizar sombra sobre piso. Componentes de teto/parede ficam em passe próprio."
+    },
+    {
+      "id": "LUM-T13-C-08",
+      "anchor_px": [
+        16,
+        48
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        0,
+        19,
+        5,
+        56
+      ],
+      "visual_size_px": [
+        5,
+        37
+      ],
+      "category": "door_y_sorted",
+      "support_rect_xywh": null,
+      "mount": "floor",
+      "sort_policy": "sort_by_anchor_world_y",
+      "upper_pixels_can_occlude": true,
+      "split_required": false,
+      "suggested_split_local_y": null,
+      "notes": "Objetos altos: ordenar pelo ponto de apoio; não rasterizar sombra sobre piso. Componentes de teto/parede ficam em passe próprio."
+    },
+    {
+      "id": "LUM-T13-C-09",
+      "anchor_px": [
+        16,
+        48
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        1,
+        32,
+        24,
+        37
+      ],
+      "visual_size_px": [
+        23,
+        5
+      ],
+      "category": "door_y_sorted",
+      "support_rect_xywh": null,
+      "mount": "floor",
+      "sort_policy": "sort_by_anchor_world_y",
+      "upper_pixels_can_occlude": true,
+      "split_required": false,
+      "suggested_split_local_y": null,
+      "notes": "Objetos altos: ordenar pelo ponto de apoio; não rasterizar sombra sobre piso. Componentes de teto/parede ficam em passe próprio."
+    },
+    {
+      "id": "LUM-T13-C-10",
+      "anchor_px": [
+        16,
+        48
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        27,
+        34,
+        32,
+        64
+      ],
+      "visual_size_px": [
+        5,
+        30
+      ],
+      "category": "door_y_sorted",
+      "support_rect_xywh": null,
+      "mount": "floor",
+      "sort_policy": "sort_by_anchor_world_y",
+      "upper_pixels_can_occlude": true,
+      "split_required": false,
+      "suggested_split_local_y": null,
+      "notes": "Objetos altos: ordenar pelo ponto de apoio; não rasterizar sombra sobre piso. Componentes de teto/parede ficam em passe próprio."
+    },
+    {
+      "id": "LUM-T13-C-11",
+      "anchor_px": [
+        16,
+        48
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        7,
+        59,
+        31,
+        64
+      ],
+      "visual_size_px": [
+        24,
+        5
+      ],
+      "category": "door_y_sorted",
+      "support_rect_xywh": null,
+      "mount": "floor",
+      "sort_policy": "sort_by_anchor_world_y",
+      "upper_pixels_can_occlude": true,
+      "split_required": false,
+      "suggested_split_local_y": null,
+      "notes": "Objetos altos: ordenar pelo ponto de apoio; não rasterizar sombra sobre piso. Componentes de teto/parede ficam em passe próprio."
+    },
+    {
+      "id": "LUM-T13-D-00",
+      "anchor_px": [
+        32,
+        51
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        5,
+        16,
+        59,
+        51
+      ],
+      "visual_size_px": [
+        54,
+        35
+      ],
+      "category": "world_y_sorted",
+      "support_rect_xywh": [
+        6,
+        22,
+        52,
+        30
+      ],
+      "mount": "floor",
+      "sort_policy": "sort_by_anchor_world_y",
+      "upper_pixels_can_occlude": false,
+      "split_required": false,
+      "suggested_split_local_y": null,
+      "notes": "Âncora no piso ou na superfície-pai. Colisão não definida."
+    },
+    {
+      "id": "LUM-T13-D-01",
+      "anchor_px": [
+        32,
+        51
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        5,
+        16,
+        59,
+        51
+      ],
+      "visual_size_px": [
+        54,
+        35
+      ],
+      "category": "world_y_sorted",
+      "support_rect_xywh": [
+        6,
+        22,
+        52,
+        30
+      ],
+      "mount": "floor",
+      "sort_policy": "sort_by_anchor_world_y",
+      "upper_pixels_can_occlude": false,
+      "split_required": false,
+      "suggested_split_local_y": null,
+      "notes": "Âncora no piso ou na superfície-pai. Colisão não definida."
+    },
+    {
+      "id": "LUM-T13-D-02",
+      "anchor_px": [
+        32,
+        51
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        14,
+        16,
+        50,
+        51
+      ],
+      "visual_size_px": [
+        36,
+        35
+      ],
+      "category": "world_y_sorted",
+      "support_rect_xywh": [
+        15,
+        22,
+        34,
+        30
+      ],
+      "mount": "floor",
+      "sort_policy": "sort_by_anchor_world_y",
+      "upper_pixels_can_occlude": false,
+      "split_required": false,
+      "suggested_split_local_y": null,
+      "notes": "Âncora no piso ou na superfície-pai. Colisão não definida."
+    },
+    {
+      "id": "LUM-T13-D-03",
+      "anchor_px": [
+        32,
+        45
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        10,
+        22,
+        54,
+        46
+      ],
+      "visual_size_px": [
+        44,
+        24
+      ],
+      "category": "world_y_sorted",
+      "support_rect_xywh": [
+        13,
+        24,
+        38,
+        22
+      ],
+      "mount": "floor",
+      "sort_policy": "sort_by_anchor_world_y",
+      "upper_pixels_can_occlude": false,
+      "split_required": false,
+      "suggested_split_local_y": null,
+      "notes": "Âncora no piso ou na superfície-pai. Colisão não definida."
+    },
+    {
+      "id": "LUM-T13-D-04",
+      "anchor_px": [
+        32,
+        51
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        7,
+        13,
+        57,
+        52
+      ],
+      "visual_size_px": [
+        50,
+        39
+      ],
+      "category": "world_y_sorted",
+      "support_rect_xywh": [
+        10,
+        14,
+        44,
+        38
+      ],
+      "mount": "floor",
+      "sort_policy": "sort_by_anchor_world_y",
+      "upper_pixels_can_occlude": false,
+      "split_required": false,
+      "suggested_split_local_y": null,
+      "notes": "Âncora no piso ou na superfície-pai. Colisão não definida."
+    },
+    {
+      "id": "LUM-T13-D-05",
+      "anchor_px": [
+        32,
+        48
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        19,
+        18,
+        45,
+        50
+      ],
+      "visual_size_px": [
+        26,
+        32
+      ],
+      "category": "world_y_sorted",
+      "support_rect_xywh": [
+        20,
+        26,
+        24,
+        23
+      ],
+      "mount": "floor",
+      "sort_policy": "sort_by_anchor_world_y",
+      "upper_pixels_can_occlude": false,
+      "split_required": false,
+      "suggested_split_local_y": null,
+      "notes": "Âncora no piso ou na superfície-pai. Colisão não definida."
+    },
+    {
+      "id": "LUM-T13-D-06",
+      "anchor_px": [
+        32,
+        55
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        9,
+        5,
+        55,
+        56
+      ],
+      "visual_size_px": [
+        46,
+        51
+      ],
+      "category": "world_y_sorted",
+      "support_rect_xywh": [
+        10,
+        36,
+        44,
+        20
+      ],
+      "mount": "floor",
+      "sort_policy": "sort_by_anchor_world_y",
+      "upper_pixels_can_occlude": true,
+      "split_required": false,
+      "suggested_split_local_y": null,
+      "notes": "Objetos altos: ordenar pelo ponto de apoio; não rasterizar sombra sobre piso. Componentes de teto/parede ficam em passe próprio."
+    },
+    {
+      "id": "LUM-T13-D-07",
+      "anchor_px": [
+        32,
+        56
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        15,
+        6,
+        49,
+        56
+      ],
+      "visual_size_px": [
+        34,
+        50
+      ],
+      "category": "world_y_sorted",
+      "support_rect_xywh": [
+        16,
+        37,
+        32,
+        20
+      ],
+      "mount": "floor",
+      "sort_policy": "sort_by_anchor_world_y",
+      "upper_pixels_can_occlude": true,
+      "split_required": false,
+      "suggested_split_local_y": null,
+      "notes": "Objetos altos: ordenar pelo ponto de apoio; não rasterizar sombra sobre piso. Componentes de teto/parede ficam em passe próprio."
+    },
+    {
+      "id": "LUM-T13-D-08",
+      "anchor_px": [
+        32,
+        59
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        8,
+        4,
+        56,
+        60
+      ],
+      "visual_size_px": [
+        48,
+        56
+      ],
+      "category": "world_y_sorted",
+      "support_rect_xywh": [
+        9,
+        13,
+        46,
+        47
+      ],
+      "mount": "floor",
+      "sort_policy": "sort_by_anchor_world_y",
+      "upper_pixels_can_occlude": false,
+      "split_required": false,
+      "suggested_split_local_y": null,
+      "notes": "Âncora no piso ou na superfície-pai. Colisão não definida."
+    },
+    {
+      "id": "LUM-T13-D-09",
+      "anchor_px": [
+        32,
+        59
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        16,
+        4,
+        48,
+        60
+      ],
+      "visual_size_px": [
+        32,
+        56
+      ],
+      "category": "world_y_sorted",
+      "support_rect_xywh": [
+        17,
+        13,
+        30,
+        47
+      ],
+      "mount": "floor",
+      "sort_policy": "sort_by_anchor_world_y",
+      "upper_pixels_can_occlude": false,
+      "split_required": false,
+      "suggested_split_local_y": null,
+      "notes": "Âncora no piso ou na superfície-pai. Colisão não definida."
+    },
+    {
+      "id": "LUM-T13-D-10",
+      "anchor_px": [
+        32,
+        48
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        18,
+        24,
+        46,
+        50
+      ],
+      "visual_size_px": [
+        28,
+        26
+      ],
+      "category": "world_y_sorted",
+      "support_rect_xywh": [
+        19,
+        29,
+        26,
+        20
+      ],
+      "mount": "floor",
+      "sort_policy": "sort_by_anchor_world_y",
+      "upper_pixels_can_occlude": false,
+      "split_required": false,
+      "suggested_split_local_y": null,
+      "notes": "Âncora no piso ou na superfície-pai. Colisão não definida."
+    },
+    {
+      "id": "LUM-T13-D-11",
+      "anchor_px": [
+        32,
+        57
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        8,
+        4,
+        56,
+        58
+      ],
+      "visual_size_px": [
+        48,
+        54
+      ],
+      "category": "world_y_sorted",
+      "support_rect_xywh": [
+        9,
+        36,
+        46,
+        22
+      ],
+      "mount": "floor",
+      "sort_policy": "sort_by_anchor_world_y",
+      "upper_pixels_can_occlude": true,
+      "split_required": false,
+      "suggested_split_local_y": null,
+      "notes": "Objetos altos: ordenar pelo ponto de apoio; não rasterizar sombra sobre piso. Componentes de teto/parede ficam em passe próprio."
+    },
+    {
+      "id": "LUM-T13-D-12",
+      "anchor_px": [
+        32,
+        53
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        6,
+        16,
+        58,
+        55
+      ],
+      "visual_size_px": [
+        52,
+        39
+      ],
+      "category": "world_y_sorted",
+      "support_rect_xywh": [
+        7,
+        18,
+        50,
+        36
+      ],
+      "mount": "floor",
+      "sort_policy": "sort_by_anchor_world_y",
+      "upper_pixels_can_occlude": true,
+      "split_required": false,
+      "suggested_split_local_y": null,
+      "notes": "Objetos altos: ordenar pelo ponto de apoio; não rasterizar sombra sobre piso. Componentes de teto/parede ficam em passe próprio."
+    },
+    {
+      "id": "LUM-T13-D-13",
+      "anchor_px": [
+        32,
+        53
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        6,
+        10,
+        58,
+        54
+      ],
+      "visual_size_px": [
+        52,
+        44
+      ],
+      "category": "world_y_sorted",
+      "support_rect_xywh": [
+        7,
+        37,
+        50,
+        17
+      ],
+      "mount": "floor",
+      "sort_policy": "sort_by_anchor_world_y",
+      "upper_pixels_can_occlude": true,
+      "split_required": false,
+      "suggested_split_local_y": null,
+      "notes": "Objetos altos: ordenar pelo ponto de apoio; não rasterizar sombra sobre piso. Componentes de teto/parede ficam em passe próprio."
+    },
+    {
+      "id": "LUM-T13-D-14",
+      "anchor_px": [
+        32,
+        54
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        6,
+        17,
+        58,
+        55
+      ],
+      "visual_size_px": [
+        52,
+        38
+      ],
+      "category": "world_y_sorted",
+      "support_rect_xywh": [
+        7,
+        19,
+        50,
+        36
+      ],
+      "mount": "floor",
+      "sort_policy": "sort_by_anchor_world_y",
+      "upper_pixels_can_occlude": true,
+      "split_required": false,
+      "suggested_split_local_y": null,
+      "notes": "Objetos altos: ordenar pelo ponto de apoio; não rasterizar sombra sobre piso. Componentes de teto/parede ficam em passe próprio."
+    },
+    {
+      "id": "LUM-T13-D-15",
+      "anchor_px": [
+        32,
+        53
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        9,
+        18,
+        55,
+        54
+      ],
+      "visual_size_px": [
+        46,
+        36
+      ],
+      "category": "world_y_sorted",
+      "support_rect_xywh": [
+        10,
+        30,
+        44,
+        24
+      ],
+      "mount": "floor",
+      "sort_policy": "sort_by_anchor_world_y",
+      "upper_pixels_can_occlude": true,
+      "split_required": false,
+      "suggested_split_local_y": null,
+      "notes": "Objetos altos: ordenar pelo ponto de apoio; não rasterizar sombra sobre piso. Componentes de teto/parede ficam em passe próprio."
+    },
+    {
+      "id": "LUM-T13-E-00",
+      "anchor_px": [
+        32,
+        58
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        15,
+        4,
+        49,
+        59
+      ],
+      "visual_size_px": [
+        34,
+        55
+      ],
+      "category": "world_y_sorted",
+      "support_rect_xywh": [
+        16,
+        38,
+        32,
+        21
+      ],
+      "mount": "floor",
+      "sort_policy": "sort_by_anchor_world_y",
+      "upper_pixels_can_occlude": true,
+      "split_required": false,
+      "suggested_split_local_y": null,
+      "notes": "Objetos altos: ordenar pelo ponto de apoio; não rasterizar sombra sobre piso. Componentes de teto/parede ficam em passe próprio."
+    },
+    {
+      "id": "LUM-T13-E-01",
+      "anchor_px": [
+        32,
+        52
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        10,
+        12,
+        54,
+        54
+      ],
+      "visual_size_px": [
+        44,
+        42
+      ],
+      "category": "world_y_sorted",
+      "support_rect_xywh": [
+        11,
+        18,
+        42,
+        35
+      ],
+      "mount": "floor",
+      "sort_policy": "sort_by_anchor_world_y",
+      "upper_pixels_can_occlude": false,
+      "split_required": false,
+      "suggested_split_local_y": null,
+      "notes": "Âncora no piso ou na superfície-pai. Colisão não definida."
+    },
+    {
+      "id": "LUM-T13-E-02",
+      "anchor_px": [
+        32,
+        52
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        7,
+        14,
+        57,
+        54
+      ],
+      "visual_size_px": [
+        50,
+        40
+      ],
+      "category": "world_y_sorted",
+      "support_rect_xywh": [
+        8,
+        22,
+        48,
+        31
+      ],
+      "mount": "floor",
+      "sort_policy": "sort_by_anchor_world_y",
+      "upper_pixels_can_occlude": false,
+      "split_required": false,
+      "suggested_split_local_y": null,
+      "notes": "Âncora no piso ou na superfície-pai. Colisão não definida."
+    },
+    {
+      "id": "LUM-T13-E-03",
+      "anchor_px": [
+        32,
+        52
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        6,
+        14,
+        58,
+        54
+      ],
+      "visual_size_px": [
+        52,
+        40
+      ],
+      "category": "world_y_sorted",
+      "support_rect_xywh": [
+        7,
+        22,
+        50,
+        31
+      ],
+      "mount": "floor",
+      "sort_policy": "sort_by_anchor_world_y",
+      "upper_pixels_can_occlude": false,
+      "split_required": false,
+      "suggested_split_local_y": null,
+      "notes": "Âncora no piso ou na superfície-pai. Colisão não definida."
+    },
+    {
+      "id": "LUM-T13-E-04",
+      "anchor_px": [
+        32,
+        53
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        10,
+        16,
+        54,
+        55
+      ],
+      "visual_size_px": [
+        44,
+        39
+      ],
+      "category": "world_y_sorted",
+      "support_rect_xywh": [
+        11,
+        26,
+        42,
+        28
+      ],
+      "mount": "floor",
+      "sort_policy": "sort_by_anchor_world_y",
+      "upper_pixels_can_occlude": false,
+      "split_required": false,
+      "suggested_split_local_y": null,
+      "notes": "Âncora no piso ou na superfície-pai. Colisão não definida."
+    },
+    {
+      "id": "LUM-T13-E-05",
+      "anchor_px": [
+        32,
+        42
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        9,
+        6,
+        55,
+        43
+      ],
+      "visual_size_px": [
+        46,
+        37
+      ],
+      "category": "wall_mounted",
+      "support_rect_xywh": [
+        10,
+        27,
+        44,
+        15
+      ],
+      "mount": "wall",
+      "sort_policy": "separate_pass_or_inherit_parent",
+      "upper_pixels_can_occlude": true,
+      "split_required": false,
+      "suggested_split_local_y": null,
+      "notes": "Objetos altos: ordenar pelo ponto de apoio; não rasterizar sombra sobre piso. Componentes de teto/parede ficam em passe próprio."
+    },
+    {
+      "id": "LUM-T13-E-06",
+      "anchor_px": [
+        32,
+        46
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        12,
+        22,
+        52,
+        47
+      ],
+      "visual_size_px": [
+        40,
+        25
+      ],
+      "category": "surface_overlay",
+      "support_rect_xywh": null,
+      "mount": "surface",
+      "sort_policy": "separate_pass_or_inherit_parent",
+      "upper_pixels_can_occlude": false,
+      "split_required": false,
+      "suggested_split_local_y": null,
+      "notes": "Objetos altos: ordenar pelo ponto de apoio; não rasterizar sombra sobre piso. Componentes de teto/parede ficam em passe próprio."
+    },
+    {
+      "id": "LUM-T13-E-07",
+      "anchor_px": [
+        32,
+        54
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        12,
+        9,
+        52,
+        56
+      ],
+      "visual_size_px": [
+        40,
+        47
+      ],
+      "category": "world_y_sorted",
+      "support_rect_xywh": [
+        13,
+        28,
+        38,
+        27
+      ],
+      "mount": "floor",
+      "sort_policy": "sort_by_anchor_world_y",
+      "upper_pixels_can_occlude": true,
+      "split_required": false,
+      "suggested_split_local_y": null,
+      "notes": "Objetos altos: ordenar pelo ponto de apoio; não rasterizar sombra sobre piso. Componentes de teto/parede ficam em passe próprio."
+    },
+    {
+      "id": "LUM-T13-E-08",
+      "anchor_px": [
+        32,
+        54
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        12,
+        12,
+        52,
+        56
+      ],
+      "visual_size_px": [
+        40,
+        44
+      ],
+      "category": "world_y_sorted",
+      "support_rect_xywh": [
+        19,
+        25,
+        26,
+        30
+      ],
+      "mount": "floor",
+      "sort_policy": "sort_by_anchor_world_y",
+      "upper_pixels_can_occlude": false,
+      "split_required": false,
+      "suggested_split_local_y": null,
+      "notes": "Âncora no piso ou na superfície-pai. Colisão não definida."
+    },
+    {
+      "id": "LUM-T13-E-09",
+      "anchor_px": [
+        32,
+        53
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        17,
+        11,
+        47,
+        55
+      ],
+      "visual_size_px": [
+        30,
+        44
+      ],
+      "category": "world_y_sorted",
+      "support_rect_xywh": [
+        18,
+        25,
+        28,
+        29
+      ],
+      "mount": "floor",
+      "sort_policy": "sort_by_anchor_world_y",
+      "upper_pixels_can_occlude": false,
+      "split_required": false,
+      "suggested_split_local_y": null,
+      "notes": "Âncora no piso ou na superfície-pai. Colisão não definida."
+    },
+    {
+      "id": "LUM-T13-E-10",
+      "anchor_px": [
+        32,
+        50
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        22,
+        8,
+        42,
+        51
+      ],
+      "visual_size_px": [
+        20,
+        43
+      ],
+      "category": "wall_mounted",
+      "support_rect_xywh": [
+        26,
+        44,
+        12,
+        7
+      ],
+      "mount": "wall",
+      "sort_policy": "separate_pass_or_inherit_parent",
+      "upper_pixels_can_occlude": true,
+      "split_required": false,
+      "suggested_split_local_y": null,
+      "notes": "Objetos altos: ordenar pelo ponto de apoio; não rasterizar sombra sobre piso. Componentes de teto/parede ficam em passe próprio."
+    },
+    {
+      "id": "LUM-T13-E-11",
+      "anchor_px": [
+        32,
+        54
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        8,
+        8,
+        56,
+        56
+      ],
+      "visual_size_px": [
+        48,
+        48
+      ],
+      "category": "world_y_sorted",
+      "support_rect_xywh": [
+        9,
+        9,
+        46,
+        46
+      ],
+      "mount": "floor",
+      "sort_policy": "sort_by_anchor_world_y",
+      "upper_pixels_can_occlude": true,
+      "split_required": true,
+      "suggested_split_local_y": 49,
+      "notes": "Box E-11: separar frente a partir de y=49 e traseira/laterais; testar personagem dentro."
+    },
+    {
+      "id": "LUM-T13-E-12",
+      "anchor_px": [
+        32,
+        51
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        8,
+        13,
+        56,
+        53
+      ],
+      "visual_size_px": [
+        48,
+        40
+      ],
+      "category": "world_y_sorted",
+      "support_rect_xywh": [
+        9,
+        14,
+        46,
+        38
+      ],
+      "mount": "floor",
+      "sort_policy": "sort_by_anchor_world_y",
+      "upper_pixels_can_occlude": false,
+      "split_required": false,
+      "suggested_split_local_y": null,
+      "notes": "Âncora no piso ou na superfície-pai. Colisão não definida."
+    },
+    {
+      "id": "LUM-T13-E-13",
+      "anchor_px": [
+        32,
+        43
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        15,
+        11,
+        49,
+        44
+      ],
+      "visual_size_px": [
+        34,
+        33
+      ],
+      "category": "wall_mounted",
+      "support_rect_xywh": null,
+      "mount": "wall",
+      "sort_policy": "separate_pass_or_inherit_parent",
+      "upper_pixels_can_occlude": true,
+      "split_required": false,
+      "suggested_split_local_y": null,
+      "notes": "Objetos altos: ordenar pelo ponto de apoio; não rasterizar sombra sobre piso. Componentes de teto/parede ficam em passe próprio."
+    },
+    {
+      "id": "LUM-T13-E-14",
+      "anchor_px": [
+        32,
+        53
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        20,
+        5,
+        44,
+        54
+      ],
+      "visual_size_px": [
+        24,
+        49
+      ],
+      "category": "wall_mounted",
+      "support_rect_xywh": null,
+      "mount": "wall",
+      "sort_policy": "separate_pass_or_inherit_parent",
+      "upper_pixels_can_occlude": true,
+      "split_required": false,
+      "suggested_split_local_y": null,
+      "notes": "Objetos altos: ordenar pelo ponto de apoio; não rasterizar sombra sobre piso. Componentes de teto/parede ficam em passe próprio."
+    },
+    {
+      "id": "LUM-T13-E-15",
+      "anchor_px": [
+        32,
+        51
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        15,
+        13,
+        49,
+        53
+      ],
+      "visual_size_px": [
+        34,
+        40
+      ],
+      "category": "world_y_sorted",
+      "support_rect_xywh": [
+        16,
+        31,
+        32,
+        21
+      ],
+      "mount": "floor",
+      "sort_policy": "sort_by_anchor_world_y",
+      "upper_pixels_can_occlude": true,
+      "split_required": false,
+      "suggested_split_local_y": null,
+      "notes": "Objetos altos: ordenar pelo ponto de apoio; não rasterizar sombra sobre piso. Componentes de teto/parede ficam em passe próprio."
+    },
+    {
+      "id": "LUM-T13-F-00",
+      "anchor_px": [
+        16,
+        24
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        6,
+        11,
+        28,
+        25
+      ],
+      "visual_size_px": [
+        22,
+        14
+      ],
+      "category": "surface_overlay",
+      "support_rect_xywh": null,
+      "mount": "surface",
+      "sort_policy": "separate_pass_or_inherit_parent",
+      "upper_pixels_can_occlude": false,
+      "split_required": false,
+      "suggested_split_local_y": null,
+      "notes": "Objetos altos: ordenar pelo ponto de apoio; não rasterizar sombra sobre piso. Componentes de teto/parede ficam em passe próprio."
+    },
+    {
+      "id": "LUM-T13-F-01",
+      "anchor_px": [
+        16,
+        25
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        5,
+        7,
+        28,
+        26
+      ],
+      "visual_size_px": [
+        23,
+        19
+      ],
+      "category": "surface_overlay",
+      "support_rect_xywh": null,
+      "mount": "surface",
+      "sort_policy": "separate_pass_or_inherit_parent",
+      "upper_pixels_can_occlude": false,
+      "split_required": false,
+      "suggested_split_local_y": null,
+      "notes": "Objetos altos: ordenar pelo ponto de apoio; não rasterizar sombra sobre piso. Componentes de teto/parede ficam em passe próprio."
+    },
+    {
+      "id": "LUM-T13-F-02",
+      "anchor_px": [
+        16,
+        25
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        7,
+        6,
+        25,
+        26
+      ],
+      "visual_size_px": [
+        18,
+        20
+      ],
+      "category": "surface_overlay",
+      "support_rect_xywh": null,
+      "mount": "surface",
+      "sort_policy": "separate_pass_or_inherit_parent",
+      "upper_pixels_can_occlude": false,
+      "split_required": false,
+      "suggested_split_local_y": null,
+      "notes": "Objetos altos: ordenar pelo ponto de apoio; não rasterizar sombra sobre piso. Componentes de teto/parede ficam em passe próprio."
+    },
+    {
+      "id": "LUM-T13-F-03",
+      "anchor_px": [
+        16,
+        25
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        9,
+        12,
+        26,
+        26
+      ],
+      "visual_size_px": [
+        17,
+        14
+      ],
+      "category": "surface_overlay",
+      "support_rect_xywh": null,
+      "mount": "surface",
+      "sort_policy": "separate_pass_or_inherit_parent",
+      "upper_pixels_can_occlude": false,
+      "split_required": false,
+      "suggested_split_local_y": null,
+      "notes": "Objetos altos: ordenar pelo ponto de apoio; não rasterizar sombra sobre piso. Componentes de teto/parede ficam em passe próprio."
+    },
+    {
+      "id": "LUM-T13-F-04",
+      "anchor_px": [
+        16,
+        25
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        6,
+        10,
+        27,
+        26
+      ],
+      "visual_size_px": [
+        21,
+        16
+      ],
+      "category": "surface_overlay",
+      "support_rect_xywh": null,
+      "mount": "surface",
+      "sort_policy": "separate_pass_or_inherit_parent",
+      "upper_pixels_can_occlude": false,
+      "split_required": false,
+      "suggested_split_local_y": null,
+      "notes": "Objetos altos: ordenar pelo ponto de apoio; não rasterizar sombra sobre piso. Componentes de teto/parede ficam em passe próprio."
+    },
+    {
+      "id": "LUM-T13-F-05",
+      "anchor_px": [
+        16,
+        25
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        6,
+        6,
+        27,
+        26
+      ],
+      "visual_size_px": [
+        21,
+        20
+      ],
+      "category": "surface_overlay",
+      "support_rect_xywh": null,
+      "mount": "surface",
+      "sort_policy": "separate_pass_or_inherit_parent",
+      "upper_pixels_can_occlude": false,
+      "split_required": false,
+      "suggested_split_local_y": null,
+      "notes": "Objetos altos: ordenar pelo ponto de apoio; não rasterizar sombra sobre piso. Componentes de teto/parede ficam em passe próprio."
+    },
+    {
+      "id": "LUM-T13-F-06",
+      "anchor_px": [
+        16,
+        28
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        4,
+        2,
+        29,
+        29
+      ],
+      "visual_size_px": [
+        25,
+        27
+      ],
+      "category": "world_y_sorted",
+      "support_rect_xywh": [
+        4,
+        24,
+        25,
+        5
+      ],
+      "mount": "floor",
+      "sort_policy": "sort_by_anchor_world_y",
+      "upper_pixels_can_occlude": false,
+      "split_required": false,
+      "suggested_split_local_y": null,
+      "notes": "Âncora no piso ou na superfície-pai. Colisão não definida."
+    },
+    {
+      "id": "LUM-T13-F-07",
+      "anchor_px": [
+        16,
+        27
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        6,
+        5,
+        26,
+        28
+      ],
+      "visual_size_px": [
+        20,
+        23
+      ],
+      "category": "world_y_sorted",
+      "support_rect_xywh": [
+        6,
+        23,
+        20,
+        5
+      ],
+      "mount": "floor",
+      "sort_policy": "sort_by_anchor_world_y",
+      "upper_pixels_can_occlude": false,
+      "split_required": false,
+      "suggested_split_local_y": null,
+      "notes": "Âncora no piso ou na superfície-pai. Colisão não definida."
+    },
+    {
+      "id": "LUM-T13-F-08",
+      "anchor_px": [
+        16,
+        25
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        5,
+        13,
+        27,
+        26
+      ],
+      "visual_size_px": [
+        22,
+        13
+      ],
+      "category": "world_y_sorted",
+      "support_rect_xywh": [
+        5,
+        21,
+        22,
+        5
+      ],
+      "mount": "floor",
+      "sort_policy": "sort_by_anchor_world_y",
+      "upper_pixels_can_occlude": false,
+      "split_required": false,
+      "suggested_split_local_y": null,
+      "notes": "Âncora no piso ou na superfície-pai. Colisão não definida."
+    },
+    {
+      "id": "LUM-T13-F-09",
+      "anchor_px": [
+        16,
+        25
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        6,
+        9,
+        27,
+        26
+      ],
+      "visual_size_px": [
+        21,
+        17
+      ],
+      "category": "surface_overlay",
+      "support_rect_xywh": null,
+      "mount": "surface",
+      "sort_policy": "separate_pass_or_inherit_parent",
+      "upper_pixels_can_occlude": false,
+      "split_required": false,
+      "suggested_split_local_y": null,
+      "notes": "Objetos altos: ordenar pelo ponto de apoio; não rasterizar sombra sobre piso. Componentes de teto/parede ficam em passe próprio."
+    },
+    {
+      "id": "LUM-T13-F-10",
+      "anchor_px": [
+        16,
+        26
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        5,
+        10,
+        27,
+        27
+      ],
+      "visual_size_px": [
+        22,
+        17
+      ],
+      "category": "world_y_sorted",
+      "support_rect_xywh": [
+        5,
+        22,
+        22,
+        5
+      ],
+      "mount": "floor",
+      "sort_policy": "sort_by_anchor_world_y",
+      "upper_pixels_can_occlude": false,
+      "split_required": false,
+      "suggested_split_local_y": null,
+      "notes": "Âncora no piso ou na superfície-pai. Colisão não definida."
+    },
+    {
+      "id": "LUM-T13-F-11",
+      "anchor_px": [
+        16,
+        26
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        4,
+        2,
+        28,
+        27
+      ],
+      "visual_size_px": [
+        24,
+        25
+      ],
+      "category": "surface_overlay",
+      "support_rect_xywh": null,
+      "mount": "surface",
+      "sort_policy": "separate_pass_or_inherit_parent",
+      "upper_pixels_can_occlude": false,
+      "split_required": false,
+      "suggested_split_local_y": null,
+      "notes": "Objetos altos: ordenar pelo ponto de apoio; não rasterizar sombra sobre piso. Componentes de teto/parede ficam em passe próprio."
+    },
+    {
+      "id": "LUM-T13-F-12",
+      "anchor_px": [
+        16,
+        22
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        7,
+        5,
+        25,
+        23
+      ],
+      "visual_size_px": [
+        18,
+        18
+      ],
+      "category": "wall_mounted",
+      "support_rect_xywh": null,
+      "mount": "wall",
+      "sort_policy": "separate_pass_or_inherit_parent",
+      "upper_pixels_can_occlude": false,
+      "split_required": false,
+      "suggested_split_local_y": null,
+      "notes": "Objetos altos: ordenar pelo ponto de apoio; não rasterizar sombra sobre piso. Componentes de teto/parede ficam em passe próprio."
+    },
+    {
+      "id": "LUM-T13-F-13",
+      "anchor_px": [
+        16,
+        27
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        9,
+        11,
+        24,
+        28
+      ],
+      "visual_size_px": [
+        15,
+        17
+      ],
+      "category": "surface_overlay",
+      "support_rect_xywh": null,
+      "mount": "surface",
+      "sort_policy": "separate_pass_or_inherit_parent",
+      "upper_pixels_can_occlude": false,
+      "split_required": false,
+      "suggested_split_local_y": null,
+      "notes": "Objetos altos: ordenar pelo ponto de apoio; não rasterizar sombra sobre piso. Componentes de teto/parede ficam em passe próprio."
+    },
+    {
+      "id": "LUM-T13-F-14",
+      "anchor_px": [
+        16,
+        27
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        9,
+        4,
+        24,
+        28
+      ],
+      "visual_size_px": [
+        15,
+        24
+      ],
+      "category": "surface_overlay",
+      "support_rect_xywh": null,
+      "mount": "surface",
+      "sort_policy": "separate_pass_or_inherit_parent",
+      "upper_pixels_can_occlude": false,
+      "split_required": false,
+      "suggested_split_local_y": null,
+      "notes": "Objetos altos: ordenar pelo ponto de apoio; não rasterizar sombra sobre piso. Componentes de teto/parede ficam em passe próprio."
+    },
+    {
+      "id": "LUM-T13-F-15",
+      "anchor_px": [
+        16,
+        27
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        7,
+        5,
+        26,
+        28
+      ],
+      "visual_size_px": [
+        19,
+        23
+      ],
+      "category": "surface_overlay",
+      "support_rect_xywh": null,
+      "mount": "surface",
+      "sort_policy": "separate_pass_or_inherit_parent",
+      "upper_pixels_can_occlude": false,
+      "split_required": false,
+      "suggested_split_local_y": null,
+      "notes": "Objetos altos: ordenar pelo ponto de apoio; não rasterizar sombra sobre piso. Componentes de teto/parede ficam em passe próprio."
+    },
+    {
+      "id": "LUM-T13-F-16",
+      "anchor_px": [
+        16,
+        24
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        7,
+        6,
+        26,
+        25
+      ],
+      "visual_size_px": [
+        19,
+        19
+      ],
+      "category": "surface_overlay",
+      "support_rect_xywh": null,
+      "mount": "surface",
+      "sort_policy": "separate_pass_or_inherit_parent",
+      "upper_pixels_can_occlude": false,
+      "split_required": false,
+      "suggested_split_local_y": null,
+      "notes": "Objetos altos: ordenar pelo ponto de apoio; não rasterizar sombra sobre piso. Componentes de teto/parede ficam em passe próprio."
+    },
+    {
+      "id": "LUM-T13-F-17",
+      "anchor_px": [
+        16,
+        24
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        5,
+        8,
+        28,
+        25
+      ],
+      "visual_size_px": [
+        23,
+        17
+      ],
+      "category": "surface_overlay",
+      "support_rect_xywh": null,
+      "mount": "surface",
+      "sort_policy": "separate_pass_or_inherit_parent",
+      "upper_pixels_can_occlude": false,
+      "split_required": false,
+      "suggested_split_local_y": null,
+      "notes": "Objetos altos: ordenar pelo ponto de apoio; não rasterizar sombra sobre piso. Componentes de teto/parede ficam em passe próprio."
+    },
+    {
+      "id": "LUM-T13-F-18",
+      "anchor_px": [
+        16,
+        27
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        9,
+        10,
+        29,
+        28
+      ],
+      "visual_size_px": [
+        20,
+        18
+      ],
+      "category": "surface_overlay",
+      "support_rect_xywh": null,
+      "mount": "surface",
+      "sort_policy": "separate_pass_or_inherit_parent",
+      "upper_pixels_can_occlude": false,
+      "split_required": false,
+      "suggested_split_local_y": null,
+      "notes": "Objetos altos: ordenar pelo ponto de apoio; não rasterizar sombra sobre piso. Componentes de teto/parede ficam em passe próprio."
+    },
+    {
+      "id": "LUM-T13-F-19",
+      "anchor_px": [
+        16,
+        25
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        5,
+        5,
+        27,
+        26
+      ],
+      "visual_size_px": [
+        22,
+        21
+      ],
+      "category": "surface_overlay",
+      "support_rect_xywh": null,
+      "mount": "surface",
+      "sort_policy": "separate_pass_or_inherit_parent",
+      "upper_pixels_can_occlude": false,
+      "split_required": false,
+      "suggested_split_local_y": null,
+      "notes": "Objetos altos: ordenar pelo ponto de apoio; não rasterizar sombra sobre piso. Componentes de teto/parede ficam em passe próprio."
+    },
+    {
+      "id": "LUM-T13-F-20",
+      "anchor_px": [
+        16,
+        24
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        7,
+        10,
+        26,
+        25
+      ],
+      "visual_size_px": [
+        19,
+        15
+      ],
+      "category": "surface_overlay",
+      "support_rect_xywh": null,
+      "mount": "surface",
+      "sort_policy": "separate_pass_or_inherit_parent",
+      "upper_pixels_can_occlude": false,
+      "split_required": false,
+      "suggested_split_local_y": null,
+      "notes": "Objetos altos: ordenar pelo ponto de apoio; não rasterizar sombra sobre piso. Componentes de teto/parede ficam em passe próprio."
+    },
+    {
+      "id": "LUM-T13-F-21",
+      "anchor_px": [
+        16,
+        27
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        7,
+        8,
+        26,
+        28
+      ],
+      "visual_size_px": [
+        19,
+        20
+      ],
+      "category": "world_y_sorted",
+      "support_rect_xywh": [
+        7,
+        23,
+        19,
+        5
+      ],
+      "mount": "floor",
+      "sort_policy": "sort_by_anchor_world_y",
+      "upper_pixels_can_occlude": false,
+      "split_required": false,
+      "suggested_split_local_y": null,
+      "notes": "Âncora no piso ou na superfície-pai. Colisão não definida."
+    },
+    {
+      "id": "LUM-T13-F-22",
+      "anchor_px": [
+        16,
+        27
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        6,
+        7,
+        27,
+        28
+      ],
+      "visual_size_px": [
+        21,
+        21
+      ],
+      "category": "world_y_sorted",
+      "support_rect_xywh": [
+        6,
+        23,
+        21,
+        5
+      ],
+      "mount": "floor",
+      "sort_policy": "sort_by_anchor_world_y",
+      "upper_pixels_can_occlude": false,
+      "split_required": false,
+      "suggested_split_local_y": null,
+      "notes": "Âncora no piso ou na superfície-pai. Colisão não definida."
+    },
+    {
+      "id": "LUM-T13-F-23",
+      "anchor_px": [
+        16,
+        25
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        4,
+        9,
+        27,
+        26
+      ],
+      "visual_size_px": [
+        23,
+        17
+      ],
+      "category": "world_y_sorted",
+      "support_rect_xywh": [
+        4,
+        21,
+        23,
+        5
+      ],
+      "mount": "floor",
+      "sort_policy": "sort_by_anchor_world_y",
+      "upper_pixels_can_occlude": false,
+      "split_required": false,
+      "suggested_split_local_y": null,
+      "notes": "Âncora no piso ou na superfície-pai. Colisão não definida."
+    },
+    {
+      "id": "LUM-T13-G-00",
+      "anchor_px": [
+        16,
+        24
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        10,
+        7,
+        23,
+        25
+      ],
+      "visual_size_px": [
+        13,
+        18
+      ],
+      "category": "wall_mounted",
+      "support_rect_xywh": null,
+      "mount": "wall",
+      "sort_policy": "separate_pass_or_inherit_parent",
+      "upper_pixels_can_occlude": false,
+      "split_required": false,
+      "suggested_split_local_y": null,
+      "notes": "Objetos altos: ordenar pelo ponto de apoio; não rasterizar sombra sobre piso. Componentes de teto/parede ficam em passe próprio."
+    },
+    {
+      "id": "LUM-T13-G-01",
+      "anchor_px": [
+        16,
+        26
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        5,
+        5,
+        27,
+        27
+      ],
+      "visual_size_px": [
+        22,
+        22
+      ],
+      "category": "wall_mounted",
+      "support_rect_xywh": null,
+      "mount": "wall",
+      "sort_policy": "separate_pass_or_inherit_parent",
+      "upper_pixels_can_occlude": false,
+      "split_required": false,
+      "suggested_split_local_y": null,
+      "notes": "Objetos altos: ordenar pelo ponto de apoio; não rasterizar sombra sobre piso. Componentes de teto/parede ficam em passe próprio."
+    },
+    {
+      "id": "LUM-T13-G-02",
+      "anchor_px": [
+        16,
+        23
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        7,
+        10,
+        26,
+        24
+      ],
+      "visual_size_px": [
+        19,
+        14
+      ],
+      "category": "wall_mounted",
+      "support_rect_xywh": null,
+      "mount": "wall",
+      "sort_policy": "separate_pass_or_inherit_parent",
+      "upper_pixels_can_occlude": false,
+      "split_required": false,
+      "suggested_split_local_y": null,
+      "notes": "Objetos altos: ordenar pelo ponto de apoio; não rasterizar sombra sobre piso. Componentes de teto/parede ficam em passe próprio."
+    },
+    {
+      "id": "LUM-T13-G-03",
+      "anchor_px": [
+        16,
+        23
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        5,
+        9,
+        27,
+        24
+      ],
+      "visual_size_px": [
+        22,
+        15
+      ],
+      "category": "wall_mounted",
+      "support_rect_xywh": null,
+      "mount": "wall",
+      "sort_policy": "separate_pass_or_inherit_parent",
+      "upper_pixels_can_occlude": false,
+      "split_required": false,
+      "suggested_split_local_y": null,
+      "notes": "Objetos altos: ordenar pelo ponto de apoio; não rasterizar sombra sobre piso. Componentes de teto/parede ficam em passe próprio."
+    },
+    {
+      "id": "LUM-T13-G-04",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        5,
+        5,
+        27,
+        27
+      ],
+      "visual_size_px": [
+        22,
+        22
+      ],
+      "category": "ceiling_overlay",
+      "support_rect_xywh": null,
+      "mount": "ceiling",
+      "sort_policy": "separate_pass_or_inherit_parent",
+      "upper_pixels_can_occlude": false,
+      "split_required": false,
+      "suggested_split_local_y": null,
+      "notes": "Objetos altos: ordenar pelo ponto de apoio; não rasterizar sombra sobre piso. Componentes de teto/parede ficam em passe próprio."
+    },
+    {
+      "id": "LUM-T13-G-05",
+      "anchor_px": [
+        16,
+        28
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        7,
+        5,
+        26,
+        29
+      ],
+      "visual_size_px": [
+        19,
+        24
+      ],
+      "category": "surface_overlay",
+      "support_rect_xywh": null,
+      "mount": "surface",
+      "sort_policy": "separate_pass_or_inherit_parent",
+      "upper_pixels_can_occlude": false,
+      "split_required": false,
+      "suggested_split_local_y": null,
+      "notes": "Objetos altos: ordenar pelo ponto de apoio; não rasterizar sombra sobre piso. Componentes de teto/parede ficam em passe próprio."
+    },
+    {
+      "id": "LUM-T13-G-06",
+      "anchor_px": [
+        16,
+        22
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        9,
+        10,
+        24,
+        23
+      ],
+      "visual_size_px": [
+        15,
+        13
+      ],
+      "category": "wall_mounted",
+      "support_rect_xywh": null,
+      "mount": "wall",
+      "sort_policy": "separate_pass_or_inherit_parent",
+      "upper_pixels_can_occlude": false,
+      "split_required": false,
+      "suggested_split_local_y": null,
+      "notes": "Objetos altos: ordenar pelo ponto de apoio; não rasterizar sombra sobre piso. Componentes de teto/parede ficam em passe próprio."
+    },
+    {
+      "id": "LUM-T13-G-07",
+      "anchor_px": [
+        16,
+        27
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        10,
+        5,
+        24,
+        28
+      ],
+      "visual_size_px": [
+        14,
+        23
+      ],
+      "category": "wall_mounted",
+      "support_rect_xywh": null,
+      "mount": "wall",
+      "sort_policy": "separate_pass_or_inherit_parent",
+      "upper_pixels_can_occlude": false,
+      "split_required": false,
+      "suggested_split_local_y": null,
+      "notes": "Objetos altos: ordenar pelo ponto de apoio; não rasterizar sombra sobre piso. Componentes de teto/parede ficam em passe próprio."
+    },
+    {
+      "id": "LUM-T13-G-08",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        8,
+        8,
+        25,
+        25
+      ],
+      "visual_size_px": [
+        17,
+        17
+      ],
+      "category": "ceiling_overlay",
+      "support_rect_xywh": null,
+      "mount": "ceiling",
+      "sort_policy": "separate_pass_or_inherit_parent",
+      "upper_pixels_can_occlude": false,
+      "split_required": false,
+      "suggested_split_local_y": null,
+      "notes": "Objetos altos: ordenar pelo ponto de apoio; não rasterizar sombra sobre piso. Componentes de teto/parede ficam em passe próprio."
+    },
+    {
+      "id": "LUM-T13-G-09",
+      "anchor_px": [
+        16,
+        25
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        6,
+        8,
+        27,
+        26
+      ],
+      "visual_size_px": [
+        21,
+        18
+      ],
+      "category": "wall_mounted",
+      "support_rect_xywh": null,
+      "mount": "wall",
+      "sort_policy": "separate_pass_or_inherit_parent",
+      "upper_pixels_can_occlude": false,
+      "split_required": false,
+      "suggested_split_local_y": null,
+      "notes": "Objetos altos: ordenar pelo ponto de apoio; não rasterizar sombra sobre piso. Componentes de teto/parede ficam em passe próprio."
+    },
+    {
+      "id": "LUM-T13-G-10",
+      "anchor_px": [
+        16,
+        24
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        4,
+        6,
+        28,
+        25
+      ],
+      "visual_size_px": [
+        24,
+        19
+      ],
+      "category": "wall_mounted",
+      "support_rect_xywh": null,
+      "mount": "wall",
+      "sort_policy": "separate_pass_or_inherit_parent",
+      "upper_pixels_can_occlude": false,
+      "split_required": false,
+      "suggested_split_local_y": null,
+      "notes": "Objetos altos: ordenar pelo ponto de apoio; não rasterizar sombra sobre piso. Componentes de teto/parede ficam em passe próprio."
+    },
+    {
+      "id": "LUM-T13-G-11",
+      "anchor_px": [
+        16,
+        25
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        7,
+        12,
+        25,
+        26
+      ],
+      "visual_size_px": [
+        18,
+        14
+      ],
+      "category": "surface_overlay",
+      "support_rect_xywh": null,
+      "mount": "surface",
+      "sort_policy": "separate_pass_or_inherit_parent",
+      "upper_pixels_can_occlude": false,
+      "split_required": false,
+      "suggested_split_local_y": null,
+      "notes": "Objetos altos: ordenar pelo ponto de apoio; não rasterizar sombra sobre piso. Componentes de teto/parede ficam em passe próprio."
+    },
+    {
+      "id": "LUM-T13-G-12",
+      "anchor_px": [
+        16,
+        25
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        7,
+        12,
+        25,
+        26
+      ],
+      "visual_size_px": [
+        18,
+        14
+      ],
+      "category": "surface_overlay",
+      "support_rect_xywh": null,
+      "mount": "surface",
+      "sort_policy": "separate_pass_or_inherit_parent",
+      "upper_pixels_can_occlude": false,
+      "split_required": false,
+      "suggested_split_local_y": null,
+      "notes": "Objetos altos: ordenar pelo ponto de apoio; não rasterizar sombra sobre piso. Componentes de teto/parede ficam em passe próprio."
+    },
+    {
+      "id": "LUM-T13-G-13",
+      "anchor_px": [
+        16,
+        25
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        7,
+        8,
+        26,
+        26
+      ],
+      "visual_size_px": [
+        19,
+        18
+      ],
+      "category": "wall_mounted",
+      "support_rect_xywh": null,
+      "mount": "wall",
+      "sort_policy": "separate_pass_or_inherit_parent",
+      "upper_pixels_can_occlude": false,
+      "split_required": false,
+      "suggested_split_local_y": null,
+      "notes": "Objetos altos: ordenar pelo ponto de apoio; não rasterizar sombra sobre piso. Componentes de teto/parede ficam em passe próprio."
+    },
+    {
+      "id": "LUM-T13-G-14",
+      "anchor_px": [
+        16,
+        21
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        9,
+        11,
+        24,
+        22
+      ],
+      "visual_size_px": [
+        15,
+        11
+      ],
+      "category": "wall_mounted",
+      "support_rect_xywh": null,
+      "mount": "wall",
+      "sort_policy": "separate_pass_or_inherit_parent",
+      "upper_pixels_can_occlude": false,
+      "split_required": false,
+      "suggested_split_local_y": null,
+      "notes": "Objetos altos: ordenar pelo ponto de apoio; não rasterizar sombra sobre piso. Componentes de teto/parede ficam em passe próprio."
+    },
+    {
+      "id": "LUM-T13-G-15",
+      "anchor_px": [
+        16,
+        21
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        9,
+        11,
+        24,
+        22
+      ],
+      "visual_size_px": [
+        15,
+        11
+      ],
+      "category": "wall_mounted",
+      "support_rect_xywh": null,
+      "mount": "wall",
+      "sort_policy": "separate_pass_or_inherit_parent",
+      "upper_pixels_can_occlude": false,
+      "split_required": false,
+      "suggested_split_local_y": null,
+      "notes": "Objetos altos: ordenar pelo ponto de apoio; não rasterizar sombra sobre piso. Componentes de teto/parede ficam em passe próprio."
+    }
+  ]
+}

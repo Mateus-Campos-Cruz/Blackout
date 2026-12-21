@@ -1,0 +1,55 @@
+{
+  "loads": 1,
+  "transitions": 17,
+  "cancelled": 0,
+  "lastLoadMs": 203,
+  "lastTransitionMs": 0.3999999761581421,
+  "active": "rua9",
+  "cached": [
+    "residencia_demo",
+    "rua9"
+  ],
+  "pending": 0,
+  "images": 22,
+  "busy": false,
+  "states": {
+    "rua9": {
+      "entities": {
+        "archive": {
+          "collected": false
+        },
+        "cell": {
+          "collected": true
+        },
+        "enemy_0": {
+          "dead": true
+        },
+        "enemy_1": {
+          "dead": false
+        },
+        "enemy_2": {
+          "dead": false
+        },
+        "enemy_3": {
+          "dead": false
+        },
+        "enemy_4": {
+          "dead": false
+        },
+        "enemy_5": {
+          "dead": false
+        },
+        "gate": {
+          "open": true
+        },
+        "switch": {
+          "on": true
+        }
+      },
+      "checkpoint": {
+        "x": 336,
+        "y": 400
+      }
+    }
+  }
+}

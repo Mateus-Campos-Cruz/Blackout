@@ -1,0 +1,2408 @@
+[
+  {
+    "id": "LUM-T10-A-00",
+    "grupo": "A",
+    "indice": 0,
+    "nome": "Grama urbana esparsa",
+    "dimensoes_px": [
+      32,
+      32
+    ],
+    "origem": [
+      0,
+      0
+    ],
+    "ancora_sugerida": [
+      13,
+      27
+    ],
+    "ponto_apoio": [
+      13,
+      27
+    ],
+    "bbox_visual_xyxy_exclusivo": [
+      3,
+      10,
+      25,
+      28
+    ],
+    "contato_fisico_sugerido_xyxy_exclusivo": null,
+    "categoria": "ground-vegetation",
+    "decorativo": true,
+    "sobreposicao": true,
+    "oclusao_potencial": false,
+    "extensao_superior_px": 17,
+    "componentes_ordem_composicao": [],
+    "arquivo": "tiles/LUM-T10-A/lumen_ground_vegetation_10a_00.png",
+    "portas": []
+  },
+  {
+    "id": "LUM-T10-A-01",
+    "grupo": "A",
+    "indice": 1,
+    "nome": "Grama urbana densa",
+    "dimensoes_px": [
+      32,
+      32
+    ],
+    "origem": [
+      0,
+      0
+    ],
+    "ancora_sugerida": [
+      17,
+      27
+    ],
+    "ponto_apoio": [
+      17,
+      27
+    ],
+    "bbox_visual_xyxy_exclusivo": [
+      5,
+      6,
+      30,
+      28
+    ],
+    "contato_fisico_sugerido_xyxy_exclusivo": null,
+    "categoria": "ground-vegetation",
+    "decorativo": true,
+    "sobreposicao": true,
+    "oclusao_potencial": false,
+    "extensao_superior_px": 21,
+    "componentes_ordem_composicao": [],
+    "arquivo": "tiles/LUM-T10-A/lumen_ground_vegetation_10a_01.png",
+    "portas": []
+  },
+  {
+    "id": "LUM-T10-A-02",
+    "grupo": "A",
+    "indice": 2,
+    "nome": "Grama seca",
+    "dimensoes_px": [
+      32,
+      32
+    ],
+    "origem": [
+      0,
+      0
+    ],
+    "ancora_sugerida": [
+      16,
+      27
+    ],
+    "ponto_apoio": [
+      16,
+      27
+    ],
+    "bbox_visual_xyxy_exclusivo": [
+      4,
+      4,
+      30,
+      28
+    ],
+    "contato_fisico_sugerido_xyxy_exclusivo": null,
+    "categoria": "ground-vegetation",
+    "decorativo": true,
+    "sobreposicao": true,
+    "oclusao_potencial": false,
+    "extensao_superior_px": 23,
+    "componentes_ordem_composicao": [],
+    "arquivo": "tiles/LUM-T10-A/lumen_ground_vegetation_10a_02.png",
+    "portas": []
+  },
+  {
+    "id": "LUM-T10-A-03",
+    "grupo": "A",
+    "indice": 3,
+    "nome": "Grama entre rachaduras",
+    "dimensoes_px": [
+      32,
+      32
+    ],
+    "origem": [
+      0,
+      0
+    ],
+    "ancora_sugerida": [
+      15,
+      23
+    ],
+    "ponto_apoio": [
+      15,
+      23
+    ],
+    "bbox_visual_xyxy_exclusivo": [
+      2,
+      2,
+      30,
+      24
+    ],
+    "contato_fisico_sugerido_xyxy_exclusivo": null,
+    "categoria": "ground-vegetation",
+    "decorativo": true,
+    "sobreposicao": true,
+    "oclusao_potencial": false,
+    "extensao_superior_px": 21,
+    "componentes_ordem_composicao": [],
+    "arquivo": "tiles/LUM-T10-A/lumen_ground_vegetation_10a_03.png",
+    "portas": []
+  },
+  {
+    "id": "LUM-T10-A-04",
+    "grupo": "A",
+    "indice": 4,
+    "nome": "Ervas daninhas",
+    "dimensoes_px": [
+      32,
+      32
+    ],
+    "origem": [
+      0,
+      0
+    ],
+    "ancora_sugerida": [
+      15,
+      27
+    ],
+    "ponto_apoio": [
+      15,
+      27
+    ],
+    "bbox_visual_xyxy_exclusivo": [
+      1,
+      4,
+      31,
+      28
+    ],
+    "contato_fisico_sugerido_xyxy_exclusivo": null,
+    "categoria": "ground-vegetation",
+    "decorativo": true,
+    "sobreposicao": true,
+    "oclusao_potencial": false,
+    "extensao_superior_px": 23,
+    "componentes_ordem_composicao": [],
+    "arquivo": "tiles/LUM-T10-A/lumen_ground_vegetation_10a_04.png",
+    "portas": []
+  },
+  {
+    "id": "LUM-T10-A-05",
+    "grupo": "A",
+    "indice": 5,
+    "nome": "Folhas rasteiras",
+    "dimensoes_px": [
+      32,
+      32
+    ],
+    "origem": [
+      0,
+      0
+    ],
+    "ancora_sugerida": [
+      15,
+      29
+    ],
+    "ponto_apoio": [
+      15,
+      29
+    ],
+    "bbox_visual_xyxy_exclusivo": [
+      4,
+      12,
+      27,
+      30
+    ],
+    "contato_fisico_sugerido_xyxy_exclusivo": null,
+    "categoria": "ground-vegetation",
+    "decorativo": true,
+    "sobreposicao": true,
+    "oclusao_potencial": false,
+    "extensao_superior_px": 17,
+    "componentes_ordem_composicao": [],
+    "arquivo": "tiles/LUM-T10-A/lumen_ground_vegetation_10a_05.png",
+    "portas": []
+  },
+  {
+    "id": "LUM-T10-A-06",
+    "grupo": "A",
+    "indice": 6,
+    "nome": "Vegetação de sombra",
+    "dimensoes_px": [
+      32,
+      32
+    ],
+    "origem": [
+      0,
+      0
+    ],
+    "ancora_sugerida": [
+      15,
+      29
+    ],
+    "ponto_apoio": [
+      15,
+      29
+    ],
+    "bbox_visual_xyxy_exclusivo": [
+      3,
+      12,
+      28,
+      30
+    ],
+    "contato_fisico_sugerido_xyxy_exclusivo": null,
+    "categoria": "ground-vegetation",
+    "decorativo": true,
+    "sobreposicao": true,
+    "oclusao_potencial": false,
+    "extensao_superior_px": 17,
+    "componentes_ordem_composicao": [],
+    "arquivo": "tiles/LUM-T10-A/lumen_ground_vegetation_10a_06.png",
+    "portas": []
+  },
+  {
+    "id": "LUM-T10-A-07",
+    "grupo": "A",
+    "indice": 7,
+    "nome": "Plantas resistentes",
+    "dimensoes_px": [
+      32,
+      32
+    ],
+    "origem": [
+      0,
+      0
+    ],
+    "ancora_sugerida": [
+      16,
+      26
+    ],
+    "ponto_apoio": [
+      16,
+      26
+    ],
+    "bbox_visual_xyxy_exclusivo": [
+      2,
+      9,
+      31,
+      27
+    ],
+    "contato_fisico_sugerido_xyxy_exclusivo": null,
+    "categoria": "ground-vegetation",
+    "decorativo": true,
+    "sobreposicao": true,
+    "oclusao_potencial": false,
+    "extensao_superior_px": 17,
+    "componentes_ordem_composicao": [],
+    "arquivo": "tiles/LUM-T10-A/lumen_ground_vegetation_10a_07.png",
+    "portas": []
+  },
+  {
+    "id": "LUM-T10-A-08",
+    "grupo": "A",
+    "indice": 8,
+    "nome": "Musgo esparso",
+    "dimensoes_px": [
+      32,
+      32
+    ],
+    "origem": [
+      0,
+      0
+    ],
+    "ancora_sugerida": [
+      15,
+      27
+    ],
+    "ponto_apoio": [
+      15,
+      27
+    ],
+    "bbox_visual_xyxy_exclusivo": [
+      3,
+      5,
+      29,
+      28
+    ],
+    "contato_fisico_sugerido_xyxy_exclusivo": null,
+    "categoria": "ground-vegetation",
+    "decorativo": true,
+    "sobreposicao": true,
+    "oclusao_potencial": false,
+    "extensao_superior_px": 22,
+    "componentes_ordem_composicao": [],
+    "arquivo": "tiles/LUM-T10-A/lumen_ground_vegetation_10a_08.png",
+    "portas": []
+  },
+  {
+    "id": "LUM-T10-A-09",
+    "grupo": "A",
+    "indice": 9,
+    "nome": "Musgo denso",
+    "dimensoes_px": [
+      32,
+      32
+    ],
+    "origem": [
+      0,
+      0
+    ],
+    "ancora_sugerida": [
+      15,
+      27
+    ],
+    "ponto_apoio": [
+      15,
+      27
+    ],
+    "bbox_visual_xyxy_exclusivo": [
+      2,
+      4,
+      30,
+      28
+    ],
+    "contato_fisico_sugerido_xyxy_exclusivo": null,
+    "categoria": "ground-vegetation",
+    "decorativo": true,
+    "sobreposicao": true,
+    "oclusao_potencial": false,
+    "extensao_superior_px": 23,
+    "componentes_ordem_composicao": [],
+    "arquivo": "tiles/LUM-T10-A/lumen_ground_vegetation_10a_09.png",
+    "portas": []
+  },
+  {
+    "id": "LUM-T10-A-10",
+    "grupo": "A",
+    "indice": 10,
+    "nome": "Musgo úmido",
+    "dimensoes_px": [
+      32,
+      32
+    ],
+    "origem": [
+      0,
+      0
+    ],
+    "ancora_sugerida": [
+      15,
+      25
+    ],
+    "ponto_apoio": [
+      15,
+      25
+    ],
+    "bbox_visual_xyxy_exclusivo": [
+      1,
+      11,
+      31,
+      26
+    ],
+    "contato_fisico_sugerido_xyxy_exclusivo": null,
+    "categoria": "ground-vegetation",
+    "decorativo": true,
+    "sobreposicao": true,
+    "oclusao_potencial": false,
+    "extensao_superior_px": 14,
+    "componentes_ordem_composicao": [],
+    "arquivo": "tiles/LUM-T10-A/lumen_ground_vegetation_10a_10.png",
+    "portas": []
+  },
+  {
+    "id": "LUM-T10-A-11",
+    "grupo": "A",
+    "indice": 11,
+    "nome": "Líquens",
+    "dimensoes_px": [
+      32,
+      32
+    ],
+    "origem": [
+      0,
+      0
+    ],
+    "ancora_sugerida": [
+      16,
+      26
+    ],
+    "ponto_apoio": [
+      16,
+      26
+    ],
+    "bbox_visual_xyxy_exclusivo": [
+      6,
+      7,
+      28,
+      27
+    ],
+    "contato_fisico_sugerido_xyxy_exclusivo": null,
+    "categoria": "ground-vegetation",
+    "decorativo": true,
+    "sobreposicao": true,
+    "oclusao_potencial": false,
+    "extensao_superior_px": 19,
+    "componentes_ordem_composicao": [],
+    "arquivo": "tiles/LUM-T10-A/lumen_ground_vegetation_10a_11.png",
+    "portas": []
+  },
+  {
+    "id": "LUM-T10-A-12",
+    "grupo": "A",
+    "indice": 12,
+    "nome": "Folhas secas",
+    "dimensoes_px": [
+      32,
+      32
+    ],
+    "origem": [
+      0,
+      0
+    ],
+    "ancora_sugerida": [
+      15,
+      29
+    ],
+    "ponto_apoio": [
+      15,
+      29
+    ],
+    "bbox_visual_xyxy_exclusivo": [
+      2,
+      2,
+      30,
+      30
+    ],
+    "contato_fisico_sugerido_xyxy_exclusivo": null,
+    "categoria": "ground-vegetation",
+    "decorativo": true,
+    "sobreposicao": true,
+    "oclusao_potencial": false,
+    "extensao_superior_px": 27,
+    "componentes_ordem_composicao": [],
+    "arquivo": "tiles/LUM-T10-A/lumen_ground_vegetation_10a_12.png",
+    "portas": []
+  },
+  {
+    "id": "LUM-T10-A-13",
+    "grupo": "A",
+    "indice": 13,
+    "nome": "Galhos caídos",
+    "dimensoes_px": [
+      32,
+      32
+    ],
+    "origem": [
+      0,
+      0
+    ],
+    "ancora_sugerida": [
+      15,
+      24
+    ],
+    "ponto_apoio": [
+      15,
+      24
+    ],
+    "bbox_visual_xyxy_exclusivo": [
+      4,
+      10,
+      27,
+      25
+    ],
+    "contato_fisico_sugerido_xyxy_exclusivo": null,
+    "categoria": "ground-vegetation",
+    "decorativo": true,
+    "sobreposicao": true,
+    "oclusao_potencial": false,
+    "extensao_superior_px": 14,
+    "componentes_ordem_composicao": [],
+    "arquivo": "tiles/LUM-T10-A/lumen_ground_vegetation_10a_13.png",
+    "portas": []
+  },
+  {
+    "id": "LUM-T10-A-14",
+    "grupo": "A",
+    "indice": 14,
+    "nome": "Pedras com vegetação",
+    "dimensoes_px": [
+      32,
+      32
+    ],
+    "origem": [
+      0,
+      0
+    ],
+    "ancora_sugerida": [
+      17,
+      26
+    ],
+    "ponto_apoio": [
+      17,
+      26
+    ],
+    "bbox_visual_xyxy_exclusivo": [
+      6,
+      10,
+      30,
+      27
+    ],
+    "contato_fisico_sugerido_xyxy_exclusivo": null,
+    "categoria": "ground-vegetation",
+    "decorativo": true,
+    "sobreposicao": true,
+    "oclusao_potencial": false,
+    "extensao_superior_px": 16,
+    "componentes_ordem_composicao": [],
+    "arquivo": "tiles/LUM-T10-A/lumen_ground_vegetation_10a_14.png",
+    "portas": []
+  },
+  {
+    "id": "LUM-T10-A-15",
+    "grupo": "A",
+    "indice": 15,
+    "nome": "Raízes superficiais",
+    "dimensoes_px": [
+      32,
+      32
+    ],
+    "origem": [
+      0,
+      0
+    ],
+    "ancora_sugerida": [
+      15,
+      28
+    ],
+    "ponto_apoio": [
+      15,
+      28
+    ],
+    "bbox_visual_xyxy_exclusivo": [
+      5,
+      4,
+      26,
+      29
+    ],
+    "contato_fisico_sugerido_xyxy_exclusivo": null,
+    "categoria": "ground-vegetation",
+    "decorativo": true,
+    "sobreposicao": true,
+    "oclusao_potencial": false,
+    "extensao_superior_px": 24,
+    "componentes_ordem_composicao": [],
+    "arquivo": "tiles/LUM-T10-A/lumen_ground_vegetation_10a_15.png",
+    "portas": []
+  },
+  {
+    "id": "LUM-T10-B-00",
+    "grupo": "B",
+    "indice": 0,
+    "nome": "Arbusto arredondado",
+    "dimensoes_px": [
+      32,
+      32
+    ],
+    "origem": [
+      0,
+      0
+    ],
+    "ancora_sugerida": [
+      15,
+      26
+    ],
+    "ponto_apoio": [
+      15,
+      26
+    ],
+    "bbox_visual_xyxy_exclusivo": [
+      4,
+      9,
+      27,
+      27
+    ],
+    "contato_fisico_sugerido_xyxy_exclusivo": null,
+    "categoria": "shrub",
+    "decorativo": true,
+    "sobreposicao": true,
+    "oclusao_potencial": false,
+    "extensao_superior_px": 17,
+    "componentes_ordem_composicao": [],
+    "arquivo": "tiles/LUM-T10-B/lumen_urban_plants_10b_00.png",
+    "portas": []
+  },
+  {
+    "id": "LUM-T10-B-01",
+    "grupo": "B",
+    "indice": 1,
+    "nome": "Arbusto irregular",
+    "dimensoes_px": [
+      32,
+      32
+    ],
+    "origem": [
+      0,
+      0
+    ],
+    "ancora_sugerida": [
+      15,
+      27
+    ],
+    "ponto_apoio": [
+      15,
+      27
+    ],
+    "bbox_visual_xyxy_exclusivo": [
+      3,
+      7,
+      28,
+      28
+    ],
+    "contato_fisico_sugerido_xyxy_exclusivo": null,
+    "categoria": "shrub",
+    "decorativo": true,
+    "sobreposicao": true,
+    "oclusao_potencial": false,
+    "extensao_superior_px": 20,
+    "componentes_ordem_composicao": [],
+    "arquivo": "tiles/LUM-T10-B/lumen_urban_plants_10b_01.png",
+    "portas": []
+  },
+  {
+    "id": "LUM-T10-B-02",
+    "grupo": "B",
+    "indice": 2,
+    "nome": "Arbusto denso",
+    "dimensoes_px": [
+      32,
+      32
+    ],
+    "origem": [
+      0,
+      0
+    ],
+    "ancora_sugerida": [
+      16,
+      28
+    ],
+    "ponto_apoio": [
+      16,
+      28
+    ],
+    "bbox_visual_xyxy_exclusivo": [
+      3,
+      6,
+      30,
+      29
+    ],
+    "contato_fisico_sugerido_xyxy_exclusivo": null,
+    "categoria": "shrub",
+    "decorativo": true,
+    "sobreposicao": true,
+    "oclusao_potencial": false,
+    "extensao_superior_px": 22,
+    "componentes_ordem_composicao": [],
+    "arquivo": "tiles/LUM-T10-B/lumen_urban_plants_10b_02.png",
+    "portas": []
+  },
+  {
+    "id": "LUM-T10-B-03",
+    "grupo": "B",
+    "indice": 3,
+    "nome": "Arbusto parcialmente seco",
+    "dimensoes_px": [
+      32,
+      32
+    ],
+    "origem": [
+      0,
+      0
+    ],
+    "ancora_sugerida": [
+      15,
+      27
+    ],
+    "ponto_apoio": [
+      15,
+      27
+    ],
+    "bbox_visual_xyxy_exclusivo": [
+      5,
+      9,
+      27,
+      28
+    ],
+    "contato_fisico_sugerido_xyxy_exclusivo": null,
+    "categoria": "shrub",
+    "decorativo": true,
+    "sobreposicao": true,
+    "oclusao_potencial": false,
+    "extensao_superior_px": 18,
+    "componentes_ordem_composicao": [],
+    "arquivo": "tiles/LUM-T10-B/lumen_urban_plants_10b_03.png",
+    "portas": []
+  },
+  {
+    "id": "LUM-T10-B-04",
+    "grupo": "B",
+    "indice": 4,
+    "nome": "Planta ornamental",
+    "dimensoes_px": [
+      32,
+      32
+    ],
+    "origem": [
+      0,
+      0
+    ],
+    "ancora_sugerida": [
+      16,
+      28
+    ],
+    "ponto_apoio": [
+      16,
+      28
+    ],
+    "bbox_visual_xyxy_exclusivo": [
+      9,
+      5,
+      24,
+      29
+    ],
+    "contato_fisico_sugerido_xyxy_exclusivo": null,
+    "categoria": "small-plant",
+    "decorativo": true,
+    "sobreposicao": true,
+    "oclusao_potencial": false,
+    "extensao_superior_px": 23,
+    "componentes_ordem_composicao": [],
+    "arquivo": "tiles/LUM-T10-B/lumen_urban_plants_10b_04.png",
+    "portas": []
+  },
+  {
+    "id": "LUM-T10-B-05",
+    "grupo": "B",
+    "indice": 5,
+    "nome": "Folhas largas",
+    "dimensoes_px": [
+      32,
+      32
+    ],
+    "origem": [
+      0,
+      0
+    ],
+    "ancora_sugerida": [
+      16,
+      28
+    ],
+    "ponto_apoio": [
+      16,
+      28
+    ],
+    "bbox_visual_xyxy_exclusivo": [
+      6,
+      5,
+      27,
+      29
+    ],
+    "contato_fisico_sugerido_xyxy_exclusivo": null,
+    "categoria": "small-plant",
+    "decorativo": true,
+    "sobreposicao": true,
+    "oclusao_potencial": false,
+    "extensao_superior_px": 23,
+    "componentes_ordem_composicao": [],
+    "arquivo": "tiles/LUM-T10-B/lumen_urban_plants_10b_05.png",
+    "portas": []
+  },
+  {
+    "id": "LUM-T10-B-06",
+    "grupo": "B",
+    "indice": 6,
+    "nome": "Samambaia",
+    "dimensoes_px": [
+      32,
+      32
+    ],
+    "origem": [
+      0,
+      0
+    ],
+    "ancora_sugerida": [
+      16,
+      28
+    ],
+    "ponto_apoio": [
+      16,
+      28
+    ],
+    "bbox_visual_xyxy_exclusivo": [
+      7,
+      7,
+      26,
+      29
+    ],
+    "contato_fisico_sugerido_xyxy_exclusivo": null,
+    "categoria": "small-plant",
+    "decorativo": true,
+    "sobreposicao": true,
+    "oclusao_potencial": false,
+    "extensao_superior_px": 21,
+    "componentes_ordem_composicao": [],
+    "arquivo": "tiles/LUM-T10-B/lumen_urban_plants_10b_06.png",
+    "portas": []
+  },
+  {
+    "id": "LUM-T10-B-07",
+    "grupo": "B",
+    "indice": 7,
+    "nome": "Folhas verticais",
+    "dimensoes_px": [
+      32,
+      32
+    ],
+    "origem": [
+      0,
+      0
+    ],
+    "ancora_sugerida": [
+      16,
+      28
+    ],
+    "ponto_apoio": [
+      16,
+      28
+    ],
+    "bbox_visual_xyxy_exclusivo": [
+      9,
+      5,
+      25,
+      29
+    ],
+    "contato_fisico_sugerido_xyxy_exclusivo": null,
+    "categoria": "small-plant",
+    "decorativo": true,
+    "sobreposicao": true,
+    "oclusao_potencial": false,
+    "extensao_superior_px": 23,
+    "componentes_ordem_composicao": [],
+    "arquivo": "tiles/LUM-T10-B/lumen_urban_plants_10b_07.png",
+    "portas": []
+  },
+  {
+    "id": "LUM-T10-B-08",
+    "grupo": "B",
+    "indice": 8,
+    "nome": "Plantas cultivadas",
+    "dimensoes_px": [
+      32,
+      32
+    ],
+    "origem": [
+      0,
+      0
+    ],
+    "ancora_sugerida": [
+      15,
+      25
+    ],
+    "ponto_apoio": [
+      15,
+      25
+    ],
+    "bbox_visual_xyxy_exclusivo": [
+      1,
+      9,
+      31,
+      26
+    ],
+    "contato_fisico_sugerido_xyxy_exclusivo": null,
+    "categoria": "small-plant",
+    "decorativo": true,
+    "sobreposicao": true,
+    "oclusao_potencial": false,
+    "extensao_superior_px": 16,
+    "componentes_ordem_composicao": [],
+    "arquivo": "tiles/LUM-T10-B/lumen_urban_plants_10b_08.png",
+    "portas": []
+  },
+  {
+    "id": "LUM-T10-B-09",
+    "grupo": "B",
+    "indice": 9,
+    "nome": "Flores discretas",
+    "dimensoes_px": [
+      32,
+      32
+    ],
+    "origem": [
+      0,
+      0
+    ],
+    "ancora_sugerida": [
+      16,
+      28
+    ],
+    "ponto_apoio": [
+      16,
+      28
+    ],
+    "bbox_visual_xyxy_exclusivo": [
+      9,
+      6,
+      24,
+      29
+    ],
+    "contato_fisico_sugerido_xyxy_exclusivo": null,
+    "categoria": "small-plant",
+    "decorativo": true,
+    "sobreposicao": true,
+    "oclusao_potencial": false,
+    "extensao_superior_px": 22,
+    "componentes_ordem_composicao": [],
+    "arquivo": "tiles/LUM-T10-B/lumen_urban_plants_10b_09.png",
+    "portas": []
+  },
+  {
+    "id": "LUM-T10-B-10",
+    "grupo": "B",
+    "indice": 10,
+    "nome": "Ornamental de sombra",
+    "dimensoes_px": [
+      32,
+      32
+    ],
+    "origem": [
+      0,
+      0
+    ],
+    "ancora_sugerida": [
+      16,
+      28
+    ],
+    "ponto_apoio": [
+      16,
+      28
+    ],
+    "bbox_visual_xyxy_exclusivo": [
+      6,
+      4,
+      27,
+      29
+    ],
+    "contato_fisico_sugerido_xyxy_exclusivo": null,
+    "categoria": "small-plant",
+    "decorativo": true,
+    "sobreposicao": true,
+    "oclusao_potencial": false,
+    "extensao_superior_px": 24,
+    "componentes_ordem_composicao": [],
+    "arquivo": "tiles/LUM-T10-B/lumen_urban_plants_10b_10.png",
+    "portas": []
+  },
+  {
+    "id": "LUM-T10-B-11",
+    "grupo": "B",
+    "indice": 11,
+    "nome": "Jardim improvisado",
+    "dimensoes_px": [
+      32,
+      32
+    ],
+    "origem": [
+      0,
+      0
+    ],
+    "ancora_sugerida": [
+      15,
+      28
+    ],
+    "ponto_apoio": [
+      15,
+      28
+    ],
+    "bbox_visual_xyxy_exclusivo": [
+      1,
+      7,
+      31,
+      29
+    ],
+    "contato_fisico_sugerido_xyxy_exclusivo": null,
+    "categoria": "small-plant",
+    "decorativo": true,
+    "sobreposicao": true,
+    "oclusao_potencial": false,
+    "extensao_superior_px": 21,
+    "componentes_ordem_composicao": [],
+    "arquivo": "tiles/LUM-T10-B/lumen_urban_plants_10b_11.png",
+    "portas": []
+  },
+  {
+    "id": "LUM-T10-B-12",
+    "grupo": "B",
+    "indice": 12,
+    "nome": "Arbusto invasor",
+    "dimensoes_px": [
+      32,
+      32
+    ],
+    "origem": [
+      0,
+      0
+    ],
+    "ancora_sugerida": [
+      15,
+      28
+    ],
+    "ponto_apoio": [
+      15,
+      28
+    ],
+    "bbox_visual_xyxy_exclusivo": [
+      2,
+      6,
+      29,
+      29
+    ],
+    "contato_fisico_sugerido_xyxy_exclusivo": null,
+    "categoria": "shrub",
+    "decorativo": true,
+    "sobreposicao": true,
+    "oclusao_potencial": false,
+    "extensao_superior_px": 22,
+    "componentes_ordem_composicao": [],
+    "arquivo": "tiles/LUM-T10-B/lumen_urban_plants_10b_12.png",
+    "portas": []
+  },
+  {
+    "id": "LUM-T10-B-13",
+    "grupo": "B",
+    "indice": 13,
+    "nome": "Planta sobre entulho",
+    "dimensoes_px": [
+      32,
+      32
+    ],
+    "origem": [
+      0,
+      0
+    ],
+    "ancora_sugerida": [
+      17,
+      26
+    ],
+    "ponto_apoio": [
+      17,
+      26
+    ],
+    "bbox_visual_xyxy_exclusivo": [
+      6,
+      4,
+      30,
+      27
+    ],
+    "contato_fisico_sugerido_xyxy_exclusivo": null,
+    "categoria": "small-plant",
+    "decorativo": true,
+    "sobreposicao": true,
+    "oclusao_potencial": false,
+    "extensao_superior_px": 22,
+    "componentes_ordem_composicao": [],
+    "arquivo": "tiles/LUM-T10-B/lumen_urban_plants_10b_13.png",
+    "portas": []
+  },
+  {
+    "id": "LUM-T10-B-14",
+    "grupo": "B",
+    "indice": 14,
+    "nome": "Vegetação industrial",
+    "dimensoes_px": [
+      32,
+      32
+    ],
+    "origem": [
+      0,
+      0
+    ],
+    "ancora_sugerida": [
+      15,
+      27
+    ],
+    "ponto_apoio": [
+      15,
+      27
+    ],
+    "bbox_visual_xyxy_exclusivo": [
+      1,
+      8,
+      31,
+      28
+    ],
+    "contato_fisico_sugerido_xyxy_exclusivo": null,
+    "categoria": "small-plant",
+    "decorativo": true,
+    "sobreposicao": true,
+    "oclusao_potencial": false,
+    "extensao_superior_px": 19,
+    "componentes_ordem_composicao": [],
+    "arquivo": "tiles/LUM-T10-B/lumen_urban_plants_10b_14.png",
+    "portas": []
+  },
+  {
+    "id": "LUM-T10-B-15",
+    "grupo": "B",
+    "indice": 15,
+    "nome": "Planta ressecada",
+    "dimensoes_px": [
+      32,
+      32
+    ],
+    "origem": [
+      0,
+      0
+    ],
+    "ancora_sugerida": [
+      16,
+      28
+    ],
+    "ponto_apoio": [
+      16,
+      28
+    ],
+    "bbox_visual_xyxy_exclusivo": [
+      9,
+      9,
+      25,
+      29
+    ],
+    "contato_fisico_sugerido_xyxy_exclusivo": null,
+    "categoria": "small-plant",
+    "decorativo": true,
+    "sobreposicao": true,
+    "oclusao_potencial": false,
+    "extensao_superior_px": 19,
+    "componentes_ordem_composicao": [],
+    "arquivo": "tiles/LUM-T10-B/lumen_urban_plants_10b_15.png",
+    "portas": []
+  },
+  {
+    "id": "LUM-T10-C-00",
+    "grupo": "C",
+    "indice": 0,
+    "nome": "Árvore jovem",
+    "dimensoes_px": [
+      64,
+      96
+    ],
+    "origem": [
+      0,
+      0
+    ],
+    "ancora_sugerida": [
+      32,
+      90
+    ],
+    "ponto_apoio": [
+      32,
+      90
+    ],
+    "bbox_visual_xyxy_exclusivo": [
+      14,
+      13,
+      50,
+      91
+    ],
+    "contato_fisico_sugerido_xyxy_exclusivo": [
+      27,
+      85,
+      38,
+      91
+    ],
+    "categoria": "urban-tree",
+    "decorativo": false,
+    "sobreposicao": true,
+    "oclusao_potencial": true,
+    "extensao_superior_px": 77,
+    "componentes_ordem_composicao": [
+      "components/trunks/LUM-T10-C-00_trunks.png",
+      "components/canopies/LUM-T10-C-00_canopies.png"
+    ],
+    "arquivo": "tiles/LUM-T10-C/lumen_urban_trees_10c_00.png",
+    "portas": []
+  },
+  {
+    "id": "LUM-T10-C-01",
+    "grupo": "C",
+    "indice": 1,
+    "nome": "Árvore adulta",
+    "dimensoes_px": [
+      64,
+      96
+    ],
+    "origem": [
+      0,
+      0
+    ],
+    "ancora_sugerida": [
+      32,
+      90
+    ],
+    "ponto_apoio": [
+      32,
+      90
+    ],
+    "bbox_visual_xyxy_exclusivo": [
+      7,
+      6,
+      56,
+      91
+    ],
+    "contato_fisico_sugerido_xyxy_exclusivo": [
+      27,
+      85,
+      38,
+      91
+    ],
+    "categoria": "urban-tree",
+    "decorativo": false,
+    "sobreposicao": true,
+    "oclusao_potencial": true,
+    "extensao_superior_px": 84,
+    "componentes_ordem_composicao": [
+      "components/trunks/LUM-T10-C-01_trunks.png",
+      "components/canopies/LUM-T10-C-01_canopies.png"
+    ],
+    "arquivo": "tiles/LUM-T10-C/lumen_urban_trees_10c_01.png",
+    "portas": []
+  },
+  {
+    "id": "LUM-T10-C-02",
+    "grupo": "C",
+    "indice": 2,
+    "nome": "Árvore estreita",
+    "dimensoes_px": [
+      64,
+      96
+    ],
+    "origem": [
+      0,
+      0
+    ],
+    "ancora_sugerida": [
+      32,
+      90
+    ],
+    "ponto_apoio": [
+      32,
+      90
+    ],
+    "bbox_visual_xyxy_exclusivo": [
+      16,
+      4,
+      49,
+      91
+    ],
+    "contato_fisico_sugerido_xyxy_exclusivo": [
+      27,
+      85,
+      38,
+      91
+    ],
+    "categoria": "urban-tree",
+    "decorativo": false,
+    "sobreposicao": true,
+    "oclusao_potencial": true,
+    "extensao_superior_px": 86,
+    "componentes_ordem_composicao": [
+      "components/trunks/LUM-T10-C-02_trunks.png",
+      "components/canopies/LUM-T10-C-02_canopies.png"
+    ],
+    "arquivo": "tiles/LUM-T10-C/lumen_urban_trees_10c_02.png",
+    "portas": []
+  },
+  {
+    "id": "LUM-T10-C-03",
+    "grupo": "C",
+    "indice": 3,
+    "nome": "Árvore de copa larga",
+    "dimensoes_px": [
+      64,
+      96
+    ],
+    "origem": [
+      0,
+      0
+    ],
+    "ancora_sugerida": [
+      32,
+      90
+    ],
+    "ponto_apoio": [
+      32,
+      90
+    ],
+    "bbox_visual_xyxy_exclusivo": [
+      3,
+      10,
+      58,
+      91
+    ],
+    "contato_fisico_sugerido_xyxy_exclusivo": [
+      27,
+      85,
+      38,
+      91
+    ],
+    "categoria": "urban-tree",
+    "decorativo": false,
+    "sobreposicao": true,
+    "oclusao_potencial": true,
+    "extensao_superior_px": 80,
+    "componentes_ordem_composicao": [
+      "components/trunks/LUM-T10-C-03_trunks.png",
+      "components/canopies/LUM-T10-C-03_canopies.png"
+    ],
+    "arquivo": "tiles/LUM-T10-C/lumen_urban_trees_10c_03.png",
+    "portas": []
+  },
+  {
+    "id": "LUM-T10-C-04",
+    "grupo": "C",
+    "indice": 4,
+    "nome": "Árvore parcialmente seca",
+    "dimensoes_px": [
+      64,
+      96
+    ],
+    "origem": [
+      0,
+      0
+    ],
+    "ancora_sugerida": [
+      32,
+      90
+    ],
+    "ponto_apoio": [
+      32,
+      90
+    ],
+    "bbox_visual_xyxy_exclusivo": [
+      8,
+      2,
+      54,
+      91
+    ],
+    "contato_fisico_sugerido_xyxy_exclusivo": [
+      27,
+      85,
+      38,
+      91
+    ],
+    "categoria": "urban-tree",
+    "decorativo": false,
+    "sobreposicao": true,
+    "oclusao_potencial": true,
+    "extensao_superior_px": 88,
+    "componentes_ordem_composicao": [
+      "components/trunks/LUM-T10-C-04_trunks.png",
+      "components/canopies/LUM-T10-C-04_canopies.png"
+    ],
+    "arquivo": "tiles/LUM-T10-C/lumen_urban_trees_10c_04.png",
+    "portas": []
+  },
+  {
+    "id": "LUM-T10-C-05",
+    "grupo": "C",
+    "indice": 5,
+    "nome": "Árvore morta",
+    "dimensoes_px": [
+      64,
+      96
+    ],
+    "origem": [
+      0,
+      0
+    ],
+    "ancora_sugerida": [
+      32,
+      90
+    ],
+    "ponto_apoio": [
+      32,
+      90
+    ],
+    "bbox_visual_xyxy_exclusivo": [
+      8,
+      8,
+      55,
+      91
+    ],
+    "contato_fisico_sugerido_xyxy_exclusivo": [
+      27,
+      85,
+      38,
+      91
+    ],
+    "categoria": "urban-tree",
+    "decorativo": false,
+    "sobreposicao": true,
+    "oclusao_potencial": true,
+    "extensao_superior_px": 82,
+    "componentes_ordem_composicao": [
+      "components/trunks/LUM-T10-C-05_trunks.png"
+    ],
+    "arquivo": "tiles/LUM-T10-C/lumen_urban_trees_10c_05.png",
+    "portas": []
+  },
+  {
+    "id": "LUM-T10-C-06",
+    "grupo": "C",
+    "indice": 6,
+    "nome": "Árvore danificada",
+    "dimensoes_px": [
+      64,
+      96
+    ],
+    "origem": [
+      0,
+      0
+    ],
+    "ancora_sugerida": [
+      32,
+      90
+    ],
+    "ponto_apoio": [
+      32,
+      90
+    ],
+    "bbox_visual_xyxy_exclusivo": [
+      8,
+      8,
+      56,
+      91
+    ],
+    "contato_fisico_sugerido_xyxy_exclusivo": [
+      27,
+      85,
+      38,
+      91
+    ],
+    "categoria": "urban-tree",
+    "decorativo": false,
+    "sobreposicao": true,
+    "oclusao_potencial": true,
+    "extensao_superior_px": 82,
+    "componentes_ordem_composicao": [
+      "components/trunks/LUM-T10-C-06_trunks.png",
+      "components/canopies/LUM-T10-C-06_canopies.png"
+    ],
+    "arquivo": "tiles/LUM-T10-C/lumen_urban_trees_10c_06.png",
+    "portas": []
+  },
+  {
+    "id": "LUM-T10-C-07",
+    "grupo": "C",
+    "indice": 7,
+    "nome": "Árvore invasora",
+    "dimensoes_px": [
+      64,
+      96
+    ],
+    "origem": [
+      0,
+      0
+    ],
+    "ancora_sugerida": [
+      32,
+      90
+    ],
+    "ponto_apoio": [
+      32,
+      90
+    ],
+    "bbox_visual_xyxy_exclusivo": [
+      4,
+      7,
+      56,
+      94
+    ],
+    "contato_fisico_sugerido_xyxy_exclusivo": [
+      27,
+      85,
+      38,
+      91
+    ],
+    "categoria": "urban-tree",
+    "decorativo": false,
+    "sobreposicao": true,
+    "oclusao_potencial": true,
+    "extensao_superior_px": 83,
+    "componentes_ordem_composicao": [
+      "components/roots/LUM-T10-C-07_roots.png",
+      "components/trunks/LUM-T10-C-07_trunks.png",
+      "components/canopies/LUM-T10-C-07_canopies.png"
+    ],
+    "arquivo": "tiles/LUM-T10-C/lumen_urban_trees_10c_07.png",
+    "portas": []
+  },
+  {
+    "id": "LUM-T10-D-00",
+    "grupo": "D",
+    "indice": 0,
+    "nome": "Trepadeira horizontal",
+    "dimensoes_px": [
+      32,
+      32
+    ],
+    "origem": [
+      0,
+      0
+    ],
+    "ancora_sugerida": [
+      15,
+      22
+    ],
+    "ponto_apoio": [
+      15,
+      22
+    ],
+    "bbox_visual_xyxy_exclusivo": [
+      0,
+      8,
+      32,
+      23
+    ],
+    "contato_fisico_sugerido_xyxy_exclusivo": null,
+    "categoria": "climbing-plant",
+    "decorativo": true,
+    "sobreposicao": true,
+    "oclusao_potencial": false,
+    "extensao_superior_px": 14,
+    "componentes_ordem_composicao": [],
+    "arquivo": "tiles/LUM-T10-D/lumen_invasive_vegetation_10d_00.png",
+    "portas": [
+      "W",
+      "E"
+    ]
+  },
+  {
+    "id": "LUM-T10-D-01",
+    "grupo": "D",
+    "indice": 1,
+    "nome": "Trepadeira vertical",
+    "dimensoes_px": [
+      32,
+      32
+    ],
+    "origem": [
+      0,
+      0
+    ],
+    "ancora_sugerida": [
+      15,
+      31
+    ],
+    "ponto_apoio": [
+      15,
+      31
+    ],
+    "bbox_visual_xyxy_exclusivo": [
+      8,
+      0,
+      23,
+      32
+    ],
+    "contato_fisico_sugerido_xyxy_exclusivo": null,
+    "categoria": "climbing-plant",
+    "decorativo": true,
+    "sobreposicao": true,
+    "oclusao_potencial": false,
+    "extensao_superior_px": 31,
+    "componentes_ordem_composicao": [],
+    "arquivo": "tiles/LUM-T10-D/lumen_invasive_vegetation_10d_01.png",
+    "portas": [
+      "N",
+      "S"
+    ]
+  },
+  {
+    "id": "LUM-T10-D-02",
+    "grupo": "D",
+    "indice": 2,
+    "nome": "Extremidade esquerda",
+    "dimensoes_px": [
+      32,
+      32
+    ],
+    "origem": [
+      0,
+      0
+    ],
+    "ancora_sugerida": [
+      21,
+      22
+    ],
+    "ponto_apoio": [
+      21,
+      22
+    ],
+    "bbox_visual_xyxy_exclusivo": [
+      11,
+      8,
+      32,
+      23
+    ],
+    "contato_fisico_sugerido_xyxy_exclusivo": null,
+    "categoria": "climbing-plant",
+    "decorativo": true,
+    "sobreposicao": true,
+    "oclusao_potencial": false,
+    "extensao_superior_px": 14,
+    "componentes_ordem_composicao": [],
+    "arquivo": "tiles/LUM-T10-D/lumen_invasive_vegetation_10d_02.png",
+    "portas": [
+      "E"
+    ]
+  },
+  {
+    "id": "LUM-T10-D-03",
+    "grupo": "D",
+    "indice": 3,
+    "nome": "Extremidade direita",
+    "dimensoes_px": [
+      32,
+      32
+    ],
+    "origem": [
+      0,
+      0
+    ],
+    "ancora_sugerida": [
+      9,
+      22
+    ],
+    "ponto_apoio": [
+      9,
+      22
+    ],
+    "bbox_visual_xyxy_exclusivo": [
+      0,
+      8,
+      20,
+      23
+    ],
+    "contato_fisico_sugerido_xyxy_exclusivo": null,
+    "categoria": "climbing-plant",
+    "decorativo": true,
+    "sobreposicao": true,
+    "oclusao_potencial": false,
+    "extensao_superior_px": 14,
+    "componentes_ordem_composicao": [],
+    "arquivo": "tiles/LUM-T10-D/lumen_invasive_vegetation_10d_03.png",
+    "portas": [
+      "W"
+    ]
+  },
+  {
+    "id": "LUM-T10-D-04",
+    "grupo": "D",
+    "indice": 4,
+    "nome": "Extremidade superior",
+    "dimensoes_px": [
+      32,
+      32
+    ],
+    "origem": [
+      0,
+      0
+    ],
+    "ancora_sugerida": [
+      15,
+      31
+    ],
+    "ponto_apoio": [
+      15,
+      31
+    ],
+    "bbox_visual_xyxy_exclusivo": [
+      8,
+      12,
+      23,
+      32
+    ],
+    "contato_fisico_sugerido_xyxy_exclusivo": null,
+    "categoria": "climbing-plant",
+    "decorativo": true,
+    "sobreposicao": true,
+    "oclusao_potencial": false,
+    "extensao_superior_px": 19,
+    "componentes_ordem_composicao": [],
+    "arquivo": "tiles/LUM-T10-D/lumen_invasive_vegetation_10d_04.png",
+    "portas": [
+      "S"
+    ]
+  },
+  {
+    "id": "LUM-T10-D-05",
+    "grupo": "D",
+    "indice": 5,
+    "nome": "Extremidade inferior",
+    "dimensoes_px": [
+      32,
+      32
+    ],
+    "origem": [
+      0,
+      0
+    ],
+    "ancora_sugerida": [
+      15,
+      18
+    ],
+    "ponto_apoio": [
+      15,
+      18
+    ],
+    "bbox_visual_xyxy_exclusivo": [
+      8,
+      0,
+      23,
+      19
+    ],
+    "contato_fisico_sugerido_xyxy_exclusivo": null,
+    "categoria": "climbing-plant",
+    "decorativo": true,
+    "sobreposicao": true,
+    "oclusao_potencial": false,
+    "extensao_superior_px": 18,
+    "componentes_ordem_composicao": [],
+    "arquivo": "tiles/LUM-T10-D/lumen_invasive_vegetation_10d_05.png",
+    "portas": [
+      "N"
+    ]
+  },
+  {
+    "id": "LUM-T10-D-06",
+    "grupo": "D",
+    "indice": 6,
+    "nome": "Curva superior esquerda",
+    "dimensoes_px": [
+      32,
+      32
+    ],
+    "origem": [
+      0,
+      0
+    ],
+    "ancora_sugerida": [
+      19,
+      31
+    ],
+    "ponto_apoio": [
+      19,
+      31
+    ],
+    "bbox_visual_xyxy_exclusivo": [
+      8,
+      8,
+      32,
+      32
+    ],
+    "contato_fisico_sugerido_xyxy_exclusivo": null,
+    "categoria": "climbing-plant",
+    "decorativo": true,
+    "sobreposicao": true,
+    "oclusao_potencial": false,
+    "extensao_superior_px": 23,
+    "componentes_ordem_composicao": [],
+    "arquivo": "tiles/LUM-T10-D/lumen_invasive_vegetation_10d_06.png",
+    "portas": [
+      "E",
+      "S"
+    ]
+  },
+  {
+    "id": "LUM-T10-D-07",
+    "grupo": "D",
+    "indice": 7,
+    "nome": "Curva superior direita",
+    "dimensoes_px": [
+      32,
+      32
+    ],
+    "origem": [
+      0,
+      0
+    ],
+    "ancora_sugerida": [
+      11,
+      31
+    ],
+    "ponto_apoio": [
+      11,
+      31
+    ],
+    "bbox_visual_xyxy_exclusivo": [
+      0,
+      8,
+      23,
+      32
+    ],
+    "contato_fisico_sugerido_xyxy_exclusivo": null,
+    "categoria": "climbing-plant",
+    "decorativo": true,
+    "sobreposicao": true,
+    "oclusao_potencial": false,
+    "extensao_superior_px": 23,
+    "componentes_ordem_composicao": [],
+    "arquivo": "tiles/LUM-T10-D/lumen_invasive_vegetation_10d_07.png",
+    "portas": [
+      "W",
+      "S"
+    ]
+  },
+  {
+    "id": "LUM-T10-D-08",
+    "grupo": "D",
+    "indice": 8,
+    "nome": "Curva inferior esquerda",
+    "dimensoes_px": [
+      32,
+      32
+    ],
+    "origem": [
+      0,
+      0
+    ],
+    "ancora_sugerida": [
+      19,
+      22
+    ],
+    "ponto_apoio": [
+      19,
+      22
+    ],
+    "bbox_visual_xyxy_exclusivo": [
+      8,
+      0,
+      32,
+      23
+    ],
+    "contato_fisico_sugerido_xyxy_exclusivo": null,
+    "categoria": "climbing-plant",
+    "decorativo": true,
+    "sobreposicao": true,
+    "oclusao_potencial": false,
+    "extensao_superior_px": 22,
+    "componentes_ordem_composicao": [],
+    "arquivo": "tiles/LUM-T10-D/lumen_invasive_vegetation_10d_08.png",
+    "portas": [
+      "E",
+      "N"
+    ]
+  },
+  {
+    "id": "LUM-T10-D-09",
+    "grupo": "D",
+    "indice": 9,
+    "nome": "Curva inferior direita",
+    "dimensoes_px": [
+      32,
+      32
+    ],
+    "origem": [
+      0,
+      0
+    ],
+    "ancora_sugerida": [
+      11,
+      22
+    ],
+    "ponto_apoio": [
+      11,
+      22
+    ],
+    "bbox_visual_xyxy_exclusivo": [
+      0,
+      0,
+      23,
+      23
+    ],
+    "contato_fisico_sugerido_xyxy_exclusivo": null,
+    "categoria": "climbing-plant",
+    "decorativo": true,
+    "sobreposicao": true,
+    "oclusao_potencial": false,
+    "extensao_superior_px": 22,
+    "componentes_ordem_composicao": [],
+    "arquivo": "tiles/LUM-T10-D/lumen_invasive_vegetation_10d_09.png",
+    "portas": [
+      "W",
+      "N"
+    ]
+  },
+  {
+    "id": "LUM-T10-D-10",
+    "grupo": "D",
+    "indice": 10,
+    "nome": "Trepadeiras densas",
+    "dimensoes_px": [
+      32,
+      32
+    ],
+    "origem": [
+      0,
+      0
+    ],
+    "ancora_sugerida": [
+      14,
+      30
+    ],
+    "ponto_apoio": [
+      14,
+      30
+    ],
+    "bbox_visual_xyxy_exclusivo": [
+      2,
+      3,
+      28,
+      31
+    ],
+    "contato_fisico_sugerido_xyxy_exclusivo": null,
+    "categoria": "climbing-plant",
+    "decorativo": true,
+    "sobreposicao": true,
+    "oclusao_potencial": false,
+    "extensao_superior_px": 27,
+    "componentes_ordem_composicao": [],
+    "arquivo": "tiles/LUM-T10-D/lumen_invasive_vegetation_10d_10.png",
+    "portas": []
+  },
+  {
+    "id": "LUM-T10-D-11",
+    "grupo": "D",
+    "indice": 11,
+    "nome": "Trepadeiras esparsas",
+    "dimensoes_px": [
+      32,
+      32
+    ],
+    "origem": [
+      0,
+      0
+    ],
+    "ancora_sugerida": [
+      8,
+      30
+    ],
+    "ponto_apoio": [
+      8,
+      30
+    ],
+    "bbox_visual_xyxy_exclusivo": [
+      2,
+      3,
+      16,
+      31
+    ],
+    "contato_fisico_sugerido_xyxy_exclusivo": null,
+    "categoria": "climbing-plant",
+    "decorativo": true,
+    "sobreposicao": true,
+    "oclusao_potencial": false,
+    "extensao_superior_px": 27,
+    "componentes_ordem_composicao": [],
+    "arquivo": "tiles/LUM-T10-D/lumen_invasive_vegetation_10d_11.png",
+    "portas": []
+  },
+  {
+    "id": "LUM-T10-D-12",
+    "grupo": "D",
+    "indice": 12,
+    "nome": "Raízes em rachaduras",
+    "dimensoes_px": [
+      32,
+      32
+    ],
+    "origem": [
+      0,
+      0
+    ],
+    "ancora_sugerida": [
+      15,
+      28
+    ],
+    "ponto_apoio": [
+      15,
+      28
+    ],
+    "bbox_visual_xyxy_exclusivo": [
+      2,
+      2,
+      30,
+      29
+    ],
+    "contato_fisico_sugerido_xyxy_exclusivo": null,
+    "categoria": "invasive-vegetation",
+    "decorativo": true,
+    "sobreposicao": true,
+    "oclusao_potencial": false,
+    "extensao_superior_px": 26,
+    "componentes_ordem_composicao": [],
+    "arquivo": "tiles/LUM-T10-D/lumen_invasive_vegetation_10d_12.png",
+    "portas": []
+  },
+  {
+    "id": "LUM-T10-D-13",
+    "grupo": "D",
+    "indice": 13,
+    "nome": "Vegetação na base de parede",
+    "dimensoes_px": [
+      32,
+      32
+    ],
+    "origem": [
+      0,
+      0
+    ],
+    "ancora_sugerida": [
+      15,
+      28
+    ],
+    "ponto_apoio": [
+      15,
+      28
+    ],
+    "bbox_visual_xyxy_exclusivo": [
+      2,
+      20,
+      30,
+      29
+    ],
+    "contato_fisico_sugerido_xyxy_exclusivo": null,
+    "categoria": "invasive-vegetation",
+    "decorativo": true,
+    "sobreposicao": true,
+    "oclusao_potencial": false,
+    "extensao_superior_px": 8,
+    "componentes_ordem_composicao": [],
+    "arquivo": "tiles/LUM-T10-D/lumen_invasive_vegetation_10d_13.png",
+    "portas": []
+  },
+  {
+    "id": "LUM-T10-D-14",
+    "grupo": "D",
+    "indice": 14,
+    "nome": "Musgo vertical",
+    "dimensoes_px": [
+      32,
+      32
+    ],
+    "origem": [
+      0,
+      0
+    ],
+    "ancora_sugerida": [
+      16,
+      28
+    ],
+    "ponto_apoio": [
+      16,
+      28
+    ],
+    "bbox_visual_xyxy_exclusivo": [
+      3,
+      15,
+      30,
+      29
+    ],
+    "contato_fisico_sugerido_xyxy_exclusivo": null,
+    "categoria": "invasive-vegetation",
+    "decorativo": true,
+    "sobreposicao": true,
+    "oclusao_potencial": false,
+    "extensao_superior_px": 13,
+    "componentes_ordem_composicao": [],
+    "arquivo": "tiles/LUM-T10-D/lumen_invasive_vegetation_10d_14.png",
+    "portas": []
+  },
+  {
+    "id": "LUM-T10-D-15",
+    "grupo": "D",
+    "indice": 15,
+    "nome": "Invasoras sobre estrutura",
+    "dimensoes_px": [
+      32,
+      32
+    ],
+    "origem": [
+      0,
+      0
+    ],
+    "ancora_sugerida": [
+      15,
+      30
+    ],
+    "ponto_apoio": [
+      15,
+      30
+    ],
+    "bbox_visual_xyxy_exclusivo": [
+      1,
+      3,
+      31,
+      31
+    ],
+    "contato_fisico_sugerido_xyxy_exclusivo": null,
+    "categoria": "invasive-vegetation",
+    "decorativo": true,
+    "sobreposicao": true,
+    "oclusao_potencial": false,
+    "extensao_superior_px": 27,
+    "componentes_ordem_composicao": [],
+    "arquivo": "tiles/LUM-T10-D/lumen_invasive_vegetation_10d_15.png",
+    "portas": []
+  },
+  {
+    "id": "LUM-NAT-01",
+    "grupo": "E",
+    "indice": 0,
+    "nome": "Árvore antiga",
+    "dimensoes_px": [
+      128,
+      160
+    ],
+    "origem": [
+      0,
+      0
+    ],
+    "ancora_sugerida": [
+      64,
+      154
+    ],
+    "ponto_apoio": [
+      64,
+      154
+    ],
+    "bbox_visual_xyxy_exclusivo": [
+      4,
+      5,
+      117,
+      158
+    ],
+    "contato_fisico_sugerido_xyxy_exclusivo": [
+      55,
+      149,
+      74,
+      155
+    ],
+    "categoria": "tall-tree",
+    "decorativo": false,
+    "sobreposicao": true,
+    "oclusao_potencial": true,
+    "extensao_superior_px": 149,
+    "componentes_ordem_composicao": [
+      "components/roots/LUM-NAT-01_roots.png",
+      "components/trunks/LUM-NAT-01_trunks.png",
+      "components/canopies/LUM-NAT-01_canopies.png"
+    ],
+    "arquivo": "structures/LUM-NAT-01/lumen_nat_01_composed.png",
+    "portas": []
+  },
+  {
+    "id": "LUM-NAT-02",
+    "grupo": "E",
+    "indice": 1,
+    "nome": "Conjunto de arbustos",
+    "dimensoes_px": [
+      96,
+      64
+    ],
+    "origem": [
+      0,
+      0
+    ],
+    "ancora_sugerida": [
+      46,
+      60
+    ],
+    "ponto_apoio": [
+      46,
+      60
+    ],
+    "bbox_visual_xyxy_exclusivo": [
+      2,
+      4,
+      91,
+      61
+    ],
+    "contato_fisico_sugerido_xyxy_exclusivo": null,
+    "categoria": "shrub",
+    "decorativo": true,
+    "sobreposicao": true,
+    "oclusao_potencial": true,
+    "extensao_superior_px": 56,
+    "componentes_ordem_composicao": [],
+    "arquivo": "structures/LUM-NAT-02/lumen_nat_02_composed.png",
+    "portas": []
+  },
+  {
+    "id": "LUM-NAT-03",
+    "grupo": "E",
+    "indice": 2,
+    "nome": "Canteiro urbano",
+    "dimensoes_px": [
+      96,
+      64
+    ],
+    "origem": [
+      0,
+      0
+    ],
+    "ancora_sugerida": [
+      49,
+      58
+    ],
+    "ponto_apoio": [
+      49,
+      58
+    ],
+    "bbox_visual_xyxy_exclusivo": [
+      5,
+      23,
+      95,
+      59
+    ],
+    "contato_fisico_sugerido_xyxy_exclusivo": [
+      5,
+      45,
+      91,
+      59
+    ],
+    "categoria": "solid-natural-prop",
+    "decorativo": false,
+    "sobreposicao": true,
+    "oclusao_potencial": false,
+    "extensao_superior_px": 35,
+    "componentes_ordem_composicao": [
+      "components/foliage/LUM-NAT-03_base.png",
+      "components/foliage/LUM-NAT-03_foliage.png"
+    ],
+    "arquivo": "structures/LUM-NAT-03/lumen_nat_03_composed.png",
+    "portas": []
+  },
+  {
+    "id": "LUM-NAT-04",
+    "grupo": "E",
+    "indice": 3,
+    "nome": "Tronco caído",
+    "dimensoes_px": [
+      96,
+      64
+    ],
+    "origem": [
+      0,
+      0
+    ],
+    "ancora_sugerida": [
+      48,
+      56
+    ],
+    "ponto_apoio": [
+      48,
+      56
+    ],
+    "bbox_visual_xyxy_exclusivo": [
+      8,
+      11,
+      90,
+      57
+    ],
+    "contato_fisico_sugerido_xyxy_exclusivo": [
+      10,
+      34,
+      87,
+      50
+    ],
+    "categoria": "solid-natural-prop",
+    "decorativo": false,
+    "sobreposicao": true,
+    "oclusao_potencial": false,
+    "extensao_superior_px": 45,
+    "componentes_ordem_composicao": [],
+    "arquivo": "structures/LUM-NAT-04/lumen_nat_04_composed.png",
+    "portas": []
+  },
+  {
+    "id": "LUM-NAT-05",
+    "grupo": "E",
+    "indice": 4,
+    "nome": "Raízes expostas",
+    "dimensoes_px": [
+      96,
+      96
+    ],
+    "origem": [
+      0,
+      0
+    ],
+    "ancora_sugerida": [
+      47,
+      87
+    ],
+    "ponto_apoio": [
+      47,
+      87
+    ],
+    "bbox_visual_xyxy_exclusivo": [
+      6,
+      5,
+      89,
+      88
+    ],
+    "contato_fisico_sugerido_xyxy_exclusivo": null,
+    "categoria": "exposed-roots",
+    "decorativo": true,
+    "sobreposicao": true,
+    "oclusao_potencial": false,
+    "extensao_superior_px": 82,
+    "componentes_ordem_composicao": [],
+    "arquivo": "structures/LUM-NAT-05/lumen_nat_05_composed.png",
+    "portas": []
+  },
+  {
+    "id": "LUM-NAT-06",
+    "grupo": "E",
+    "indice": 5,
+    "nome": "Vegetação invasora grande",
+    "dimensoes_px": [
+      96,
+      128
+    ],
+    "origem": [
+      0,
+      0
+    ],
+    "ancora_sugerida": [
+      47,
+      117
+    ],
+    "ponto_apoio": [
+      47,
+      117
+    ],
+    "bbox_visual_xyxy_exclusivo": [
+      1,
+      6,
+      94,
+      118
+    ],
+    "contato_fisico_sugerido_xyxy_exclusivo": null,
+    "categoria": "invasive-vegetation",
+    "decorativo": true,
+    "sobreposicao": true,
+    "oclusao_potencial": true,
+    "extensao_superior_px": 111,
+    "componentes_ordem_composicao": [],
+    "arquivo": "structures/LUM-NAT-06/lumen_nat_06_composed.png",
+    "portas": []
+  }
+]

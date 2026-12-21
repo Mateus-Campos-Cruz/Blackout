@@ -1,0 +1,1054 @@
+{
+  "anchors": [
+    {
+      "id": "LUM-T12-A-00",
+      "anchor_px": [
+        64,
+        64
+      ],
+      "category": "light_map",
+      "collision": null,
+      "sort_policy": "separate_render_pass"
+    },
+    {
+      "id": "LUM-T12-A-01",
+      "anchor_px": [
+        64,
+        64
+      ],
+      "category": "light_map",
+      "collision": null,
+      "sort_policy": "separate_render_pass"
+    },
+    {
+      "id": "LUM-T12-A-02",
+      "anchor_px": [
+        64,
+        64
+      ],
+      "category": "light_map",
+      "collision": null,
+      "sort_policy": "separate_render_pass"
+    },
+    {
+      "id": "LUM-T12-A-03",
+      "anchor_px": [
+        64,
+        64
+      ],
+      "category": "light_map",
+      "collision": null,
+      "sort_policy": "separate_render_pass"
+    },
+    {
+      "id": "LUM-T12-A-04",
+      "anchor_px": [
+        64,
+        64
+      ],
+      "category": "light_map",
+      "collision": null,
+      "sort_policy": "separate_render_pass"
+    },
+    {
+      "id": "LUM-T12-A-05",
+      "anchor_px": [
+        64,
+        12
+      ],
+      "category": "light_map",
+      "collision": null,
+      "sort_policy": "separate_render_pass"
+    },
+    {
+      "id": "LUM-T12-A-06",
+      "anchor_px": [
+        64,
+        64
+      ],
+      "category": "light_map",
+      "collision": null,
+      "sort_policy": "separate_render_pass"
+    },
+    {
+      "id": "LUM-T12-A-07",
+      "anchor_px": [
+        64,
+        64
+      ],
+      "category": "light_map",
+      "collision": null,
+      "sort_policy": "separate_render_pass"
+    },
+    {
+      "id": "LUM-T12-B-00",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "category": "emissive_surface",
+      "collision": null,
+      "sort_policy": "inherit_parent"
+    },
+    {
+      "id": "LUM-T12-B-01",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "category": "emissive_surface",
+      "collision": null,
+      "sort_policy": "inherit_parent"
+    },
+    {
+      "id": "LUM-T12-B-02",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "category": "emissive_surface",
+      "collision": null,
+      "sort_policy": "inherit_parent"
+    },
+    {
+      "id": "LUM-T12-B-03",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "category": "emissive_surface",
+      "collision": null,
+      "sort_policy": "inherit_parent"
+    },
+    {
+      "id": "LUM-T12-B-04",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "category": "emissive_surface",
+      "collision": null,
+      "sort_policy": "inherit_parent"
+    },
+    {
+      "id": "LUM-T12-B-05",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "category": "emissive_surface",
+      "collision": null,
+      "sort_policy": "inherit_parent"
+    },
+    {
+      "id": "LUM-T12-B-06",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "category": "emissive_surface",
+      "collision": null,
+      "sort_policy": "inherit_parent"
+    },
+    {
+      "id": "LUM-T12-B-07",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "category": "emissive_surface",
+      "collision": null,
+      "sort_policy": "inherit_parent"
+    },
+    {
+      "id": "LUM-T12-B-08",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "category": "emissive_surface",
+      "collision": null,
+      "sort_policy": "inherit_parent"
+    },
+    {
+      "id": "LUM-T12-B-09",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "category": "emissive_surface",
+      "collision": null,
+      "sort_policy": "inherit_parent"
+    },
+    {
+      "id": "LUM-T12-B-10",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "category": "emissive_surface",
+      "collision": null,
+      "sort_policy": "inherit_parent"
+    },
+    {
+      "id": "LUM-T12-B-11",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "category": "emissive_surface",
+      "collision": null,
+      "sort_policy": "inherit_parent"
+    },
+    {
+      "id": "LUM-T12-B-12",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "category": "emissive_surface",
+      "collision": null,
+      "sort_policy": "inherit_parent"
+    },
+    {
+      "id": "LUM-T12-B-13",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "category": "emissive_surface",
+      "collision": null,
+      "sort_policy": "inherit_parent"
+    },
+    {
+      "id": "LUM-T12-B-14",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "category": "emissive_surface",
+      "collision": null,
+      "sort_policy": "inherit_parent"
+    },
+    {
+      "id": "LUM-T12-B-15",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "category": "emissive_surface",
+      "collision": null,
+      "sort_policy": "inherit_parent"
+    },
+    {
+      "id": "LUM-T12-C-00",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "category": "emissive_surface",
+      "collision": null,
+      "sort_policy": "inherit_parent"
+    },
+    {
+      "id": "LUM-T12-C-01",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "category": "emissive_surface",
+      "collision": null,
+      "sort_policy": "inherit_parent"
+    },
+    {
+      "id": "LUM-T12-C-02",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "category": "emissive_surface",
+      "collision": null,
+      "sort_policy": "inherit_parent"
+    },
+    {
+      "id": "LUM-T12-C-03",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "category": "emissive_surface",
+      "collision": null,
+      "sort_policy": "inherit_parent"
+    },
+    {
+      "id": "LUM-T12-C-04",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "category": "emissive_surface",
+      "collision": null,
+      "sort_policy": "inherit_parent"
+    },
+    {
+      "id": "LUM-T12-C-05",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "category": "emissive_surface",
+      "collision": null,
+      "sort_policy": "inherit_parent"
+    },
+    {
+      "id": "LUM-T12-C-06",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "category": "emissive_surface",
+      "collision": null,
+      "sort_policy": "inherit_parent"
+    },
+    {
+      "id": "LUM-T12-C-07",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "category": "emissive_surface",
+      "collision": null,
+      "sort_policy": "inherit_parent"
+    },
+    {
+      "id": "LUM-T12-C-08",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "category": "emissive_surface",
+      "collision": null,
+      "sort_policy": "inherit_parent"
+    },
+    {
+      "id": "LUM-T12-C-09",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "category": "emissive_surface",
+      "collision": null,
+      "sort_policy": "inherit_parent"
+    },
+    {
+      "id": "LUM-T12-C-10",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "category": "emissive_surface",
+      "collision": null,
+      "sort_policy": "inherit_parent"
+    },
+    {
+      "id": "LUM-T12-C-11",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "category": "emissive_surface",
+      "collision": null,
+      "sort_policy": "inherit_parent"
+    },
+    {
+      "id": "LUM-T12-C-12",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "category": "emissive_surface",
+      "collision": null,
+      "sort_policy": "inherit_parent"
+    },
+    {
+      "id": "LUM-T12-C-13",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "category": "emissive_surface",
+      "collision": null,
+      "sort_policy": "inherit_parent"
+    },
+    {
+      "id": "LUM-T12-C-14",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "category": "emissive_surface",
+      "collision": null,
+      "sort_policy": "inherit_parent"
+    },
+    {
+      "id": "LUM-T12-C-15",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "category": "emissive_surface",
+      "collision": null,
+      "sort_policy": "inherit_parent"
+    },
+    {
+      "id": "LUM-T12-C-16",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "category": "emissive_surface",
+      "collision": null,
+      "sort_policy": "inherit_parent"
+    },
+    {
+      "id": "LUM-T12-C-17",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "category": "emissive_surface",
+      "collision": null,
+      "sort_policy": "inherit_parent"
+    },
+    {
+      "id": "LUM-T12-C-18",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "category": "emissive_surface",
+      "collision": null,
+      "sort_policy": "inherit_parent"
+    },
+    {
+      "id": "LUM-T12-C-19",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "category": "emissive_surface",
+      "collision": null,
+      "sort_policy": "inherit_parent"
+    },
+    {
+      "id": "LUM-T12-C-20",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "category": "emissive_surface",
+      "collision": null,
+      "sort_policy": "inherit_parent"
+    },
+    {
+      "id": "LUM-T12-C-21",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "category": "emissive_surface",
+      "collision": null,
+      "sort_policy": "inherit_parent"
+    },
+    {
+      "id": "LUM-T12-C-22",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "category": "emissive_surface",
+      "collision": null,
+      "sort_policy": "inherit_parent"
+    },
+    {
+      "id": "LUM-T12-C-23",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "category": "emissive_surface",
+      "collision": null,
+      "sort_policy": "inherit_parent"
+    },
+    {
+      "id": "LUM-T12-D-00",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "category": "atmosphere_above_world",
+      "collision": null,
+      "sort_policy": "separate_render_pass"
+    },
+    {
+      "id": "LUM-T12-D-01",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "category": "atmosphere_above_world",
+      "collision": null,
+      "sort_policy": "separate_render_pass"
+    },
+    {
+      "id": "LUM-T12-D-02",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "category": "atmosphere_above_world",
+      "collision": null,
+      "sort_policy": "separate_render_pass"
+    },
+    {
+      "id": "LUM-T12-D-03",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "category": "atmosphere_above_world",
+      "collision": null,
+      "sort_policy": "separate_render_pass"
+    },
+    {
+      "id": "LUM-T12-D-04",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "category": "atmosphere_above_world",
+      "collision": null,
+      "sort_policy": "separate_render_pass"
+    },
+    {
+      "id": "LUM-T12-D-05",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "category": "atmosphere_above_world",
+      "collision": null,
+      "sort_policy": "separate_render_pass"
+    },
+    {
+      "id": "LUM-T12-D-06",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "category": "atmosphere_above_world",
+      "collision": null,
+      "sort_policy": "separate_render_pass"
+    },
+    {
+      "id": "LUM-T12-D-07",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "category": "atmosphere_above_world",
+      "collision": null,
+      "sort_policy": "separate_render_pass"
+    },
+    {
+      "id": "LUM-T12-D-08",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "category": "atmosphere_above_world",
+      "collision": null,
+      "sort_policy": "separate_render_pass"
+    },
+    {
+      "id": "LUM-T12-D-09",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "category": "atmosphere_above_world",
+      "collision": null,
+      "sort_policy": "separate_render_pass"
+    },
+    {
+      "id": "LUM-T12-D-10",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "category": "atmosphere_above_world",
+      "collision": null,
+      "sort_policy": "separate_render_pass"
+    },
+    {
+      "id": "LUM-T12-D-11",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "category": "atmosphere_above_world",
+      "collision": null,
+      "sort_policy": "separate_render_pass"
+    },
+    {
+      "id": "LUM-T12-D-12",
+      "anchor_px": [
+        16,
+        26
+      ],
+      "category": "atmosphere_above_world",
+      "collision": null,
+      "sort_policy": "separate_render_pass"
+    },
+    {
+      "id": "LUM-T12-D-13",
+      "anchor_px": [
+        16,
+        26
+      ],
+      "category": "atmosphere_above_world",
+      "collision": null,
+      "sort_policy": "separate_render_pass"
+    },
+    {
+      "id": "LUM-T12-D-14",
+      "anchor_px": [
+        16,
+        26
+      ],
+      "category": "atmosphere_above_world",
+      "collision": null,
+      "sort_policy": "separate_render_pass"
+    },
+    {
+      "id": "LUM-T12-D-15",
+      "anchor_px": [
+        16,
+        26
+      ],
+      "category": "atmosphere_above_world",
+      "collision": null,
+      "sort_policy": "separate_render_pass"
+    },
+    {
+      "id": "LUM-T12-D-16",
+      "anchor_px": [
+        16,
+        26
+      ],
+      "category": "atmosphere_above_world",
+      "collision": null,
+      "sort_policy": "separate_render_pass"
+    },
+    {
+      "id": "LUM-T12-D-17",
+      "anchor_px": [
+        16,
+        26
+      ],
+      "category": "atmosphere_above_world",
+      "collision": null,
+      "sort_policy": "separate_render_pass"
+    },
+    {
+      "id": "LUM-T12-D-18",
+      "anchor_px": [
+        16,
+        26
+      ],
+      "category": "atmosphere_above_world",
+      "collision": null,
+      "sort_policy": "separate_render_pass"
+    },
+    {
+      "id": "LUM-T12-D-19",
+      "anchor_px": [
+        16,
+        26
+      ],
+      "category": "atmosphere_above_world",
+      "collision": null,
+      "sort_policy": "separate_render_pass"
+    },
+    {
+      "id": "LUM-T12-D-20",
+      "anchor_px": [
+        16,
+        26
+      ],
+      "category": "atmosphere_above_world",
+      "collision": null,
+      "sort_policy": "separate_render_pass"
+    },
+    {
+      "id": "LUM-T12-D-21",
+      "anchor_px": [
+        16,
+        26
+      ],
+      "category": "atmosphere_above_world",
+      "collision": null,
+      "sort_policy": "separate_render_pass"
+    },
+    {
+      "id": "LUM-T12-D-22",
+      "anchor_px": [
+        16,
+        26
+      ],
+      "category": "atmosphere_above_world",
+      "collision": null,
+      "sort_policy": "separate_render_pass"
+    },
+    {
+      "id": "LUM-T12-D-23",
+      "anchor_px": [
+        16,
+        26
+      ],
+      "category": "atmosphere_above_world",
+      "collision": null,
+      "sort_policy": "separate_render_pass"
+    },
+    {
+      "id": "LUM-T12-D-24",
+      "anchor_px": [
+        16,
+        26
+      ],
+      "category": "atmosphere_above_world",
+      "collision": null,
+      "sort_policy": "separate_render_pass"
+    },
+    {
+      "id": "LUM-T12-D-25",
+      "anchor_px": [
+        16,
+        26
+      ],
+      "category": "atmosphere_above_world",
+      "collision": null,
+      "sort_policy": "separate_render_pass"
+    },
+    {
+      "id": "LUM-T12-D-26",
+      "anchor_px": [
+        16,
+        26
+      ],
+      "category": "atmosphere_above_world",
+      "collision": null,
+      "sort_policy": "separate_render_pass"
+    },
+    {
+      "id": "LUM-T12-D-27",
+      "anchor_px": [
+        16,
+        26
+      ],
+      "category": "atmosphere_above_world",
+      "collision": null,
+      "sort_policy": "separate_render_pass"
+    },
+    {
+      "id": "LUM-T12-D-28",
+      "anchor_px": [
+        16,
+        26
+      ],
+      "category": "atmosphere_above_world",
+      "collision": null,
+      "sort_policy": "separate_render_pass"
+    },
+    {
+      "id": "LUM-T12-D-29",
+      "anchor_px": [
+        16,
+        26
+      ],
+      "category": "atmosphere_above_world",
+      "collision": null,
+      "sort_policy": "separate_render_pass"
+    },
+    {
+      "id": "LUM-T12-D-30",
+      "anchor_px": [
+        16,
+        26
+      ],
+      "category": "ground_water_vfx",
+      "collision": null,
+      "sort_policy": "separate_render_pass"
+    },
+    {
+      "id": "LUM-T12-D-31",
+      "anchor_px": [
+        16,
+        26
+      ],
+      "category": "ground_water_vfx",
+      "collision": null,
+      "sort_policy": "separate_render_pass"
+    },
+    {
+      "id": "LUM-T12-D-32",
+      "anchor_px": [
+        16,
+        26
+      ],
+      "category": "ground_water_vfx",
+      "collision": null,
+      "sort_policy": "separate_render_pass"
+    },
+    {
+      "id": "LUM-T12-D-33",
+      "anchor_px": [
+        16,
+        26
+      ],
+      "category": "ground_water_vfx",
+      "collision": null,
+      "sort_policy": "separate_render_pass"
+    },
+    {
+      "id": "LUM-T12-D-34",
+      "anchor_px": [
+        16,
+        26
+      ],
+      "category": "ground_water_vfx",
+      "collision": null,
+      "sort_policy": "separate_render_pass"
+    },
+    {
+      "id": "LUM-T12-D-35",
+      "anchor_px": [
+        16,
+        26
+      ],
+      "category": "ground_water_vfx",
+      "collision": null,
+      "sort_policy": "separate_render_pass"
+    },
+    {
+      "id": "LUM-T12-D-36",
+      "anchor_px": [
+        16,
+        19
+      ],
+      "category": "ground_water_vfx",
+      "collision": null,
+      "sort_policy": "separate_render_pass"
+    },
+    {
+      "id": "LUM-T12-D-37",
+      "anchor_px": [
+        16,
+        19
+      ],
+      "category": "ground_water_vfx",
+      "collision": null,
+      "sort_policy": "separate_render_pass"
+    },
+    {
+      "id": "LUM-T12-D-38",
+      "anchor_px": [
+        16,
+        19
+      ],
+      "category": "ground_water_vfx",
+      "collision": null,
+      "sort_policy": "separate_render_pass"
+    },
+    {
+      "id": "LUM-T12-D-39",
+      "anchor_px": [
+        16,
+        19
+      ],
+      "category": "ground_water_vfx",
+      "collision": null,
+      "sort_policy": "separate_render_pass"
+    },
+    {
+      "id": "LUM-T12-D-40",
+      "anchor_px": [
+        16,
+        19
+      ],
+      "category": "ground_water_vfx",
+      "collision": null,
+      "sort_policy": "separate_render_pass"
+    },
+    {
+      "id": "LUM-T12-D-41",
+      "anchor_px": [
+        16,
+        19
+      ],
+      "category": "ground_water_vfx",
+      "collision": null,
+      "sort_policy": "separate_render_pass"
+    },
+    {
+      "id": "LUM-T12-D-42",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "category": "atmosphere_above_world",
+      "collision": null,
+      "sort_policy": "separate_render_pass"
+    },
+    {
+      "id": "LUM-T12-D-43",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "category": "atmosphere_above_world",
+      "collision": null,
+      "sort_policy": "separate_render_pass"
+    },
+    {
+      "id": "LUM-T12-D-44",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "category": "atmosphere_above_world",
+      "collision": null,
+      "sort_policy": "separate_render_pass"
+    },
+    {
+      "id": "LUM-T12-D-45",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "category": "atmosphere_above_world",
+      "collision": null,
+      "sort_policy": "separate_render_pass"
+    },
+    {
+      "id": "LUM-T12-D-46",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "category": "atmosphere_above_world",
+      "collision": null,
+      "sort_policy": "separate_render_pass"
+    },
+    {
+      "id": "LUM-T12-D-47",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "category": "atmosphere_above_world",
+      "collision": null,
+      "sort_policy": "separate_render_pass"
+    },
+    {
+      "id": "LUM-T12-E-00",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "category": "ground_reflection",
+      "collision": null,
+      "sort_policy": "separate_render_pass"
+    },
+    {
+      "id": "LUM-T12-E-01",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "category": "ground_reflection",
+      "collision": null,
+      "sort_policy": "separate_render_pass"
+    },
+    {
+      "id": "LUM-T12-E-02",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "category": "ground_reflection",
+      "collision": null,
+      "sort_policy": "separate_render_pass"
+    },
+    {
+      "id": "LUM-T12-E-03",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "category": "ground_reflection",
+      "collision": null,
+      "sort_policy": "separate_render_pass"
+    },
+    {
+      "id": "LUM-T12-E-04",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "category": "ground_reflection",
+      "collision": null,
+      "sort_policy": "separate_render_pass"
+    },
+    {
+      "id": "LUM-T12-E-05",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "category": "ground_reflection",
+      "collision": null,
+      "sort_policy": "separate_render_pass"
+    },
+    {
+      "id": "LUM-T12-E-06",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "category": "ground_reflection",
+      "collision": null,
+      "sort_policy": "separate_render_pass"
+    },
+    {
+      "id": "LUM-T12-E-07",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "category": "ground_reflection",
+      "collision": null,
+      "sort_policy": "separate_render_pass"
+    }
+  ],
+  "draw_order": [
+    "terrain",
+    "ground_reflection",
+    "ground_water_vfx",
+    "world_y_sorted",
+    "emissive_surface (inherit_parent)",
+    "atmosphere_above_world",
+    "light_map (separate buffer)",
+    "HUD unaffected"
+  ]
+}

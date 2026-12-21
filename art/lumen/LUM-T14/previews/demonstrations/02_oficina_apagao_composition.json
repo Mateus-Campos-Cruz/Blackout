@@ -1,0 +1,930 @@
+{
+  "conceptual_layout": true,
+  "game_integration": false,
+  "pixel_size": [
+    608,
+    384
+  ],
+  "powered": false,
+  "floor_default": "LUM-T14-A-06",
+  "floor_regions": [
+    {
+      "grid_rect_inclusive": [
+        1,
+        1,
+        8,
+        5
+      ],
+      "id": "LUM-T14-A-12"
+    },
+    {
+      "grid_rect_inclusive": [
+        10,
+        1,
+        17,
+        6
+      ],
+      "id": "LUM-T14-A-03"
+    },
+    {
+      "grid_rect_inclusive": [
+        10,
+        7,
+        17,
+        10
+      ],
+      "id": "LUM-T14-A-07"
+    },
+    {
+      "grid_rect_inclusive": [
+        1,
+        7,
+        8,
+        10
+      ],
+      "id": "LUM-T14-A-09"
+    }
+  ],
+  "previous_walls_and_door": [
+    {
+      "id": "LUM-T13-B-09",
+      "grid": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": "LUM-T13-B-00",
+      "grid": [
+        1,
+        0
+      ]
+    },
+    {
+      "id": "LUM-T13-B-00",
+      "grid": [
+        2,
+        0
+      ]
+    },
+    {
+      "id": "LUM-T13-B-00",
+      "grid": [
+        3,
+        0
+      ]
+    },
+    {
+      "id": "LUM-T13-B-00",
+      "grid": [
+        4,
+        0
+      ]
+    },
+    {
+      "id": "LUM-T13-B-00",
+      "grid": [
+        5,
+        0
+      ]
+    },
+    {
+      "id": "LUM-T13-B-00",
+      "grid": [
+        6,
+        0
+      ]
+    },
+    {
+      "id": "LUM-T13-B-00",
+      "grid": [
+        7,
+        0
+      ]
+    },
+    {
+      "id": "LUM-T13-B-00",
+      "grid": [
+        8,
+        0
+      ]
+    },
+    {
+      "id": "LUM-T13-B-00",
+      "grid": [
+        9,
+        0
+      ]
+    },
+    {
+      "id": "LUM-T13-B-00",
+      "grid": [
+        10,
+        0
+      ]
+    },
+    {
+      "id": "LUM-T13-B-00",
+      "grid": [
+        11,
+        0
+      ]
+    },
+    {
+      "id": "LUM-T13-B-00",
+      "grid": [
+        12,
+        0
+      ]
+    },
+    {
+      "id": "LUM-T13-B-00",
+      "grid": [
+        13,
+        0
+      ]
+    },
+    {
+      "id": "LUM-T13-B-00",
+      "grid": [
+        14,
+        0
+      ]
+    },
+    {
+      "id": "LUM-T13-B-00",
+      "grid": [
+        15,
+        0
+      ]
+    },
+    {
+      "id": "LUM-T13-B-00",
+      "grid": [
+        16,
+        0
+      ]
+    },
+    {
+      "id": "LUM-T13-B-00",
+      "grid": [
+        17,
+        0
+      ]
+    },
+    {
+      "id": "LUM-T13-B-10",
+      "grid": [
+        18,
+        0
+      ]
+    },
+    {
+      "id": "LUM-T13-B-02",
+      "grid": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "LUM-T13-B-03",
+      "grid": [
+        18,
+        1
+      ]
+    },
+    {
+      "id": "LUM-T13-B-02",
+      "grid": [
+        0,
+        2
+      ]
+    },
+    {
+      "id": "LUM-T13-B-03",
+      "grid": [
+        18,
+        2
+      ]
+    },
+    {
+      "id": "LUM-T13-B-02",
+      "grid": [
+        0,
+        3
+      ]
+    },
+    {
+      "id": "LUM-T13-B-03",
+      "grid": [
+        18,
+        3
+      ]
+    },
+    {
+      "id": "LUM-T13-B-02",
+      "grid": [
+        0,
+        4
+      ]
+    },
+    {
+      "id": "LUM-T13-B-03",
+      "grid": [
+        18,
+        4
+      ]
+    },
+    {
+      "id": "LUM-T13-B-02",
+      "grid": [
+        0,
+        5
+      ]
+    },
+    {
+      "id": "LUM-T13-B-03",
+      "grid": [
+        18,
+        5
+      ]
+    },
+    {
+      "id": "LUM-T13-B-02",
+      "grid": [
+        0,
+        6
+      ]
+    },
+    {
+      "id": "LUM-T13-B-03",
+      "grid": [
+        18,
+        6
+      ]
+    },
+    {
+      "id": "LUM-T13-B-02",
+      "grid": [
+        0,
+        7
+      ]
+    },
+    {
+      "id": "LUM-T13-B-03",
+      "grid": [
+        18,
+        7
+      ]
+    },
+    {
+      "id": "LUM-T13-B-02",
+      "grid": [
+        0,
+        8
+      ]
+    },
+    {
+      "id": "LUM-T13-B-03",
+      "grid": [
+        18,
+        8
+      ]
+    },
+    {
+      "id": "LUM-T13-B-02",
+      "grid": [
+        0,
+        9
+      ]
+    },
+    {
+      "id": "LUM-T13-B-03",
+      "grid": [
+        18,
+        9
+      ]
+    },
+    {
+      "id": "LUM-T13-B-02",
+      "grid": [
+        0,
+        10
+      ]
+    },
+    {
+      "id": "LUM-T13-B-03",
+      "grid": [
+        18,
+        10
+      ]
+    },
+    {
+      "id": "LUM-T13-B-08",
+      "grid": [
+        0,
+        11
+      ]
+    },
+    {
+      "id": "LUM-T13-B-01",
+      "grid": [
+        1,
+        11
+      ]
+    },
+    {
+      "id": "LUM-T13-B-01",
+      "grid": [
+        2,
+        11
+      ]
+    },
+    {
+      "id": "LUM-T13-B-01",
+      "grid": [
+        3,
+        11
+      ]
+    },
+    {
+      "id": "LUM-T13-B-01",
+      "grid": [
+        4,
+        11
+      ]
+    },
+    {
+      "id": "LUM-T13-B-01",
+      "grid": [
+        5,
+        11
+      ]
+    },
+    {
+      "id": "LUM-T13-B-01",
+      "grid": [
+        6,
+        11
+      ]
+    },
+    {
+      "id": "LUM-T13-B-01",
+      "grid": [
+        7,
+        11
+      ]
+    },
+    {
+      "id": "LUM-T13-B-30",
+      "grid": [
+        8,
+        11
+      ]
+    },
+    {
+      "id": "LUM-T13-B-28",
+      "grid": [
+        10,
+        11
+      ]
+    },
+    {
+      "id": "LUM-T13-B-01",
+      "grid": [
+        11,
+        11
+      ]
+    },
+    {
+      "id": "LUM-T13-B-01",
+      "grid": [
+        12,
+        11
+      ]
+    },
+    {
+      "id": "LUM-T13-B-01",
+      "grid": [
+        13,
+        11
+      ]
+    },
+    {
+      "id": "LUM-T13-B-01",
+      "grid": [
+        14,
+        11
+      ]
+    },
+    {
+      "id": "LUM-T13-B-01",
+      "grid": [
+        15,
+        11
+      ]
+    },
+    {
+      "id": "LUM-T13-B-01",
+      "grid": [
+        16,
+        11
+      ]
+    },
+    {
+      "id": "LUM-T13-B-01",
+      "grid": [
+        17,
+        11
+      ]
+    },
+    {
+      "id": "LUM-T13-B-11",
+      "grid": [
+        18,
+        11
+      ]
+    },
+    {
+      "id": "LUM-T13-C-10",
+      "grid": [
+        9,
+        11
+      ],
+      "top_left": [
+        288,
+        320
+      ]
+    }
+  ],
+  "objects": [
+    {
+      "family": "C",
+      "index": 0,
+      "id": "LUM-T14-C-00",
+      "position_px": [
+        37,
+        29
+      ],
+      "layer": 0,
+      "mount_override": null,
+      "sort_y": 88
+    },
+    {
+      "family": "C",
+      "index": 1,
+      "id": "LUM-T14-C-01",
+      "position_px": [
+        108,
+        29
+      ],
+      "layer": 0,
+      "mount_override": null,
+      "sort_y": 87
+    },
+    {
+      "family": "C",
+      "index": 15,
+      "id": "LUM-T14-C-15",
+      "position_px": [
+        183,
+        30
+      ],
+      "layer": 0,
+      "mount_override": null,
+      "sort_y": 89
+    },
+    {
+      "family": "G",
+      "index": 2,
+      "id": "LUM-T14-G-02",
+      "position_px": [
+        248,
+        16
+      ],
+      "layer": 0,
+      "mount_override": null,
+      "sort_y": 105
+    },
+    {
+      "family": "G",
+      "index": 0,
+      "id": "LUM-T14-G-00",
+      "position_px": [
+        37,
+        104
+      ],
+      "layer": 0,
+      "mount_override": null,
+      "sort_y": 192
+    },
+    {
+      "family": "C",
+      "index": 3,
+      "id": "LUM-T14-C-03",
+      "position_px": [
+        108,
+        122
+      ],
+      "layer": 0,
+      "mount_override": null,
+      "sort_y": 180
+    },
+    {
+      "family": "C",
+      "index": 4,
+      "id": "LUM-T14-C-04",
+      "position_px": [
+        181,
+        122
+      ],
+      "layer": 0,
+      "mount_override": null,
+      "sort_y": 180
+    },
+    {
+      "family": "C",
+      "index": 8,
+      "id": "LUM-T14-C-08",
+      "position_px": [
+        37,
+        211
+      ],
+      "layer": 0,
+      "mount_override": null,
+      "sort_y": 270
+    },
+    {
+      "family": "C",
+      "index": 13,
+      "id": "LUM-T14-C-13",
+      "position_px": [
+        108,
+        219
+      ],
+      "layer": 0,
+      "mount_override": null,
+      "sort_y": 278
+    },
+    {
+      "family": "C",
+      "index": 7,
+      "id": "LUM-T14-C-07",
+      "position_px": [
+        189,
+        218
+      ],
+      "layer": 0,
+      "mount_override": null,
+      "sort_y": 276
+    },
+    {
+      "family": "H",
+      "index": 0,
+      "id": "LUM-T14-H-00",
+      "position_px": [
+        327,
+        31
+      ],
+      "layer": 0,
+      "mount_override": null,
+      "sort_y": 121
+    },
+    {
+      "family": "H",
+      "index": 1,
+      "id": "LUM-T14-H-01",
+      "position_px": [
+        393,
+        31
+      ],
+      "layer": 0,
+      "mount_override": null,
+      "sort_y": 121
+    },
+    {
+      "family": "H",
+      "index": 2,
+      "id": "LUM-T14-H-02",
+      "position_px": [
+        459,
+        31
+      ],
+      "layer": 0,
+      "mount_override": null,
+      "sort_y": 121
+    },
+    {
+      "family": "H",
+      "index": 3,
+      "id": "LUM-T14-H-03",
+      "position_px": [
+        525,
+        30
+      ],
+      "layer": 0,
+      "mount_override": null,
+      "sort_y": 120
+    },
+    {
+      "family": "H",
+      "index": 4,
+      "id": "LUM-T14-H-04",
+      "position_px": [
+        330,
+        142
+      ],
+      "layer": 0,
+      "mount_override": null,
+      "sort_y": 230
+    },
+    {
+      "family": "H",
+      "index": 5,
+      "id": "LUM-T14-H-05",
+      "position_px": [
+        402,
+        141
+      ],
+      "layer": 0,
+      "mount_override": null,
+      "sort_y": 231
+    },
+    {
+      "family": "H",
+      "index": 6,
+      "id": "LUM-T14-H-06",
+      "position_px": [
+        477,
+        141
+      ],
+      "layer": 0,
+      "mount_override": null,
+      "sort_y": 230
+    },
+    {
+      "family": "H",
+      "index": 7,
+      "id": "LUM-T14-H-07",
+      "position_px": [
+        526,
+        241
+      ],
+      "layer": 0,
+      "mount_override": null,
+      "sort_y": 330
+    },
+    {
+      "family": "C",
+      "index": 6,
+      "id": "LUM-T14-C-06",
+      "position_px": [
+        331,
+        247
+      ],
+      "layer": 0,
+      "mount_override": null,
+      "sort_y": 302
+    },
+    {
+      "family": "C",
+      "index": 14,
+      "id": "LUM-T14-C-14",
+      "position_px": [
+        405,
+        247
+      ],
+      "layer": 0,
+      "mount_override": null,
+      "sort_y": 306
+    },
+    {
+      "family": "D",
+      "index": 7,
+      "id": "LUM-T14-D-07",
+      "position_px": [
+        475,
+        247
+      ],
+      "layer": 0,
+      "mount_override": null,
+      "sort_y": 302
+    },
+    {
+      "family": "E",
+      "index": 0,
+      "id": "LUM-T14-E-00",
+      "position_px": [
+        116,
+        151
+      ],
+      "layer": 1,
+      "mount_override": null,
+      "sort_y": 179
+    },
+    {
+      "family": "E",
+      "index": 3,
+      "id": "LUM-T14-E-03",
+      "position_px": [
+        155,
+        152
+      ],
+      "layer": 1,
+      "mount_override": null,
+      "sort_y": 178
+    },
+    {
+      "family": "E",
+      "index": 5,
+      "id": "LUM-T14-E-05",
+      "position_px": [
+        203,
+        149
+      ],
+      "layer": 1,
+      "mount_override": null,
+      "sort_y": 174
+    },
+    {
+      "family": "E",
+      "index": 12,
+      "id": "LUM-T14-E-12",
+      "position_px": [
+        125,
+        246
+      ],
+      "layer": 1,
+      "mount_override": null,
+      "sort_y": 272
+    },
+    {
+      "family": "E",
+      "index": 1,
+      "id": "LUM-T14-E-01",
+      "position_px": [
+        430,
+        276
+      ],
+      "layer": 1,
+      "mount_override": null,
+      "sort_y": 304
+    },
+    {
+      "family": "E",
+      "index": 9,
+      "id": "LUM-T14-E-09",
+      "position_px": [
+        351,
+        197
+      ],
+      "layer": 1,
+      "mount_override": null,
+      "sort_y": 224
+    },
+    {
+      "family": "F",
+      "index": 13,
+      "id": "LUM-T14-F-13",
+      "position_px": [
+        47,
+        1
+      ],
+      "layer": 2,
+      "mount_override": null,
+      "sort_y": 32
+    },
+    {
+      "family": "F",
+      "index": 13,
+      "id": "LUM-T14-F-13",
+      "position_px": [
+        145,
+        1
+      ],
+      "layer": 2,
+      "mount_override": null,
+      "sort_y": 32
+    },
+    {
+      "family": "F",
+      "index": 13,
+      "id": "LUM-T14-F-13",
+      "position_px": [
+        255,
+        1
+      ],
+      "layer": 2,
+      "mount_override": null,
+      "sort_y": 32
+    },
+    {
+      "family": "F",
+      "index": 13,
+      "id": "LUM-T14-F-13",
+      "position_px": [
+        340,
+        1
+      ],
+      "layer": 2,
+      "mount_override": null,
+      "sort_y": 32
+    },
+    {
+      "family": "F",
+      "index": 13,
+      "id": "LUM-T14-F-13",
+      "position_px": [
+        476,
+        1
+      ],
+      "layer": 2,
+      "mount_override": null,
+      "sort_y": 32
+    },
+    {
+      "family": "F",
+      "index": 14,
+      "id": "LUM-T14-F-14",
+      "position_px": [
+        557,
+        1
+      ],
+      "layer": 2,
+      "mount_override": null,
+      "sort_y": 32
+    },
+    {
+      "family": "F",
+      "index": 9,
+      "id": "LUM-T14-F-09",
+      "position_px": [
+        1,
+        151
+      ],
+      "layer": 2,
+      "mount_override": null,
+      "sort_y": 182
+    },
+    {
+      "family": "F",
+      "index": 2,
+      "id": "LUM-T14-F-02",
+      "position_px": [
+        188,
+        1
+      ],
+      "layer": 2,
+      "mount_override": null,
+      "sort_y": 32
+    },
+    {
+      "family": "F",
+      "index": 15,
+      "id": "LUM-T14-F-15",
+      "position_px": [
+        1,
+        82
+      ],
+      "layer": 2,
+      "mount_override": null,
+      "sort_y": 113
+    },
+    {
+      "family": "F",
+      "index": 13,
+      "id": "LUM-T14-F-13",
+      "position_px": [
+        193,
+        188
+      ],
+      "layer": 2,
+      "mount_override": "ceiling_at_visual_location",
+      "sort_y": 219
+    },
+    {
+      "family": "F",
+      "index": 13,
+      "id": "LUM-T14-F-13",
+      "position_px": [
+        369,
+        111
+      ],
+      "layer": 2,
+      "mount_override": "ceiling_at_visual_location",
+      "sort_y": 142
+    },
+    {
+      "family": "F",
+      "index": 13,
+      "id": "LUM-T14-F-13",
+      "position_px": [
+        472,
+        223
+      ],
+      "layer": 2,
+      "mount_override": "ceiling_at_visual_location",
+      "sort_y": 254
+    }
+  ]
+}

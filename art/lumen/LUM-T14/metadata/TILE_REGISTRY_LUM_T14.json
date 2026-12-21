@@ -1,0 +1,4649 @@
+{
+  "version": "1.0",
+  "resource_count": 124,
+  "families": {
+    "A": {
+      "atlas": "atlas/lumen_commercial_surfaces_14a.png",
+      "cell_px": [
+        32,
+        32
+      ],
+      "grid": [
+        4,
+        4
+      ],
+      "dimensions": [
+        128,
+        128
+      ],
+      "count": 16,
+      "margin": 0,
+      "spacing": 0
+    },
+    "B": {
+      "atlas": "atlas/lumen_commercial_furniture_14b.png",
+      "cell_px": [
+        64,
+        64
+      ],
+      "grid": [
+        4,
+        4
+      ],
+      "dimensions": [
+        256,
+        256
+      ],
+      "count": 16,
+      "margin": 0,
+      "spacing": 0
+    },
+    "C": {
+      "atlas": "atlas/lumen_matteo_workshop_14c.png",
+      "cell_px": [
+        64,
+        64
+      ],
+      "grid": [
+        4,
+        4
+      ],
+      "dimensions": [
+        256,
+        256
+      ],
+      "count": 16,
+      "margin": 0,
+      "spacing": 0
+    },
+    "D": {
+      "atlas": "atlas/lumen_industrial_equipment_14d.png",
+      "cell_px": [
+        64,
+        64
+      ],
+      "grid": [
+        4,
+        4
+      ],
+      "dimensions": [
+        256,
+        256
+      ],
+      "count": 16,
+      "margin": 0,
+      "spacing": 0
+    },
+    "E": {
+      "atlas": "atlas/lumen_workshop_props_14e.png",
+      "cell_px": [
+        32,
+        32
+      ],
+      "grid": [
+        6,
+        4
+      ],
+      "dimensions": [
+        192,
+        128
+      ],
+      "count": 24,
+      "margin": 0,
+      "spacing": 0
+    },
+    "F": {
+      "atlas": "atlas/lumen_interior_infrastructure_14f.png",
+      "cell_px": [
+        32,
+        32
+      ],
+      "grid": [
+        4,
+        4
+      ],
+      "dimensions": [
+        128,
+        128
+      ],
+      "count": 16,
+      "margin": 0,
+      "spacing": 0
+    },
+    "G": {
+      "atlas": "atlas/lumen_workshop_structures_14g.png",
+      "cell_px": [
+        64,
+        96
+      ],
+      "grid": [
+        4,
+        2
+      ],
+      "dimensions": [
+        256,
+        192
+      ],
+      "count": 8,
+      "margin": 0,
+      "spacing": 0
+    },
+    "H": {
+      "atlas": "atlas/lumen_robotics_assembly_14h.png",
+      "cell_px": [
+        64,
+        96
+      ],
+      "grid": [
+        4,
+        2
+      ],
+      "dimensions": [
+        256,
+        192
+      ],
+      "count": 8,
+      "margin": 0,
+      "spacing": 0
+    },
+    "X": {
+      "atlas": null,
+      "cell_px": [
+        64,
+        64
+      ],
+      "count": 4,
+      "independent": true
+    }
+  },
+  "gid_assignment": "deferred",
+  "coordinates": "top-left, x right, y down, local indices zero-based, rect XYWH, bbox XYXY exclusive",
+  "resources": [
+    {
+      "id": "LUM-T14-A-00",
+      "family": "A",
+      "local_index": 0,
+      "resource": "piso_comercial_claro",
+      "atlas": "atlas/lumen_commercial_surfaces_14a.png",
+      "rect_xywh": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "file": "tiles/LUM-T14-A-00_piso_comercial_claro.png",
+      "size_px": [
+        32,
+        32
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "anchor_px": [
+        16,
+        31
+      ],
+      "category": "ground",
+      "recommended_footprint_xywh": null,
+      "state": "static",
+      "energy_dependency": "none",
+      "runtime_sprite": true
+    },
+    {
+      "id": "LUM-T14-A-01",
+      "family": "A",
+      "local_index": 1,
+      "resource": "piso_comercial_escuro",
+      "atlas": "atlas/lumen_commercial_surfaces_14a.png",
+      "rect_xywh": [
+        32,
+        0,
+        32,
+        32
+      ],
+      "file": "tiles/LUM-T14-A-01_piso_comercial_escuro.png",
+      "size_px": [
+        32,
+        32
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "anchor_px": [
+        16,
+        31
+      ],
+      "category": "ground",
+      "recommended_footprint_xywh": null,
+      "state": "static",
+      "energy_dependency": "none",
+      "runtime_sprite": true
+    },
+    {
+      "id": "LUM-T14-A-02",
+      "family": "A",
+      "local_index": 2,
+      "resource": "piso_comercial_desgastado",
+      "atlas": "atlas/lumen_commercial_surfaces_14a.png",
+      "rect_xywh": [
+        64,
+        0,
+        32,
+        32
+      ],
+      "file": "tiles/LUM-T14-A-02_piso_comercial_desgastado.png",
+      "size_px": [
+        32,
+        32
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "anchor_px": [
+        16,
+        31
+      ],
+      "category": "ground",
+      "recommended_footprint_xywh": null,
+      "state": "static",
+      "energy_dependency": "none",
+      "runtime_sprite": true
+    },
+    {
+      "id": "LUM-T14-A-03",
+      "family": "A",
+      "local_index": 3,
+      "resource": "concreto_industrial",
+      "atlas": "atlas/lumen_commercial_surfaces_14a.png",
+      "rect_xywh": [
+        96,
+        0,
+        32,
+        32
+      ],
+      "file": "tiles/LUM-T14-A-03_concreto_industrial.png",
+      "size_px": [
+        32,
+        32
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "anchor_px": [
+        16,
+        31
+      ],
+      "category": "ground",
+      "recommended_footprint_xywh": null,
+      "state": "static",
+      "energy_dependency": "none",
+      "runtime_sprite": true
+    },
+    {
+      "id": "LUM-T14-A-04",
+      "family": "A",
+      "local_index": 4,
+      "resource": "concreto_manchado",
+      "atlas": "atlas/lumen_commercial_surfaces_14a.png",
+      "rect_xywh": [
+        0,
+        32,
+        32,
+        32
+      ],
+      "file": "tiles/LUM-T14-A-04_concreto_manchado.png",
+      "size_px": [
+        32,
+        32
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "anchor_px": [
+        16,
+        31
+      ],
+      "category": "ground",
+      "recommended_footprint_xywh": null,
+      "state": "static",
+      "energy_dependency": "none",
+      "runtime_sprite": true
+    },
+    {
+      "id": "LUM-T14-A-05",
+      "family": "A",
+      "local_index": 5,
+      "resource": "concreto_rachado",
+      "atlas": "atlas/lumen_commercial_surfaces_14a.png",
+      "rect_xywh": [
+        32,
+        32,
+        32,
+        32
+      ],
+      "file": "tiles/LUM-T14-A-05_concreto_rachado.png",
+      "size_px": [
+        32,
+        32
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "anchor_px": [
+        16,
+        31
+      ],
+      "category": "ground",
+      "recommended_footprint_xywh": null,
+      "state": "static",
+      "energy_dependency": "none",
+      "runtime_sprite": true
+    },
+    {
+      "id": "LUM-T14-A-06",
+      "family": "A",
+      "local_index": 6,
+      "resource": "piso_oficina",
+      "atlas": "atlas/lumen_commercial_surfaces_14a.png",
+      "rect_xywh": [
+        64,
+        32,
+        32,
+        32
+      ],
+      "file": "tiles/LUM-T14-A-06_piso_oficina.png",
+      "size_px": [
+        32,
+        32
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "anchor_px": [
+        16,
+        31
+      ],
+      "category": "ground",
+      "recommended_footprint_xywh": null,
+      "state": "static",
+      "energy_dependency": "none",
+      "runtime_sprite": true
+    },
+    {
+      "id": "LUM-T14-A-07",
+      "family": "A",
+      "local_index": 7,
+      "resource": "piso_antiderrapante",
+      "atlas": "atlas/lumen_commercial_surfaces_14a.png",
+      "rect_xywh": [
+        96,
+        32,
+        32,
+        32
+      ],
+      "file": "tiles/LUM-T14-A-07_piso_antiderrapante.png",
+      "size_px": [
+        32,
+        32
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "anchor_px": [
+        16,
+        31
+      ],
+      "category": "ground",
+      "recommended_footprint_xywh": null,
+      "state": "static",
+      "energy_dependency": "none",
+      "runtime_sprite": true
+    },
+    {
+      "id": "LUM-T14-A-08",
+      "family": "A",
+      "local_index": 8,
+      "resource": "piso_metalico_interno",
+      "atlas": "atlas/lumen_commercial_surfaces_14a.png",
+      "rect_xywh": [
+        0,
+        64,
+        32,
+        32
+      ],
+      "file": "tiles/LUM-T14-A-08_piso_metalico_interno.png",
+      "size_px": [
+        32,
+        32
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "anchor_px": [
+        16,
+        31
+      ],
+      "category": "ground",
+      "recommended_footprint_xywh": null,
+      "state": "static",
+      "energy_dependency": "none",
+      "runtime_sprite": true
+    },
+    {
+      "id": "LUM-T14-A-09",
+      "family": "A",
+      "local_index": 9,
+      "resource": "piso_emborrachado",
+      "atlas": "atlas/lumen_commercial_surfaces_14a.png",
+      "rect_xywh": [
+        32,
+        64,
+        32,
+        32
+      ],
+      "file": "tiles/LUM-T14-A-09_piso_emborrachado.png",
+      "size_px": [
+        32,
+        32
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "anchor_px": [
+        16,
+        31
+      ],
+      "category": "ground",
+      "recommended_footprint_xywh": null,
+      "state": "static",
+      "energy_dependency": "none",
+      "runtime_sprite": true
+    },
+    {
+      "id": "LUM-T14-A-10",
+      "family": "A",
+      "local_index": 10,
+      "resource": "piso_deposito",
+      "atlas": "atlas/lumen_commercial_surfaces_14a.png",
+      "rect_xywh": [
+        64,
+        64,
+        32,
+        32
+      ],
+      "file": "tiles/LUM-T14-A-10_piso_deposito.png",
+      "size_px": [
+        32,
+        32
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "anchor_px": [
+        16,
+        31
+      ],
+      "category": "ground",
+      "recommended_footprint_xywh": null,
+      "state": "static",
+      "energy_dependency": "none",
+      "runtime_sprite": true
+    },
+    {
+      "id": "LUM-T14-A-11",
+      "family": "A",
+      "local_index": 11,
+      "resource": "piso_sinalizacao_seguranca",
+      "atlas": "atlas/lumen_commercial_surfaces_14a.png",
+      "rect_xywh": [
+        96,
+        64,
+        32,
+        32
+      ],
+      "file": "tiles/LUM-T14-A-11_piso_sinalizacao_seguranca.png",
+      "size_px": [
+        32,
+        32
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "anchor_px": [
+        16,
+        31
+      ],
+      "category": "ground",
+      "recommended_footprint_xywh": null,
+      "state": "static",
+      "energy_dependency": "none",
+      "runtime_sprite": true
+    },
+    {
+      "id": "LUM-T14-A-12",
+      "family": "A",
+      "local_index": 12,
+      "resource": "piso_manutencao",
+      "atlas": "atlas/lumen_commercial_surfaces_14a.png",
+      "rect_xywh": [
+        0,
+        96,
+        32,
+        32
+      ],
+      "file": "tiles/LUM-T14-A-12_piso_manutencao.png",
+      "size_px": [
+        32,
+        32
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "anchor_px": [
+        16,
+        31
+      ],
+      "category": "ground",
+      "recommended_footprint_xywh": null,
+      "state": "static",
+      "energy_dependency": "none",
+      "runtime_sprite": true
+    },
+    {
+      "id": "LUM-T14-A-13",
+      "family": "A",
+      "local_index": 13,
+      "resource": "piso_laboratorio_tecnico",
+      "atlas": "atlas/lumen_commercial_surfaces_14a.png",
+      "rect_xywh": [
+        32,
+        96,
+        32,
+        32
+      ],
+      "file": "tiles/LUM-T14-A-13_piso_laboratorio_tecnico.png",
+      "size_px": [
+        32,
+        32
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "anchor_px": [
+        16,
+        31
+      ],
+      "category": "ground",
+      "recommended_footprint_xywh": null,
+      "state": "static",
+      "energy_dependency": "none",
+      "runtime_sprite": true
+    },
+    {
+      "id": "LUM-T14-A-14",
+      "family": "A",
+      "local_index": 14,
+      "resource": "piso_area_carga",
+      "atlas": "atlas/lumen_commercial_surfaces_14a.png",
+      "rect_xywh": [
+        64,
+        96,
+        32,
+        32
+      ],
+      "file": "tiles/LUM-T14-A-14_piso_area_carga.png",
+      "size_px": [
+        32,
+        32
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "anchor_px": [
+        16,
+        31
+      ],
+      "category": "ground",
+      "recommended_footprint_xywh": null,
+      "state": "static",
+      "energy_dependency": "none",
+      "runtime_sprite": true
+    },
+    {
+      "id": "LUM-T14-A-15",
+      "family": "A",
+      "local_index": 15,
+      "resource": "superficie_industrial_danificada",
+      "atlas": "atlas/lumen_commercial_surfaces_14a.png",
+      "rect_xywh": [
+        96,
+        96,
+        32,
+        32
+      ],
+      "file": "tiles/LUM-T14-A-15_superficie_industrial_danificada.png",
+      "size_px": [
+        32,
+        32
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "anchor_px": [
+        16,
+        31
+      ],
+      "category": "ground",
+      "recommended_footprint_xywh": null,
+      "state": "static",
+      "energy_dependency": "none",
+      "runtime_sprite": true
+    },
+    {
+      "id": "LUM-T14-B-00",
+      "family": "B",
+      "local_index": 0,
+      "resource": "balcao_comercial",
+      "atlas": "atlas/lumen_commercial_furniture_14b.png",
+      "rect_xywh": [
+        0,
+        0,
+        64,
+        64
+      ],
+      "file": "sprites/B/LUM-T14-B-00_balcao_comercial.png",
+      "size_px": [
+        64,
+        64
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        3,
+        23,
+        61,
+        60
+      ],
+      "anchor_px": [
+        32,
+        59
+      ],
+      "category": "floor_object",
+      "recommended_footprint_xywh": [
+        3,
+        51,
+        58,
+        9
+      ],
+      "state": "static",
+      "energy_dependency": "none",
+      "runtime_sprite": true
+    },
+    {
+      "id": "LUM-T14-B-01",
+      "family": "B",
+      "local_index": 1,
+      "resource": "caixa_registradora",
+      "atlas": "atlas/lumen_commercial_furniture_14b.png",
+      "rect_xywh": [
+        64,
+        0,
+        64,
+        64
+      ],
+      "file": "sprites/B/LUM-T14-B-01_caixa_registradora.png",
+      "size_px": [
+        64,
+        64
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        16,
+        14,
+        50,
+        53
+      ],
+      "anchor_px": [
+        33,
+        52
+      ],
+      "category": "surface_prop",
+      "recommended_footprint_xywh": null,
+      "state": "powered_default",
+      "energy_dependency": "local_power",
+      "runtime_sprite": true,
+      "emissive_mask": "emissive/masks/LUM-T14-B-01_caixa_registradora.png",
+      "off_sprite": "emissive/states/LUM-T14-B-01_caixa_registradora_off.png"
+    },
+    {
+      "id": "LUM-T14-B-02",
+      "family": "B",
+      "local_index": 2,
+      "resource": "expositor_produtos",
+      "atlas": "atlas/lumen_commercial_furniture_14b.png",
+      "rect_xywh": [
+        128,
+        0,
+        64,
+        64
+      ],
+      "file": "sprites/B/LUM-T14-B-02_expositor_produtos.png",
+      "size_px": [
+        64,
+        64
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        9,
+        11,
+        56,
+        58
+      ],
+      "anchor_px": [
+        32,
+        57
+      ],
+      "category": "floor_object",
+      "recommended_footprint_xywh": [
+        9,
+        49,
+        47,
+        9
+      ],
+      "state": "static",
+      "energy_dependency": "none",
+      "runtime_sprite": true
+    },
+    {
+      "id": "LUM-T14-B-03",
+      "family": "B",
+      "local_index": 3,
+      "resource": "prateleira_abastecida",
+      "atlas": "atlas/lumen_commercial_furniture_14b.png",
+      "rect_xywh": [
+        192,
+        0,
+        64,
+        64
+      ],
+      "file": "sprites/B/LUM-T14-B-03_prateleira_abastecida.png",
+      "size_px": [
+        64,
+        64
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        5,
+        10,
+        59,
+        59
+      ],
+      "anchor_px": [
+        32,
+        58
+      ],
+      "category": "floor_object",
+      "recommended_footprint_xywh": [
+        5,
+        50,
+        54,
+        9
+      ],
+      "state": "static",
+      "energy_dependency": "none",
+      "runtime_sprite": true
+    },
+    {
+      "id": "LUM-T14-B-04",
+      "family": "B",
+      "local_index": 4,
+      "resource": "prateleira_vazia",
+      "atlas": "atlas/lumen_commercial_furniture_14b.png",
+      "rect_xywh": [
+        0,
+        64,
+        64,
+        64
+      ],
+      "file": "sprites/B/LUM-T14-B-04_prateleira_vazia.png",
+      "size_px": [
+        64,
+        64
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        5,
+        10,
+        59,
+        59
+      ],
+      "anchor_px": [
+        32,
+        58
+      ],
+      "category": "floor_object",
+      "recommended_footprint_xywh": [
+        5,
+        50,
+        54,
+        9
+      ],
+      "state": "static",
+      "energy_dependency": "none",
+      "runtime_sprite": true
+    },
+    {
+      "id": "LUM-T14-B-05",
+      "family": "B",
+      "local_index": 5,
+      "resource": "geladeira_comercial",
+      "atlas": "atlas/lumen_commercial_furniture_14b.png",
+      "rect_xywh": [
+        64,
+        64,
+        64,
+        64
+      ],
+      "file": "sprites/B/LUM-T14-B-05_geladeira_comercial.png",
+      "size_px": [
+        64,
+        64
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        13,
+        8,
+        52,
+        60
+      ],
+      "anchor_px": [
+        32,
+        59
+      ],
+      "category": "floor_object",
+      "recommended_footprint_xywh": [
+        13,
+        51,
+        39,
+        9
+      ],
+      "state": "powered_default",
+      "energy_dependency": "local_power",
+      "runtime_sprite": true,
+      "emissive_mask": "emissive/masks/LUM-T14-B-05_geladeira_comercial.png",
+      "off_sprite": "emissive/states/LUM-T14-B-05_geladeira_comercial_off.png"
+    },
+    {
+      "id": "LUM-T14-B-06",
+      "family": "B",
+      "local_index": 6,
+      "resource": "vitrine_expositora",
+      "atlas": "atlas/lumen_commercial_furniture_14b.png",
+      "rect_xywh": [
+        128,
+        64,
+        64,
+        64
+      ],
+      "file": "sprites/B/LUM-T14-B-06_vitrine_expositora.png",
+      "size_px": [
+        64,
+        64
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        5,
+        20,
+        59,
+        59
+      ],
+      "anchor_px": [
+        32,
+        58
+      ],
+      "category": "floor_object",
+      "recommended_footprint_xywh": [
+        5,
+        50,
+        54,
+        9
+      ],
+      "state": "powered_default",
+      "energy_dependency": "local_power",
+      "runtime_sprite": true,
+      "emissive_mask": "emissive/masks/LUM-T14-B-06_vitrine_expositora.png",
+      "off_sprite": "emissive/states/LUM-T14-B-06_vitrine_expositora_off.png"
+    },
+    {
+      "id": "LUM-T14-B-07",
+      "family": "B",
+      "local_index": 7,
+      "resource": "terminal_pagamento",
+      "atlas": "atlas/lumen_commercial_furniture_14b.png",
+      "rect_xywh": [
+        192,
+        64,
+        64,
+        64
+      ],
+      "file": "sprites/B/LUM-T14-B-07_terminal_pagamento.png",
+      "size_px": [
+        64,
+        64
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        23,
+        20,
+        43,
+        51
+      ],
+      "anchor_px": [
+        33,
+        50
+      ],
+      "category": "surface_prop",
+      "recommended_footprint_xywh": null,
+      "state": "powered_default",
+      "energy_dependency": "local_power",
+      "runtime_sprite": true,
+      "emissive_mask": "emissive/masks/LUM-T14-B-07_terminal_pagamento.png",
+      "off_sprite": "emissive/states/LUM-T14-B-07_terminal_pagamento_off.png"
+    },
+    {
+      "id": "LUM-T14-B-08",
+      "family": "B",
+      "local_index": 8,
+      "resource": "mesa_atendimento",
+      "atlas": "atlas/lumen_commercial_furniture_14b.png",
+      "rect_xywh": [
+        0,
+        128,
+        64,
+        64
+      ],
+      "file": "sprites/B/LUM-T14-B-08_mesa_atendimento.png",
+      "size_px": [
+        64,
+        64
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        8,
+        16,
+        56,
+        57
+      ],
+      "anchor_px": [
+        32,
+        56
+      ],
+      "category": "floor_object",
+      "recommended_footprint_xywh": [
+        8,
+        48,
+        48,
+        9
+      ],
+      "state": "powered_default",
+      "energy_dependency": "local_power",
+      "runtime_sprite": true,
+      "emissive_mask": "emissive/masks/LUM-T14-B-08_mesa_atendimento.png",
+      "off_sprite": "emissive/states/LUM-T14-B-08_mesa_atendimento_off.png"
+    },
+    {
+      "id": "LUM-T14-B-09",
+      "family": "B",
+      "local_index": 9,
+      "resource": "cadeira_comercial",
+      "atlas": "atlas/lumen_commercial_furniture_14b.png",
+      "rect_xywh": [
+        64,
+        128,
+        64,
+        64
+      ],
+      "file": "sprites/B/LUM-T14-B-09_cadeira_comercial.png",
+      "size_px": [
+        64,
+        64
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        17,
+        18,
+        48,
+        55
+      ],
+      "anchor_px": [
+        32,
+        54
+      ],
+      "category": "floor_object",
+      "recommended_footprint_xywh": [
+        17,
+        46,
+        31,
+        9
+      ],
+      "state": "static",
+      "energy_dependency": "none",
+      "runtime_sprite": true
+    },
+    {
+      "id": "LUM-T14-B-10",
+      "family": "B",
+      "local_index": 10,
+      "resource": "maquina_venda_automatica",
+      "atlas": "atlas/lumen_commercial_furniture_14b.png",
+      "rect_xywh": [
+        128,
+        128,
+        64,
+        64
+      ],
+      "file": "sprites/B/LUM-T14-B-10_maquina_venda_automatica.png",
+      "size_px": [
+        64,
+        64
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        9,
+        7,
+        55,
+        62
+      ],
+      "anchor_px": [
+        32,
+        61
+      ],
+      "category": "floor_object",
+      "recommended_footprint_xywh": [
+        9,
+        53,
+        46,
+        9
+      ],
+      "state": "powered_default",
+      "energy_dependency": "local_power",
+      "runtime_sprite": true,
+      "emissive_mask": "emissive/masks/LUM-T14-B-10_maquina_venda_automatica.png",
+      "off_sprite": "emissive/states/LUM-T14-B-10_maquina_venda_automatica_off.png"
+    },
+    {
+      "id": "LUM-T14-B-11",
+      "family": "B",
+      "local_index": 11,
+      "resource": "armario_comercial",
+      "atlas": "atlas/lumen_commercial_furniture_14b.png",
+      "rect_xywh": [
+        192,
+        128,
+        64,
+        64
+      ],
+      "file": "sprites/B/LUM-T14-B-11_armario_comercial.png",
+      "size_px": [
+        64,
+        64
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        8,
+        12,
+        56,
+        60
+      ],
+      "anchor_px": [
+        32,
+        59
+      ],
+      "category": "floor_object",
+      "recommended_footprint_xywh": [
+        8,
+        51,
+        48,
+        9
+      ],
+      "state": "static",
+      "energy_dependency": "none",
+      "runtime_sprite": true
+    },
+    {
+      "id": "LUM-T14-B-12",
+      "family": "B",
+      "local_index": 12,
+      "resource": "balcao_eletronicos",
+      "atlas": "atlas/lumen_commercial_furniture_14b.png",
+      "rect_xywh": [
+        0,
+        192,
+        64,
+        64
+      ],
+      "file": "sprites/B/LUM-T14-B-12_balcao_eletronicos.png",
+      "size_px": [
+        64,
+        64
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        3,
+        13,
+        61,
+        60
+      ],
+      "anchor_px": [
+        32,
+        59
+      ],
+      "category": "floor_object",
+      "recommended_footprint_xywh": [
+        3,
+        51,
+        58,
+        9
+      ],
+      "state": "powered_default",
+      "energy_dependency": "local_power",
+      "runtime_sprite": true,
+      "emissive_mask": "emissive/masks/LUM-T14-B-12_balcao_eletronicos.png",
+      "off_sprite": "emissive/states/LUM-T14-B-12_balcao_eletronicos_off.png"
+    },
+    {
+      "id": "LUM-T14-B-13",
+      "family": "B",
+      "local_index": 13,
+      "resource": "expositor_componentes",
+      "atlas": "atlas/lumen_commercial_furniture_14b.png",
+      "rect_xywh": [
+        64,
+        192,
+        64,
+        64
+      ],
+      "file": "sprites/B/LUM-T14-B-13_expositor_componentes.png",
+      "size_px": [
+        64,
+        64
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        6,
+        13,
+        58,
+        59
+      ],
+      "anchor_px": [
+        32,
+        58
+      ],
+      "category": "floor_object",
+      "recommended_footprint_xywh": [
+        6,
+        50,
+        52,
+        9
+      ],
+      "state": "static",
+      "energy_dependency": "none",
+      "runtime_sprite": true
+    },
+    {
+      "id": "LUM-T14-B-14",
+      "family": "B",
+      "local_index": 14,
+      "resource": "carrinho_mercadorias",
+      "atlas": "atlas/lumen_commercial_furniture_14b.png",
+      "rect_xywh": [
+        128,
+        192,
+        64,
+        64
+      ],
+      "file": "sprites/B/LUM-T14-B-14_carrinho_mercadorias.png",
+      "size_px": [
+        64,
+        64
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        9,
+        12,
+        56,
+        57
+      ],
+      "anchor_px": [
+        32,
+        56
+      ],
+      "category": "floor_object",
+      "recommended_footprint_xywh": [
+        9,
+        48,
+        47,
+        9
+      ],
+      "state": "static",
+      "energy_dependency": "none",
+      "runtime_sprite": true
+    },
+    {
+      "id": "LUM-T14-B-15",
+      "family": "B",
+      "local_index": 15,
+      "resource": "movel_estoque",
+      "atlas": "atlas/lumen_commercial_furniture_14b.png",
+      "rect_xywh": [
+        192,
+        192,
+        64,
+        64
+      ],
+      "file": "sprites/B/LUM-T14-B-15_movel_estoque.png",
+      "size_px": [
+        64,
+        64
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        5,
+        12,
+        59,
+        60
+      ],
+      "anchor_px": [
+        32,
+        59
+      ],
+      "category": "floor_object",
+      "recommended_footprint_xywh": [
+        5,
+        51,
+        54,
+        9
+      ],
+      "state": "static",
+      "energy_dependency": "none",
+      "runtime_sprite": true
+    },
+    {
+      "id": "LUM-T14-C-00",
+      "family": "C",
+      "local_index": 0,
+      "resource": "bancada_programacao",
+      "atlas": "atlas/lumen_matteo_workshop_14c.png",
+      "rect_xywh": [
+        0,
+        0,
+        64,
+        64
+      ],
+      "file": "sprites/C/LUM-T14-C-00_bancada_programacao.png",
+      "size_px": [
+        64,
+        64
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        3,
+        10,
+        61,
+        60
+      ],
+      "anchor_px": [
+        32,
+        59
+      ],
+      "category": "floor_object",
+      "recommended_footprint_xywh": [
+        3,
+        51,
+        58,
+        9
+      ],
+      "state": "powered_default",
+      "energy_dependency": "local_power",
+      "runtime_sprite": true,
+      "emissive_mask": "emissive/masks/LUM-T14-C-00_bancada_programacao.png",
+      "off_sprite": "emissive/states/LUM-T14-C-00_bancada_programacao_off.png"
+    },
+    {
+      "id": "LUM-T14-C-01",
+      "family": "C",
+      "local_index": 1,
+      "resource": "mesa_monitores",
+      "atlas": "atlas/lumen_matteo_workshop_14c.png",
+      "rect_xywh": [
+        64,
+        0,
+        64,
+        64
+      ],
+      "file": "sprites/C/LUM-T14-C-01_mesa_monitores.png",
+      "size_px": [
+        64,
+        64
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        3,
+        8,
+        61,
+        59
+      ],
+      "anchor_px": [
+        32,
+        58
+      ],
+      "category": "floor_object",
+      "recommended_footprint_xywh": [
+        3,
+        50,
+        58,
+        9
+      ],
+      "state": "powered_default",
+      "energy_dependency": "local_power",
+      "runtime_sprite": true,
+      "emissive_mask": "emissive/masks/LUM-T14-C-01_mesa_monitores.png",
+      "off_sprite": "emissive/states/LUM-T14-C-01_mesa_monitores_off.png"
+    },
+    {
+      "id": "LUM-T14-C-02",
+      "family": "C",
+      "local_index": 2,
+      "resource": "computador_manutencao",
+      "atlas": "atlas/lumen_matteo_workshop_14c.png",
+      "rect_xywh": [
+        128,
+        0,
+        64,
+        64
+      ],
+      "file": "sprites/C/LUM-T14-C-02_computador_manutencao.png",
+      "size_px": [
+        64,
+        64
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        12,
+        13,
+        52,
+        56
+      ],
+      "anchor_px": [
+        32,
+        55
+      ],
+      "category": "floor_object",
+      "recommended_footprint_xywh": [
+        12,
+        47,
+        40,
+        9
+      ],
+      "state": "powered_default",
+      "energy_dependency": "local_power",
+      "runtime_sprite": true,
+      "emissive_mask": "emissive/masks/LUM-T14-C-02_computador_manutencao.png",
+      "off_sprite": "emissive/states/LUM-T14-C-02_computador_manutencao_off.png"
+    },
+    {
+      "id": "LUM-T14-C-03",
+      "family": "C",
+      "local_index": 3,
+      "resource": "bancada_eletronica",
+      "atlas": "atlas/lumen_matteo_workshop_14c.png",
+      "rect_xywh": [
+        192,
+        0,
+        64,
+        64
+      ],
+      "file": "sprites/C/LUM-T14-C-03_bancada_eletronica.png",
+      "size_px": [
+        64,
+        64
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        4,
+        10,
+        60,
+        59
+      ],
+      "anchor_px": [
+        32,
+        58
+      ],
+      "category": "floor_object",
+      "recommended_footprint_xywh": [
+        4,
+        50,
+        56,
+        9
+      ],
+      "state": "powered_default",
+      "energy_dependency": "local_power",
+      "runtime_sprite": true,
+      "emissive_mask": "emissive/masks/LUM-T14-C-03_bancada_eletronica.png",
+      "off_sprite": "emissive/states/LUM-T14-C-03_bancada_eletronica_off.png"
+    },
+    {
+      "id": "LUM-T14-C-04",
+      "family": "C",
+      "local_index": 4,
+      "resource": "mesa_soldagem",
+      "atlas": "atlas/lumen_matteo_workshop_14c.png",
+      "rect_xywh": [
+        0,
+        64,
+        64,
+        64
+      ],
+      "file": "sprites/C/LUM-T14-C-04_mesa_soldagem.png",
+      "size_px": [
+        64,
+        64
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        4,
+        22,
+        60,
+        59
+      ],
+      "anchor_px": [
+        32,
+        58
+      ],
+      "category": "floor_object",
+      "recommended_footprint_xywh": [
+        4,
+        50,
+        56,
+        9
+      ],
+      "state": "powered_default",
+      "energy_dependency": "local_power",
+      "runtime_sprite": true,
+      "emissive_mask": "emissive/masks/LUM-T14-C-04_mesa_soldagem.png",
+      "off_sprite": "emissive/states/LUM-T14-C-04_mesa_soldagem_off.png"
+    },
+    {
+      "id": "LUM-T14-C-05",
+      "family": "C",
+      "local_index": 5,
+      "resource": "estacao_diagnostico",
+      "atlas": "atlas/lumen_matteo_workshop_14c.png",
+      "rect_xywh": [
+        64,
+        64,
+        64,
+        64
+      ],
+      "file": "sprites/C/LUM-T14-C-05_estacao_diagnostico.png",
+      "size_px": [
+        64,
+        64
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        4,
+        10,
+        60,
+        60
+      ],
+      "anchor_px": [
+        32,
+        59
+      ],
+      "category": "floor_object",
+      "recommended_footprint_xywh": [
+        4,
+        51,
+        56,
+        9
+      ],
+      "state": "powered_default",
+      "energy_dependency": "local_power",
+      "runtime_sprite": true,
+      "emissive_mask": "emissive/masks/LUM-T14-C-05_estacao_diagnostico.png",
+      "off_sprite": "emissive/states/LUM-T14-C-05_estacao_diagnostico_off.png"
+    },
+    {
+      "id": "LUM-T14-C-06",
+      "family": "C",
+      "local_index": 6,
+      "resource": "inspecao_robotica",
+      "atlas": "atlas/lumen_matteo_workshop_14c.png",
+      "rect_xywh": [
+        128,
+        64,
+        64,
+        64
+      ],
+      "file": "sprites/C/LUM-T14-C-06_inspecao_robotica.png",
+      "size_px": [
+        64,
+        64
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        5,
+        9,
+        59,
+        56
+      ],
+      "anchor_px": [
+        32,
+        55
+      ],
+      "category": "floor_object",
+      "recommended_footprint_xywh": [
+        5,
+        47,
+        54,
+        9
+      ],
+      "state": "powered_default",
+      "energy_dependency": "local_power",
+      "runtime_sprite": true,
+      "emissive_mask": "emissive/masks/LUM-T14-C-06_inspecao_robotica.png",
+      "off_sprite": "emissive/states/LUM-T14-C-06_inspecao_robotica_off.png"
+    },
+    {
+      "id": "LUM-T14-C-07",
+      "family": "C",
+      "local_index": 7,
+      "resource": "plataforma_ion",
+      "atlas": "atlas/lumen_matteo_workshop_14c.png",
+      "rect_xywh": [
+        192,
+        64,
+        64,
+        64
+      ],
+      "file": "sprites/C/LUM-T14-C-07_plataforma_ion.png",
+      "size_px": [
+        64,
+        64
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        1,
+        5,
+        63,
+        59
+      ],
+      "anchor_px": [
+        32,
+        58
+      ],
+      "category": "floor_object",
+      "recommended_footprint_xywh": [
+        1,
+        5,
+        62,
+        54
+      ],
+      "state": "powered_default",
+      "energy_dependency": "local_power",
+      "runtime_sprite": true,
+      "emissive_mask": "emissive/masks/LUM-T14-C-07_plataforma_ion.png",
+      "off_sprite": "emissive/states/LUM-T14-C-07_plataforma_ion_off.png"
+    },
+    {
+      "id": "LUM-T14-C-08",
+      "family": "C",
+      "local_index": 8,
+      "resource": "armario_ferramentas",
+      "atlas": "atlas/lumen_matteo_workshop_14c.png",
+      "rect_xywh": [
+        0,
+        128,
+        64,
+        64
+      ],
+      "file": "sprites/C/LUM-T14-C-08_armario_ferramentas.png",
+      "size_px": [
+        64,
+        64
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        7,
+        8,
+        57,
+        60
+      ],
+      "anchor_px": [
+        32,
+        59
+      ],
+      "category": "floor_object",
+      "recommended_footprint_xywh": [
+        7,
+        51,
+        50,
+        9
+      ],
+      "state": "static",
+      "energy_dependency": "none",
+      "runtime_sprite": true
+    },
+    {
+      "id": "LUM-T14-C-09",
+      "family": "C",
+      "local_index": 9,
+      "resource": "estante_componentes",
+      "atlas": "atlas/lumen_matteo_workshop_14c.png",
+      "rect_xywh": [
+        64,
+        128,
+        64,
+        64
+      ],
+      "file": "sprites/C/LUM-T14-C-09_estante_componentes.png",
+      "size_px": [
+        64,
+        64
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        5,
+        10,
+        60,
+        59
+      ],
+      "anchor_px": [
+        32,
+        58
+      ],
+      "category": "floor_object",
+      "recommended_footprint_xywh": [
+        5,
+        50,
+        55,
+        9
+      ],
+      "state": "static",
+      "energy_dependency": "none",
+      "runtime_sprite": true
+    },
+    {
+      "id": "LUM-T14-C-10",
+      "family": "C",
+      "local_index": 10,
+      "resource": "carregador_tecnologico",
+      "atlas": "atlas/lumen_matteo_workshop_14c.png",
+      "rect_xywh": [
+        128,
+        128,
+        64,
+        64
+      ],
+      "file": "sprites/C/LUM-T14-C-10_carregador_tecnologico.png",
+      "size_px": [
+        64,
+        64
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        12,
+        11,
+        56,
+        56
+      ],
+      "anchor_px": [
+        34,
+        55
+      ],
+      "category": "floor_object",
+      "recommended_footprint_xywh": [
+        12,
+        47,
+        44,
+        9
+      ],
+      "state": "powered_default",
+      "energy_dependency": "local_power",
+      "runtime_sprite": true,
+      "emissive_mask": "emissive/masks/LUM-T14-C-10_carregador_tecnologico.png",
+      "off_sprite": "emissive/states/LUM-T14-C-10_carregador_tecnologico_off.png"
+    },
+    {
+      "id": "LUM-T14-C-11",
+      "family": "C",
+      "local_index": 11,
+      "resource": "fonte_alimentacao",
+      "atlas": "atlas/lumen_matteo_workshop_14c.png",
+      "rect_xywh": [
+        192,
+        128,
+        64,
+        64
+      ],
+      "file": "sprites/C/LUM-T14-C-11_fonte_alimentacao.png",
+      "size_px": [
+        64,
+        64
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        12,
+        24,
+        52,
+        54
+      ],
+      "anchor_px": [
+        32,
+        53
+      ],
+      "category": "floor_object",
+      "recommended_footprint_xywh": [
+        12,
+        45,
+        40,
+        9
+      ],
+      "state": "powered_default",
+      "energy_dependency": "local_power",
+      "runtime_sprite": true,
+      "emissive_mask": "emissive/masks/LUM-T14-C-11_fonte_alimentacao.png",
+      "off_sprite": "emissive/states/LUM-T14-C-11_fonte_alimentacao_off.png"
+    },
+    {
+      "id": "LUM-T14-C-12",
+      "family": "C",
+      "local_index": 12,
+      "resource": "osciloscopio",
+      "atlas": "atlas/lumen_matteo_workshop_14c.png",
+      "rect_xywh": [
+        0,
+        192,
+        64,
+        64
+      ],
+      "file": "sprites/C/LUM-T14-C-12_osciloscopio.png",
+      "size_px": [
+        64,
+        64
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        10,
+        18,
+        55,
+        53
+      ],
+      "anchor_px": [
+        32,
+        52
+      ],
+      "category": "floor_object",
+      "recommended_footprint_xywh": [
+        10,
+        44,
+        45,
+        9
+      ],
+      "state": "powered_default",
+      "energy_dependency": "local_power",
+      "runtime_sprite": true,
+      "emissive_mask": "emissive/masks/LUM-T14-C-12_osciloscopio.png",
+      "off_sprite": "emissive/states/LUM-T14-C-12_osciloscopio_off.png"
+    },
+    {
+      "id": "LUM-T14-C-13",
+      "family": "C",
+      "local_index": 13,
+      "resource": "bancada_mecanica",
+      "atlas": "atlas/lumen_matteo_workshop_14c.png",
+      "rect_xywh": [
+        64,
+        192,
+        64,
+        64
+      ],
+      "file": "sprites/C/LUM-T14-C-13_bancada_mecanica.png",
+      "size_px": [
+        64,
+        64
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        3,
+        21,
+        61,
+        60
+      ],
+      "anchor_px": [
+        32,
+        59
+      ],
+      "category": "floor_object",
+      "recommended_footprint_xywh": [
+        3,
+        51,
+        58,
+        9
+      ],
+      "state": "static",
+      "energy_dependency": "none",
+      "runtime_sprite": true
+    },
+    {
+      "id": "LUM-T14-C-14",
+      "family": "C",
+      "local_index": 14,
+      "resource": "mesa_montagem",
+      "atlas": "atlas/lumen_matteo_workshop_14c.png",
+      "rect_xywh": [
+        128,
+        192,
+        64,
+        64
+      ],
+      "file": "sprites/C/LUM-T14-C-14_mesa_montagem.png",
+      "size_px": [
+        64,
+        64
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        4,
+        17,
+        60,
+        60
+      ],
+      "anchor_px": [
+        32,
+        59
+      ],
+      "category": "floor_object",
+      "recommended_footprint_xywh": [
+        4,
+        51,
+        56,
+        9
+      ],
+      "state": "static",
+      "energy_dependency": "none",
+      "runtime_sprite": true
+    },
+    {
+      "id": "LUM-T14-C-15",
+      "family": "C",
+      "local_index": 15,
+      "resource": "armazenamento_eletronico",
+      "atlas": "atlas/lumen_matteo_workshop_14c.png",
+      "rect_xywh": [
+        192,
+        192,
+        64,
+        64
+      ],
+      "file": "sprites/C/LUM-T14-C-15_armazenamento_eletronico.png",
+      "size_px": [
+        64,
+        64
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        10,
+        12,
+        54,
+        60
+      ],
+      "anchor_px": [
+        32,
+        59
+      ],
+      "category": "floor_object",
+      "recommended_footprint_xywh": [
+        10,
+        51,
+        44,
+        9
+      ],
+      "state": "powered_default",
+      "energy_dependency": "local_power",
+      "runtime_sprite": true,
+      "emissive_mask": "emissive/masks/LUM-T14-C-15_armazenamento_eletronico.png",
+      "off_sprite": "emissive/states/LUM-T14-C-15_armazenamento_eletronico_off.png"
+    },
+    {
+      "id": "LUM-T14-D-00",
+      "family": "D",
+      "local_index": 0,
+      "resource": "gerador",
+      "atlas": "atlas/lumen_industrial_equipment_14d.png",
+      "rect_xywh": [
+        0,
+        0,
+        64,
+        64
+      ],
+      "file": "sprites/D/LUM-T14-D-00_gerador.png",
+      "size_px": [
+        64,
+        64
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        5,
+        13,
+        59,
+        57
+      ],
+      "anchor_px": [
+        32,
+        56
+      ],
+      "category": "floor_object",
+      "recommended_footprint_xywh": [
+        5,
+        48,
+        54,
+        9
+      ],
+      "state": "powered_default",
+      "energy_dependency": "local_power",
+      "runtime_sprite": true,
+      "emissive_mask": "emissive/masks/LUM-T14-D-00_gerador.png",
+      "off_sprite": "emissive/states/LUM-T14-D-00_gerador_off.png"
+    },
+    {
+      "id": "LUM-T14-D-01",
+      "family": "D",
+      "local_index": 1,
+      "resource": "compressor",
+      "atlas": "atlas/lumen_industrial_equipment_14d.png",
+      "rect_xywh": [
+        64,
+        0,
+        64,
+        64
+      ],
+      "file": "sprites/D/LUM-T14-D-01_compressor.png",
+      "size_px": [
+        64,
+        64
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        7,
+        12,
+        59,
+        56
+      ],
+      "anchor_px": [
+        33,
+        55
+      ],
+      "category": "floor_object",
+      "recommended_footprint_xywh": [
+        7,
+        47,
+        52,
+        9
+      ],
+      "state": "static",
+      "energy_dependency": "none",
+      "runtime_sprite": true
+    },
+    {
+      "id": "LUM-T14-D-02",
+      "family": "D",
+      "local_index": 2,
+      "resource": "motor_industrial",
+      "atlas": "atlas/lumen_industrial_equipment_14d.png",
+      "rect_xywh": [
+        128,
+        0,
+        64,
+        64
+      ],
+      "file": "sprites/D/LUM-T14-D-02_motor_industrial.png",
+      "size_px": [
+        64,
+        64
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        4,
+        16,
+        60,
+        56
+      ],
+      "anchor_px": [
+        32,
+        55
+      ],
+      "category": "floor_object",
+      "recommended_footprint_xywh": [
+        4,
+        47,
+        56,
+        9
+      ],
+      "state": "static",
+      "energy_dependency": "none",
+      "runtime_sprite": true
+    },
+    {
+      "id": "LUM-T14-D-03",
+      "family": "D",
+      "local_index": 3,
+      "resource": "bomba_circulacao",
+      "atlas": "atlas/lumen_industrial_equipment_14d.png",
+      "rect_xywh": [
+        192,
+        0,
+        64,
+        64
+      ],
+      "file": "sprites/D/LUM-T14-D-03_bomba_circulacao.png",
+      "size_px": [
+        64,
+        64
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        7,
+        5,
+        58,
+        56
+      ],
+      "anchor_px": [
+        32,
+        55
+      ],
+      "category": "floor_object",
+      "recommended_footprint_xywh": [
+        7,
+        47,
+        51,
+        9
+      ],
+      "state": "static",
+      "energy_dependency": "none",
+      "runtime_sprite": true
+    },
+    {
+      "id": "LUM-T14-D-04",
+      "family": "D",
+      "local_index": 4,
+      "resource": "painel_manutencao",
+      "atlas": "atlas/lumen_industrial_equipment_14d.png",
+      "rect_xywh": [
+        0,
+        64,
+        64,
+        64
+      ],
+      "file": "sprites/D/LUM-T14-D-04_painel_manutencao.png",
+      "size_px": [
+        64,
+        64
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        12,
+        9,
+        53,
+        60
+      ],
+      "anchor_px": [
+        32,
+        59
+      ],
+      "category": "floor_object",
+      "recommended_footprint_xywh": [
+        12,
+        51,
+        41,
+        9
+      ],
+      "state": "powered_default",
+      "energy_dependency": "local_power",
+      "runtime_sprite": true,
+      "emissive_mask": "emissive/masks/LUM-T14-D-04_painel_manutencao.png",
+      "off_sprite": "emissive/states/LUM-T14-D-04_painel_manutencao_off.png"
+    },
+    {
+      "id": "LUM-T14-D-05",
+      "family": "D",
+      "local_index": 5,
+      "resource": "quadro_eletrico",
+      "atlas": "atlas/lumen_industrial_equipment_14d.png",
+      "rect_xywh": [
+        64,
+        64,
+        64,
+        64
+      ],
+      "file": "sprites/D/LUM-T14-D-05_quadro_eletrico.png",
+      "size_px": [
+        64,
+        64
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        14,
+        9,
+        51,
+        60
+      ],
+      "anchor_px": [
+        32,
+        59
+      ],
+      "category": "floor_object",
+      "recommended_footprint_xywh": [
+        14,
+        51,
+        37,
+        9
+      ],
+      "state": "powered_default",
+      "energy_dependency": "local_power",
+      "runtime_sprite": true,
+      "emissive_mask": "emissive/masks/LUM-T14-D-05_quadro_eletrico.png",
+      "off_sprite": "emissive/states/LUM-T14-D-05_quadro_eletrico_off.png"
+    },
+    {
+      "id": "LUM-T14-D-06",
+      "family": "D",
+      "local_index": 6,
+      "resource": "tanque_pequeno",
+      "atlas": "atlas/lumen_industrial_equipment_14d.png",
+      "rect_xywh": [
+        128,
+        64,
+        64,
+        64
+      ],
+      "file": "sprites/D/LUM-T14-D-06_tanque_pequeno.png",
+      "size_px": [
+        64,
+        64
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        15,
+        12,
+        50,
+        55
+      ],
+      "anchor_px": [
+        32,
+        54
+      ],
+      "category": "floor_object",
+      "recommended_footprint_xywh": [
+        15,
+        46,
+        35,
+        9
+      ],
+      "state": "static",
+      "energy_dependency": "none",
+      "runtime_sprite": true
+    },
+    {
+      "id": "LUM-T14-D-07",
+      "family": "D",
+      "local_index": 7,
+      "resource": "bateria_industrial",
+      "atlas": "atlas/lumen_industrial_equipment_14d.png",
+      "rect_xywh": [
+        192,
+        64,
+        64,
+        64
+      ],
+      "file": "sprites/D/LUM-T14-D-07_bateria_industrial.png",
+      "size_px": [
+        64,
+        64
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        8,
+        10,
+        56,
+        56
+      ],
+      "anchor_px": [
+        32,
+        55
+      ],
+      "category": "floor_object",
+      "recommended_footprint_xywh": [
+        8,
+        47,
+        48,
+        9
+      ],
+      "state": "powered_default",
+      "energy_dependency": "local_power",
+      "runtime_sprite": true,
+      "emissive_mask": "emissive/masks/LUM-T14-D-07_bateria_industrial.png",
+      "off_sprite": "emissive/states/LUM-T14-D-07_bateria_industrial_off.png"
+    },
+    {
+      "id": "LUM-T14-D-08",
+      "family": "D",
+      "local_index": 8,
+      "resource": "refrigeracao",
+      "atlas": "atlas/lumen_industrial_equipment_14d.png",
+      "rect_xywh": [
+        0,
+        128,
+        64,
+        64
+      ],
+      "file": "sprites/D/LUM-T14-D-08_refrigeracao.png",
+      "size_px": [
+        64,
+        64
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        6,
+        10,
+        58,
+        58
+      ],
+      "anchor_px": [
+        32,
+        57
+      ],
+      "category": "floor_object",
+      "recommended_footprint_xywh": [
+        6,
+        49,
+        52,
+        9
+      ],
+      "state": "powered_default",
+      "energy_dependency": "local_power",
+      "runtime_sprite": true,
+      "emissive_mask": "emissive/masks/LUM-T14-D-08_refrigeracao.png",
+      "off_sprite": "emissive/states/LUM-T14-D-08_refrigeracao_off.png"
+    },
+    {
+      "id": "LUM-T14-D-09",
+      "family": "D",
+      "local_index": 9,
+      "resource": "maquina_inspecao",
+      "atlas": "atlas/lumen_industrial_equipment_14d.png",
+      "rect_xywh": [
+        64,
+        128,
+        64,
+        64
+      ],
+      "file": "sprites/D/LUM-T14-D-09_maquina_inspecao.png",
+      "size_px": [
+        64,
+        64
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        5,
+        15,
+        60,
+        57
+      ],
+      "anchor_px": [
+        32,
+        56
+      ],
+      "category": "floor_object",
+      "recommended_footprint_xywh": [
+        5,
+        48,
+        55,
+        9
+      ],
+      "state": "powered_default",
+      "energy_dependency": "local_power",
+      "runtime_sprite": true,
+      "emissive_mask": "emissive/masks/LUM-T14-D-09_maquina_inspecao.png",
+      "off_sprite": "emissive/states/LUM-T14-D-09_maquina_inspecao_off.png"
+    },
+    {
+      "id": "LUM-T14-D-10",
+      "family": "D",
+      "local_index": 10,
+      "resource": "estacao_diagnostico",
+      "atlas": "atlas/lumen_industrial_equipment_14d.png",
+      "rect_xywh": [
+        128,
+        128,
+        64,
+        64
+      ],
+      "file": "sprites/D/LUM-T14-D-10_estacao_diagnostico.png",
+      "size_px": [
+        64,
+        64
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        9,
+        11,
+        56,
+        61
+      ],
+      "anchor_px": [
+        32,
+        60
+      ],
+      "category": "floor_object",
+      "recommended_footprint_xywh": [
+        9,
+        52,
+        47,
+        9
+      ],
+      "state": "powered_default",
+      "energy_dependency": "local_power",
+      "runtime_sprite": true,
+      "emissive_mask": "emissive/masks/LUM-T14-D-10_estacao_diagnostico.png",
+      "off_sprite": "emissive/states/LUM-T14-D-10_estacao_diagnostico_off.png"
+    },
+    {
+      "id": "LUM-T14-D-11",
+      "family": "D",
+      "local_index": 11,
+      "resource": "armario_tecnico",
+      "atlas": "atlas/lumen_industrial_equipment_14d.png",
+      "rect_xywh": [
+        192,
+        128,
+        64,
+        64
+      ],
+      "file": "sprites/D/LUM-T14-D-11_armario_tecnico.png",
+      "size_px": [
+        64,
+        64
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        11,
+        9,
+        54,
+        61
+      ],
+      "anchor_px": [
+        32,
+        60
+      ],
+      "category": "floor_object",
+      "recommended_footprint_xywh": [
+        11,
+        52,
+        43,
+        9
+      ],
+      "state": "static",
+      "energy_dependency": "none",
+      "runtime_sprite": true
+    },
+    {
+      "id": "LUM-T14-D-12",
+      "family": "D",
+      "local_index": 12,
+      "resource": "estacao_carregamento",
+      "atlas": "atlas/lumen_industrial_equipment_14d.png",
+      "rect_xywh": [
+        0,
+        192,
+        64,
+        64
+      ],
+      "file": "sprites/D/LUM-T14-D-12_estacao_carregamento.png",
+      "size_px": [
+        64,
+        64
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        6,
+        10,
+        59,
+        57
+      ],
+      "anchor_px": [
+        32,
+        56
+      ],
+      "category": "floor_object",
+      "recommended_footprint_xywh": [
+        6,
+        48,
+        53,
+        9
+      ],
+      "state": "powered_default",
+      "energy_dependency": "local_power",
+      "runtime_sprite": true,
+      "emissive_mask": "emissive/masks/LUM-T14-D-12_estacao_carregamento.png",
+      "off_sprite": "emissive/states/LUM-T14-D-12_estacao_carregamento_off.png"
+    },
+    {
+      "id": "LUM-T14-D-13",
+      "family": "D",
+      "local_index": 13,
+      "resource": "palete_equipamentos",
+      "atlas": "atlas/lumen_industrial_equipment_14d.png",
+      "rect_xywh": [
+        64,
+        192,
+        64,
+        64
+      ],
+      "file": "sprites/D/LUM-T14-D-13_palete_equipamentos.png",
+      "size_px": [
+        64,
+        64
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        5,
+        22,
+        59,
+        57
+      ],
+      "anchor_px": [
+        32,
+        56
+      ],
+      "category": "floor_object",
+      "recommended_footprint_xywh": [
+        5,
+        48,
+        54,
+        9
+      ],
+      "state": "static",
+      "energy_dependency": "none",
+      "runtime_sprite": true
+    },
+    {
+      "id": "LUM-T14-D-14",
+      "family": "D",
+      "local_index": 14,
+      "resource": "caixa_distribuicao",
+      "atlas": "atlas/lumen_industrial_equipment_14d.png",
+      "rect_xywh": [
+        128,
+        192,
+        64,
+        64
+      ],
+      "file": "sprites/D/LUM-T14-D-14_caixa_distribuicao.png",
+      "size_px": [
+        64,
+        64
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        11,
+        13,
+        53,
+        60
+      ],
+      "anchor_px": [
+        32,
+        59
+      ],
+      "category": "floor_object",
+      "recommended_footprint_xywh": [
+        11,
+        51,
+        42,
+        9
+      ],
+      "state": "powered_default",
+      "energy_dependency": "local_power",
+      "runtime_sprite": true,
+      "emissive_mask": "emissive/masks/LUM-T14-D-14_caixa_distribuicao.png",
+      "off_sprite": "emissive/states/LUM-T14-D-14_caixa_distribuicao_off.png"
+    },
+    {
+      "id": "LUM-T14-D-15",
+      "family": "D",
+      "local_index": 15,
+      "resource": "equipamento_danificado",
+      "atlas": "atlas/lumen_industrial_equipment_14d.png",
+      "rect_xywh": [
+        192,
+        192,
+        64,
+        64
+      ],
+      "file": "sprites/D/LUM-T14-D-15_equipamento_danificado.png",
+      "size_px": [
+        64,
+        64
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        6,
+        17,
+        58,
+        56
+      ],
+      "anchor_px": [
+        32,
+        55
+      ],
+      "category": "floor_object",
+      "recommended_footprint_xywh": [
+        6,
+        47,
+        52,
+        9
+      ],
+      "state": "damaged_inactive",
+      "energy_dependency": "none",
+      "runtime_sprite": true
+    },
+    {
+      "id": "LUM-T14-E-00",
+      "family": "E",
+      "local_index": 0,
+      "resource": "chaves_manutencao",
+      "atlas": "atlas/lumen_workshop_props_14e.png",
+      "rect_xywh": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "file": "sprites/E/LUM-T14-E-00_chaves_manutencao.png",
+      "size_px": [
+        32,
+        32
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        4,
+        3,
+        29,
+        29
+      ],
+      "anchor_px": [
+        16,
+        28
+      ],
+      "category": "surface_prop",
+      "recommended_footprint_xywh": null,
+      "state": "static",
+      "energy_dependency": "none",
+      "runtime_sprite": true
+    },
+    {
+      "id": "LUM-T14-E-01",
+      "family": "E",
+      "local_index": 1,
+      "resource": "alicates",
+      "atlas": "atlas/lumen_workshop_props_14e.png",
+      "rect_xywh": [
+        32,
+        0,
+        32,
+        32
+      ],
+      "file": "sprites/E/LUM-T14-E-01_alicates.png",
+      "size_px": [
+        32,
+        32
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        5,
+        4,
+        24,
+        29
+      ],
+      "anchor_px": [
+        14,
+        28
+      ],
+      "category": "surface_prop",
+      "recommended_footprint_xywh": null,
+      "state": "static",
+      "energy_dependency": "none",
+      "runtime_sprite": true
+    },
+    {
+      "id": "LUM-T14-E-02",
+      "family": "E",
+      "local_index": 2,
+      "resource": "ferramentas_eletronicas",
+      "atlas": "atlas/lumen_workshop_props_14e.png",
+      "rect_xywh": [
+        64,
+        0,
+        32,
+        32
+      ],
+      "file": "sprites/E/LUM-T14-E-02_ferramentas_eletronicas.png",
+      "size_px": [
+        32,
+        32
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        6,
+        7,
+        27,
+        27
+      ],
+      "anchor_px": [
+        16,
+        26
+      ],
+      "category": "surface_prop",
+      "recommended_footprint_xywh": null,
+      "state": "static",
+      "energy_dependency": "none",
+      "runtime_sprite": true
+    },
+    {
+      "id": "LUM-T14-E-03",
+      "family": "E",
+      "local_index": 3,
+      "resource": "cabos_enrolados",
+      "atlas": "atlas/lumen_workshop_props_14e.png",
+      "rect_xywh": [
+        96,
+        0,
+        32,
+        32
+      ],
+      "file": "sprites/E/LUM-T14-E-03_cabos_enrolados.png",
+      "size_px": [
+        32,
+        32
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        5,
+        5,
+        28,
+        27
+      ],
+      "anchor_px": [
+        16,
+        26
+      ],
+      "category": "surface_prop",
+      "recommended_footprint_xywh": null,
+      "state": "static",
+      "energy_dependency": "none",
+      "runtime_sprite": true
+    },
+    {
+      "id": "LUM-T14-E-04",
+      "family": "E",
+      "local_index": 4,
+      "resource": "circuitos",
+      "atlas": "atlas/lumen_workshop_props_14e.png",
+      "rect_xywh": [
+        128,
+        0,
+        32,
+        32
+      ],
+      "file": "sprites/E/LUM-T14-E-04_circuitos.png",
+      "size_px": [
+        32,
+        32
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        6,
+        10,
+        26,
+        24
+      ],
+      "anchor_px": [
+        16,
+        23
+      ],
+      "category": "surface_prop",
+      "recommended_footprint_xywh": null,
+      "state": "static",
+      "energy_dependency": "none",
+      "runtime_sprite": true
+    },
+    {
+      "id": "LUM-T14-E-05",
+      "family": "E",
+      "local_index": 5,
+      "resource": "placas_eletronicas",
+      "atlas": "atlas/lumen_workshop_props_14e.png",
+      "rect_xywh": [
+        160,
+        0,
+        32,
+        32
+      ],
+      "file": "sprites/E/LUM-T14-E-05_placas_eletronicas.png",
+      "size_px": [
+        32,
+        32
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        4,
+        6,
+        28,
+        26
+      ],
+      "anchor_px": [
+        16,
+        25
+      ],
+      "category": "surface_prop",
+      "recommended_footprint_xywh": null,
+      "state": "static",
+      "energy_dependency": "none",
+      "runtime_sprite": true
+    },
+    {
+      "id": "LUM-T14-E-06",
+      "family": "E",
+      "local_index": 6,
+      "resource": "parafusos",
+      "atlas": "atlas/lumen_workshop_props_14e.png",
+      "rect_xywh": [
+        0,
+        32,
+        32,
+        32
+      ],
+      "file": "sprites/E/LUM-T14-E-06_parafusos.png",
+      "size_px": [
+        32,
+        32
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        5,
+        5,
+        24,
+        24
+      ],
+      "anchor_px": [
+        14,
+        23
+      ],
+      "category": "surface_prop",
+      "recommended_footprint_xywh": null,
+      "state": "static",
+      "energy_dependency": "none",
+      "runtime_sprite": true
+    },
+    {
+      "id": "LUM-T14-E-07",
+      "family": "E",
+      "local_index": 7,
+      "resource": "baterias",
+      "atlas": "atlas/lumen_workshop_props_14e.png",
+      "rect_xywh": [
+        32,
+        32,
+        32,
+        32
+      ],
+      "file": "sprites/E/LUM-T14-E-07_baterias.png",
+      "size_px": [
+        32,
+        32
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        7,
+        7,
+        26,
+        26
+      ],
+      "anchor_px": [
+        16,
+        25
+      ],
+      "category": "surface_prop",
+      "recommended_footprint_xywh": null,
+      "state": "static",
+      "energy_dependency": "none",
+      "runtime_sprite": true
+    },
+    {
+      "id": "LUM-T14-E-08",
+      "family": "E",
+      "local_index": 8,
+      "resource": "pecas_drone",
+      "atlas": "atlas/lumen_workshop_props_14e.png",
+      "rect_xywh": [
+        64,
+        32,
+        32,
+        32
+      ],
+      "file": "sprites/E/LUM-T14-E-08_pecas_drone.png",
+      "size_px": [
+        32,
+        32
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        3,
+        5,
+        30,
+        26
+      ],
+      "anchor_px": [
+        16,
+        25
+      ],
+      "category": "surface_prop",
+      "recommended_footprint_xywh": null,
+      "state": "static",
+      "energy_dependency": "none",
+      "runtime_sprite": true
+    },
+    {
+      "id": "LUM-T14-E-09",
+      "family": "E",
+      "local_index": 9,
+      "resource": "componentes_roboticos",
+      "atlas": "atlas/lumen_workshop_props_14e.png",
+      "rect_xywh": [
+        96,
+        32,
+        32,
+        32
+      ],
+      "file": "sprites/E/LUM-T14-E-09_componentes_roboticos.png",
+      "size_px": [
+        32,
+        32
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        4,
+        4,
+        29,
+        28
+      ],
+      "anchor_px": [
+        16,
+        27
+      ],
+      "category": "surface_prop",
+      "recommended_footprint_xywh": null,
+      "state": "static",
+      "energy_dependency": "none",
+      "runtime_sprite": true
+    },
+    {
+      "id": "LUM-T14-E-10",
+      "family": "E",
+      "local_index": 10,
+      "resource": "monitores_pequenos",
+      "atlas": "atlas/lumen_workshop_props_14e.png",
+      "rect_xywh": [
+        128,
+        32,
+        32,
+        32
+      ],
+      "file": "sprites/E/LUM-T14-E-10_monitores_pequenos.png",
+      "size_px": [
+        32,
+        32
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        6,
+        6,
+        27,
+        28
+      ],
+      "anchor_px": [
+        16,
+        27
+      ],
+      "category": "surface_prop",
+      "recommended_footprint_xywh": null,
+      "state": "powered_default",
+      "energy_dependency": "local_power",
+      "runtime_sprite": true,
+      "emissive_mask": "emissive/masks/LUM-T14-E-10_monitores_pequenos.png",
+      "off_sprite": "emissive/states/LUM-T14-E-10_monitores_pequenos_off.png"
+    },
+    {
+      "id": "LUM-T14-E-11",
+      "family": "E",
+      "local_index": 11,
+      "resource": "livros_tecnicos",
+      "atlas": "atlas/lumen_workshop_props_14e.png",
+      "rect_xywh": [
+        160,
+        32,
+        32,
+        32
+      ],
+      "file": "sprites/E/LUM-T14-E-11_livros_tecnicos.png",
+      "size_px": [
+        32,
+        32
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        5,
+        5,
+        28,
+        26
+      ],
+      "anchor_px": [
+        16,
+        25
+      ],
+      "category": "surface_prop",
+      "recommended_footprint_xywh": null,
+      "state": "static",
+      "energy_dependency": "none",
+      "runtime_sprite": true
+    },
+    {
+      "id": "LUM-T14-E-12",
+      "family": "E",
+      "local_index": 12,
+      "resource": "caixas_ferramentas",
+      "atlas": "atlas/lumen_workshop_props_14e.png",
+      "rect_xywh": [
+        0,
+        64,
+        32,
+        32
+      ],
+      "file": "sprites/E/LUM-T14-E-12_caixas_ferramentas.png",
+      "size_px": [
+        32,
+        32
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        4,
+        9,
+        28,
+        27
+      ],
+      "anchor_px": [
+        16,
+        26
+      ],
+      "category": "surface_prop",
+      "recommended_footprint_xywh": null,
+      "state": "static",
+      "energy_dependency": "none",
+      "runtime_sprite": true
+    },
+    {
+      "id": "LUM-T14-E-13",
+      "family": "E",
+      "local_index": 13,
+      "resource": "maletas",
+      "atlas": "atlas/lumen_workshop_props_14e.png",
+      "rect_xywh": [
+        32,
+        64,
+        32,
+        32
+      ],
+      "file": "sprites/E/LUM-T14-E-13_maletas.png",
+      "size_px": [
+        32,
+        32
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        5,
+        7,
+        28,
+        26
+      ],
+      "anchor_px": [
+        16,
+        25
+      ],
+      "category": "surface_prop",
+      "recommended_footprint_xywh": null,
+      "state": "static",
+      "energy_dependency": "none",
+      "runtime_sprite": true
+    },
+    {
+      "id": "LUM-T14-E-14",
+      "family": "E",
+      "local_index": 14,
+      "resource": "fitas_industriais",
+      "atlas": "atlas/lumen_workshop_props_14e.png",
+      "rect_xywh": [
+        64,
+        64,
+        32,
+        32
+      ],
+      "file": "sprites/E/LUM-T14-E-14_fitas_industriais.png",
+      "size_px": [
+        32,
+        32
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        4,
+        7,
+        27,
+        26
+      ],
+      "anchor_px": [
+        15,
+        25
+      ],
+      "category": "surface_prop",
+      "recommended_footprint_xywh": null,
+      "state": "static",
+      "energy_dependency": "none",
+      "runtime_sprite": true
+    },
+    {
+      "id": "LUM-T14-E-15",
+      "family": "E",
+      "local_index": 15,
+      "resource": "extintor",
+      "atlas": "atlas/lumen_workshop_props_14e.png",
+      "rect_xywh": [
+        96,
+        64,
+        32,
+        32
+      ],
+      "file": "sprites/E/LUM-T14-E-15_extintor.png",
+      "size_px": [
+        32,
+        32
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        10,
+        5,
+        26,
+        29
+      ],
+      "anchor_px": [
+        18,
+        28
+      ],
+      "category": "surface_prop",
+      "recommended_footprint_xywh": null,
+      "state": "static",
+      "energy_dependency": "none",
+      "runtime_sprite": true
+    },
+    {
+      "id": "LUM-T14-E-16",
+      "family": "E",
+      "local_index": 16,
+      "resource": "equipamento_protecao",
+      "atlas": "atlas/lumen_workshop_props_14e.png",
+      "rect_xywh": [
+        128,
+        64,
+        32,
+        32
+      ],
+      "file": "sprites/E/LUM-T14-E-16_equipamento_protecao.png",
+      "size_px": [
+        32,
+        32
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        4,
+        7,
+        28,
+        25
+      ],
+      "anchor_px": [
+        16,
+        24
+      ],
+      "category": "surface_prop",
+      "recommended_footprint_xywh": null,
+      "state": "static",
+      "energy_dependency": "none",
+      "runtime_sprite": true
+    },
+    {
+      "id": "LUM-T14-E-17",
+      "family": "E",
+      "local_index": 17,
+      "resource": "pacotes_comerciais",
+      "atlas": "atlas/lumen_workshop_props_14e.png",
+      "rect_xywh": [
+        160,
+        64,
+        32,
+        32
+      ],
+      "file": "sprites/E/LUM-T14-E-17_pacotes_comerciais.png",
+      "size_px": [
+        32,
+        32
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        4,
+        6,
+        29,
+        26
+      ],
+      "anchor_px": [
+        16,
+        25
+      ],
+      "category": "surface_prop",
+      "recommended_footprint_xywh": null,
+      "state": "static",
+      "energy_dependency": "none",
+      "runtime_sprite": true
+    },
+    {
+      "id": "LUM-T14-E-18",
+      "family": "E",
+      "local_index": 18,
+      "resource": "caixas_produtos",
+      "atlas": "atlas/lumen_workshop_props_14e.png",
+      "rect_xywh": [
+        0,
+        96,
+        32,
+        32
+      ],
+      "file": "sprites/E/LUM-T14-E-18_caixas_produtos.png",
+      "size_px": [
+        32,
+        32
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        5,
+        7,
+        27,
+        27
+      ],
+      "anchor_px": [
+        16,
+        26
+      ],
+      "category": "surface_prop",
+      "recommended_footprint_xywh": null,
+      "state": "static",
+      "energy_dependency": "none",
+      "runtime_sprite": true
+    },
+    {
+      "id": "LUM-T14-E-19",
+      "family": "E",
+      "local_index": 19,
+      "resource": "embalagens_vazias",
+      "atlas": "atlas/lumen_workshop_props_14e.png",
+      "rect_xywh": [
+        32,
+        96,
+        32,
+        32
+      ],
+      "file": "sprites/E/LUM-T14-E-19_embalagens_vazias.png",
+      "size_px": [
+        32,
+        32
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        5,
+        6,
+        28,
+        27
+      ],
+      "anchor_px": [
+        16,
+        26
+      ],
+      "category": "surface_prop",
+      "recommended_footprint_xywh": null,
+      "state": "static",
+      "energy_dependency": "none",
+      "runtime_sprite": true
+    },
+    {
+      "id": "LUM-T14-E-20",
+      "family": "E",
+      "local_index": 20,
+      "resource": "recipientes",
+      "atlas": "atlas/lumen_workshop_props_14e.png",
+      "rect_xywh": [
+        64,
+        96,
+        32,
+        32
+      ],
+      "file": "sprites/E/LUM-T14-E-20_recipientes.png",
+      "size_px": [
+        32,
+        32
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        5,
+        6,
+        28,
+        27
+      ],
+      "anchor_px": [
+        16,
+        26
+      ],
+      "category": "surface_prop",
+      "recommended_footprint_xywh": null,
+      "state": "static",
+      "energy_dependency": "none",
+      "runtime_sprite": true
+    },
+    {
+      "id": "LUM-T14-E-21",
+      "family": "E",
+      "local_index": 21,
+      "resource": "ventilador_pequeno",
+      "atlas": "atlas/lumen_workshop_props_14e.png",
+      "rect_xywh": [
+        96,
+        96,
+        32,
+        32
+      ],
+      "file": "sprites/E/LUM-T14-E-21_ventilador_pequeno.png",
+      "size_px": [
+        32,
+        32
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        6,
+        3,
+        27,
+        30
+      ],
+      "anchor_px": [
+        16,
+        29
+      ],
+      "category": "surface_prop",
+      "recommended_footprint_xywh": null,
+      "state": "static",
+      "energy_dependency": "none",
+      "runtime_sprite": true
+    },
+    {
+      "id": "LUM-T14-E-22",
+      "family": "E",
+      "local_index": 22,
+      "resource": "pano_limpeza",
+      "atlas": "atlas/lumen_workshop_props_14e.png",
+      "rect_xywh": [
+        128,
+        96,
+        32,
+        32
+      ],
+      "file": "sprites/E/LUM-T14-E-22_pano_limpeza.png",
+      "size_px": [
+        32,
+        32
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        5,
+        6,
+        27,
+        26
+      ],
+      "anchor_px": [
+        16,
+        25
+      ],
+      "category": "surface_prop",
+      "recommended_footprint_xywh": null,
+      "state": "static",
+      "energy_dependency": "none",
+      "runtime_sprite": true
+    },
+    {
+      "id": "LUM-T14-E-23",
+      "family": "E",
+      "local_index": 23,
+      "resource": "residuos_eletronicos",
+      "atlas": "atlas/lumen_workshop_props_14e.png",
+      "rect_xywh": [
+        160,
+        96,
+        32,
+        32
+      ],
+      "file": "sprites/E/LUM-T14-E-23_residuos_eletronicos.png",
+      "size_px": [
+        32,
+        32
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        5,
+        7,
+        28,
+        28
+      ],
+      "anchor_px": [
+        16,
+        27
+      ],
+      "category": "surface_prop",
+      "recommended_footprint_xywh": null,
+      "state": "static",
+      "energy_dependency": "none",
+      "runtime_sprite": true
+    },
+    {
+      "id": "LUM-T14-F-00",
+      "family": "F",
+      "local_index": 0,
+      "resource": "painel_parede",
+      "atlas": "atlas/lumen_interior_infrastructure_14f.png",
+      "rect_xywh": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "file": "sprites/F/LUM-T14-F-00_painel_parede.png",
+      "size_px": [
+        32,
+        32
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        4,
+        5,
+        28,
+        27
+      ],
+      "anchor_px": [
+        16,
+        31
+      ],
+      "category": "wall_fixture",
+      "recommended_footprint_xywh": null,
+      "state": "powered_default",
+      "energy_dependency": "local_power",
+      "runtime_sprite": true,
+      "emissive_mask": "emissive/masks/LUM-T14-F-00_painel_parede.png",
+      "off_sprite": "emissive/states/LUM-T14-F-00_painel_parede_off.png"
+    },
+    {
+      "id": "LUM-T14-F-01",
+      "family": "F",
+      "local_index": 1,
+      "resource": "extensao_eletrica",
+      "atlas": "atlas/lumen_interior_infrastructure_14f.png",
+      "rect_xywh": [
+        32,
+        0,
+        32,
+        32
+      ],
+      "file": "sprites/F/LUM-T14-F-01_extensao_eletrica.png",
+      "size_px": [
+        32,
+        32
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        3,
+        11,
+        29,
+        23
+      ],
+      "anchor_px": [
+        16,
+        31
+      ],
+      "category": "wall_fixture",
+      "recommended_footprint_xywh": null,
+      "state": "powered_default",
+      "energy_dependency": "local_power",
+      "runtime_sprite": true,
+      "emissive_mask": "emissive/masks/LUM-T14-F-01_extensao_eletrica.png",
+      "off_sprite": "emissive/states/LUM-T14-F-01_extensao_eletrica_off.png"
+    },
+    {
+      "id": "LUM-T14-F-02",
+      "family": "F",
+      "local_index": 2,
+      "resource": "canaleta",
+      "atlas": "atlas/lumen_interior_infrastructure_14f.png",
+      "rect_xywh": [
+        64,
+        0,
+        32,
+        32
+      ],
+      "file": "sprites/F/LUM-T14-F-02_canaleta.png",
+      "size_px": [
+        32,
+        32
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        0,
+        12,
+        32,
+        21
+      ],
+      "anchor_px": [
+        16,
+        31
+      ],
+      "category": "wall_fixture",
+      "recommended_footprint_xywh": null,
+      "state": "static",
+      "energy_dependency": "none",
+      "runtime_sprite": true
+    },
+    {
+      "id": "LUM-T14-F-03",
+      "family": "F",
+      "local_index": 3,
+      "resource": "cabo_vertical",
+      "atlas": "atlas/lumen_interior_infrastructure_14f.png",
+      "rect_xywh": [
+        96,
+        0,
+        32,
+        32
+      ],
+      "file": "sprites/F/LUM-T14-F-03_cabo_vertical.png",
+      "size_px": [
+        32,
+        32
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        12,
+        0,
+        19,
+        32
+      ],
+      "anchor_px": [
+        16,
+        31
+      ],
+      "category": "wall_fixture",
+      "recommended_footprint_xywh": null,
+      "state": "static",
+      "energy_dependency": "none",
+      "runtime_sprite": true
+    },
+    {
+      "id": "LUM-T14-F-04",
+      "family": "F",
+      "local_index": 4,
+      "resource": "cabo_horizontal",
+      "atlas": "atlas/lumen_interior_infrastructure_14f.png",
+      "rect_xywh": [
+        0,
+        32,
+        32,
+        32
+      ],
+      "file": "sprites/F/LUM-T14-F-04_cabo_horizontal.png",
+      "size_px": [
+        32,
+        32
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        0,
+        12,
+        32,
+        19
+      ],
+      "anchor_px": [
+        16,
+        31
+      ],
+      "category": "wall_fixture",
+      "recommended_footprint_xywh": null,
+      "state": "static",
+      "energy_dependency": "none",
+      "runtime_sprite": true
+    },
+    {
+      "id": "LUM-T14-F-05",
+      "family": "F",
+      "local_index": 5,
+      "resource": "tubulacao_vertical",
+      "atlas": "atlas/lumen_interior_infrastructure_14f.png",
+      "rect_xywh": [
+        32,
+        32,
+        32,
+        32
+      ],
+      "file": "sprites/F/LUM-T14-F-05_tubulacao_vertical.png",
+      "size_px": [
+        32,
+        32
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        9,
+        0,
+        23,
+        32
+      ],
+      "anchor_px": [
+        16,
+        31
+      ],
+      "category": "wall_fixture",
+      "recommended_footprint_xywh": null,
+      "state": "static",
+      "energy_dependency": "none",
+      "runtime_sprite": true
+    },
+    {
+      "id": "LUM-T14-F-06",
+      "family": "F",
+      "local_index": 6,
+      "resource": "tubulacao_horizontal",
+      "atlas": "atlas/lumen_interior_infrastructure_14f.png",
+      "rect_xywh": [
+        64,
+        32,
+        32,
+        32
+      ],
+      "file": "sprites/F/LUM-T14-F-06_tubulacao_horizontal.png",
+      "size_px": [
+        32,
+        32
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        0,
+        9,
+        32,
+        23
+      ],
+      "anchor_px": [
+        16,
+        31
+      ],
+      "category": "wall_fixture",
+      "recommended_footprint_xywh": null,
+      "state": "static",
+      "energy_dependency": "none",
+      "runtime_sprite": true
+    },
+    {
+      "id": "LUM-T14-F-07",
+      "family": "F",
+      "local_index": 7,
+      "resource": "ventilacao",
+      "atlas": "atlas/lumen_interior_infrastructure_14f.png",
+      "rect_xywh": [
+        96,
+        32,
+        32,
+        32
+      ],
+      "file": "sprites/F/LUM-T14-F-07_ventilacao.png",
+      "size_px": [
+        32,
+        32
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        3,
+        5,
+        29,
+        27
+      ],
+      "anchor_px": [
+        16,
+        31
+      ],
+      "category": "wall_fixture",
+      "recommended_footprint_xywh": null,
+      "state": "static",
+      "energy_dependency": "none",
+      "runtime_sprite": true
+    },
+    {
+      "id": "LUM-T14-F-08",
+      "family": "F",
+      "local_index": 8,
+      "resource": "exaustor",
+      "atlas": "atlas/lumen_interior_infrastructure_14f.png",
+      "rect_xywh": [
+        0,
+        64,
+        32,
+        32
+      ],
+      "file": "sprites/F/LUM-T14-F-08_exaustor.png",
+      "size_px": [
+        32,
+        32
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        3,
+        3,
+        29,
+        29
+      ],
+      "anchor_px": [
+        16,
+        31
+      ],
+      "category": "wall_fixture",
+      "recommended_footprint_xywh": null,
+      "state": "static",
+      "energy_dependency": "none",
+      "runtime_sprite": true
+    },
+    {
+      "id": "LUM-T14-F-09",
+      "family": "F",
+      "local_index": 9,
+      "resource": "quadro_ferramentas",
+      "atlas": "atlas/lumen_interior_infrastructure_14f.png",
+      "rect_xywh": [
+        32,
+        64,
+        32,
+        32
+      ],
+      "file": "sprites/F/LUM-T14-F-09_quadro_ferramentas.png",
+      "size_px": [
+        32,
+        32
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        3,
+        4,
+        29,
+        28
+      ],
+      "anchor_px": [
+        16,
+        31
+      ],
+      "category": "wall_fixture",
+      "recommended_footprint_xywh": null,
+      "state": "static",
+      "energy_dependency": "none",
+      "runtime_sprite": true
+    },
+    {
+      "id": "LUM-T14-F-10",
+      "family": "F",
+      "local_index": 10,
+      "resource": "suporte_monitor",
+      "atlas": "atlas/lumen_interior_infrastructure_14f.png",
+      "rect_xywh": [
+        64,
+        64,
+        32,
+        32
+      ],
+      "file": "sprites/F/LUM-T14-F-10_suporte_monitor.png",
+      "size_px": [
+        32,
+        32
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        5,
+        6,
+        28,
+        27
+      ],
+      "anchor_px": [
+        16,
+        31
+      ],
+      "category": "wall_fixture",
+      "recommended_footprint_xywh": null,
+      "state": "powered_default",
+      "energy_dependency": "local_power",
+      "runtime_sprite": true,
+      "emissive_mask": "emissive/masks/LUM-T14-F-10_suporte_monitor.png",
+      "off_sprite": "emissive/states/LUM-T14-F-10_suporte_monitor_off.png"
+    },
+    {
+      "id": "LUM-T14-F-11",
+      "family": "F",
+      "local_index": 11,
+      "resource": "interruptor_industrial",
+      "atlas": "atlas/lumen_interior_infrastructure_14f.png",
+      "rect_xywh": [
+        96,
+        64,
+        32,
+        32
+      ],
+      "file": "sprites/F/LUM-T14-F-11_interruptor_industrial.png",
+      "size_px": [
+        32,
+        32
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        7,
+        5,
+        26,
+        28
+      ],
+      "anchor_px": [
+        16,
+        31
+      ],
+      "category": "wall_fixture",
+      "recommended_footprint_xywh": null,
+      "state": "powered_default",
+      "energy_dependency": "local_power",
+      "runtime_sprite": true,
+      "emissive_mask": "emissive/masks/LUM-T14-F-11_interruptor_industrial.png",
+      "off_sprite": "emissive/states/LUM-T14-F-11_interruptor_industrial_off.png"
+    },
+    {
+      "id": "LUM-T14-F-12",
+      "family": "F",
+      "local_index": 12,
+      "resource": "luminaria_comercial",
+      "atlas": "atlas/lumen_interior_infrastructure_14f.png",
+      "rect_xywh": [
+        0,
+        96,
+        32,
+        32
+      ],
+      "file": "sprites/F/LUM-T14-F-12_luminaria_comercial.png",
+      "size_px": [
+        32,
+        32
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        2,
+        11,
+        30,
+        22
+      ],
+      "anchor_px": [
+        16,
+        31
+      ],
+      "category": "wall_fixture",
+      "recommended_footprint_xywh": null,
+      "state": "powered_default",
+      "energy_dependency": "local_power",
+      "runtime_sprite": true,
+      "emissive_mask": "emissive/masks/LUM-T14-F-12_luminaria_comercial.png",
+      "off_sprite": "emissive/states/LUM-T14-F-12_luminaria_comercial_off.png"
+    },
+    {
+      "id": "LUM-T14-F-13",
+      "family": "F",
+      "local_index": 13,
+      "resource": "luminaria_oficina",
+      "atlas": "atlas/lumen_interior_infrastructure_14f.png",
+      "rect_xywh": [
+        32,
+        96,
+        32,
+        32
+      ],
+      "file": "sprites/F/LUM-T14-F-13_luminaria_oficina.png",
+      "size_px": [
+        32,
+        32
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        2,
+        11,
+        30,
+        22
+      ],
+      "anchor_px": [
+        16,
+        31
+      ],
+      "category": "wall_fixture",
+      "recommended_footprint_xywh": null,
+      "state": "powered_default",
+      "energy_dependency": "local_power",
+      "runtime_sprite": true,
+      "emissive_mask": "emissive/masks/LUM-T14-F-13_luminaria_oficina.png",
+      "off_sprite": "emissive/states/LUM-T14-F-13_luminaria_oficina_off.png"
+    },
+    {
+      "id": "LUM-T14-F-14",
+      "family": "F",
+      "local_index": 14,
+      "resource": "sinalizador_emergencia",
+      "atlas": "atlas/lumen_interior_infrastructure_14f.png",
+      "rect_xywh": [
+        64,
+        96,
+        32,
+        32
+      ],
+      "file": "sprites/F/LUM-T14-F-14_sinalizador_emergencia.png",
+      "size_px": [
+        32,
+        32
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        8,
+        6,
+        25,
+        27
+      ],
+      "anchor_px": [
+        16,
+        31
+      ],
+      "category": "wall_fixture",
+      "recommended_footprint_xywh": null,
+      "state": "powered_default",
+      "energy_dependency": "emergency_bus_optional",
+      "runtime_sprite": true,
+      "emissive_mask": "emissive/masks/LUM-T14-F-14_sinalizador_emergencia.png",
+      "off_sprite": "emissive/states/LUM-T14-F-14_sinalizador_emergencia_off.png"
+    },
+    {
+      "id": "LUM-T14-F-15",
+      "family": "F",
+      "local_index": 15,
+      "resource": "indicador_energia",
+      "atlas": "atlas/lumen_interior_infrastructure_14f.png",
+      "rect_xywh": [
+        96,
+        96,
+        32,
+        32
+      ],
+      "file": "sprites/F/LUM-T14-F-15_indicador_energia.png",
+      "size_px": [
+        32,
+        32
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        8,
+        7,
+        25,
+        26
+      ],
+      "anchor_px": [
+        16,
+        31
+      ],
+      "category": "wall_fixture",
+      "recommended_footprint_xywh": null,
+      "state": "powered_default",
+      "energy_dependency": "local_power",
+      "runtime_sprite": true,
+      "emissive_mask": "emissive/masks/LUM-T14-F-15_indicador_energia.png",
+      "off_sprite": "emissive/states/LUM-T14-F-15_indicador_energia_off.png"
+    },
+    {
+      "id": "LUM-T14-G-00",
+      "family": "G",
+      "local_index": 0,
+      "resource": "estante_industrial_alta",
+      "atlas": "atlas/lumen_workshop_structures_14g.png",
+      "rect_xywh": [
+        0,
+        0,
+        64,
+        96
+      ],
+      "file": "sprites/G/LUM-T14-G-00_estante_industrial_alta.png",
+      "size_px": [
+        64,
+        96
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        5,
+        5,
+        59,
+        89
+      ],
+      "anchor_px": [
+        32,
+        88
+      ],
+      "category": "floor_object",
+      "recommended_footprint_xywh": [
+        5,
+        77,
+        54,
+        12
+      ],
+      "state": "static",
+      "energy_dependency": "none",
+      "runtime_sprite": true
+    },
+    {
+      "id": "LUM-T14-G-01",
+      "family": "G",
+      "local_index": 1,
+      "resource": "armario_tecnico_alto",
+      "atlas": "atlas/lumen_workshop_structures_14g.png",
+      "rect_xywh": [
+        64,
+        0,
+        64,
+        96
+      ],
+      "file": "sprites/G/LUM-T14-G-01_armario_tecnico_alto.png",
+      "size_px": [
+        64,
+        96
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        8,
+        7,
+        56,
+        88
+      ],
+      "anchor_px": [
+        32,
+        87
+      ],
+      "category": "floor_object",
+      "recommended_footprint_xywh": [
+        8,
+        76,
+        48,
+        12
+      ],
+      "state": "static",
+      "energy_dependency": "none",
+      "runtime_sprite": true
+    },
+    {
+      "id": "LUM-T14-G-02",
+      "family": "G",
+      "local_index": 2,
+      "resource": "servidor_informatica",
+      "atlas": "atlas/lumen_workshop_structures_14g.png",
+      "rect_xywh": [
+        128,
+        0,
+        64,
+        96
+      ],
+      "file": "sprites/G/LUM-T14-G-02_servidor_informatica.png",
+      "size_px": [
+        64,
+        96
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        9,
+        5,
+        55,
+        90
+      ],
+      "anchor_px": [
+        32,
+        89
+      ],
+      "category": "floor_object",
+      "recommended_footprint_xywh": [
+        9,
+        78,
+        46,
+        12
+      ],
+      "state": "powered_default",
+      "energy_dependency": "local_power",
+      "runtime_sprite": true,
+      "emissive_mask": "emissive/masks/LUM-T14-G-02_servidor_informatica.png",
+      "off_sprite": "emissive/states/LUM-T14-G-02_servidor_informatica_off.png"
+    },
+    {
+      "id": "LUM-T14-G-03",
+      "family": "G",
+      "local_index": 3,
+      "resource": "rack_manutencao",
+      "atlas": "atlas/lumen_workshop_structures_14g.png",
+      "rect_xywh": [
+        192,
+        0,
+        64,
+        96
+      ],
+      "file": "sprites/G/LUM-T14-G-03_rack_manutencao.png",
+      "size_px": [
+        64,
+        96
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        5,
+        6,
+        59,
+        89
+      ],
+      "anchor_px": [
+        32,
+        88
+      ],
+      "category": "floor_object",
+      "recommended_footprint_xywh": [
+        5,
+        77,
+        54,
+        12
+      ],
+      "state": "powered_default",
+      "energy_dependency": "local_power",
+      "runtime_sprite": true,
+      "emissive_mask": "emissive/masks/LUM-T14-G-03_rack_manutencao.png",
+      "off_sprite": "emissive/states/LUM-T14-G-03_rack_manutencao_off.png"
+    },
+    {
+      "id": "LUM-T14-G-04",
+      "family": "G",
+      "local_index": 4,
+      "resource": "maquina_industrial_vertical",
+      "atlas": "atlas/lumen_workshop_structures_14g.png",
+      "rect_xywh": [
+        0,
+        96,
+        64,
+        96
+      ],
+      "file": "sprites/G/LUM-T14-G-04_maquina_industrial_vertical.png",
+      "size_px": [
+        64,
+        96
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        5,
+        6,
+        59,
+        89
+      ],
+      "anchor_px": [
+        32,
+        88
+      ],
+      "category": "floor_object",
+      "recommended_footprint_xywh": [
+        5,
+        77,
+        54,
+        12
+      ],
+      "state": "powered_default",
+      "energy_dependency": "local_power",
+      "runtime_sprite": true,
+      "emissive_mask": "emissive/masks/LUM-T14-G-04_maquina_industrial_vertical.png",
+      "off_sprite": "emissive/states/LUM-T14-G-04_maquina_industrial_vertical_off.png"
+    },
+    {
+      "id": "LUM-T14-G-05",
+      "family": "G",
+      "local_index": 5,
+      "resource": "deposito_vertical",
+      "atlas": "atlas/lumen_workshop_structures_14g.png",
+      "rect_xywh": [
+        64,
+        96,
+        64,
+        96
+      ],
+      "file": "sprites/G/LUM-T14-G-05_deposito_vertical.png",
+      "size_px": [
+        64,
+        96
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        6,
+        7,
+        58,
+        90
+      ],
+      "anchor_px": [
+        32,
+        89
+      ],
+      "category": "floor_object",
+      "recommended_footprint_xywh": [
+        6,
+        78,
+        52,
+        12
+      ],
+      "state": "static",
+      "energy_dependency": "none",
+      "runtime_sprite": true
+    },
+    {
+      "id": "LUM-T14-G-06",
+      "family": "G",
+      "local_index": 6,
+      "resource": "estacao_equipamentos",
+      "atlas": "atlas/lumen_workshop_structures_14g.png",
+      "rect_xywh": [
+        128,
+        96,
+        64,
+        96
+      ],
+      "file": "sprites/G/LUM-T14-G-06_estacao_equipamentos.png",
+      "size_px": [
+        64,
+        96
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        5,
+        6,
+        59,
+        90
+      ],
+      "anchor_px": [
+        32,
+        89
+      ],
+      "category": "floor_object",
+      "recommended_footprint_xywh": [
+        5,
+        78,
+        54,
+        12
+      ],
+      "state": "powered_default",
+      "energy_dependency": "local_power",
+      "runtime_sprite": true,
+      "emissive_mask": "emissive/masks/LUM-T14-G-06_estacao_equipamentos.png",
+      "off_sprite": "emissive/states/LUM-T14-G-06_estacao_equipamentos_off.png"
+    },
+    {
+      "id": "LUM-T14-G-07",
+      "family": "G",
+      "local_index": 7,
+      "resource": "estrutura_suporte_tecnico",
+      "atlas": "atlas/lumen_workshop_structures_14g.png",
+      "rect_xywh": [
+        192,
+        96,
+        64,
+        96
+      ],
+      "file": "sprites/G/LUM-T14-G-07_estrutura_suporte_tecnico.png",
+      "size_px": [
+        64,
+        96
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        5,
+        8,
+        60,
+        90
+      ],
+      "anchor_px": [
+        32,
+        89
+      ],
+      "category": "floor_object",
+      "recommended_footprint_xywh": [
+        5,
+        78,
+        55,
+        12
+      ],
+      "state": "static",
+      "energy_dependency": "none",
+      "runtime_sprite": true
+    },
+    {
+      "id": "LUM-T14-H-00",
+      "family": "H",
+      "local_index": 0,
+      "resource": "humanoide_montado_desligado",
+      "atlas": "atlas/lumen_robotics_assembly_14h.png",
+      "rect_xywh": [
+        0,
+        0,
+        64,
+        96
+      ],
+      "file": "sprites/H/LUM-T14-H-00_humanoide_montado_desligado.png",
+      "size_px": [
+        64,
+        96
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        9,
+        7,
+        56,
+        91
+      ],
+      "anchor_px": [
+        32,
+        90
+      ],
+      "category": "floor_object",
+      "recommended_footprint_xywh": [
+        9,
+        79,
+        47,
+        12
+      ],
+      "state": "off_only_environmental",
+      "energy_dependency": "none",
+      "runtime_sprite": true
+    },
+    {
+      "id": "LUM-T14-H-01",
+      "family": "H",
+      "local_index": 1,
+      "resource": "humanoide_parcial",
+      "atlas": "atlas/lumen_robotics_assembly_14h.png",
+      "rect_xywh": [
+        64,
+        0,
+        64,
+        96
+      ],
+      "file": "sprites/H/LUM-T14-H-01_humanoide_parcial.png",
+      "size_px": [
+        64,
+        96
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        9,
+        7,
+        56,
+        91
+      ],
+      "anchor_px": [
+        32,
+        90
+      ],
+      "category": "floor_object",
+      "recommended_footprint_xywh": [
+        9,
+        79,
+        47,
+        12
+      ],
+      "state": "off_only_environmental",
+      "energy_dependency": "none",
+      "runtime_sprite": true
+    },
+    {
+      "id": "LUM-T14-H-02",
+      "family": "H",
+      "local_index": 2,
+      "resource": "esqueleto_humanoide",
+      "atlas": "atlas/lumen_robotics_assembly_14h.png",
+      "rect_xywh": [
+        128,
+        0,
+        64,
+        96
+      ],
+      "file": "sprites/H/LUM-T14-H-02_esqueleto_humanoide.png",
+      "size_px": [
+        64,
+        96
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        9,
+        9,
+        56,
+        91
+      ],
+      "anchor_px": [
+        32,
+        90
+      ],
+      "category": "floor_object",
+      "recommended_footprint_xywh": [
+        9,
+        79,
+        47,
+        12
+      ],
+      "state": "off_only_environmental",
+      "energy_dependency": "none",
+      "runtime_sprite": true
+    },
+    {
+      "id": "LUM-T14-H-03",
+      "family": "H",
+      "local_index": 3,
+      "resource": "humanoide_suspenso",
+      "atlas": "atlas/lumen_robotics_assembly_14h.png",
+      "rect_xywh": [
+        192,
+        0,
+        64,
+        96
+      ],
+      "file": "sprites/H/LUM-T14-H-03_humanoide_suspenso.png",
+      "size_px": [
+        64,
+        96
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        3,
+        4,
+        61,
+        91
+      ],
+      "anchor_px": [
+        32,
+        90
+      ],
+      "category": "floor_object",
+      "recommended_footprint_xywh": [
+        3,
+        79,
+        58,
+        12
+      ],
+      "state": "off_only_environmental",
+      "energy_dependency": "none",
+      "runtime_sprite": true
+    },
+    {
+      "id": "LUM-T14-H-04",
+      "family": "H",
+      "local_index": 4,
+      "resource": "bancada_montagem_robotica",
+      "atlas": "atlas/lumen_robotics_assembly_14h.png",
+      "rect_xywh": [
+        0,
+        96,
+        64,
+        96
+      ],
+      "file": "sprites/H/LUM-T14-H-04_bancada_montagem_robotica.png",
+      "size_px": [
+        64,
+        96
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        4,
+        10,
+        60,
+        89
+      ],
+      "anchor_px": [
+        32,
+        88
+      ],
+      "category": "floor_object",
+      "recommended_footprint_xywh": [
+        4,
+        77,
+        56,
+        12
+      ],
+      "state": "static",
+      "energy_dependency": "none",
+      "runtime_sprite": true
+    },
+    {
+      "id": "LUM-T14-H-05",
+      "family": "H",
+      "local_index": 5,
+      "resource": "programacao_diagnostico_humanoides",
+      "atlas": "atlas/lumen_robotics_assembly_14h.png",
+      "rect_xywh": [
+        64,
+        96,
+        64,
+        96
+      ],
+      "file": "sprites/H/LUM-T14-H-05_programacao_diagnostico_humanoides.png",
+      "size_px": [
+        64,
+        96
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        5,
+        10,
+        60,
+        91
+      ],
+      "anchor_px": [
+        32,
+        90
+      ],
+      "category": "floor_object",
+      "recommended_footprint_xywh": [
+        5,
+        79,
+        55,
+        12
+      ],
+      "state": "powered_default",
+      "energy_dependency": "local_power",
+      "runtime_sprite": true,
+      "emissive_mask": "emissive/masks/LUM-T14-H-05_programacao_diagnostico_humanoides.png",
+      "off_sprite": "emissive/states/LUM-T14-H-05_programacao_diagnostico_humanoides_off.png"
+    },
+    {
+      "id": "LUM-T14-H-06",
+      "family": "H",
+      "local_index": 6,
+      "resource": "suporte_pecas_roboticas",
+      "atlas": "atlas/lumen_robotics_assembly_14h.png",
+      "rect_xywh": [
+        128,
+        96,
+        64,
+        96
+      ],
+      "file": "sprites/H/LUM-T14-H-06_suporte_pecas_roboticas.png",
+      "size_px": [
+        64,
+        96
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        5,
+        6,
+        59,
+        90
+      ],
+      "anchor_px": [
+        32,
+        89
+      ],
+      "category": "floor_object",
+      "recommended_footprint_xywh": [
+        5,
+        78,
+        54,
+        12
+      ],
+      "state": "off_only_environmental",
+      "energy_dependency": "none",
+      "runtime_sprite": true
+    },
+    {
+      "id": "LUM-T14-H-07",
+      "family": "H",
+      "local_index": 7,
+      "resource": "robo_manutencao_desativado",
+      "atlas": "atlas/lumen_robotics_assembly_14h.png",
+      "rect_xywh": [
+        192,
+        96,
+        64,
+        96
+      ],
+      "file": "sprites/H/LUM-T14-H-07_robo_manutencao_desativado.png",
+      "size_px": [
+        64,
+        96
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        9,
+        29,
+        54,
+        90
+      ],
+      "anchor_px": [
+        32,
+        88
+      ],
+      "category": "floor_object",
+      "recommended_footprint_xywh": [
+        12,
+        74,
+        42,
+        16
+      ],
+      "state": "off_only_environmental",
+      "energy_dependency": "none",
+      "runtime_sprite": true
+    },
+    {
+      "id": "LUM-T14-X-00",
+      "family": "X",
+      "local_index": 0,
+      "resource": "telhado_intacto",
+      "atlas": null,
+      "rect_xywh": [
+        0,
+        0,
+        64,
+        64
+      ],
+      "file": "complements/LUM-T14-X-00_telhado_intacto.png",
+      "size_px": [
+        64,
+        64
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        0,
+        0,
+        64,
+        64
+      ],
+      "anchor_px": [
+        32,
+        63
+      ],
+      "category": "roof_overlay",
+      "recommended_footprint_xywh": null,
+      "state": "static",
+      "energy_dependency": "none",
+      "runtime_sprite": true
+    },
+    {
+      "id": "LUM-T14-X-01",
+      "family": "X",
+      "local_index": 1,
+      "resource": "telhado_danificado",
+      "atlas": null,
+      "rect_xywh": [
+        0,
+        0,
+        64,
+        64
+      ],
+      "file": "complements/LUM-T14-X-01_telhado_danificado.png",
+      "size_px": [
+        64,
+        64
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        0,
+        0,
+        64,
+        64
+      ],
+      "anchor_px": [
+        32,
+        63
+      ],
+      "category": "roof_overlay",
+      "recommended_footprint_xywh": null,
+      "state": "static",
+      "energy_dependency": "none",
+      "runtime_sprite": true
+    },
+    {
+      "id": "LUM-T14-X-02",
+      "family": "X",
+      "local_index": 2,
+      "resource": "abertura_impacto",
+      "atlas": null,
+      "rect_xywh": [
+        0,
+        0,
+        64,
+        64
+      ],
+      "file": "complements/LUM-T14-X-02_abertura_impacto.png",
+      "size_px": [
+        64,
+        64
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        6,
+        8,
+        57,
+        55
+      ],
+      "anchor_px": [
+        32,
+        63
+      ],
+      "category": "roof_overlay",
+      "recommended_footprint_xywh": null,
+      "state": "static",
+      "energy_dependency": "none",
+      "runtime_sprite": true
+    },
+    {
+      "id": "LUM-T14-X-03",
+      "family": "X",
+      "local_index": 3,
+      "resource": "detritos_impacto",
+      "atlas": null,
+      "rect_xywh": [
+        0,
+        0,
+        64,
+        64
+      ],
+      "file": "complements/LUM-T14-X-03_detritos_impacto.png",
+      "size_px": [
+        64,
+        64
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        11,
+        11,
+        58,
+        58
+      ],
+      "anchor_px": [
+        32,
+        63
+      ],
+      "category": "roof_overlay",
+      "recommended_footprint_xywh": null,
+      "state": "static",
+      "energy_dependency": "none",
+      "runtime_sprite": true
+    }
+  ]
+}

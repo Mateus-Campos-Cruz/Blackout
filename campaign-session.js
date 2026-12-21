@@ -1,4 +1,4 @@
-/* Campaign 012 adapter: one existing world session, sequence graph and RAF. */
+/* Campaign 012/013 adapter: shared world, separate prologue and investigation state. */
 (function(root){'use strict';
 function upgrade(value){
  if(!value||value.version!==1)return value;const result=structuredClone(value);
@@ -12,20 +12,22 @@ function upgrade(value){
 }
 async function create(world,b){
  const response=await fetch('assets/world/campaign/prologue.json');if(!response.ok)throw Error('Roteiro 012 indisponível');const script=await response.json(),sequence=root.BlackoutSequence.create(script),order=script.states.map(s=>s.id);
+ const investigationResponse=await fetch('assets/world/campaign/investigation.json');if(!investigationResponse.ok)throw Error('Roteiro 013 indisponível');const investigationData=await investigationResponse.json(),investigation=root.BlackoutInvestigation.create(investigationData);
  const stagingResponse=await fetch('assets/world/campaign/staging.json');if(!stagingResponse.ok)throw Error('Enquadramento 012 indisponível');const staging=await stagingResponse.json();
  const art=await root.BlackoutCampaignArt.load();
  const images={};const paths={intact:'assets/world/definitive/tilesets/LUM-T14-X-00_telhado_intacto.png',damaged:'assets/world/definitive/tilesets/LUM-T14-X-01_telhado_danificado.png',opening:'assets/world/definitive/tilesets/LUM-T14-X-02_abertura_impacto.png',debris:'assets/world/definitive/tilesets/LUM-T14-X-03_detritos_impacto.png'};
  await Promise.all(Object.entries(paths).map(async([id,path])=>{images[id]=await new Promise((ok,fail)=>{const im=new Image();im.onload=()=>ok(im);im.onerror=()=>fail(Error('Recurso 012 ausente: '+path));im.src=path;});}));
- const roof={x:656,y:176},object={x:656,y:272},station={x:752,y:400};let drone=null,exterior=null,view=null,loading=false,ambience=null,starting={x:496,y:496},ready=false,lastStage='',audio=null,muted=false;
+ const roof={x:656,y:176},object={x:656,y:272},station={x:752,y:400};let drone=null,exterior=null,view=null,loading=false,ambience=null,starting={x:496,y:496},ready=false,lastStage='',audio=null,muted=false,journalOpen=false;
  const context=()=>world.manager.active,at=s=>order.indexOf(sequence.stage)>=order.indexOf(s),near=(p,r=80)=>Math.hypot(b.game().player.x-p.x,b.game().player.y-p.y)<r;
  const office=()=>context().id==='oficina_matteo';
- const locked=()=>ready&&(!!sequence.state.locked||!!sequence.state.modal||loading);
+ const locked=()=>ready&&(!!sequence.state.locked||!!sequence.state.modal||loading||journalOpen);
  function unlockAudio(){try{audio??=new (root.AudioContext||root.webkitAudioContext)();audio.resume()?.catch(()=>{});}catch{}}
  function tone(kind){if(muted||!audio||audio.state!=='running')return;const notes={blackout:[190,85],impact:[72,43],pulse:[340,110],patrol:[310,470],reactivation:[330,495,660],confirm:[420,540]};for(const [i,hz] of (notes[kind]||notes.confirm).entries()){const osc=audio.createOscillator(),gain=audio.createGain(),start=audio.currentTime+i*.1;osc.type=kind==='impact'?'triangle':'sine';osc.frequency.setValueAtTime(hz,start);gain.gain.setValueAtTime(.0001,start);gain.gain.exponentialRampToValueAtTime(.045,start+.018);gain.gain.exponentialRampToValueAtTime(.0001,start+.3);osc.connect(gain);gain.connect(audio.destination);osc.start(start);osc.stop(start+.31);}}
  function ambient(){if(!audio||muted||sequence.stage==='street'||!office()||b.game().paused||!b.game().playing){if(ambience){ambience.osc.stop();ambience=null;}return;}if(!ambience){const osc=audio.createOscillator(),gain=audio.createGain();osc.frequency.value=55;gain.gain.value=.005;osc.connect(gain);gain.connect(audio.destination);osc.start();ambience={osc,gain};}ambience.gain.gain.setTargetAtTime(at('blackout')?.0015:.005,audio.currentTime,.15);}
  function flags(stage=sequence.stage){const reached=s=>order.indexOf(stage)>=order.indexOf(s);return {impact:reached('impact'),deviceCollected:reached('pem'),clueRecovered:reached('device'),ionActive:reached('reactivation'),chapterComplete:stage==='street'};}
- function snapshot(){return {version:1,graphVersion:2,sequence:sequence.snapshot(),flags:flags(),objective:sequence.state.objective,checkpoint:sequence.stage};}
- function validate(value){value=upgrade(value);if(value?.version!==1)throw Error('Save não pertence à campanha 012');const trial=root.BlackoutSequence.create(script);trial.restore(value.sequence);const expected=flags(trial.stage);if(!value.flags||Object.keys(expected).some(k=>value.flags[k]!==expected[k])||value.checkpoint!==trial.stage||typeof value.objective!=='string')throw Error('Estado narrativo incoerente com o checkpoint');value.objective=trial.state.objective;return value;}
+ function syncInvestigation(){if(!ready||sequence.stage!=='street')return;const g=b.game(),c=context();investigation.syncWorld({atStreet:true,phase:g.phase,gateOpen:g.gateOpen,archive:g.archive,complete:g.complete});if(c?.id)investigation.visitArea(c.id);if(c?.id==='rua9'&&g.gateOpen){const gate=c.map.props.gate;if(Array.isArray(gate)&&g.player.x>(gate[0]+1.5)*32)investigation.visitArea('rua9_beyond_barrier');}}
+ function snapshot(){syncInvestigation();return {version:1,graphVersion:2,sequence:sequence.snapshot(),flags:flags(),objective:sequence.state.objective,checkpoint:sequence.stage,investigation:investigation.snapshot()};}
+ function validate(value){value=upgrade(value);if(value?.version!==1)throw Error('Save não pertence à campanha 012/013');const trial=root.BlackoutSequence.create(script);trial.restore(value.sequence);const expected=flags(trial.stage);if(!value.flags||Object.keys(expected).some(k=>value.flags[k]!==expected[k])||value.checkpoint!==trial.stage||typeof value.objective!=='string')throw Error('Estado narrativo incoerente com o checkpoint');value.objective=trial.state.objective;if(value.investigation!==undefined)investigation.validate(value.investigation);return value;}
  function persist(){if(!ready||loading||world.busy)return;try{world.save();}catch(e){b.toast(e.message);}}
  function derived(){const g=b.game();if(!ready)return;const active=at('reactivation');g.ion.active=active;if(!active){g.ion.x=station.x;g.ion.y=station.y-24;g.ion.laserUntil=0;}if(!at('street')){g.cityPowered=!at('blackout');g.player.mode=0;}
   if(office()&&at('drone')){if(!drone||!g.enemies.includes(drone)){drone={id:1200,type:'drone',narrative:true,x:656,y:144,x0:656,y0:144,depthOffset:0,hp:12,maxhp:12,phase:0,stun:0,hitUntil:0,attackAt:1e9,frame:0,dead:false};g.enemies.push(drone);}const s=sequence.stage,t=sequence.elapsed;
@@ -35,17 +37,18 @@ async function create(world,b){
   }
   g.fx=g.fx.filter(f=>!f.firstNarrativePulse);if(sequence.stage==='pulse'&&sequence.elapsed<.48)g.fx.push({kind:'ring',type:'emp',x:object.x,y:object.y,t:.48-sequence.elapsed,max:.48,radius:108,firstNarrativePulse:true});
  }
- function enter(restoring=false){lastStage=sequence.stage;b.clearInput();derived();if(!ready)return;if(!restoring){if(sequence.stage==='blackout'){world.setPower(false,false);tone('blackout');}if(sequence.stage==='impact')tone('impact');if(sequence.stage==='pulse')tone('pulse');if(sequence.stage==='patrol')tone('patrol');if(sequence.stage==='reactivation')tone('reactivation');if(sequence.stage==='device')b.toast(script.lines.pickup);if(sequence.stage==='street')b.toast(script.lines.street);persist();}}
+ function enter(restoring=false){lastStage=sequence.stage;b.clearInput();derived();if(!ready)return;if(sequence.stage==='street')syncInvestigation();updateJournalButton();if(!restoring){if(sequence.stage==='blackout'){world.setPower(false,false);tone('blackout');}if(sequence.stage==='impact')tone('impact');if(sequence.stage==='pulse')tone('pulse');if(sequence.stage==='patrol')tone('patrol');if(sequence.stage==='reactivation')tone('reactivation');if(sequence.stage==='device')b.toast(script.lines.pickup);if(sequence.stage==='street')b.toast(script.lines.street);persist();}}
  function send(event){if(!ready||loading)return false;const changed=sequence.send(event);if(changed)enter();return changed;}
  world.attachExtension({snapshot:()=>({campaign:snapshot()})});
  const baseStart=world.start;
  const wrapper=Object.create(world);
- wrapper.start=async fresh=>{unlockAudio();if(loading)return;let saved=null;if(!fresh){const raw=localStorage.getItem(world.saveKey);if(!raw)throw Error('Nenhuma campanha salva');const record=JSON.parse(raw);saved=validate(record.campaign);if(saved.sequence.stage!=='street'&&record.activeMap!=='oficina_matteo')throw Error('Checkpoint do prólogo fora da oficina');}loading=true;ready=false;view=null;drone=null;
-  try{await baseStart(fresh);if(fresh){sequence.reset();await world.manager.enter('oficina_matteo','entrada');Object.assign(b.game().player,starting);b.game().checkpoint={...starting};}else{sequence.restore(saved.sequence);const id=world.manager.active.id;if(sequence.stage!=='street'&&id!=='oficina_matteo')throw Error('Checkpoint do prólogo fora da oficina');}
+ world.npcs.subscribe(event=>{if(sequence.stage==='street'&&event.type==='conversation_completed')investigation.conversation(event);});
+ wrapper.start=async fresh=>{unlockAudio();if(loading)return;let saved=null;if(!fresh){const raw=localStorage.getItem(world.saveKey);if(!raw)throw Error('Nenhuma campanha salva');const record=JSON.parse(raw);saved=validate(record.campaign);if(saved.sequence.stage!=='street'&&record.activeMap!=='oficina_matteo')throw Error('Checkpoint do prólogo fora da oficina');}loading=true;ready=false;view=null;drone=null;journalOpen=false;document.getElementById('campaign-journal')?.setAttribute('aria-expanded','false');
+  try{await baseStart(fresh);if(fresh){sequence.reset();investigation.reset();await world.manager.enter('oficina_matteo','entrada');Object.assign(b.game().player,starting);b.game().checkpoint={...starting};}else{sequence.restore(saved.sequence);if(saved.investigation)investigation.restore(saved.investigation);else investigation.reset();const id=world.manager.active.id;if(sequence.stage!=='street'&&id!=='oficina_matteo')throw Error('Checkpoint do prólogo fora da oficina');}
    exterior=await world.manager.prepare('rua9');ready=true;enter(true);world.setPower(!at('blackout'),false);
   }finally{loading=false;}persist();
  };
- wrapper.tick=dt=>{world.tick(dt);const g=b.game();if(!ready||loading||world.busy||!g.playing||g.paused){ambient();return;}ambient();if(b.modal()||world.npcs.active)return;
+ wrapper.tick=dt=>{world.tick(dt);const g=b.game();if(!ready||loading||world.busy||!g.playing||g.paused){ambient();return;}ambient();syncInvestigation();if(b.modal()||world.npcs.active||journalOpen)return;
   if(sequence.stage==='explore'&&Math.hypot(g.player.x-starting.x,g.player.y-starting.y)>48)send('moved');
   if(sequence.stage==='exit'&&context().id==='rua9')send('leave_workshop');
   if(sequence.tick(dt))enter();derived();
@@ -70,9 +73,18 @@ async function create(world,b){
   }
   const result=world.interact();if(result)return result;
   if(world.npcs.candidate()?.legacy)return false;
-  b.toast('A investigação completa continua na etapa 013. Você pode conversar e conferir o enigma Robot.');return true;
+  if(context().id==='rua9'){
+   const g=b.game(),props=context().map.props,point=key=>Array.isArray(props[key])?{x:(props[key][0]+.5)*32,y:(props[key][1]+.5)*32}:null,archivePoint=point('archive'),exitPoint=point('exit');
+   if(archivePoint&&near(archivePoint,100)){if(g.archive){b.toast('Registro 19-A já recuperado.');return true;}return false;}
+   if(exitPoint&&near(exitPoint,112)){if(g.complete){b.toast('Investigação de Lúmen concluída. Você pode continuar explorando.');return true;}return false;}
+  }
+  b.toast(investigation.view().objective);return true;
  };
- wrapper.hint=()=>{if(ready&&sequence.stage!=='street')return 'OBJETIVO · '+sequence.state.objective;return world.hint();};
+ wrapper.hint=()=>{if(ready&&sequence.stage==='street')return 'OBJETIVO · '+investigation.view().objective;if(ready)return 'OBJETIVO · '+sequence.state.objective;return world.hint();};
+ function updateJournalButton(){const button=document.getElementById('campaign-journal');if(button){button.disabled=!ready||sequence.stage!=='street';button.setAttribute('aria-expanded',String(journalOpen));button.textContent=journalOpen?'FECHAR PISTAS':'PISTAS · I';}}
+ function closeJournal(){journalOpen=false;updateJournalButton();b.clearInput();}
+ function input(code,type){if(journalOpen){if(type==='keydown'&&(code==='Escape'||code==='KeyI'))closeJournal();else if(type==='keydown'&&(code==='ArrowDown'||code==='ArrowUp'))journalIndex=Math.max(0,Math.min(investigation.clues.length-1,journalIndex+(code==='ArrowDown'?1:-1)));return true;}if(type==='keydown'&&code==='KeyI'&&ready&&sequence.stage==='street'&&b.game().playing&&!b.game().paused&&!world.busy&&!world.npcs.active&&!b.modal()){journalOpen=true;journalIndex=0;updateJournalButton();b.clearInput();return true;}return false;}
+ let journalIndex=0;document.getElementById('campaign-journal')?.addEventListener('click',()=>{if(journalOpen)closeJournal();else input('KeyI','keydown');});
  function action(kind){const event={attack:'use_attack',emp:'use_pem',laser:'use_laser'}[kind];if(event)send(event);}
  function allows(kind){if(!ready||locked())return false;if(kind==='emp')return at('pem');if(kind==='laser')return at('laser');if(kind==='attack'||kind==='dodge')return at('combat');if(kind==='focus')return false;return true;}
  function camera(){if(!office())return null;if(['impact','drone','pulse_charge','pulse','patrol'].includes(sequence.stage)){const reduced=b.reducedMotion();const jitter=!reduced&&sequence.stage==='impact'?Math.sin(sequence.elapsed*43)*Math.max(0,1-sequence.elapsed)*2:0;return {x:roof.x-480+jitter,y:roof.y-240};}if(sequence.stage==='reactivation')return {x:station.x-480,y:station.y-280};if(sequence.stage==='window')return {x:0,y:-96};return {x:0,y:Math.max(-96,Math.min(128,b.game().player.y-324))};}
@@ -88,6 +100,7 @@ async function create(world,b){
  }
  function deviceAsset(){const s=sequence.stage;if(s==='pulse_charge')return art.frameAt(sequence.elapsed*1000);if(s==='pulse')return art.frameAt(sequence.elapsed*1000+art.pack.activation.pemAtMs);if(s==='impact'&&sequence.elapsed<.45)return 'PRO-C01-DEVICE-00';if(s==='impact'||s==='drone')return 'PRO-C01-DEVICE-01';if(s==='device')return 'PRO-C01-DEVICE-05';return 'PRO-C01-DEVICE-04';}
  function panel(ctx,title,lines){ctx.fillStyle='#081321f5';ctx.fillRect(160,144,640,340);ctx.strokeStyle='#4c8f9d';ctx.strokeRect(160.5,144.5,639,339);ctx.fillStyle='#f4d5a0';ctx.font='bold 17px monospace';ctx.fillText(title,188,176);ctx.font='14px monospace';ctx.fillStyle='#dce5ec';let y=210;for(const line of lines){for(const part of line.match(/.{1,67}(?:\s|$)|.{1,67}/g)||[]){ctx.fillText(part.trim(),188,y);y+=22;}}}
+ function drawJournal(ctx){const clues=investigation.clues;ctx.fillStyle='#050a11b8';ctx.fillRect(0,0,960,576);ctx.fillStyle='#081321f7';ctx.fillRect(132,92,696,408);ctx.strokeStyle='#4c8f9d';ctx.strokeRect(132.5,92.5,695,407);ctx.fillStyle='#f4d5a0';ctx.font='bold 18px monospace';ctx.fillText('CADERNO DE CAMPO · LÚMEN',160,127);ctx.fillStyle='#86aabd';ctx.font='11px monospace';ctx.fillText(clues.length+' PISTA(S) · ↑/↓ PARA CONSULTAR · I/ESC PARA FECHAR',160,151);if(!clues.length){ctx.fillStyle='#dce5ec';ctx.font='14px monospace';ctx.fillText('Nenhuma pista foi registrada ainda.',160,201);}else{journalIndex=Math.min(journalIndex,clues.length-1);ctx.font='13px monospace';let y=190;for(const [i,c] of clues.entries()){ctx.fillStyle=i===journalIndex?'#f4d5a0':'#98b0c5';ctx.fillText((i===journalIndex?'› ':'  ')+c.title,160,y);y+=31;}const c=clues[journalIndex];ctx.fillStyle='#a9d3df';ctx.font='12px monospace';ctx.fillText('ORIGEM · '+c.source,430,192);ctx.fillStyle='#e4ebf3';ctx.font='14px monospace';let yy=224;for(const part of c.text.match(/.{1,46}(?:\s|$)|.{1,46}/g)||[]){ctx.fillText(part.trim(),430,yy);yy+=21;}}ctx.fillStyle='#81cad7';ctx.font='11px monospace';ctx.fillText('I / ESC · FECHAR',160,474);}
  function screenDraw(ctx){if(!ready||!b.game().playing)return;const s=sequence.stage;
   // Cover inherited ability labels and all-at-once hints only in the separate campaign.
   ctx.fillStyle='#0a1124';ctx.fillRect(355,2,425,62);ctx.font='bold 12px monospace';ctx.fillStyle='#b4d5df';ctx.fillText(at('terminal')?'18h44 · RUA 9':at('blackout')?'18h43 · RUA 9':'18h42 · OFICINA',370,25);ctx.fillText('PEM '+(at('pem')?'DISPONÍVEL':'NÃO DESCOBERTO')+' · ÍON '+(at('reactivation')?'ATIVO':'INATIVO'),370,48);
@@ -112,11 +125,11 @@ async function create(world,b){
   }
   if(s==='clue'||s==='device'){ctx.fillStyle='#0a1426dd';ctx.fillRect(190,452,580,40);ctx.font='14px monospace';ctx.fillStyle='#a4dbe1';ctx.fillText(script.lines.patrol,212,477);}
   if(s==='reactivation'){ctx.fillStyle='#a9d8df';ctx.font='17px monospace';ctx.fillText(script.lines.ion,285,450);}
-  if(s==='street'){ctx.fillStyle='#d7c296';ctx.font='11px monospace';ctx.fillText('012 · PRÓLOGO CONCLUÍDO — A INVESTIGAÇÃO CONTINUA',370,66);}
+  if(s==='street'){const v=investigation.view();ctx.fillStyle='#0a1124';ctx.fillRect(355,2,425,83);ctx.fillStyle='#b4d5df';ctx.font='bold 11px monospace';ctx.fillText('ATO I · VOZES FORA DA REDE',370,22);ctx.fillStyle='#f0d5a6';ctx.font='bold 12px monospace';ctx.fillText(v.missionTitle,370,43);ctx.fillStyle='#c4d7e3';ctx.font='11px monospace';ctx.fillText(v.objective.slice(0,56),370,64);ctx.fillStyle='#84a7ba';ctx.font='10px monospace';ctx.fillText('PISTAS '+v.clueCount+' · I',370,80);if(journalOpen)drawJournal(ctx);}
  }
  const audioButton=document.createElement('button');audioButton.textContent='SOM LIGADO';audioButton.setAttribute('aria-pressed','true');audioButton.onclick=()=>{unlockAudio();muted=!muted;audioButton.textContent=muted?'SOM DESLIGADO':'SOM LIGADO';audioButton.setAttribute('aria-pressed',String(!muted));ambient();};document.querySelector('.header-right').append(audioButton);
  root.addEventListener('pagehide',()=>{if(ambience)ambience.osc.stop();audio?.close();});
- return {world:wrapper,allows,action,camera,worldDraw,screenDraw,unlockAudio,get locked(){return locked();},get active(){return ready;},get objective(){return sequence.state.objective;},get ionActive(){return at('reactivation');},get stage(){return sequence.stage;},snapshot,validate,diagnostics:()=>({stage:sequence.stage,elapsed:sequence.elapsed,history:sequence.snapshot().history,guidance:false,camera:camera(),artGaps:[],art:{package:'LUM-PRO-C01',images:art.imageCount,device:deviceAsset(),activationMs:art.pack.activation.durationMs,pemAtMs:art.pack.activation.pemAtMs,candle:staging.candle.cinematic},sound:{enabled:!muted,state:audio?.state||'not_started'}})};
+ return {world:wrapper,allows,action,camera,worldDraw,screenDraw,unlockAudio,input,get locked(){return locked();},get active(){return ready;},get journalOpen(){return journalOpen;},get objective(){return sequence.stage==='street'?investigation.view().objective:sequence.state.objective;},get ionActive(){return at('reactivation');},get stage(){return sequence.stage;},snapshot,validate,investigation,diagnostics:()=>({stage:sequence.stage,elapsed:sequence.elapsed,history:sequence.snapshot().history,guidance:false,camera:camera(),artGaps:[],investigation:investigation.diagnostics(),art:{package:'LUM-PRO-C01',images:art.imageCount,device:deviceAsset(),activationMs:art.pack.activation.durationMs,pemAtMs:art.pack.activation.pemAtMs,candle:staging.candle.cinematic},sound:{enabled:!muted,state:audio?.state||'not_started'}})};
 }
 if(typeof module==='object'&&module.exports)module.exports={create,upgrade};else root.BlackoutCampaign={create,upgrade};
 })(globalThis);

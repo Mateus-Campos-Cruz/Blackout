@@ -1,0 +1,461 @@
+{
+  "version": "1.0",
+  "animations": [
+    {
+      "id": "LIGHT-FLICKER",
+      "family": "C",
+      "frames": [
+        {
+          "id": "LUM-T12-C-00",
+          "duration_ms": 220
+        },
+        {
+          "id": "LUM-T12-C-01",
+          "duration_ms": 120
+        },
+        {
+          "id": "LUM-T12-C-02",
+          "duration_ms": 250
+        },
+        {
+          "id": "LUM-T12-C-03",
+          "duration_ms": 170
+        },
+        {
+          "id": "LUM-T12-C-04",
+          "duration_ms": 220
+        },
+        {
+          "id": "LUM-T12-C-05",
+          "duration_ms": 420
+        }
+      ],
+      "repeat": "loop",
+      "total_duration_ms": 1400,
+      "on_complete": "loop",
+      "source_overlay": "LUM-T12-B-05",
+      "frame_anchor_px": [
+        16,
+        16
+      ]
+    },
+    {
+      "id": "NEON-UNSTABLE",
+      "family": "C",
+      "frames": [
+        {
+          "id": "LUM-T12-C-06",
+          "duration_ms": 280
+        },
+        {
+          "id": "LUM-T12-C-07",
+          "duration_ms": 190
+        },
+        {
+          "id": "LUM-T12-C-08",
+          "duration_ms": 240
+        },
+        {
+          "id": "LUM-T12-C-09",
+          "duration_ms": 180
+        },
+        {
+          "id": "LUM-T12-C-10",
+          "duration_ms": 280
+        },
+        {
+          "id": "LUM-T12-C-11",
+          "duration_ms": 420
+        }
+      ],
+      "repeat": "loop",
+      "total_duration_ms": 1590,
+      "on_complete": "loop",
+      "source_overlay": "LUM-T12-B-03",
+      "frame_anchor_px": [
+        16,
+        16
+      ]
+    },
+    {
+      "id": "EMERGENCY-PULSE",
+      "family": "C",
+      "frames": [
+        {
+          "id": "LUM-T12-C-12",
+          "duration_ms": 180
+        },
+        {
+          "id": "LUM-T12-C-13",
+          "duration_ms": 180
+        },
+        {
+          "id": "LUM-T12-C-14",
+          "duration_ms": 200
+        },
+        {
+          "id": "LUM-T12-C-15",
+          "duration_ms": 230
+        },
+        {
+          "id": "LUM-T12-C-16",
+          "duration_ms": 200
+        },
+        {
+          "id": "LUM-T12-C-17",
+          "duration_ms": 180
+        }
+      ],
+      "repeat": "loop",
+      "total_duration_ms": 1170,
+      "on_complete": "loop",
+      "source_overlay": "LUM-T12-B-12",
+      "frame_anchor_px": [
+        16,
+        16
+      ]
+    },
+    {
+      "id": "ENERGY-SURGE",
+      "family": "C",
+      "frames": [
+        {
+          "id": "LUM-T12-C-18",
+          "duration_ms": 150
+        },
+        {
+          "id": "LUM-T12-C-19",
+          "duration_ms": 150
+        },
+        {
+          "id": "LUM-T12-C-20",
+          "duration_ms": 160
+        },
+        {
+          "id": "LUM-T12-C-21",
+          "duration_ms": 200
+        },
+        {
+          "id": "LUM-T12-C-22",
+          "duration_ms": 180
+        },
+        {
+          "id": "LUM-T12-C-23",
+          "duration_ms": 220
+        }
+      ],
+      "repeat": "once",
+      "total_duration_ms": 1060,
+      "on_complete": "restore_base_emissive_or_hide_if_unpowered",
+      "source_overlay": "LUM-T12-B-07",
+      "frame_anchor_px": [
+        16,
+        16
+      ]
+    },
+    {
+      "id": "poeira_suspensa",
+      "family": "D",
+      "frames": [
+        {
+          "id": "LUM-T12-D-00",
+          "duration_ms": 210
+        },
+        {
+          "id": "LUM-T12-D-01",
+          "duration_ms": 210
+        },
+        {
+          "id": "LUM-T12-D-02",
+          "duration_ms": 210
+        },
+        {
+          "id": "LUM-T12-D-03",
+          "duration_ms": 210
+        },
+        {
+          "id": "LUM-T12-D-04",
+          "duration_ms": 210
+        },
+        {
+          "id": "LUM-T12-D-05",
+          "duration_ms": 210
+        }
+      ],
+      "repeat": "loop",
+      "total_duration_ms": 1260,
+      "on_complete": "loop",
+      "source_overlay": null,
+      "frame_anchor_px": [
+        16,
+        16
+      ]
+    },
+    {
+      "id": "particulas_luminosas",
+      "family": "D",
+      "frames": [
+        {
+          "id": "LUM-T12-D-06",
+          "duration_ms": 170
+        },
+        {
+          "id": "LUM-T12-D-07",
+          "duration_ms": 170
+        },
+        {
+          "id": "LUM-T12-D-08",
+          "duration_ms": 170
+        },
+        {
+          "id": "LUM-T12-D-09",
+          "duration_ms": 170
+        },
+        {
+          "id": "LUM-T12-D-10",
+          "duration_ms": 170
+        },
+        {
+          "id": "LUM-T12-D-11",
+          "duration_ms": 170
+        }
+      ],
+      "repeat": "loop",
+      "total_duration_ms": 1020,
+      "on_complete": "loop",
+      "source_overlay": null,
+      "frame_anchor_px": [
+        16,
+        16
+      ]
+    },
+    {
+      "id": "vapor_tubulacao",
+      "family": "D",
+      "frames": [
+        {
+          "id": "LUM-T12-D-12",
+          "duration_ms": 150
+        },
+        {
+          "id": "LUM-T12-D-13",
+          "duration_ms": 150
+        },
+        {
+          "id": "LUM-T12-D-14",
+          "duration_ms": 150
+        },
+        {
+          "id": "LUM-T12-D-15",
+          "duration_ms": 150
+        },
+        {
+          "id": "LUM-T12-D-16",
+          "duration_ms": 150
+        },
+        {
+          "id": "LUM-T12-D-17",
+          "duration_ms": 150
+        }
+      ],
+      "repeat": "loop",
+      "total_duration_ms": 900,
+      "on_complete": "loop",
+      "source_overlay": null,
+      "frame_anchor_px": [
+        16,
+        26
+      ]
+    },
+    {
+      "id": "fumaca_industrial",
+      "family": "D",
+      "frames": [
+        {
+          "id": "LUM-T12-D-18",
+          "duration_ms": 190
+        },
+        {
+          "id": "LUM-T12-D-19",
+          "duration_ms": 190
+        },
+        {
+          "id": "LUM-T12-D-20",
+          "duration_ms": 190
+        },
+        {
+          "id": "LUM-T12-D-21",
+          "duration_ms": 190
+        },
+        {
+          "id": "LUM-T12-D-22",
+          "duration_ms": 190
+        },
+        {
+          "id": "LUM-T12-D-23",
+          "duration_ms": 190
+        }
+      ],
+      "repeat": "loop",
+      "total_duration_ms": 1140,
+      "on_complete": "loop",
+      "source_overlay": null,
+      "frame_anchor_px": [
+        16,
+        26
+      ]
+    },
+    {
+      "id": "faiscas_ocasionais",
+      "family": "D",
+      "frames": [
+        {
+          "id": "LUM-T12-D-24",
+          "duration_ms": 90
+        },
+        {
+          "id": "LUM-T12-D-25",
+          "duration_ms": 90
+        },
+        {
+          "id": "LUM-T12-D-26",
+          "duration_ms": 100
+        },
+        {
+          "id": "LUM-T12-D-27",
+          "duration_ms": 130
+        },
+        {
+          "id": "LUM-T12-D-28",
+          "duration_ms": 150
+        },
+        {
+          "id": "LUM-T12-D-29",
+          "duration_ms": 220
+        }
+      ],
+      "repeat": "once",
+      "total_duration_ms": 780,
+      "on_complete": "hide",
+      "source_overlay": null,
+      "frame_anchor_px": [
+        16,
+        26
+      ]
+    },
+    {
+      "id": "gotas_agua",
+      "family": "D",
+      "frames": [
+        {
+          "id": "LUM-T12-D-30",
+          "duration_ms": 90
+        },
+        {
+          "id": "LUM-T12-D-31",
+          "duration_ms": 90
+        },
+        {
+          "id": "LUM-T12-D-32",
+          "duration_ms": 100
+        },
+        {
+          "id": "LUM-T12-D-33",
+          "duration_ms": 100
+        },
+        {
+          "id": "LUM-T12-D-34",
+          "duration_ms": 120
+        },
+        {
+          "id": "LUM-T12-D-35",
+          "duration_ms": 180
+        }
+      ],
+      "repeat": "once",
+      "total_duration_ms": 680,
+      "on_complete": "hide",
+      "source_overlay": null,
+      "frame_anchor_px": [
+        16,
+        26
+      ]
+    },
+    {
+      "id": "ondulacoes_agua",
+      "family": "D",
+      "frames": [
+        {
+          "id": "LUM-T12-D-36",
+          "duration_ms": 130
+        },
+        {
+          "id": "LUM-T12-D-37",
+          "duration_ms": 130
+        },
+        {
+          "id": "LUM-T12-D-38",
+          "duration_ms": 140
+        },
+        {
+          "id": "LUM-T12-D-39",
+          "duration_ms": 150
+        },
+        {
+          "id": "LUM-T12-D-40",
+          "duration_ms": 170
+        },
+        {
+          "id": "LUM-T12-D-41",
+          "duration_ms": 190
+        }
+      ],
+      "repeat": "once",
+      "total_duration_ms": 910,
+      "on_complete": "hide",
+      "source_overlay": null,
+      "frame_anchor_px": [
+        16,
+        19
+      ]
+    },
+    {
+      "id": "fragmentos_energia",
+      "family": "D",
+      "frames": [
+        {
+          "id": "LUM-T12-D-42",
+          "duration_ms": 110
+        },
+        {
+          "id": "LUM-T12-D-43",
+          "duration_ms": 110
+        },
+        {
+          "id": "LUM-T12-D-44",
+          "duration_ms": 130
+        },
+        {
+          "id": "LUM-T12-D-45",
+          "duration_ms": 150
+        },
+        {
+          "id": "LUM-T12-D-46",
+          "duration_ms": 170
+        },
+        {
+          "id": "LUM-T12-D-47",
+          "duration_ms": 200
+        }
+      ],
+      "repeat": "once",
+      "total_duration_ms": 870,
+      "on_complete": "hide",
+      "source_overlay": null,
+      "frame_anchor_px": [
+        16,
+        16
+      ]
+    }
+  ]
+}

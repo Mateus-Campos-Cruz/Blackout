@@ -20,11 +20,17 @@ Uma aventura de ação em pixel art sobre memória, controle e as pessoas que um
 
 ---
 
+## Campanha narrativa — Ato I
+
+A campanha mais recente está em **[campaign.html](campaign.html)**. Na implementação **013**, a história continua após a saída da oficina e acompanha a investigação da Rua 9: conversa com Maia, barreira Robot, área restrita, Registro 19-A e encerramento em Lúmen. **Continuar** usa o save `blackout_campaign_012_v1` e migra o progresso 012 sem reiniciar o prólogo. O botão **PISTAS · I** ou a tecla **I** abre as descobertas. No celular, use a tela horizontal; o direcional, habilidades, interação e **P** para salvar aparecem na tela.
+
+Consulte [Implementação 013](docs/IMPLEMENTACAO_013.md) e [progressão e salvamentos](docs/013_PROGRESSAO_E_SALVAMENTOS.md). A entrada experimental [definitive.html](definitive.html) e os saves anteriores continuam separados.
+
 ## Prólogo: A Rua que Desapareceu
 
-O prólogo interativo da **012** está em **[campanha narrativa](http://127.0.0.1:8000/campaign.html)**. Começa na oficina, possui **Nova campanha / Continuar** e salvamento independente. WASD/setas movem, E interage e Esc pausa; as habilidades são introduzidas durante a história. Luz e som da sequência podem ser configurados no cabeçalho. Use **Ctrl+F5** após atualizar os arquivos.
+O prólogo interativo 012 continua como início da campanha, seguido agora pela investigação 013. Começa na oficina, possui **Nova campanha / Continuar** e salvamento independente. WASD/setas movem, E interage e Esc pausa; as habilidades são introduzidas durante a história. Luz e som podem ser configurados no cabeçalho. Use **Ctrl+F5** após atualizar os arquivos.
 
-O [protótipo aprovado da 011](http://127.0.0.1:8000/definitive.html) continua disponível com seus saves próprios. [Relatório e capturas da 012](docs/IMPLEMENTACAO_012.md). A entrega termina quando Matteo e Íon deixam a oficina; não inclui a investigação completa da 013.
+O [protótipo aprovado da 011](definitive.html) continua disponível com seus saves próprios. Consulte [relatório e capturas da 012](docs/IMPLEMENTACAO_012.md) e [entrega da 013](docs/IMPLEMENTACAO_013.md).
 
 ### 18h43 · Rua 9
 

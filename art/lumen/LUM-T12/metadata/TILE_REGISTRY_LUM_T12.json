@@ -1,0 +1,3583 @@
+{
+  "version": "1.0",
+  "gid_assignment": "deferred_to_map_integration",
+  "coordinate_system": "top-left, zero-based; x right y down; rect xywh; margin=0 spacing=0",
+  "families": {
+    "A": {
+      "atlas": "lumen_light_masks_12a.png",
+      "columns": 4,
+      "rows": 2,
+      "cell_px": 128
+    },
+    "B": {
+      "atlas": "lumen_emissive_12b.png",
+      "columns": 4,
+      "rows": 4,
+      "cell_px": 32
+    },
+    "C": {
+      "atlas": "lumen_light_animations_12c.png",
+      "columns": 6,
+      "rows": 4,
+      "cell_px": 32
+    },
+    "D": {
+      "atlas": "lumen_atmosphere_12d.png",
+      "columns": 6,
+      "rows": 8,
+      "cell_px": 32
+    },
+    "E": {
+      "atlas": "lumen_reflections_12e.png",
+      "columns": 4,
+      "rows": 2,
+      "cell_px": 32
+    }
+  },
+  "resources": [
+    {
+      "id": "LUM-T12-A-00",
+      "name": "circular_suave",
+      "family": "A",
+      "atlas": "atlas/lumen_light_masks_12a.png",
+      "local_index": 0,
+      "rect_xywh": [
+        0,
+        0,
+        128,
+        128
+      ],
+      "size": [
+        128,
+        128
+      ],
+      "file": "tiles/A/lumen_t12_a_00_circular_suave.png",
+      "anchor_px": [
+        64,
+        64
+      ],
+      "depth_category": "light_map",
+      "bbox_xyxy_exclusive": [
+        4,
+        4,
+        124,
+        124
+      ],
+      "blend_recommended": "ADD or light buffer",
+      "energy_dependency": "contextual"
+    },
+    {
+      "id": "LUM-T12-A-01",
+      "name": "circular_concentrada",
+      "family": "A",
+      "atlas": "atlas/lumen_light_masks_12a.png",
+      "local_index": 1,
+      "rect_xywh": [
+        128,
+        0,
+        128,
+        128
+      ],
+      "size": [
+        128,
+        128
+      ],
+      "file": "tiles/A/lumen_t12_a_01_circular_concentrada.png",
+      "anchor_px": [
+        64,
+        64
+      ],
+      "depth_category": "light_map",
+      "bbox_xyxy_exclusive": [
+        22,
+        22,
+        106,
+        106
+      ],
+      "blend_recommended": "ADD or light buffer",
+      "energy_dependency": "contextual"
+    },
+    {
+      "id": "LUM-T12-A-02",
+      "name": "ampla_difusa",
+      "family": "A",
+      "atlas": "atlas/lumen_light_masks_12a.png",
+      "local_index": 2,
+      "rect_xywh": [
+        256,
+        0,
+        128,
+        128
+      ],
+      "size": [
+        128,
+        128
+      ],
+      "file": "tiles/A/lumen_t12_a_02_ampla_difusa.png",
+      "anchor_px": [
+        64,
+        64
+      ],
+      "depth_category": "light_map",
+      "bbox_xyxy_exclusive": [
+        2,
+        2,
+        126,
+        126
+      ],
+      "blend_recommended": "ADD or light buffer",
+      "energy_dependency": "contextual"
+    },
+    {
+      "id": "LUM-T12-A-03",
+      "name": "eliptica_horizontal",
+      "family": "A",
+      "atlas": "atlas/lumen_light_masks_12a.png",
+      "local_index": 3,
+      "rect_xywh": [
+        384,
+        0,
+        128,
+        128
+      ],
+      "size": [
+        128,
+        128
+      ],
+      "file": "tiles/A/lumen_t12_a_03_eliptica_horizontal.png",
+      "anchor_px": [
+        64,
+        64
+      ],
+      "depth_category": "light_map",
+      "bbox_xyxy_exclusive": [
+        3,
+        30,
+        125,
+        98
+      ],
+      "blend_recommended": "ADD or light buffer",
+      "energy_dependency": "contextual"
+    },
+    {
+      "id": "LUM-T12-A-04",
+      "name": "eliptica_vertical",
+      "family": "A",
+      "atlas": "atlas/lumen_light_masks_12a.png",
+      "local_index": 4,
+      "rect_xywh": [
+        0,
+        128,
+        128,
+        128
+      ],
+      "size": [
+        128,
+        128
+      ],
+      "file": "tiles/A/lumen_t12_a_04_eliptica_vertical.png",
+      "anchor_px": [
+        64,
+        64
+      ],
+      "depth_category": "light_map",
+      "bbox_xyxy_exclusive": [
+        30,
+        3,
+        98,
+        125
+      ],
+      "blend_recommended": "ADD or light buffer",
+      "energy_dependency": "contextual"
+    },
+    {
+      "id": "LUM-T12-A-05",
+      "name": "facho_direcional",
+      "family": "A",
+      "atlas": "atlas/lumen_light_masks_12a.png",
+      "local_index": 5,
+      "rect_xywh": [
+        128,
+        128,
+        128,
+        128
+      ],
+      "size": [
+        128,
+        128
+      ],
+      "file": "tiles/A/lumen_t12_a_05_facho_direcional.png",
+      "anchor_px": [
+        64,
+        12
+      ],
+      "depth_category": "light_map",
+      "bbox_xyxy_exclusive": [
+        21,
+        13,
+        107,
+        123
+      ],
+      "blend_recommended": "ADD or light buffer",
+      "energy_dependency": "contextual"
+    },
+    {
+      "id": "LUM-T12-A-06",
+      "name": "halo_luminaria",
+      "family": "A",
+      "atlas": "atlas/lumen_light_masks_12a.png",
+      "local_index": 6,
+      "rect_xywh": [
+        256,
+        128,
+        128,
+        128
+      ],
+      "size": [
+        128,
+        128
+      ],
+      "file": "tiles/A/lumen_t12_a_06_halo_luminaria.png",
+      "anchor_px": [
+        64,
+        64
+      ],
+      "depth_category": "light_map",
+      "bbox_xyxy_exclusive": [
+        10,
+        21,
+        118,
+        107
+      ],
+      "blend_recommended": "ADD or light buffer",
+      "energy_dependency": "contextual"
+    },
+    {
+      "id": "LUM-T12-A-07",
+      "name": "halo_industrial_irregular",
+      "family": "A",
+      "atlas": "atlas/lumen_light_masks_12a.png",
+      "local_index": 7,
+      "rect_xywh": [
+        384,
+        128,
+        128,
+        128
+      ],
+      "size": [
+        128,
+        128
+      ],
+      "file": "tiles/A/lumen_t12_a_07_halo_industrial_irregular.png",
+      "anchor_px": [
+        64,
+        64
+      ],
+      "depth_category": "light_map",
+      "bbox_xyxy_exclusive": [
+        6,
+        18,
+        119,
+        106
+      ],
+      "blend_recommended": "ADD or light buffer",
+      "energy_dependency": "contextual"
+    },
+    {
+      "id": "LUM-T12-B-00",
+      "name": "janela_residencial",
+      "family": "B",
+      "atlas": "atlas/lumen_emissive_12b.png",
+      "local_index": 0,
+      "rect_xywh": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "file": "tiles/B/lumen_t12_b_00_janela_residencial.png",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "depth_category": "emissive_surface",
+      "bbox_xyxy_exclusive": [
+        9,
+        11,
+        24,
+        20
+      ],
+      "blend_recommended": "ADD or light buffer",
+      "energy_dependency": "powered_or_standby",
+      "source_alignment": "exact_state_delta",
+      "state": "powered"
+    },
+    {
+      "id": "LUM-T12-B-01",
+      "name": "janela_comercial",
+      "family": "B",
+      "atlas": "atlas/lumen_emissive_12b.png",
+      "local_index": 1,
+      "rect_xywh": [
+        32,
+        0,
+        32,
+        32
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "file": "tiles/B/lumen_t12_b_01_janela_comercial.png",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "depth_category": "emissive_surface",
+      "bbox_xyxy_exclusive": [
+        2,
+        11,
+        15,
+        21
+      ],
+      "blend_recommended": "ADD or light buffer",
+      "energy_dependency": "powered_or_standby",
+      "source_alignment": "exact_mask_subset",
+      "state": "powered"
+    },
+    {
+      "id": "LUM-T12-B-02",
+      "name": "vitrine",
+      "family": "B",
+      "atlas": "atlas/lumen_emissive_12b.png",
+      "local_index": 2,
+      "rect_xywh": [
+        64,
+        0,
+        32,
+        32
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "file": "tiles/B/lumen_t12_b_02_vitrine.png",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "depth_category": "emissive_surface",
+      "bbox_xyxy_exclusive": [
+        2,
+        11,
+        30,
+        21
+      ],
+      "blend_recommended": "ADD or light buffer",
+      "energy_dependency": "powered_or_standby",
+      "source_alignment": "exact_existing_mask",
+      "state": "powered"
+    },
+    {
+      "id": "LUM-T12-B-03",
+      "name": "letreiro_horizontal",
+      "family": "B",
+      "atlas": "atlas/lumen_emissive_12b.png",
+      "local_index": 3,
+      "rect_xywh": [
+        96,
+        0,
+        32,
+        32
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "file": "tiles/B/lumen_t12_b_03_letreiro_horizontal.png",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "depth_category": "emissive_surface",
+      "bbox_xyxy_exclusive": [
+        0,
+        14,
+        32,
+        17
+      ],
+      "blend_recommended": "ADD or light buffer",
+      "energy_dependency": "powered_or_standby",
+      "source_alignment": "exact_existing_mask",
+      "state": "powered"
+    },
+    {
+      "id": "LUM-T12-B-04",
+      "name": "letreiro_vertical",
+      "family": "B",
+      "atlas": "atlas/lumen_emissive_12b.png",
+      "local_index": 4,
+      "rect_xywh": [
+        0,
+        32,
+        32,
+        32
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "file": "tiles/B/lumen_t12_b_04_letreiro_vertical.png",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "depth_category": "emissive_surface",
+      "bbox_xyxy_exclusive": [
+        14,
+        0,
+        17,
+        32
+      ],
+      "blend_recommended": "ADD or light buffer",
+      "energy_dependency": "powered_or_standby",
+      "source_alignment": "exact_existing_mask",
+      "state": "powered"
+    },
+    {
+      "id": "LUM-T12-B-05",
+      "name": "lampada_urbana",
+      "family": "B",
+      "atlas": "atlas/lumen_emissive_12b.png",
+      "local_index": 5,
+      "rect_xywh": [
+        32,
+        32,
+        32,
+        32
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "file": "tiles/B/lumen_t12_b_05_lampada_urbana.png",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "depth_category": "emissive_surface",
+      "bbox_xyxy_exclusive": [
+        9,
+        10,
+        24,
+        13
+      ],
+      "blend_recommended": "ADD or light buffer",
+      "energy_dependency": "powered_or_standby",
+      "source_alignment": "exact_existing_mask",
+      "state": "powered"
+    },
+    {
+      "id": "LUM-T12-B-06",
+      "name": "indicador_eletronico",
+      "family": "B",
+      "atlas": "atlas/lumen_emissive_12b.png",
+      "local_index": 6,
+      "rect_xywh": [
+        64,
+        32,
+        32,
+        32
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "file": "tiles/B/lumen_t12_b_06_indicador_eletronico.png",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "depth_category": "emissive_surface",
+      "bbox_xyxy_exclusive": [
+        10,
+        10,
+        22,
+        22
+      ],
+      "blend_recommended": "ADD or light buffer",
+      "energy_dependency": "powered_or_standby",
+      "source_alignment": "exact_existing_mask",
+      "state": "powered"
+    },
+    {
+      "id": "LUM-T12-B-07",
+      "name": "painel_tecnologico",
+      "family": "B",
+      "atlas": "atlas/lumen_emissive_12b.png",
+      "local_index": 7,
+      "rect_xywh": [
+        96,
+        32,
+        32,
+        32
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "file": "tiles/B/lumen_t12_b_07_painel_tecnologico.png",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "depth_category": "emissive_surface",
+      "bbox_xyxy_exclusive": [
+        12,
+        10,
+        24,
+        25
+      ],
+      "blend_recommended": "ADD or light buffer",
+      "energy_dependency": "powered_or_standby",
+      "source_alignment": "exact_existing_mask",
+      "state": "powered"
+    },
+    {
+      "id": "LUM-T12-B-08",
+      "name": "tubulacao_energizada",
+      "family": "B",
+      "atlas": "atlas/lumen_emissive_12b.png",
+      "local_index": 8,
+      "rect_xywh": [
+        0,
+        64,
+        32,
+        32
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "file": "tiles/B/lumen_t12_b_08_tubulacao_energizada.png",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "depth_category": "emissive_surface",
+      "bbox_xyxy_exclusive": [
+        7,
+        12,
+        25,
+        14
+      ],
+      "blend_recommended": "ADD or light buffer",
+      "energy_dependency": "powered_or_standby",
+      "source_alignment": "new_geometry_overlay",
+      "state": "powered"
+    },
+    {
+      "id": "LUM-T12-B-09",
+      "name": "grade_tecnologica",
+      "family": "B",
+      "atlas": "atlas/lumen_emissive_12b.png",
+      "local_index": 9,
+      "rect_xywh": [
+        32,
+        64,
+        32,
+        32
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "file": "tiles/B/lumen_t12_b_09_grade_tecnologica.png",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "depth_category": "emissive_surface",
+      "bbox_xyxy_exclusive": [
+        4,
+        3,
+        27,
+        28
+      ],
+      "blend_recommended": "ADD or light buffer",
+      "energy_dependency": "powered_or_standby",
+      "source_alignment": "new_geometry_overlay",
+      "state": "powered"
+    },
+    {
+      "id": "LUM-T12-B-10",
+      "name": "faixa_sinalizacao_luminosa",
+      "family": "B",
+      "atlas": "atlas/lumen_emissive_12b.png",
+      "local_index": 10,
+      "rect_xywh": [
+        64,
+        64,
+        32,
+        32
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "file": "tiles/B/lumen_t12_b_10_faixa_sinalizacao_luminosa.png",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "depth_category": "emissive_surface",
+      "bbox_xyxy_exclusive": [
+        6,
+        13,
+        26,
+        19
+      ],
+      "blend_recommended": "ADD or light buffer",
+      "energy_dependency": "powered_or_standby",
+      "source_alignment": "exact_existing_mask",
+      "state": "powered"
+    },
+    {
+      "id": "LUM-T12-B-11",
+      "name": "terminal_eletronico",
+      "family": "B",
+      "atlas": "atlas/lumen_emissive_12b.png",
+      "local_index": 11,
+      "rect_xywh": [
+        96,
+        64,
+        32,
+        32
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "file": "tiles/B/lumen_t12_b_11_terminal_eletronico.png",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "depth_category": "emissive_surface",
+      "bbox_xyxy_exclusive": [
+        11,
+        10,
+        21,
+        16
+      ],
+      "blend_recommended": "ADD or light buffer",
+      "energy_dependency": "powered_or_standby",
+      "source_alignment": "exact_existing_mask",
+      "state": "powered"
+    },
+    {
+      "id": "LUM-T12-B-12",
+      "name": "luz_emergencia",
+      "family": "B",
+      "atlas": "atlas/lumen_emissive_12b.png",
+      "local_index": 12,
+      "rect_xywh": [
+        0,
+        96,
+        32,
+        32
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "file": "tiles/B/lumen_t12_b_12_luz_emergencia.png",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "depth_category": "emissive_surface",
+      "bbox_xyxy_exclusive": [
+        10,
+        11,
+        22,
+        20
+      ],
+      "blend_recommended": "ADD or light buffer",
+      "energy_dependency": "powered_or_standby",
+      "source_alignment": "exact_existing_mask",
+      "state": "powered"
+    },
+    {
+      "id": "LUM-T12-B-13",
+      "name": "sinalizador_industrial",
+      "family": "B",
+      "atlas": "atlas/lumen_emissive_12b.png",
+      "local_index": 13,
+      "rect_xywh": [
+        32,
+        96,
+        32,
+        32
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "file": "tiles/B/lumen_t12_b_13_sinalizador_industrial.png",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "depth_category": "emissive_surface",
+      "bbox_xyxy_exclusive": [
+        6,
+        11,
+        26,
+        21
+      ],
+      "blend_recommended": "ADD or light buffer",
+      "energy_dependency": "powered_or_standby",
+      "source_alignment": "exact_existing_mask",
+      "state": "powered"
+    },
+    {
+      "id": "LUM-T12-B-14",
+      "name": "indicador_ativo",
+      "family": "B",
+      "atlas": "atlas/lumen_emissive_12b.png",
+      "local_index": 14,
+      "rect_xywh": [
+        64,
+        96,
+        32,
+        32
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "file": "tiles/B/lumen_t12_b_14_indicador_ativo.png",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "depth_category": "emissive_surface",
+      "bbox_xyxy_exclusive": [
+        19,
+        14,
+        22,
+        16
+      ],
+      "blend_recommended": "ADD or light buffer",
+      "energy_dependency": "powered_or_standby",
+      "source_alignment": "exact_existing_mask",
+      "state": "powered"
+    },
+    {
+      "id": "LUM-T12-B-15",
+      "name": "indicador_inativo",
+      "family": "B",
+      "atlas": "atlas/lumen_emissive_12b.png",
+      "local_index": 15,
+      "rect_xywh": [
+        96,
+        96,
+        32,
+        32
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "file": "tiles/B/lumen_t12_b_15_indicador_inativo.png",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "depth_category": "emissive_surface",
+      "bbox_xyxy_exclusive": [
+        19,
+        14,
+        22,
+        16
+      ],
+      "blend_recommended": "ADD or light buffer",
+      "energy_dependency": "powered_or_standby",
+      "source_alignment": "new_standby_overlay",
+      "state": "standby_optional"
+    },
+    {
+      "id": "LUM-T12-C-00",
+      "name": "light-flicker_f00",
+      "family": "C",
+      "atlas": "atlas/lumen_light_animations_12c.png",
+      "local_index": 0,
+      "rect_xywh": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "file": "frames/C/lumen_t12_c_00_light-flicker_f00.png",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "depth_category": "emissive_surface",
+      "bbox_xyxy_exclusive": [
+        9,
+        10,
+        24,
+        13
+      ],
+      "blend_recommended": "ADD or light buffer",
+      "energy_dependency": "powered_or_standby",
+      "state": "powered",
+      "animation": "LIGHT-FLICKER",
+      "frame": 0,
+      "duration_ms": 220
+    },
+    {
+      "id": "LUM-T12-C-01",
+      "name": "light-flicker_f01",
+      "family": "C",
+      "atlas": "atlas/lumen_light_animations_12c.png",
+      "local_index": 1,
+      "rect_xywh": [
+        32,
+        0,
+        32,
+        32
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "file": "frames/C/lumen_t12_c_01_light-flicker_f01.png",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "depth_category": "emissive_surface",
+      "bbox_xyxy_exclusive": [
+        9,
+        10,
+        24,
+        13
+      ],
+      "blend_recommended": "ADD or light buffer",
+      "energy_dependency": "powered_or_standby",
+      "state": "powered",
+      "animation": "LIGHT-FLICKER",
+      "frame": 1,
+      "duration_ms": 120
+    },
+    {
+      "id": "LUM-T12-C-02",
+      "name": "light-flicker_f02",
+      "family": "C",
+      "atlas": "atlas/lumen_light_animations_12c.png",
+      "local_index": 2,
+      "rect_xywh": [
+        64,
+        0,
+        32,
+        32
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "file": "frames/C/lumen_t12_c_02_light-flicker_f02.png",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "depth_category": "emissive_surface",
+      "bbox_xyxy_exclusive": [
+        9,
+        10,
+        24,
+        13
+      ],
+      "blend_recommended": "ADD or light buffer",
+      "energy_dependency": "powered_or_standby",
+      "state": "powered",
+      "animation": "LIGHT-FLICKER",
+      "frame": 2,
+      "duration_ms": 250
+    },
+    {
+      "id": "LUM-T12-C-03",
+      "name": "light-flicker_f03",
+      "family": "C",
+      "atlas": "atlas/lumen_light_animations_12c.png",
+      "local_index": 3,
+      "rect_xywh": [
+        96,
+        0,
+        32,
+        32
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "file": "frames/C/lumen_t12_c_03_light-flicker_f03.png",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "depth_category": "emissive_surface",
+      "bbox_xyxy_exclusive": [
+        9,
+        10,
+        24,
+        13
+      ],
+      "blend_recommended": "ADD or light buffer",
+      "energy_dependency": "powered_or_standby",
+      "state": "powered",
+      "animation": "LIGHT-FLICKER",
+      "frame": 3,
+      "duration_ms": 170
+    },
+    {
+      "id": "LUM-T12-C-04",
+      "name": "light-flicker_f04",
+      "family": "C",
+      "atlas": "atlas/lumen_light_animations_12c.png",
+      "local_index": 4,
+      "rect_xywh": [
+        128,
+        0,
+        32,
+        32
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "file": "frames/C/lumen_t12_c_04_light-flicker_f04.png",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "depth_category": "emissive_surface",
+      "bbox_xyxy_exclusive": [
+        9,
+        10,
+        24,
+        13
+      ],
+      "blend_recommended": "ADD or light buffer",
+      "energy_dependency": "powered_or_standby",
+      "state": "powered",
+      "animation": "LIGHT-FLICKER",
+      "frame": 4,
+      "duration_ms": 220
+    },
+    {
+      "id": "LUM-T12-C-05",
+      "name": "light-flicker_f05",
+      "family": "C",
+      "atlas": "atlas/lumen_light_animations_12c.png",
+      "local_index": 5,
+      "rect_xywh": [
+        160,
+        0,
+        32,
+        32
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "file": "frames/C/lumen_t12_c_05_light-flicker_f05.png",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "depth_category": "emissive_surface",
+      "bbox_xyxy_exclusive": [
+        9,
+        10,
+        24,
+        13
+      ],
+      "blend_recommended": "ADD or light buffer",
+      "energy_dependency": "powered_or_standby",
+      "state": "powered",
+      "animation": "LIGHT-FLICKER",
+      "frame": 5,
+      "duration_ms": 420
+    },
+    {
+      "id": "LUM-T12-C-06",
+      "name": "neon-unstable_f00",
+      "family": "C",
+      "atlas": "atlas/lumen_light_animations_12c.png",
+      "local_index": 6,
+      "rect_xywh": [
+        0,
+        32,
+        32,
+        32
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "file": "frames/C/lumen_t12_c_06_neon-unstable_f00.png",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "depth_category": "emissive_surface",
+      "bbox_xyxy_exclusive": [
+        0,
+        14,
+        32,
+        17
+      ],
+      "blend_recommended": "ADD or light buffer",
+      "energy_dependency": "powered_or_standby",
+      "state": "powered",
+      "animation": "NEON-UNSTABLE",
+      "frame": 0,
+      "duration_ms": 280
+    },
+    {
+      "id": "LUM-T12-C-07",
+      "name": "neon-unstable_f01",
+      "family": "C",
+      "atlas": "atlas/lumen_light_animations_12c.png",
+      "local_index": 7,
+      "rect_xywh": [
+        32,
+        32,
+        32,
+        32
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "file": "frames/C/lumen_t12_c_07_neon-unstable_f01.png",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "depth_category": "emissive_surface",
+      "bbox_xyxy_exclusive": [
+        0,
+        14,
+        32,
+        17
+      ],
+      "blend_recommended": "ADD or light buffer",
+      "energy_dependency": "powered_or_standby",
+      "state": "powered",
+      "animation": "NEON-UNSTABLE",
+      "frame": 1,
+      "duration_ms": 190
+    },
+    {
+      "id": "LUM-T12-C-08",
+      "name": "neon-unstable_f02",
+      "family": "C",
+      "atlas": "atlas/lumen_light_animations_12c.png",
+      "local_index": 8,
+      "rect_xywh": [
+        64,
+        32,
+        32,
+        32
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "file": "frames/C/lumen_t12_c_08_neon-unstable_f02.png",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "depth_category": "emissive_surface",
+      "bbox_xyxy_exclusive": [
+        0,
+        14,
+        32,
+        17
+      ],
+      "blend_recommended": "ADD or light buffer",
+      "energy_dependency": "powered_or_standby",
+      "state": "powered",
+      "animation": "NEON-UNSTABLE",
+      "frame": 2,
+      "duration_ms": 240
+    },
+    {
+      "id": "LUM-T12-C-09",
+      "name": "neon-unstable_f03",
+      "family": "C",
+      "atlas": "atlas/lumen_light_animations_12c.png",
+      "local_index": 9,
+      "rect_xywh": [
+        96,
+        32,
+        32,
+        32
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "file": "frames/C/lumen_t12_c_09_neon-unstable_f03.png",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "depth_category": "emissive_surface",
+      "bbox_xyxy_exclusive": [
+        0,
+        14,
+        32,
+        17
+      ],
+      "blend_recommended": "ADD or light buffer",
+      "energy_dependency": "powered_or_standby",
+      "state": "powered",
+      "animation": "NEON-UNSTABLE",
+      "frame": 3,
+      "duration_ms": 180
+    },
+    {
+      "id": "LUM-T12-C-10",
+      "name": "neon-unstable_f04",
+      "family": "C",
+      "atlas": "atlas/lumen_light_animations_12c.png",
+      "local_index": 10,
+      "rect_xywh": [
+        128,
+        32,
+        32,
+        32
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "file": "frames/C/lumen_t12_c_10_neon-unstable_f04.png",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "depth_category": "emissive_surface",
+      "bbox_xyxy_exclusive": [
+        0,
+        14,
+        32,
+        17
+      ],
+      "blend_recommended": "ADD or light buffer",
+      "energy_dependency": "powered_or_standby",
+      "state": "powered",
+      "animation": "NEON-UNSTABLE",
+      "frame": 4,
+      "duration_ms": 280
+    },
+    {
+      "id": "LUM-T12-C-11",
+      "name": "neon-unstable_f05",
+      "family": "C",
+      "atlas": "atlas/lumen_light_animations_12c.png",
+      "local_index": 11,
+      "rect_xywh": [
+        160,
+        32,
+        32,
+        32
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "file": "frames/C/lumen_t12_c_11_neon-unstable_f05.png",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "depth_category": "emissive_surface",
+      "bbox_xyxy_exclusive": [
+        0,
+        14,
+        32,
+        17
+      ],
+      "blend_recommended": "ADD or light buffer",
+      "energy_dependency": "powered_or_standby",
+      "state": "powered",
+      "animation": "NEON-UNSTABLE",
+      "frame": 5,
+      "duration_ms": 420
+    },
+    {
+      "id": "LUM-T12-C-12",
+      "name": "emergency-pulse_f00",
+      "family": "C",
+      "atlas": "atlas/lumen_light_animations_12c.png",
+      "local_index": 12,
+      "rect_xywh": [
+        0,
+        64,
+        32,
+        32
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "file": "frames/C/lumen_t12_c_12_emergency-pulse_f00.png",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "depth_category": "emissive_surface",
+      "bbox_xyxy_exclusive": [
+        10,
+        11,
+        22,
+        20
+      ],
+      "blend_recommended": "ADD or light buffer",
+      "energy_dependency": "powered_or_standby",
+      "state": "powered",
+      "animation": "EMERGENCY-PULSE",
+      "frame": 0,
+      "duration_ms": 180
+    },
+    {
+      "id": "LUM-T12-C-13",
+      "name": "emergency-pulse_f01",
+      "family": "C",
+      "atlas": "atlas/lumen_light_animations_12c.png",
+      "local_index": 13,
+      "rect_xywh": [
+        32,
+        64,
+        32,
+        32
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "file": "frames/C/lumen_t12_c_13_emergency-pulse_f01.png",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "depth_category": "emissive_surface",
+      "bbox_xyxy_exclusive": [
+        10,
+        11,
+        22,
+        20
+      ],
+      "blend_recommended": "ADD or light buffer",
+      "energy_dependency": "powered_or_standby",
+      "state": "powered",
+      "animation": "EMERGENCY-PULSE",
+      "frame": 1,
+      "duration_ms": 180
+    },
+    {
+      "id": "LUM-T12-C-14",
+      "name": "emergency-pulse_f02",
+      "family": "C",
+      "atlas": "atlas/lumen_light_animations_12c.png",
+      "local_index": 14,
+      "rect_xywh": [
+        64,
+        64,
+        32,
+        32
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "file": "frames/C/lumen_t12_c_14_emergency-pulse_f02.png",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "depth_category": "emissive_surface",
+      "bbox_xyxy_exclusive": [
+        10,
+        11,
+        22,
+        20
+      ],
+      "blend_recommended": "ADD or light buffer",
+      "energy_dependency": "powered_or_standby",
+      "state": "powered",
+      "animation": "EMERGENCY-PULSE",
+      "frame": 2,
+      "duration_ms": 200
+    },
+    {
+      "id": "LUM-T12-C-15",
+      "name": "emergency-pulse_f03",
+      "family": "C",
+      "atlas": "atlas/lumen_light_animations_12c.png",
+      "local_index": 15,
+      "rect_xywh": [
+        96,
+        64,
+        32,
+        32
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "file": "frames/C/lumen_t12_c_15_emergency-pulse_f03.png",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "depth_category": "emissive_surface",
+      "bbox_xyxy_exclusive": [
+        10,
+        11,
+        22,
+        20
+      ],
+      "blend_recommended": "ADD or light buffer",
+      "energy_dependency": "powered_or_standby",
+      "state": "powered",
+      "animation": "EMERGENCY-PULSE",
+      "frame": 3,
+      "duration_ms": 230
+    },
+    {
+      "id": "LUM-T12-C-16",
+      "name": "emergency-pulse_f04",
+      "family": "C",
+      "atlas": "atlas/lumen_light_animations_12c.png",
+      "local_index": 16,
+      "rect_xywh": [
+        128,
+        64,
+        32,
+        32
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "file": "frames/C/lumen_t12_c_16_emergency-pulse_f04.png",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "depth_category": "emissive_surface",
+      "bbox_xyxy_exclusive": [
+        10,
+        11,
+        22,
+        20
+      ],
+      "blend_recommended": "ADD or light buffer",
+      "energy_dependency": "powered_or_standby",
+      "state": "powered",
+      "animation": "EMERGENCY-PULSE",
+      "frame": 4,
+      "duration_ms": 200
+    },
+    {
+      "id": "LUM-T12-C-17",
+      "name": "emergency-pulse_f05",
+      "family": "C",
+      "atlas": "atlas/lumen_light_animations_12c.png",
+      "local_index": 17,
+      "rect_xywh": [
+        160,
+        64,
+        32,
+        32
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "file": "frames/C/lumen_t12_c_17_emergency-pulse_f05.png",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "depth_category": "emissive_surface",
+      "bbox_xyxy_exclusive": [
+        10,
+        11,
+        22,
+        20
+      ],
+      "blend_recommended": "ADD or light buffer",
+      "energy_dependency": "powered_or_standby",
+      "state": "powered",
+      "animation": "EMERGENCY-PULSE",
+      "frame": 5,
+      "duration_ms": 180
+    },
+    {
+      "id": "LUM-T12-C-18",
+      "name": "energy-surge_f00",
+      "family": "C",
+      "atlas": "atlas/lumen_light_animations_12c.png",
+      "local_index": 18,
+      "rect_xywh": [
+        0,
+        96,
+        32,
+        32
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "file": "frames/C/lumen_t12_c_18_energy-surge_f00.png",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "depth_category": "emissive_surface",
+      "bbox_xyxy_exclusive": [
+        12,
+        10,
+        24,
+        25
+      ],
+      "blend_recommended": "ADD or light buffer",
+      "energy_dependency": "powered_or_standby",
+      "state": "powered",
+      "animation": "ENERGY-SURGE",
+      "frame": 0,
+      "duration_ms": 150
+    },
+    {
+      "id": "LUM-T12-C-19",
+      "name": "energy-surge_f01",
+      "family": "C",
+      "atlas": "atlas/lumen_light_animations_12c.png",
+      "local_index": 19,
+      "rect_xywh": [
+        32,
+        96,
+        32,
+        32
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "file": "frames/C/lumen_t12_c_19_energy-surge_f01.png",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "depth_category": "emissive_surface",
+      "bbox_xyxy_exclusive": [
+        12,
+        10,
+        24,
+        25
+      ],
+      "blend_recommended": "ADD or light buffer",
+      "energy_dependency": "powered_or_standby",
+      "state": "powered",
+      "animation": "ENERGY-SURGE",
+      "frame": 1,
+      "duration_ms": 150
+    },
+    {
+      "id": "LUM-T12-C-20",
+      "name": "energy-surge_f02",
+      "family": "C",
+      "atlas": "atlas/lumen_light_animations_12c.png",
+      "local_index": 20,
+      "rect_xywh": [
+        64,
+        96,
+        32,
+        32
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "file": "frames/C/lumen_t12_c_20_energy-surge_f02.png",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "depth_category": "emissive_surface",
+      "bbox_xyxy_exclusive": [
+        12,
+        10,
+        24,
+        25
+      ],
+      "blend_recommended": "ADD or light buffer",
+      "energy_dependency": "powered_or_standby",
+      "state": "powered",
+      "animation": "ENERGY-SURGE",
+      "frame": 2,
+      "duration_ms": 160
+    },
+    {
+      "id": "LUM-T12-C-21",
+      "name": "energy-surge_f03",
+      "family": "C",
+      "atlas": "atlas/lumen_light_animations_12c.png",
+      "local_index": 21,
+      "rect_xywh": [
+        96,
+        96,
+        32,
+        32
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "file": "frames/C/lumen_t12_c_21_energy-surge_f03.png",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "depth_category": "emissive_surface",
+      "bbox_xyxy_exclusive": [
+        12,
+        10,
+        24,
+        25
+      ],
+      "blend_recommended": "ADD or light buffer",
+      "energy_dependency": "powered_or_standby",
+      "state": "powered",
+      "animation": "ENERGY-SURGE",
+      "frame": 3,
+      "duration_ms": 200
+    },
+    {
+      "id": "LUM-T12-C-22",
+      "name": "energy-surge_f04",
+      "family": "C",
+      "atlas": "atlas/lumen_light_animations_12c.png",
+      "local_index": 22,
+      "rect_xywh": [
+        128,
+        96,
+        32,
+        32
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "file": "frames/C/lumen_t12_c_22_energy-surge_f04.png",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "depth_category": "emissive_surface",
+      "bbox_xyxy_exclusive": [
+        12,
+        10,
+        24,
+        25
+      ],
+      "blend_recommended": "ADD or light buffer",
+      "energy_dependency": "powered_or_standby",
+      "state": "powered",
+      "animation": "ENERGY-SURGE",
+      "frame": 4,
+      "duration_ms": 180
+    },
+    {
+      "id": "LUM-T12-C-23",
+      "name": "energy-surge_f05",
+      "family": "C",
+      "atlas": "atlas/lumen_light_animations_12c.png",
+      "local_index": 23,
+      "rect_xywh": [
+        160,
+        96,
+        32,
+        32
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "file": "frames/C/lumen_t12_c_23_energy-surge_f05.png",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "depth_category": "emissive_surface",
+      "bbox_xyxy_exclusive": [
+        12,
+        10,
+        24,
+        25
+      ],
+      "blend_recommended": "ADD or light buffer",
+      "energy_dependency": "powered_or_standby",
+      "state": "powered",
+      "animation": "ENERGY-SURGE",
+      "frame": 5,
+      "duration_ms": 220
+    },
+    {
+      "id": "LUM-T12-D-00",
+      "name": "poeira_suspensa_f00",
+      "family": "D",
+      "atlas": "atlas/lumen_atmosphere_12d.png",
+      "local_index": 0,
+      "rect_xywh": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "file": "frames/D/lumen_t12_d_00_poeira_suspensa_f00.png",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "depth_category": "atmosphere_above_world",
+      "bbox_xyxy_exclusive": [
+        4,
+        5,
+        29,
+        26
+      ],
+      "blend_recommended": "NORMAL",
+      "energy_dependency": "none",
+      "state": "environmental_event",
+      "animation": "poeira_suspensa",
+      "frame": 0,
+      "duration_ms": 210
+    },
+    {
+      "id": "LUM-T12-D-01",
+      "name": "poeira_suspensa_f01",
+      "family": "D",
+      "atlas": "atlas/lumen_atmosphere_12d.png",
+      "local_index": 1,
+      "rect_xywh": [
+        32,
+        0,
+        32,
+        32
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "file": "frames/D/lumen_t12_d_01_poeira_suspensa_f01.png",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "depth_category": "atmosphere_above_world",
+      "bbox_xyxy_exclusive": [
+        5,
+        5,
+        29,
+        28
+      ],
+      "blend_recommended": "NORMAL",
+      "energy_dependency": "none",
+      "state": "environmental_event",
+      "animation": "poeira_suspensa",
+      "frame": 1,
+      "duration_ms": 210
+    },
+    {
+      "id": "LUM-T12-D-02",
+      "name": "poeira_suspensa_f02",
+      "family": "D",
+      "atlas": "atlas/lumen_atmosphere_12d.png",
+      "local_index": 2,
+      "rect_xywh": [
+        64,
+        0,
+        32,
+        32
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "file": "frames/D/lumen_t12_d_02_poeira_suspensa_f02.png",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "depth_category": "atmosphere_above_world",
+      "bbox_xyxy_exclusive": [
+        5,
+        5,
+        28,
+        28
+      ],
+      "blend_recommended": "NORMAL",
+      "energy_dependency": "none",
+      "state": "environmental_event",
+      "animation": "poeira_suspensa",
+      "frame": 2,
+      "duration_ms": 210
+    },
+    {
+      "id": "LUM-T12-D-03",
+      "name": "poeira_suspensa_f03",
+      "family": "D",
+      "atlas": "atlas/lumen_atmosphere_12d.png",
+      "local_index": 3,
+      "rect_xywh": [
+        96,
+        0,
+        32,
+        32
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "file": "frames/D/lumen_t12_d_03_poeira_suspensa_f03.png",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "depth_category": "atmosphere_above_world",
+      "bbox_xyxy_exclusive": [
+        4,
+        7,
+        28,
+        28
+      ],
+      "blend_recommended": "NORMAL",
+      "energy_dependency": "none",
+      "state": "environmental_event",
+      "animation": "poeira_suspensa",
+      "frame": 3,
+      "duration_ms": 210
+    },
+    {
+      "id": "LUM-T12-D-04",
+      "name": "poeira_suspensa_f04",
+      "family": "D",
+      "atlas": "atlas/lumen_atmosphere_12d.png",
+      "local_index": 4,
+      "rect_xywh": [
+        128,
+        0,
+        32,
+        32
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "file": "frames/D/lumen_t12_d_04_poeira_suspensa_f04.png",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "depth_category": "atmosphere_above_world",
+      "bbox_xyxy_exclusive": [
+        3,
+        7,
+        28,
+        26
+      ],
+      "blend_recommended": "NORMAL",
+      "energy_dependency": "none",
+      "state": "environmental_event",
+      "animation": "poeira_suspensa",
+      "frame": 4,
+      "duration_ms": 210
+    },
+    {
+      "id": "LUM-T12-D-05",
+      "name": "poeira_suspensa_f05",
+      "family": "D",
+      "atlas": "atlas/lumen_atmosphere_12d.png",
+      "local_index": 5,
+      "rect_xywh": [
+        160,
+        0,
+        32,
+        32
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "file": "frames/D/lumen_t12_d_05_poeira_suspensa_f05.png",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "depth_category": "atmosphere_above_world",
+      "bbox_xyxy_exclusive": [
+        3,
+        7,
+        28,
+        26
+      ],
+      "blend_recommended": "NORMAL",
+      "energy_dependency": "none",
+      "state": "environmental_event",
+      "animation": "poeira_suspensa",
+      "frame": 5,
+      "duration_ms": 210
+    },
+    {
+      "id": "LUM-T12-D-06",
+      "name": "particulas_luminosas_f00",
+      "family": "D",
+      "atlas": "atlas/lumen_atmosphere_12d.png",
+      "local_index": 6,
+      "rect_xywh": [
+        0,
+        32,
+        32,
+        32
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "file": "frames/D/lumen_t12_d_06_particulas_luminosas_f00.png",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "depth_category": "atmosphere_above_world",
+      "bbox_xyxy_exclusive": [
+        7,
+        6,
+        27,
+        26
+      ],
+      "blend_recommended": "NORMAL",
+      "energy_dependency": "contextual",
+      "state": "environmental_event",
+      "animation": "particulas_luminosas",
+      "frame": 0,
+      "duration_ms": 170
+    },
+    {
+      "id": "LUM-T12-D-07",
+      "name": "particulas_luminosas_f01",
+      "family": "D",
+      "atlas": "atlas/lumen_atmosphere_12d.png",
+      "local_index": 7,
+      "rect_xywh": [
+        32,
+        32,
+        32,
+        32
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "file": "frames/D/lumen_t12_d_07_particulas_luminosas_f01.png",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "depth_category": "atmosphere_above_world",
+      "bbox_xyxy_exclusive": [
+        8,
+        9,
+        28,
+        25
+      ],
+      "blend_recommended": "NORMAL",
+      "energy_dependency": "contextual",
+      "state": "environmental_event",
+      "animation": "particulas_luminosas",
+      "frame": 1,
+      "duration_ms": 170
+    },
+    {
+      "id": "LUM-T12-D-08",
+      "name": "particulas_luminosas_f02",
+      "family": "D",
+      "atlas": "atlas/lumen_atmosphere_12d.png",
+      "local_index": 8,
+      "rect_xywh": [
+        64,
+        32,
+        32,
+        32
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "file": "frames/D/lumen_t12_d_08_particulas_luminosas_f02.png",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "depth_category": "atmosphere_above_world",
+      "bbox_xyxy_exclusive": [
+        8,
+        8,
+        28,
+        24
+      ],
+      "blend_recommended": "NORMAL",
+      "energy_dependency": "contextual",
+      "state": "environmental_event",
+      "animation": "particulas_luminosas",
+      "frame": 2,
+      "duration_ms": 170
+    },
+    {
+      "id": "LUM-T12-D-09",
+      "name": "particulas_luminosas_f03",
+      "family": "D",
+      "atlas": "atlas/lumen_atmosphere_12d.png",
+      "local_index": 9,
+      "rect_xywh": [
+        96,
+        32,
+        32,
+        32
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "file": "frames/D/lumen_t12_d_09_particulas_luminosas_f03.png",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "depth_category": "atmosphere_above_world",
+      "bbox_xyxy_exclusive": [
+        7,
+        11,
+        27,
+        26
+      ],
+      "blend_recommended": "NORMAL",
+      "energy_dependency": "contextual",
+      "state": "environmental_event",
+      "animation": "particulas_luminosas",
+      "frame": 3,
+      "duration_ms": 170
+    },
+    {
+      "id": "LUM-T12-D-10",
+      "name": "particulas_luminosas_f04",
+      "family": "D",
+      "atlas": "atlas/lumen_atmosphere_12d.png",
+      "local_index": 10,
+      "rect_xywh": [
+        128,
+        32,
+        32,
+        32
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "file": "frames/D/lumen_t12_d_10_particulas_luminosas_f04.png",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "depth_category": "atmosphere_above_world",
+      "bbox_xyxy_exclusive": [
+        6,
+        9,
+        26,
+        28
+      ],
+      "blend_recommended": "NORMAL",
+      "energy_dependency": "contextual",
+      "state": "environmental_event",
+      "animation": "particulas_luminosas",
+      "frame": 4,
+      "duration_ms": 170
+    },
+    {
+      "id": "LUM-T12-D-11",
+      "name": "particulas_luminosas_f05",
+      "family": "D",
+      "atlas": "atlas/lumen_atmosphere_12d.png",
+      "local_index": 11,
+      "rect_xywh": [
+        160,
+        32,
+        32,
+        32
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "file": "frames/D/lumen_t12_d_11_particulas_luminosas_f05.png",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "depth_category": "atmosphere_above_world",
+      "bbox_xyxy_exclusive": [
+        6,
+        7,
+        26,
+        28
+      ],
+      "blend_recommended": "NORMAL",
+      "energy_dependency": "contextual",
+      "state": "environmental_event",
+      "animation": "particulas_luminosas",
+      "frame": 5,
+      "duration_ms": 170
+    },
+    {
+      "id": "LUM-T12-D-12",
+      "name": "vapor_tubulacao_f00",
+      "family": "D",
+      "atlas": "atlas/lumen_atmosphere_12d.png",
+      "local_index": 12,
+      "rect_xywh": [
+        0,
+        64,
+        32,
+        32
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "file": "frames/D/lumen_t12_d_12_vapor_tubulacao_f00.png",
+      "anchor_px": [
+        16,
+        26
+      ],
+      "depth_category": "atmosphere_above_world",
+      "bbox_xyxy_exclusive": [
+        9,
+        7,
+        21,
+        29
+      ],
+      "blend_recommended": "NORMAL",
+      "energy_dependency": "none",
+      "state": "environmental_event",
+      "animation": "vapor_tubulacao",
+      "frame": 0,
+      "duration_ms": 150
+    },
+    {
+      "id": "LUM-T12-D-13",
+      "name": "vapor_tubulacao_f01",
+      "family": "D",
+      "atlas": "atlas/lumen_atmosphere_12d.png",
+      "local_index": 13,
+      "rect_xywh": [
+        32,
+        64,
+        32,
+        32
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "file": "frames/D/lumen_t12_d_13_vapor_tubulacao_f01.png",
+      "anchor_px": [
+        16,
+        26
+      ],
+      "depth_category": "atmosphere_above_world",
+      "bbox_xyxy_exclusive": [
+        10,
+        2,
+        23,
+        25
+      ],
+      "blend_recommended": "NORMAL",
+      "energy_dependency": "none",
+      "state": "environmental_event",
+      "animation": "vapor_tubulacao",
+      "frame": 1,
+      "duration_ms": 150
+    },
+    {
+      "id": "LUM-T12-D-14",
+      "name": "vapor_tubulacao_f02",
+      "family": "D",
+      "atlas": "atlas/lumen_atmosphere_12d.png",
+      "local_index": 14,
+      "rect_xywh": [
+        64,
+        64,
+        32,
+        32
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "file": "frames/D/lumen_t12_d_14_vapor_tubulacao_f02.png",
+      "anchor_px": [
+        16,
+        26
+      ],
+      "depth_category": "atmosphere_above_world",
+      "bbox_xyxy_exclusive": [
+        9,
+        7,
+        23,
+        29
+      ],
+      "blend_recommended": "NORMAL",
+      "energy_dependency": "none",
+      "state": "environmental_event",
+      "animation": "vapor_tubulacao",
+      "frame": 2,
+      "duration_ms": 150
+    },
+    {
+      "id": "LUM-T12-D-15",
+      "name": "vapor_tubulacao_f03",
+      "family": "D",
+      "atlas": "atlas/lumen_atmosphere_12d.png",
+      "local_index": 15,
+      "rect_xywh": [
+        96,
+        64,
+        32,
+        32
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "file": "frames/D/lumen_t12_d_15_vapor_tubulacao_f03.png",
+      "anchor_px": [
+        16,
+        26
+      ],
+      "depth_category": "atmosphere_above_world",
+      "bbox_xyxy_exclusive": [
+        7,
+        2,
+        23,
+        25
+      ],
+      "blend_recommended": "NORMAL",
+      "energy_dependency": "none",
+      "state": "environmental_event",
+      "animation": "vapor_tubulacao",
+      "frame": 3,
+      "duration_ms": 150
+    },
+    {
+      "id": "LUM-T12-D-16",
+      "name": "vapor_tubulacao_f04",
+      "family": "D",
+      "atlas": "atlas/lumen_atmosphere_12d.png",
+      "local_index": 16,
+      "rect_xywh": [
+        128,
+        64,
+        32,
+        32
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "file": "frames/D/lumen_t12_d_16_vapor_tubulacao_f04.png",
+      "anchor_px": [
+        16,
+        26
+      ],
+      "depth_category": "atmosphere_above_world",
+      "bbox_xyxy_exclusive": [
+        11,
+        7,
+        23,
+        29
+      ],
+      "blend_recommended": "NORMAL",
+      "energy_dependency": "none",
+      "state": "environmental_event",
+      "animation": "vapor_tubulacao",
+      "frame": 4,
+      "duration_ms": 150
+    },
+    {
+      "id": "LUM-T12-D-17",
+      "name": "vapor_tubulacao_f05",
+      "family": "D",
+      "atlas": "atlas/lumen_atmosphere_12d.png",
+      "local_index": 17,
+      "rect_xywh": [
+        160,
+        64,
+        32,
+        32
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "file": "frames/D/lumen_t12_d_17_vapor_tubulacao_f05.png",
+      "anchor_px": [
+        16,
+        26
+      ],
+      "depth_category": "atmosphere_above_world",
+      "bbox_xyxy_exclusive": [
+        9,
+        2,
+        22,
+        25
+      ],
+      "blend_recommended": "NORMAL",
+      "energy_dependency": "none",
+      "state": "environmental_event",
+      "animation": "vapor_tubulacao",
+      "frame": 5,
+      "duration_ms": 150
+    },
+    {
+      "id": "LUM-T12-D-18",
+      "name": "fumaca_industrial_f00",
+      "family": "D",
+      "atlas": "atlas/lumen_atmosphere_12d.png",
+      "local_index": 18,
+      "rect_xywh": [
+        0,
+        96,
+        32,
+        32
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "file": "frames/D/lumen_t12_d_18_fumaca_industrial_f00.png",
+      "anchor_px": [
+        16,
+        26
+      ],
+      "depth_category": "atmosphere_above_world",
+      "bbox_xyxy_exclusive": [
+        10,
+        10,
+        24,
+        29
+      ],
+      "blend_recommended": "NORMAL",
+      "energy_dependency": "none",
+      "state": "environmental_event",
+      "animation": "fumaca_industrial",
+      "frame": 0,
+      "duration_ms": 190
+    },
+    {
+      "id": "LUM-T12-D-19",
+      "name": "fumaca_industrial_f01",
+      "family": "D",
+      "atlas": "atlas/lumen_atmosphere_12d.png",
+      "local_index": 19,
+      "rect_xywh": [
+        32,
+        96,
+        32,
+        32
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "file": "frames/D/lumen_t12_d_19_fumaca_industrial_f01.png",
+      "anchor_px": [
+        16,
+        26
+      ],
+      "depth_category": "atmosphere_above_world",
+      "bbox_xyxy_exclusive": [
+        11,
+        6,
+        29,
+        26
+      ],
+      "blend_recommended": "NORMAL",
+      "energy_dependency": "none",
+      "state": "environmental_event",
+      "animation": "fumaca_industrial",
+      "frame": 1,
+      "duration_ms": 190
+    },
+    {
+      "id": "LUM-T12-D-20",
+      "name": "fumaca_industrial_f02",
+      "family": "D",
+      "atlas": "atlas/lumen_atmosphere_12d.png",
+      "local_index": 20,
+      "rect_xywh": [
+        64,
+        96,
+        32,
+        32
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "file": "frames/D/lumen_t12_d_20_fumaca_industrial_f02.png",
+      "anchor_px": [
+        16,
+        26
+      ],
+      "depth_category": "atmosphere_above_world",
+      "bbox_xyxy_exclusive": [
+        9,
+        10,
+        24,
+        29
+      ],
+      "blend_recommended": "NORMAL",
+      "energy_dependency": "none",
+      "state": "environmental_event",
+      "animation": "fumaca_industrial",
+      "frame": 2,
+      "duration_ms": 190
+    },
+    {
+      "id": "LUM-T12-D-21",
+      "name": "fumaca_industrial_f03",
+      "family": "D",
+      "atlas": "atlas/lumen_atmosphere_12d.png",
+      "local_index": 21,
+      "rect_xywh": [
+        96,
+        96,
+        32,
+        32
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "file": "frames/D/lumen_t12_d_21_fumaca_industrial_f03.png",
+      "anchor_px": [
+        16,
+        26
+      ],
+      "depth_category": "atmosphere_above_world",
+      "bbox_xyxy_exclusive": [
+        9,
+        6,
+        27,
+        26
+      ],
+      "blend_recommended": "NORMAL",
+      "energy_dependency": "none",
+      "state": "environmental_event",
+      "animation": "fumaca_industrial",
+      "frame": 3,
+      "duration_ms": 190
+    },
+    {
+      "id": "LUM-T12-D-22",
+      "name": "fumaca_industrial_f04",
+      "family": "D",
+      "atlas": "atlas/lumen_atmosphere_12d.png",
+      "local_index": 22,
+      "rect_xywh": [
+        128,
+        96,
+        32,
+        32
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "file": "frames/D/lumen_t12_d_22_fumaca_industrial_f04.png",
+      "anchor_px": [
+        16,
+        26
+      ],
+      "depth_category": "atmosphere_above_world",
+      "bbox_xyxy_exclusive": [
+        9,
+        10,
+        27,
+        29
+      ],
+      "blend_recommended": "NORMAL",
+      "energy_dependency": "none",
+      "state": "environmental_event",
+      "animation": "fumaca_industrial",
+      "frame": 4,
+      "duration_ms": 190
+    },
+    {
+      "id": "LUM-T12-D-23",
+      "name": "fumaca_industrial_f05",
+      "family": "D",
+      "atlas": "atlas/lumen_atmosphere_12d.png",
+      "local_index": 23,
+      "rect_xywh": [
+        160,
+        96,
+        32,
+        32
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "file": "frames/D/lumen_t12_d_23_fumaca_industrial_f05.png",
+      "anchor_px": [
+        16,
+        26
+      ],
+      "depth_category": "atmosphere_above_world",
+      "bbox_xyxy_exclusive": [
+        10,
+        6,
+        31,
+        26
+      ],
+      "blend_recommended": "NORMAL",
+      "energy_dependency": "none",
+      "state": "environmental_event",
+      "animation": "fumaca_industrial",
+      "frame": 5,
+      "duration_ms": 190
+    },
+    {
+      "id": "LUM-T12-D-24",
+      "name": "faiscas_ocasionais_f00",
+      "family": "D",
+      "atlas": "atlas/lumen_atmosphere_12d.png",
+      "local_index": 24,
+      "rect_xywh": [
+        0,
+        128,
+        32,
+        32
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "file": "frames/D/lumen_t12_d_24_faiscas_ocasionais_f00.png",
+      "anchor_px": [
+        16,
+        26
+      ],
+      "depth_category": "atmosphere_above_world",
+      "bbox_xyxy_exclusive": [
+        15,
+        22,
+        18,
+        25
+      ],
+      "blend_recommended": "NORMAL",
+      "energy_dependency": "contextual",
+      "state": "environmental_event",
+      "animation": "faiscas_ocasionais",
+      "frame": 0,
+      "duration_ms": 90
+    },
+    {
+      "id": "LUM-T12-D-25",
+      "name": "faiscas_ocasionais_f01",
+      "family": "D",
+      "atlas": "atlas/lumen_atmosphere_12d.png",
+      "local_index": 25,
+      "rect_xywh": [
+        32,
+        128,
+        32,
+        32
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "file": "frames/D/lumen_t12_d_25_faiscas_ocasionais_f01.png",
+      "anchor_px": [
+        16,
+        26
+      ],
+      "depth_category": "atmosphere_above_world",
+      "bbox_xyxy_exclusive": [
+        14,
+        20,
+        19,
+        25
+      ],
+      "blend_recommended": "NORMAL",
+      "energy_dependency": "contextual",
+      "state": "environmental_event",
+      "animation": "faiscas_ocasionais",
+      "frame": 1,
+      "duration_ms": 90
+    },
+    {
+      "id": "LUM-T12-D-26",
+      "name": "faiscas_ocasionais_f02",
+      "family": "D",
+      "atlas": "atlas/lumen_atmosphere_12d.png",
+      "local_index": 26,
+      "rect_xywh": [
+        64,
+        128,
+        32,
+        32
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "file": "frames/D/lumen_t12_d_26_faiscas_ocasionais_f02.png",
+      "anchor_px": [
+        16,
+        26
+      ],
+      "depth_category": "atmosphere_above_world",
+      "bbox_xyxy_exclusive": [
+        12,
+        17,
+        21,
+        25
+      ],
+      "blend_recommended": "NORMAL",
+      "energy_dependency": "contextual",
+      "state": "environmental_event",
+      "animation": "faiscas_ocasionais",
+      "frame": 2,
+      "duration_ms": 100
+    },
+    {
+      "id": "LUM-T12-D-27",
+      "name": "faiscas_ocasionais_f03",
+      "family": "D",
+      "atlas": "atlas/lumen_atmosphere_12d.png",
+      "local_index": 27,
+      "rect_xywh": [
+        96,
+        128,
+        32,
+        32
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "file": "frames/D/lumen_t12_d_27_faiscas_ocasionais_f03.png",
+      "anchor_px": [
+        16,
+        26
+      ],
+      "depth_category": "atmosphere_above_world",
+      "bbox_xyxy_exclusive": [
+        10,
+        16,
+        23,
+        25
+      ],
+      "blend_recommended": "NORMAL",
+      "energy_dependency": "contextual",
+      "state": "environmental_event",
+      "animation": "faiscas_ocasionais",
+      "frame": 3,
+      "duration_ms": 130
+    },
+    {
+      "id": "LUM-T12-D-28",
+      "name": "faiscas_ocasionais_f04",
+      "family": "D",
+      "atlas": "atlas/lumen_atmosphere_12d.png",
+      "local_index": 28,
+      "rect_xywh": [
+        128,
+        128,
+        32,
+        32
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "file": "frames/D/lumen_t12_d_28_faiscas_ocasionais_f04.png",
+      "anchor_px": [
+        16,
+        26
+      ],
+      "depth_category": "atmosphere_above_world",
+      "bbox_xyxy_exclusive": [
+        8,
+        14,
+        25,
+        25
+      ],
+      "blend_recommended": "NORMAL",
+      "energy_dependency": "contextual",
+      "state": "environmental_event",
+      "animation": "faiscas_ocasionais",
+      "frame": 4,
+      "duration_ms": 150
+    },
+    {
+      "id": "LUM-T12-D-29",
+      "name": "faiscas_ocasionais_f05",
+      "family": "D",
+      "atlas": "atlas/lumen_atmosphere_12d.png",
+      "local_index": 29,
+      "rect_xywh": [
+        160,
+        128,
+        32,
+        32
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "file": "frames/D/lumen_t12_d_29_faiscas_ocasionais_f05.png",
+      "anchor_px": [
+        16,
+        26
+      ],
+      "depth_category": "atmosphere_above_world",
+      "bbox_xyxy_exclusive": [
+        6,
+        12,
+        27,
+        25
+      ],
+      "blend_recommended": "NORMAL",
+      "energy_dependency": "contextual",
+      "state": "environmental_event",
+      "animation": "faiscas_ocasionais",
+      "frame": 5,
+      "duration_ms": 220
+    },
+    {
+      "id": "LUM-T12-D-30",
+      "name": "gotas_agua_f00",
+      "family": "D",
+      "atlas": "atlas/lumen_atmosphere_12d.png",
+      "local_index": 30,
+      "rect_xywh": [
+        0,
+        160,
+        32,
+        32
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "file": "frames/D/lumen_t12_d_30_gotas_agua_f00.png",
+      "anchor_px": [
+        16,
+        26
+      ],
+      "depth_category": "ground_water_vfx",
+      "bbox_xyxy_exclusive": [
+        16,
+        3,
+        17,
+        6
+      ],
+      "blend_recommended": "NORMAL",
+      "energy_dependency": "none",
+      "state": "environmental_event",
+      "animation": "gotas_agua",
+      "frame": 0,
+      "duration_ms": 90
+    },
+    {
+      "id": "LUM-T12-D-31",
+      "name": "gotas_agua_f01",
+      "family": "D",
+      "atlas": "atlas/lumen_atmosphere_12d.png",
+      "local_index": 31,
+      "rect_xywh": [
+        32,
+        160,
+        32,
+        32
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "file": "frames/D/lumen_t12_d_31_gotas_agua_f01.png",
+      "anchor_px": [
+        16,
+        26
+      ],
+      "depth_category": "ground_water_vfx",
+      "bbox_xyxy_exclusive": [
+        16,
+        9,
+        17,
+        12
+      ],
+      "blend_recommended": "NORMAL",
+      "energy_dependency": "none",
+      "state": "environmental_event",
+      "animation": "gotas_agua",
+      "frame": 1,
+      "duration_ms": 90
+    },
+    {
+      "id": "LUM-T12-D-32",
+      "name": "gotas_agua_f02",
+      "family": "D",
+      "atlas": "atlas/lumen_atmosphere_12d.png",
+      "local_index": 32,
+      "rect_xywh": [
+        64,
+        160,
+        32,
+        32
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "file": "frames/D/lumen_t12_d_32_gotas_agua_f02.png",
+      "anchor_px": [
+        16,
+        26
+      ],
+      "depth_category": "ground_water_vfx",
+      "bbox_xyxy_exclusive": [
+        16,
+        15,
+        17,
+        18
+      ],
+      "blend_recommended": "NORMAL",
+      "energy_dependency": "none",
+      "state": "environmental_event",
+      "animation": "gotas_agua",
+      "frame": 2,
+      "duration_ms": 100
+    },
+    {
+      "id": "LUM-T12-D-33",
+      "name": "gotas_agua_f03",
+      "family": "D",
+      "atlas": "atlas/lumen_atmosphere_12d.png",
+      "local_index": 33,
+      "rect_xywh": [
+        96,
+        160,
+        32,
+        32
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "file": "frames/D/lumen_t12_d_33_gotas_agua_f03.png",
+      "anchor_px": [
+        16,
+        26
+      ],
+      "depth_category": "ground_water_vfx",
+      "bbox_xyxy_exclusive": [
+        16,
+        21,
+        17,
+        24
+      ],
+      "blend_recommended": "NORMAL",
+      "energy_dependency": "none",
+      "state": "environmental_event",
+      "animation": "gotas_agua",
+      "frame": 3,
+      "duration_ms": 100
+    },
+    {
+      "id": "LUM-T12-D-34",
+      "name": "gotas_agua_f04",
+      "family": "D",
+      "atlas": "atlas/lumen_atmosphere_12d.png",
+      "local_index": 34,
+      "rect_xywh": [
+        128,
+        160,
+        32,
+        32
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "file": "frames/D/lumen_t12_d_34_gotas_agua_f04.png",
+      "anchor_px": [
+        16,
+        26
+      ],
+      "depth_category": "ground_water_vfx",
+      "bbox_xyxy_exclusive": [
+        12,
+        24,
+        21,
+        28
+      ],
+      "blend_recommended": "NORMAL",
+      "energy_dependency": "none",
+      "state": "environmental_event",
+      "animation": "gotas_agua",
+      "frame": 4,
+      "duration_ms": 120
+    },
+    {
+      "id": "LUM-T12-D-35",
+      "name": "gotas_agua_f05",
+      "family": "D",
+      "atlas": "atlas/lumen_atmosphere_12d.png",
+      "local_index": 35,
+      "rect_xywh": [
+        160,
+        160,
+        32,
+        32
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "file": "frames/D/lumen_t12_d_35_gotas_agua_f05.png",
+      "anchor_px": [
+        16,
+        26
+      ],
+      "depth_category": "ground_water_vfx",
+      "bbox_xyxy_exclusive": [
+        11,
+        24,
+        22,
+        28
+      ],
+      "blend_recommended": "NORMAL",
+      "energy_dependency": "none",
+      "state": "environmental_event",
+      "animation": "gotas_agua",
+      "frame": 5,
+      "duration_ms": 180
+    },
+    {
+      "id": "LUM-T12-D-36",
+      "name": "ondulacoes_agua_f00",
+      "family": "D",
+      "atlas": "atlas/lumen_atmosphere_12d.png",
+      "local_index": 36,
+      "rect_xywh": [
+        0,
+        192,
+        32,
+        32
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "file": "frames/D/lumen_t12_d_36_ondulacoes_agua_f00.png",
+      "anchor_px": [
+        16,
+        19
+      ],
+      "depth_category": "ground_water_vfx",
+      "bbox_xyxy_exclusive": [
+        14,
+        18,
+        19,
+        21
+      ],
+      "blend_recommended": "NORMAL",
+      "energy_dependency": "none",
+      "state": "environmental_event",
+      "animation": "ondulacoes_agua",
+      "frame": 0,
+      "duration_ms": 130
+    },
+    {
+      "id": "LUM-T12-D-37",
+      "name": "ondulacoes_agua_f01",
+      "family": "D",
+      "atlas": "atlas/lumen_atmosphere_12d.png",
+      "local_index": 37,
+      "rect_xywh": [
+        32,
+        192,
+        32,
+        32
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "file": "frames/D/lumen_t12_d_37_ondulacoes_agua_f01.png",
+      "anchor_px": [
+        16,
+        19
+      ],
+      "depth_category": "ground_water_vfx",
+      "bbox_xyxy_exclusive": [
+        12,
+        18,
+        21,
+        21
+      ],
+      "blend_recommended": "NORMAL",
+      "energy_dependency": "none",
+      "state": "environmental_event",
+      "animation": "ondulacoes_agua",
+      "frame": 1,
+      "duration_ms": 130
+    },
+    {
+      "id": "LUM-T12-D-38",
+      "name": "ondulacoes_agua_f02",
+      "family": "D",
+      "atlas": "atlas/lumen_atmosphere_12d.png",
+      "local_index": 38,
+      "rect_xywh": [
+        64,
+        192,
+        32,
+        32
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "file": "frames/D/lumen_t12_d_38_ondulacoes_agua_f02.png",
+      "anchor_px": [
+        16,
+        19
+      ],
+      "depth_category": "ground_water_vfx",
+      "bbox_xyxy_exclusive": [
+        10,
+        17,
+        23,
+        22
+      ],
+      "blend_recommended": "NORMAL",
+      "energy_dependency": "none",
+      "state": "environmental_event",
+      "animation": "ondulacoes_agua",
+      "frame": 2,
+      "duration_ms": 140
+    },
+    {
+      "id": "LUM-T12-D-39",
+      "name": "ondulacoes_agua_f03",
+      "family": "D",
+      "atlas": "atlas/lumen_atmosphere_12d.png",
+      "local_index": 39,
+      "rect_xywh": [
+        96,
+        192,
+        32,
+        32
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "file": "frames/D/lumen_t12_d_39_ondulacoes_agua_f03.png",
+      "anchor_px": [
+        16,
+        19
+      ],
+      "depth_category": "ground_water_vfx",
+      "bbox_xyxy_exclusive": [
+        8,
+        17,
+        25,
+        22
+      ],
+      "blend_recommended": "NORMAL",
+      "energy_dependency": "none",
+      "state": "environmental_event",
+      "animation": "ondulacoes_agua",
+      "frame": 3,
+      "duration_ms": 150
+    },
+    {
+      "id": "LUM-T12-D-40",
+      "name": "ondulacoes_agua_f04",
+      "family": "D",
+      "atlas": "atlas/lumen_atmosphere_12d.png",
+      "local_index": 40,
+      "rect_xywh": [
+        128,
+        192,
+        32,
+        32
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "file": "frames/D/lumen_t12_d_40_ondulacoes_agua_f04.png",
+      "anchor_px": [
+        16,
+        19
+      ],
+      "depth_category": "ground_water_vfx",
+      "bbox_xyxy_exclusive": [
+        6,
+        16,
+        27,
+        23
+      ],
+      "blend_recommended": "NORMAL",
+      "energy_dependency": "none",
+      "state": "environmental_event",
+      "animation": "ondulacoes_agua",
+      "frame": 4,
+      "duration_ms": 170
+    },
+    {
+      "id": "LUM-T12-D-41",
+      "name": "ondulacoes_agua_f05",
+      "family": "D",
+      "atlas": "atlas/lumen_atmosphere_12d.png",
+      "local_index": 41,
+      "rect_xywh": [
+        160,
+        192,
+        32,
+        32
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "file": "frames/D/lumen_t12_d_41_ondulacoes_agua_f05.png",
+      "anchor_px": [
+        16,
+        19
+      ],
+      "depth_category": "ground_water_vfx",
+      "bbox_xyxy_exclusive": [
+        4,
+        16,
+        29,
+        23
+      ],
+      "blend_recommended": "NORMAL",
+      "energy_dependency": "none",
+      "state": "environmental_event",
+      "animation": "ondulacoes_agua",
+      "frame": 5,
+      "duration_ms": 190
+    },
+    {
+      "id": "LUM-T12-D-42",
+      "name": "fragmentos_energia_f00",
+      "family": "D",
+      "atlas": "atlas/lumen_atmosphere_12d.png",
+      "local_index": 42,
+      "rect_xywh": [
+        0,
+        224,
+        32,
+        32
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "file": "frames/D/lumen_t12_d_42_fragmentos_energia_f00.png",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "depth_category": "atmosphere_above_world",
+      "bbox_xyxy_exclusive": [
+        15,
+        16,
+        18,
+        19
+      ],
+      "blend_recommended": "NORMAL",
+      "energy_dependency": "contextual",
+      "state": "environmental_event",
+      "animation": "fragmentos_energia",
+      "frame": 0,
+      "duration_ms": 110
+    },
+    {
+      "id": "LUM-T12-D-43",
+      "name": "fragmentos_energia_f01",
+      "family": "D",
+      "atlas": "atlas/lumen_atmosphere_12d.png",
+      "local_index": 43,
+      "rect_xywh": [
+        32,
+        224,
+        32,
+        32
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "file": "frames/D/lumen_t12_d_43_fragmentos_energia_f01.png",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "depth_category": "atmosphere_above_world",
+      "bbox_xyxy_exclusive": [
+        14,
+        15,
+        20,
+        18
+      ],
+      "blend_recommended": "NORMAL",
+      "energy_dependency": "contextual",
+      "state": "environmental_event",
+      "animation": "fragmentos_energia",
+      "frame": 1,
+      "duration_ms": 110
+    },
+    {
+      "id": "LUM-T12-D-44",
+      "name": "fragmentos_energia_f02",
+      "family": "D",
+      "atlas": "atlas/lumen_atmosphere_12d.png",
+      "local_index": 44,
+      "rect_xywh": [
+        64,
+        224,
+        32,
+        32
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "file": "frames/D/lumen_t12_d_44_fragmentos_energia_f02.png",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "depth_category": "atmosphere_above_world",
+      "bbox_xyxy_exclusive": [
+        12,
+        13,
+        22,
+        19
+      ],
+      "blend_recommended": "NORMAL",
+      "energy_dependency": "contextual",
+      "state": "environmental_event",
+      "animation": "fragmentos_energia",
+      "frame": 2,
+      "duration_ms": 130
+    },
+    {
+      "id": "LUM-T12-D-45",
+      "name": "fragmentos_energia_f03",
+      "family": "D",
+      "atlas": "atlas/lumen_atmosphere_12d.png",
+      "local_index": 45,
+      "rect_xywh": [
+        96,
+        224,
+        32,
+        32
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "file": "frames/D/lumen_t12_d_45_fragmentos_energia_f03.png",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "depth_category": "atmosphere_above_world",
+      "bbox_xyxy_exclusive": [
+        9,
+        11,
+        25,
+        19
+      ],
+      "blend_recommended": "NORMAL",
+      "energy_dependency": "contextual",
+      "state": "environmental_event",
+      "animation": "fragmentos_energia",
+      "frame": 3,
+      "duration_ms": 150
+    },
+    {
+      "id": "LUM-T12-D-46",
+      "name": "fragmentos_energia_f04",
+      "family": "D",
+      "atlas": "atlas/lumen_atmosphere_12d.png",
+      "local_index": 46,
+      "rect_xywh": [
+        128,
+        224,
+        32,
+        32
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "file": "frames/D/lumen_t12_d_46_fragmentos_energia_f04.png",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "depth_category": "atmosphere_above_world",
+      "bbox_xyxy_exclusive": [
+        7,
+        10,
+        26,
+        20
+      ],
+      "blend_recommended": "NORMAL",
+      "energy_dependency": "contextual",
+      "state": "environmental_event",
+      "animation": "fragmentos_energia",
+      "frame": 4,
+      "duration_ms": 170
+    },
+    {
+      "id": "LUM-T12-D-47",
+      "name": "fragmentos_energia_f05",
+      "family": "D",
+      "atlas": "atlas/lumen_atmosphere_12d.png",
+      "local_index": 47,
+      "rect_xywh": [
+        160,
+        224,
+        32,
+        32
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "file": "frames/D/lumen_t12_d_47_fragmentos_energia_f05.png",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "depth_category": "atmosphere_above_world",
+      "bbox_xyxy_exclusive": [
+        4,
+        8,
+        29,
+        21
+      ],
+      "blend_recommended": "NORMAL",
+      "energy_dependency": "contextual",
+      "state": "environmental_event",
+      "animation": "fragmentos_energia",
+      "frame": 5,
+      "duration_ms": 200
+    },
+    {
+      "id": "LUM-T12-E-00",
+      "name": "neon_horizontal",
+      "family": "E",
+      "atlas": "atlas/lumen_reflections_12e.png",
+      "local_index": 0,
+      "rect_xywh": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "file": "tiles/E/lumen_t12_e_00_neon_horizontal.png",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "depth_category": "ground_reflection",
+      "bbox_xyxy_exclusive": [
+        4,
+        7,
+        29,
+        26
+      ],
+      "blend_recommended": "ADD or light buffer",
+      "energy_dependency": "contextual"
+    },
+    {
+      "id": "LUM-T12-E-01",
+      "name": "neon_vertical",
+      "family": "E",
+      "atlas": "atlas/lumen_reflections_12e.png",
+      "local_index": 1,
+      "rect_xywh": [
+        32,
+        0,
+        32,
+        32
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "file": "tiles/E/lumen_t12_e_01_neon_vertical.png",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "depth_category": "ground_reflection",
+      "bbox_xyxy_exclusive": [
+        10,
+        3,
+        23,
+        30
+      ],
+      "blend_recommended": "ADD or light buffer",
+      "energy_dependency": "contextual"
+    },
+    {
+      "id": "LUM-T12-E-02",
+      "name": "asfalto_molhado",
+      "family": "E",
+      "atlas": "atlas/lumen_reflections_12e.png",
+      "local_index": 2,
+      "rect_xywh": [
+        64,
+        0,
+        32,
+        32
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "file": "tiles/E/lumen_t12_e_02_asfalto_molhado.png",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "depth_category": "ground_reflection",
+      "bbox_xyxy_exclusive": [
+        6,
+        5,
+        25,
+        29
+      ],
+      "blend_recommended": "ADD or light buffer",
+      "energy_dependency": "contextual"
+    },
+    {
+      "id": "LUM-T12-E-03",
+      "name": "superficie_metalica",
+      "family": "E",
+      "atlas": "atlas/lumen_reflections_12e.png",
+      "local_index": 3,
+      "rect_xywh": [
+        96,
+        0,
+        32,
+        32
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "file": "tiles/E/lumen_t12_e_03_superficie_metalica.png",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "depth_category": "ground_reflection",
+      "bbox_xyxy_exclusive": [
+        5,
+        7,
+        28,
+        24
+      ],
+      "blend_recommended": "ADD or light buffer",
+      "energy_dependency": "contextual"
+    },
+    {
+      "id": "LUM-T12-E-04",
+      "name": "janela",
+      "family": "E",
+      "atlas": "atlas/lumen_reflections_12e.png",
+      "local_index": 4,
+      "rect_xywh": [
+        0,
+        32,
+        32,
+        32
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "file": "tiles/E/lumen_t12_e_04_janela.png",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "depth_category": "ground_reflection",
+      "bbox_xyxy_exclusive": [
+        6,
+        9,
+        25,
+        26
+      ],
+      "blend_recommended": "ADD or light buffer",
+      "energy_dependency": "contextual"
+    },
+    {
+      "id": "LUM-T12-E-05",
+      "name": "iluminacao_industrial",
+      "family": "E",
+      "atlas": "atlas/lumen_reflections_12e.png",
+      "local_index": 5,
+      "rect_xywh": [
+        32,
+        32,
+        32,
+        32
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "file": "tiles/E/lumen_t12_e_05_iluminacao_industrial.png",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "depth_category": "ground_reflection",
+      "bbox_xyxy_exclusive": [
+        4,
+        5,
+        27,
+        26
+      ],
+      "blend_recommended": "ADD or light buffer",
+      "energy_dependency": "contextual"
+    },
+    {
+      "id": "LUM-T12-E-06",
+      "name": "sinalizador_emergencia",
+      "family": "E",
+      "atlas": "atlas/lumen_reflections_12e.png",
+      "local_index": 6,
+      "rect_xywh": [
+        64,
+        32,
+        32,
+        32
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "file": "tiles/E/lumen_t12_e_06_sinalizador_emergencia.png",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "depth_category": "ground_reflection",
+      "bbox_xyxy_exclusive": [
+        8,
+        6,
+        22,
+        28
+      ],
+      "blend_recommended": "ADD or light buffer",
+      "energy_dependency": "contextual"
+    },
+    {
+      "id": "LUM-T12-E-07",
+      "name": "brilho_poca",
+      "family": "E",
+      "atlas": "atlas/lumen_reflections_12e.png",
+      "local_index": 7,
+      "rect_xywh": [
+        96,
+        32,
+        32,
+        32
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "file": "tiles/E/lumen_t12_e_07_brilho_poca.png",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "depth_category": "ground_reflection",
+      "bbox_xyxy_exclusive": [
+        3,
+        9,
+        25,
+        25
+      ],
+      "blend_recommended": "ADD or light buffer",
+      "energy_dependency": "contextual"
+    }
+  ]
+}

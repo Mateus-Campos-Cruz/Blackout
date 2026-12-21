@@ -1,0 +1,248 @@
+{
+  "schema_version": 1,
+  "coordinate_system": "pixel, origin top-left",
+  "anchors": [
+    {
+      "id": "PRO-C01-DEVICE-00",
+      "anchor_xy": [
+        16,
+        27
+      ],
+      "visual_alpha_bbox_xyxy": [
+        3,
+        3,
+        29,
+        29
+      ],
+      "category": "world_prop"
+    },
+    {
+      "id": "PRO-C01-DEVICE-01",
+      "anchor_xy": [
+        16,
+        27
+      ],
+      "visual_alpha_bbox_xyxy": [
+        3,
+        3,
+        29,
+        29
+      ],
+      "category": "world_prop"
+    },
+    {
+      "id": "PRO-C01-DEVICE-02",
+      "anchor_xy": [
+        16,
+        27
+      ],
+      "visual_alpha_bbox_xyxy": [
+        3,
+        3,
+        29,
+        29
+      ],
+      "category": "world_prop"
+    },
+    {
+      "id": "PRO-C01-DEVICE-03",
+      "anchor_xy": [
+        16,
+        27
+      ],
+      "visual_alpha_bbox_xyxy": [
+        3,
+        3,
+        29,
+        29
+      ],
+      "category": "world_prop"
+    },
+    {
+      "id": "PRO-C01-DEVICE-04",
+      "anchor_xy": [
+        16,
+        27
+      ],
+      "visual_alpha_bbox_xyxy": [
+        3,
+        3,
+        29,
+        29
+      ],
+      "category": "world_prop"
+    },
+    {
+      "id": "PRO-C01-DEVICE-05",
+      "anchor_xy": [
+        16,
+        27
+      ],
+      "visual_alpha_bbox_xyxy": [
+        3,
+        3,
+        29,
+        29
+      ],
+      "category": "world_prop"
+    },
+    {
+      "id": "PRO-C01-ACT-00",
+      "anchor_xy": [
+        16,
+        27
+      ],
+      "visual_alpha_bbox_xyxy": [
+        3,
+        3,
+        29,
+        29
+      ],
+      "category": "world_prop"
+    },
+    {
+      "id": "PRO-C01-ACT-01",
+      "anchor_xy": [
+        16,
+        27
+      ],
+      "visual_alpha_bbox_xyxy": [
+        3,
+        3,
+        29,
+        29
+      ],
+      "category": "world_prop"
+    },
+    {
+      "id": "PRO-C01-ACT-02",
+      "anchor_xy": [
+        16,
+        27
+      ],
+      "visual_alpha_bbox_xyxy": [
+        3,
+        3,
+        29,
+        29
+      ],
+      "category": "world_prop"
+    },
+    {
+      "id": "PRO-C01-ACT-03",
+      "anchor_xy": [
+        16,
+        27
+      ],
+      "visual_alpha_bbox_xyxy": [
+        3,
+        3,
+        29,
+        29
+      ],
+      "category": "world_prop"
+    },
+    {
+      "id": "PRO-C01-ACT-04",
+      "anchor_xy": [
+        16,
+        27
+      ],
+      "visual_alpha_bbox_xyxy": [
+        3,
+        3,
+        29,
+        29
+      ],
+      "category": "world_prop"
+    },
+    {
+      "id": "PRO-C01-ACT-05",
+      "anchor_xy": [
+        16,
+        27
+      ],
+      "visual_alpha_bbox_xyxy": [
+        3,
+        3,
+        29,
+        29
+      ],
+      "category": "world_prop"
+    },
+    {
+      "id": "PRO-C01-ACT-06",
+      "anchor_xy": [
+        16,
+        27
+      ],
+      "visual_alpha_bbox_xyxy": [
+        3,
+        3,
+        29,
+        29
+      ],
+      "category": "world_prop"
+    },
+    {
+      "id": "PRO-C01-ACT-07",
+      "anchor_xy": [
+        16,
+        27
+      ],
+      "visual_alpha_bbox_xyxy": [
+        3,
+        3,
+        29,
+        29
+      ],
+      "category": "world_prop"
+    },
+    {
+      "id": "PRO-C01-FACADE-00",
+      "anchor_xy": [
+        64,
+        255
+      ],
+      "visual_alpha_bbox_xyxy": [
+        0,
+        0,
+        128,
+        256
+      ],
+      "category": "cinematic_only"
+    },
+    {
+      "id": "PRO-C01-FACADE-01",
+      "anchor_xy": [
+        64,
+        255
+      ],
+      "visual_alpha_bbox_xyxy": [
+        0,
+        0,
+        128,
+        256
+      ],
+      "category": "cinematic_only"
+    },
+    {
+      "id": "PRO-C01-FACADE-02",
+      "anchor_xy": [
+        64,
+        255
+      ],
+      "visual_alpha_bbox_xyxy": [
+        0,
+        0,
+        128,
+        256
+      ],
+      "category": "cinematic_only"
+    }
+  ],
+  "notes": [
+    "Dispositivo: apoio fixo no chão para todas as células.",
+    "Fachada: apenas enquadramento cinematográfico, não objeto inserido em mapa."
+  ]
+}

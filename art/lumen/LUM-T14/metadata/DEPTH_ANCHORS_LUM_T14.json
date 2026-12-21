@@ -1,0 +1,2185 @@
+{
+  "version": "1.0",
+  "coordinate_system": "native local pixels",
+  "passes": [
+    "floor",
+    "wall grid",
+    "floor objects y-sorted",
+    "surface props inherit parent",
+    "wall fixtures",
+    "roof overlay",
+    "runtime light buffer"
+  ],
+  "anchors": [
+    {
+      "id": "LUM-T14-A-00",
+      "anchor_px": [
+        16,
+        31
+      ],
+      "sort": "ground",
+      "support_rect_xywh": null,
+      "visual_bbox_xyxy_exclusive": [
+        0,
+        0,
+        32,
+        32
+      ]
+    },
+    {
+      "id": "LUM-T14-A-01",
+      "anchor_px": [
+        16,
+        31
+      ],
+      "sort": "ground",
+      "support_rect_xywh": null,
+      "visual_bbox_xyxy_exclusive": [
+        0,
+        0,
+        32,
+        32
+      ]
+    },
+    {
+      "id": "LUM-T14-A-02",
+      "anchor_px": [
+        16,
+        31
+      ],
+      "sort": "ground",
+      "support_rect_xywh": null,
+      "visual_bbox_xyxy_exclusive": [
+        0,
+        0,
+        32,
+        32
+      ]
+    },
+    {
+      "id": "LUM-T14-A-03",
+      "anchor_px": [
+        16,
+        31
+      ],
+      "sort": "ground",
+      "support_rect_xywh": null,
+      "visual_bbox_xyxy_exclusive": [
+        0,
+        0,
+        32,
+        32
+      ]
+    },
+    {
+      "id": "LUM-T14-A-04",
+      "anchor_px": [
+        16,
+        31
+      ],
+      "sort": "ground",
+      "support_rect_xywh": null,
+      "visual_bbox_xyxy_exclusive": [
+        0,
+        0,
+        32,
+        32
+      ]
+    },
+    {
+      "id": "LUM-T14-A-05",
+      "anchor_px": [
+        16,
+        31
+      ],
+      "sort": "ground",
+      "support_rect_xywh": null,
+      "visual_bbox_xyxy_exclusive": [
+        0,
+        0,
+        32,
+        32
+      ]
+    },
+    {
+      "id": "LUM-T14-A-06",
+      "anchor_px": [
+        16,
+        31
+      ],
+      "sort": "ground",
+      "support_rect_xywh": null,
+      "visual_bbox_xyxy_exclusive": [
+        0,
+        0,
+        32,
+        32
+      ]
+    },
+    {
+      "id": "LUM-T14-A-07",
+      "anchor_px": [
+        16,
+        31
+      ],
+      "sort": "ground",
+      "support_rect_xywh": null,
+      "visual_bbox_xyxy_exclusive": [
+        0,
+        0,
+        32,
+        32
+      ]
+    },
+    {
+      "id": "LUM-T14-A-08",
+      "anchor_px": [
+        16,
+        31
+      ],
+      "sort": "ground",
+      "support_rect_xywh": null,
+      "visual_bbox_xyxy_exclusive": [
+        0,
+        0,
+        32,
+        32
+      ]
+    },
+    {
+      "id": "LUM-T14-A-09",
+      "anchor_px": [
+        16,
+        31
+      ],
+      "sort": "ground",
+      "support_rect_xywh": null,
+      "visual_bbox_xyxy_exclusive": [
+        0,
+        0,
+        32,
+        32
+      ]
+    },
+    {
+      "id": "LUM-T14-A-10",
+      "anchor_px": [
+        16,
+        31
+      ],
+      "sort": "ground",
+      "support_rect_xywh": null,
+      "visual_bbox_xyxy_exclusive": [
+        0,
+        0,
+        32,
+        32
+      ]
+    },
+    {
+      "id": "LUM-T14-A-11",
+      "anchor_px": [
+        16,
+        31
+      ],
+      "sort": "ground",
+      "support_rect_xywh": null,
+      "visual_bbox_xyxy_exclusive": [
+        0,
+        0,
+        32,
+        32
+      ]
+    },
+    {
+      "id": "LUM-T14-A-12",
+      "anchor_px": [
+        16,
+        31
+      ],
+      "sort": "ground",
+      "support_rect_xywh": null,
+      "visual_bbox_xyxy_exclusive": [
+        0,
+        0,
+        32,
+        32
+      ]
+    },
+    {
+      "id": "LUM-T14-A-13",
+      "anchor_px": [
+        16,
+        31
+      ],
+      "sort": "ground",
+      "support_rect_xywh": null,
+      "visual_bbox_xyxy_exclusive": [
+        0,
+        0,
+        32,
+        32
+      ]
+    },
+    {
+      "id": "LUM-T14-A-14",
+      "anchor_px": [
+        16,
+        31
+      ],
+      "sort": "ground",
+      "support_rect_xywh": null,
+      "visual_bbox_xyxy_exclusive": [
+        0,
+        0,
+        32,
+        32
+      ]
+    },
+    {
+      "id": "LUM-T14-A-15",
+      "anchor_px": [
+        16,
+        31
+      ],
+      "sort": "ground",
+      "support_rect_xywh": null,
+      "visual_bbox_xyxy_exclusive": [
+        0,
+        0,
+        32,
+        32
+      ]
+    },
+    {
+      "id": "LUM-T14-B-00",
+      "anchor_px": [
+        32,
+        59
+      ],
+      "sort": "world_y",
+      "support_rect_xywh": [
+        3,
+        51,
+        58,
+        9
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        3,
+        23,
+        61,
+        60
+      ]
+    },
+    {
+      "id": "LUM-T14-B-01",
+      "anchor_px": [
+        33,
+        52
+      ],
+      "sort": "inherit_parent",
+      "support_rect_xywh": null,
+      "visual_bbox_xyxy_exclusive": [
+        16,
+        14,
+        50,
+        53
+      ]
+    },
+    {
+      "id": "LUM-T14-B-02",
+      "anchor_px": [
+        32,
+        57
+      ],
+      "sort": "world_y",
+      "support_rect_xywh": [
+        9,
+        49,
+        47,
+        9
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        9,
+        11,
+        56,
+        58
+      ]
+    },
+    {
+      "id": "LUM-T14-B-03",
+      "anchor_px": [
+        32,
+        58
+      ],
+      "sort": "world_y",
+      "support_rect_xywh": [
+        5,
+        50,
+        54,
+        9
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        5,
+        10,
+        59,
+        59
+      ]
+    },
+    {
+      "id": "LUM-T14-B-04",
+      "anchor_px": [
+        32,
+        58
+      ],
+      "sort": "world_y",
+      "support_rect_xywh": [
+        5,
+        50,
+        54,
+        9
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        5,
+        10,
+        59,
+        59
+      ]
+    },
+    {
+      "id": "LUM-T14-B-05",
+      "anchor_px": [
+        32,
+        59
+      ],
+      "sort": "world_y",
+      "support_rect_xywh": [
+        13,
+        51,
+        39,
+        9
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        13,
+        8,
+        52,
+        60
+      ]
+    },
+    {
+      "id": "LUM-T14-B-06",
+      "anchor_px": [
+        32,
+        58
+      ],
+      "sort": "world_y",
+      "support_rect_xywh": [
+        5,
+        50,
+        54,
+        9
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        5,
+        20,
+        59,
+        59
+      ]
+    },
+    {
+      "id": "LUM-T14-B-07",
+      "anchor_px": [
+        33,
+        50
+      ],
+      "sort": "inherit_parent",
+      "support_rect_xywh": null,
+      "visual_bbox_xyxy_exclusive": [
+        23,
+        20,
+        43,
+        51
+      ]
+    },
+    {
+      "id": "LUM-T14-B-08",
+      "anchor_px": [
+        32,
+        56
+      ],
+      "sort": "world_y",
+      "support_rect_xywh": [
+        8,
+        48,
+        48,
+        9
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        8,
+        16,
+        56,
+        57
+      ]
+    },
+    {
+      "id": "LUM-T14-B-09",
+      "anchor_px": [
+        32,
+        54
+      ],
+      "sort": "world_y",
+      "support_rect_xywh": [
+        17,
+        46,
+        31,
+        9
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        17,
+        18,
+        48,
+        55
+      ]
+    },
+    {
+      "id": "LUM-T14-B-10",
+      "anchor_px": [
+        32,
+        61
+      ],
+      "sort": "world_y",
+      "support_rect_xywh": [
+        9,
+        53,
+        46,
+        9
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        9,
+        7,
+        55,
+        62
+      ]
+    },
+    {
+      "id": "LUM-T14-B-11",
+      "anchor_px": [
+        32,
+        59
+      ],
+      "sort": "world_y",
+      "support_rect_xywh": [
+        8,
+        51,
+        48,
+        9
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        8,
+        12,
+        56,
+        60
+      ]
+    },
+    {
+      "id": "LUM-T14-B-12",
+      "anchor_px": [
+        32,
+        59
+      ],
+      "sort": "world_y",
+      "support_rect_xywh": [
+        3,
+        51,
+        58,
+        9
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        3,
+        13,
+        61,
+        60
+      ]
+    },
+    {
+      "id": "LUM-T14-B-13",
+      "anchor_px": [
+        32,
+        58
+      ],
+      "sort": "world_y",
+      "support_rect_xywh": [
+        6,
+        50,
+        52,
+        9
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        6,
+        13,
+        58,
+        59
+      ]
+    },
+    {
+      "id": "LUM-T14-B-14",
+      "anchor_px": [
+        32,
+        56
+      ],
+      "sort": "world_y",
+      "support_rect_xywh": [
+        9,
+        48,
+        47,
+        9
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        9,
+        12,
+        56,
+        57
+      ]
+    },
+    {
+      "id": "LUM-T14-B-15",
+      "anchor_px": [
+        32,
+        59
+      ],
+      "sort": "world_y",
+      "support_rect_xywh": [
+        5,
+        51,
+        54,
+        9
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        5,
+        12,
+        59,
+        60
+      ]
+    },
+    {
+      "id": "LUM-T14-C-00",
+      "anchor_px": [
+        32,
+        59
+      ],
+      "sort": "world_y",
+      "support_rect_xywh": [
+        3,
+        51,
+        58,
+        9
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        3,
+        10,
+        61,
+        60
+      ]
+    },
+    {
+      "id": "LUM-T14-C-01",
+      "anchor_px": [
+        32,
+        58
+      ],
+      "sort": "world_y",
+      "support_rect_xywh": [
+        3,
+        50,
+        58,
+        9
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        3,
+        8,
+        61,
+        59
+      ]
+    },
+    {
+      "id": "LUM-T14-C-02",
+      "anchor_px": [
+        32,
+        55
+      ],
+      "sort": "world_y",
+      "support_rect_xywh": [
+        12,
+        47,
+        40,
+        9
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        12,
+        13,
+        52,
+        56
+      ]
+    },
+    {
+      "id": "LUM-T14-C-03",
+      "anchor_px": [
+        32,
+        58
+      ],
+      "sort": "world_y",
+      "support_rect_xywh": [
+        4,
+        50,
+        56,
+        9
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        4,
+        10,
+        60,
+        59
+      ]
+    },
+    {
+      "id": "LUM-T14-C-04",
+      "anchor_px": [
+        32,
+        58
+      ],
+      "sort": "world_y",
+      "support_rect_xywh": [
+        4,
+        50,
+        56,
+        9
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        4,
+        22,
+        60,
+        59
+      ]
+    },
+    {
+      "id": "LUM-T14-C-05",
+      "anchor_px": [
+        32,
+        59
+      ],
+      "sort": "world_y",
+      "support_rect_xywh": [
+        4,
+        51,
+        56,
+        9
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        4,
+        10,
+        60,
+        60
+      ]
+    },
+    {
+      "id": "LUM-T14-C-06",
+      "anchor_px": [
+        32,
+        55
+      ],
+      "sort": "world_y",
+      "support_rect_xywh": [
+        5,
+        47,
+        54,
+        9
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        5,
+        9,
+        59,
+        56
+      ]
+    },
+    {
+      "id": "LUM-T14-C-07",
+      "anchor_px": [
+        32,
+        58
+      ],
+      "sort": "world_y",
+      "support_rect_xywh": [
+        1,
+        5,
+        62,
+        54
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        1,
+        5,
+        63,
+        59
+      ]
+    },
+    {
+      "id": "LUM-T14-C-08",
+      "anchor_px": [
+        32,
+        59
+      ],
+      "sort": "world_y",
+      "support_rect_xywh": [
+        7,
+        51,
+        50,
+        9
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        7,
+        8,
+        57,
+        60
+      ]
+    },
+    {
+      "id": "LUM-T14-C-09",
+      "anchor_px": [
+        32,
+        58
+      ],
+      "sort": "world_y",
+      "support_rect_xywh": [
+        5,
+        50,
+        55,
+        9
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        5,
+        10,
+        60,
+        59
+      ]
+    },
+    {
+      "id": "LUM-T14-C-10",
+      "anchor_px": [
+        34,
+        55
+      ],
+      "sort": "world_y",
+      "support_rect_xywh": [
+        12,
+        47,
+        44,
+        9
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        12,
+        11,
+        56,
+        56
+      ]
+    },
+    {
+      "id": "LUM-T14-C-11",
+      "anchor_px": [
+        32,
+        53
+      ],
+      "sort": "world_y",
+      "support_rect_xywh": [
+        12,
+        45,
+        40,
+        9
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        12,
+        24,
+        52,
+        54
+      ]
+    },
+    {
+      "id": "LUM-T14-C-12",
+      "anchor_px": [
+        32,
+        52
+      ],
+      "sort": "world_y",
+      "support_rect_xywh": [
+        10,
+        44,
+        45,
+        9
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        10,
+        18,
+        55,
+        53
+      ]
+    },
+    {
+      "id": "LUM-T14-C-13",
+      "anchor_px": [
+        32,
+        59
+      ],
+      "sort": "world_y",
+      "support_rect_xywh": [
+        3,
+        51,
+        58,
+        9
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        3,
+        21,
+        61,
+        60
+      ]
+    },
+    {
+      "id": "LUM-T14-C-14",
+      "anchor_px": [
+        32,
+        59
+      ],
+      "sort": "world_y",
+      "support_rect_xywh": [
+        4,
+        51,
+        56,
+        9
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        4,
+        17,
+        60,
+        60
+      ]
+    },
+    {
+      "id": "LUM-T14-C-15",
+      "anchor_px": [
+        32,
+        59
+      ],
+      "sort": "world_y",
+      "support_rect_xywh": [
+        10,
+        51,
+        44,
+        9
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        10,
+        12,
+        54,
+        60
+      ]
+    },
+    {
+      "id": "LUM-T14-D-00",
+      "anchor_px": [
+        32,
+        56
+      ],
+      "sort": "world_y",
+      "support_rect_xywh": [
+        5,
+        48,
+        54,
+        9
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        5,
+        13,
+        59,
+        57
+      ]
+    },
+    {
+      "id": "LUM-T14-D-01",
+      "anchor_px": [
+        33,
+        55
+      ],
+      "sort": "world_y",
+      "support_rect_xywh": [
+        7,
+        47,
+        52,
+        9
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        7,
+        12,
+        59,
+        56
+      ]
+    },
+    {
+      "id": "LUM-T14-D-02",
+      "anchor_px": [
+        32,
+        55
+      ],
+      "sort": "world_y",
+      "support_rect_xywh": [
+        4,
+        47,
+        56,
+        9
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        4,
+        16,
+        60,
+        56
+      ]
+    },
+    {
+      "id": "LUM-T14-D-03",
+      "anchor_px": [
+        32,
+        55
+      ],
+      "sort": "world_y",
+      "support_rect_xywh": [
+        7,
+        47,
+        51,
+        9
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        7,
+        5,
+        58,
+        56
+      ]
+    },
+    {
+      "id": "LUM-T14-D-04",
+      "anchor_px": [
+        32,
+        59
+      ],
+      "sort": "world_y",
+      "support_rect_xywh": [
+        12,
+        51,
+        41,
+        9
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        12,
+        9,
+        53,
+        60
+      ]
+    },
+    {
+      "id": "LUM-T14-D-05",
+      "anchor_px": [
+        32,
+        59
+      ],
+      "sort": "world_y",
+      "support_rect_xywh": [
+        14,
+        51,
+        37,
+        9
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        14,
+        9,
+        51,
+        60
+      ]
+    },
+    {
+      "id": "LUM-T14-D-06",
+      "anchor_px": [
+        32,
+        54
+      ],
+      "sort": "world_y",
+      "support_rect_xywh": [
+        15,
+        46,
+        35,
+        9
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        15,
+        12,
+        50,
+        55
+      ]
+    },
+    {
+      "id": "LUM-T14-D-07",
+      "anchor_px": [
+        32,
+        55
+      ],
+      "sort": "world_y",
+      "support_rect_xywh": [
+        8,
+        47,
+        48,
+        9
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        8,
+        10,
+        56,
+        56
+      ]
+    },
+    {
+      "id": "LUM-T14-D-08",
+      "anchor_px": [
+        32,
+        57
+      ],
+      "sort": "world_y",
+      "support_rect_xywh": [
+        6,
+        49,
+        52,
+        9
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        6,
+        10,
+        58,
+        58
+      ]
+    },
+    {
+      "id": "LUM-T14-D-09",
+      "anchor_px": [
+        32,
+        56
+      ],
+      "sort": "world_y",
+      "support_rect_xywh": [
+        5,
+        48,
+        55,
+        9
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        5,
+        15,
+        60,
+        57
+      ]
+    },
+    {
+      "id": "LUM-T14-D-10",
+      "anchor_px": [
+        32,
+        60
+      ],
+      "sort": "world_y",
+      "support_rect_xywh": [
+        9,
+        52,
+        47,
+        9
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        9,
+        11,
+        56,
+        61
+      ]
+    },
+    {
+      "id": "LUM-T14-D-11",
+      "anchor_px": [
+        32,
+        60
+      ],
+      "sort": "world_y",
+      "support_rect_xywh": [
+        11,
+        52,
+        43,
+        9
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        11,
+        9,
+        54,
+        61
+      ]
+    },
+    {
+      "id": "LUM-T14-D-12",
+      "anchor_px": [
+        32,
+        56
+      ],
+      "sort": "world_y",
+      "support_rect_xywh": [
+        6,
+        48,
+        53,
+        9
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        6,
+        10,
+        59,
+        57
+      ]
+    },
+    {
+      "id": "LUM-T14-D-13",
+      "anchor_px": [
+        32,
+        56
+      ],
+      "sort": "world_y",
+      "support_rect_xywh": [
+        5,
+        48,
+        54,
+        9
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        5,
+        22,
+        59,
+        57
+      ]
+    },
+    {
+      "id": "LUM-T14-D-14",
+      "anchor_px": [
+        32,
+        59
+      ],
+      "sort": "world_y",
+      "support_rect_xywh": [
+        11,
+        51,
+        42,
+        9
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        11,
+        13,
+        53,
+        60
+      ]
+    },
+    {
+      "id": "LUM-T14-D-15",
+      "anchor_px": [
+        32,
+        55
+      ],
+      "sort": "world_y",
+      "support_rect_xywh": [
+        6,
+        47,
+        52,
+        9
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        6,
+        17,
+        58,
+        56
+      ]
+    },
+    {
+      "id": "LUM-T14-E-00",
+      "anchor_px": [
+        16,
+        28
+      ],
+      "sort": "inherit_parent",
+      "support_rect_xywh": null,
+      "visual_bbox_xyxy_exclusive": [
+        4,
+        3,
+        29,
+        29
+      ]
+    },
+    {
+      "id": "LUM-T14-E-01",
+      "anchor_px": [
+        14,
+        28
+      ],
+      "sort": "inherit_parent",
+      "support_rect_xywh": null,
+      "visual_bbox_xyxy_exclusive": [
+        5,
+        4,
+        24,
+        29
+      ]
+    },
+    {
+      "id": "LUM-T14-E-02",
+      "anchor_px": [
+        16,
+        26
+      ],
+      "sort": "inherit_parent",
+      "support_rect_xywh": null,
+      "visual_bbox_xyxy_exclusive": [
+        6,
+        7,
+        27,
+        27
+      ]
+    },
+    {
+      "id": "LUM-T14-E-03",
+      "anchor_px": [
+        16,
+        26
+      ],
+      "sort": "inherit_parent",
+      "support_rect_xywh": null,
+      "visual_bbox_xyxy_exclusive": [
+        5,
+        5,
+        28,
+        27
+      ]
+    },
+    {
+      "id": "LUM-T14-E-04",
+      "anchor_px": [
+        16,
+        23
+      ],
+      "sort": "inherit_parent",
+      "support_rect_xywh": null,
+      "visual_bbox_xyxy_exclusive": [
+        6,
+        10,
+        26,
+        24
+      ]
+    },
+    {
+      "id": "LUM-T14-E-05",
+      "anchor_px": [
+        16,
+        25
+      ],
+      "sort": "inherit_parent",
+      "support_rect_xywh": null,
+      "visual_bbox_xyxy_exclusive": [
+        4,
+        6,
+        28,
+        26
+      ]
+    },
+    {
+      "id": "LUM-T14-E-06",
+      "anchor_px": [
+        14,
+        23
+      ],
+      "sort": "inherit_parent",
+      "support_rect_xywh": null,
+      "visual_bbox_xyxy_exclusive": [
+        5,
+        5,
+        24,
+        24
+      ]
+    },
+    {
+      "id": "LUM-T14-E-07",
+      "anchor_px": [
+        16,
+        25
+      ],
+      "sort": "inherit_parent",
+      "support_rect_xywh": null,
+      "visual_bbox_xyxy_exclusive": [
+        7,
+        7,
+        26,
+        26
+      ]
+    },
+    {
+      "id": "LUM-T14-E-08",
+      "anchor_px": [
+        16,
+        25
+      ],
+      "sort": "inherit_parent",
+      "support_rect_xywh": null,
+      "visual_bbox_xyxy_exclusive": [
+        3,
+        5,
+        30,
+        26
+      ]
+    },
+    {
+      "id": "LUM-T14-E-09",
+      "anchor_px": [
+        16,
+        27
+      ],
+      "sort": "inherit_parent",
+      "support_rect_xywh": null,
+      "visual_bbox_xyxy_exclusive": [
+        4,
+        4,
+        29,
+        28
+      ]
+    },
+    {
+      "id": "LUM-T14-E-10",
+      "anchor_px": [
+        16,
+        27
+      ],
+      "sort": "inherit_parent",
+      "support_rect_xywh": null,
+      "visual_bbox_xyxy_exclusive": [
+        6,
+        6,
+        27,
+        28
+      ]
+    },
+    {
+      "id": "LUM-T14-E-11",
+      "anchor_px": [
+        16,
+        25
+      ],
+      "sort": "inherit_parent",
+      "support_rect_xywh": null,
+      "visual_bbox_xyxy_exclusive": [
+        5,
+        5,
+        28,
+        26
+      ]
+    },
+    {
+      "id": "LUM-T14-E-12",
+      "anchor_px": [
+        16,
+        26
+      ],
+      "sort": "inherit_parent",
+      "support_rect_xywh": null,
+      "visual_bbox_xyxy_exclusive": [
+        4,
+        9,
+        28,
+        27
+      ]
+    },
+    {
+      "id": "LUM-T14-E-13",
+      "anchor_px": [
+        16,
+        25
+      ],
+      "sort": "inherit_parent",
+      "support_rect_xywh": null,
+      "visual_bbox_xyxy_exclusive": [
+        5,
+        7,
+        28,
+        26
+      ]
+    },
+    {
+      "id": "LUM-T14-E-14",
+      "anchor_px": [
+        15,
+        25
+      ],
+      "sort": "inherit_parent",
+      "support_rect_xywh": null,
+      "visual_bbox_xyxy_exclusive": [
+        4,
+        7,
+        27,
+        26
+      ]
+    },
+    {
+      "id": "LUM-T14-E-15",
+      "anchor_px": [
+        18,
+        28
+      ],
+      "sort": "inherit_parent",
+      "support_rect_xywh": null,
+      "visual_bbox_xyxy_exclusive": [
+        10,
+        5,
+        26,
+        29
+      ]
+    },
+    {
+      "id": "LUM-T14-E-16",
+      "anchor_px": [
+        16,
+        24
+      ],
+      "sort": "inherit_parent",
+      "support_rect_xywh": null,
+      "visual_bbox_xyxy_exclusive": [
+        4,
+        7,
+        28,
+        25
+      ]
+    },
+    {
+      "id": "LUM-T14-E-17",
+      "anchor_px": [
+        16,
+        25
+      ],
+      "sort": "inherit_parent",
+      "support_rect_xywh": null,
+      "visual_bbox_xyxy_exclusive": [
+        4,
+        6,
+        29,
+        26
+      ]
+    },
+    {
+      "id": "LUM-T14-E-18",
+      "anchor_px": [
+        16,
+        26
+      ],
+      "sort": "inherit_parent",
+      "support_rect_xywh": null,
+      "visual_bbox_xyxy_exclusive": [
+        5,
+        7,
+        27,
+        27
+      ]
+    },
+    {
+      "id": "LUM-T14-E-19",
+      "anchor_px": [
+        16,
+        26
+      ],
+      "sort": "inherit_parent",
+      "support_rect_xywh": null,
+      "visual_bbox_xyxy_exclusive": [
+        5,
+        6,
+        28,
+        27
+      ]
+    },
+    {
+      "id": "LUM-T14-E-20",
+      "anchor_px": [
+        16,
+        26
+      ],
+      "sort": "inherit_parent",
+      "support_rect_xywh": null,
+      "visual_bbox_xyxy_exclusive": [
+        5,
+        6,
+        28,
+        27
+      ]
+    },
+    {
+      "id": "LUM-T14-E-21",
+      "anchor_px": [
+        16,
+        29
+      ],
+      "sort": "inherit_parent",
+      "support_rect_xywh": null,
+      "visual_bbox_xyxy_exclusive": [
+        6,
+        3,
+        27,
+        30
+      ]
+    },
+    {
+      "id": "LUM-T14-E-22",
+      "anchor_px": [
+        16,
+        25
+      ],
+      "sort": "inherit_parent",
+      "support_rect_xywh": null,
+      "visual_bbox_xyxy_exclusive": [
+        5,
+        6,
+        27,
+        26
+      ]
+    },
+    {
+      "id": "LUM-T14-E-23",
+      "anchor_px": [
+        16,
+        27
+      ],
+      "sort": "inherit_parent",
+      "support_rect_xywh": null,
+      "visual_bbox_xyxy_exclusive": [
+        5,
+        7,
+        28,
+        28
+      ]
+    },
+    {
+      "id": "LUM-T14-F-00",
+      "anchor_px": [
+        16,
+        31
+      ],
+      "sort": "wall_fixture",
+      "support_rect_xywh": null,
+      "visual_bbox_xyxy_exclusive": [
+        4,
+        5,
+        28,
+        27
+      ]
+    },
+    {
+      "id": "LUM-T14-F-01",
+      "anchor_px": [
+        16,
+        31
+      ],
+      "sort": "wall_fixture",
+      "support_rect_xywh": null,
+      "visual_bbox_xyxy_exclusive": [
+        3,
+        11,
+        29,
+        23
+      ]
+    },
+    {
+      "id": "LUM-T14-F-02",
+      "anchor_px": [
+        16,
+        31
+      ],
+      "sort": "wall_fixture",
+      "support_rect_xywh": null,
+      "visual_bbox_xyxy_exclusive": [
+        0,
+        12,
+        32,
+        21
+      ]
+    },
+    {
+      "id": "LUM-T14-F-03",
+      "anchor_px": [
+        16,
+        31
+      ],
+      "sort": "wall_fixture",
+      "support_rect_xywh": null,
+      "visual_bbox_xyxy_exclusive": [
+        12,
+        0,
+        19,
+        32
+      ]
+    },
+    {
+      "id": "LUM-T14-F-04",
+      "anchor_px": [
+        16,
+        31
+      ],
+      "sort": "wall_fixture",
+      "support_rect_xywh": null,
+      "visual_bbox_xyxy_exclusive": [
+        0,
+        12,
+        32,
+        19
+      ]
+    },
+    {
+      "id": "LUM-T14-F-05",
+      "anchor_px": [
+        16,
+        31
+      ],
+      "sort": "wall_fixture",
+      "support_rect_xywh": null,
+      "visual_bbox_xyxy_exclusive": [
+        9,
+        0,
+        23,
+        32
+      ]
+    },
+    {
+      "id": "LUM-T14-F-06",
+      "anchor_px": [
+        16,
+        31
+      ],
+      "sort": "wall_fixture",
+      "support_rect_xywh": null,
+      "visual_bbox_xyxy_exclusive": [
+        0,
+        9,
+        32,
+        23
+      ]
+    },
+    {
+      "id": "LUM-T14-F-07",
+      "anchor_px": [
+        16,
+        31
+      ],
+      "sort": "wall_fixture",
+      "support_rect_xywh": null,
+      "visual_bbox_xyxy_exclusive": [
+        3,
+        5,
+        29,
+        27
+      ]
+    },
+    {
+      "id": "LUM-T14-F-08",
+      "anchor_px": [
+        16,
+        31
+      ],
+      "sort": "wall_fixture",
+      "support_rect_xywh": null,
+      "visual_bbox_xyxy_exclusive": [
+        3,
+        3,
+        29,
+        29
+      ]
+    },
+    {
+      "id": "LUM-T14-F-09",
+      "anchor_px": [
+        16,
+        31
+      ],
+      "sort": "wall_fixture",
+      "support_rect_xywh": null,
+      "visual_bbox_xyxy_exclusive": [
+        3,
+        4,
+        29,
+        28
+      ]
+    },
+    {
+      "id": "LUM-T14-F-10",
+      "anchor_px": [
+        16,
+        31
+      ],
+      "sort": "wall_fixture",
+      "support_rect_xywh": null,
+      "visual_bbox_xyxy_exclusive": [
+        5,
+        6,
+        28,
+        27
+      ]
+    },
+    {
+      "id": "LUM-T14-F-11",
+      "anchor_px": [
+        16,
+        31
+      ],
+      "sort": "wall_fixture",
+      "support_rect_xywh": null,
+      "visual_bbox_xyxy_exclusive": [
+        7,
+        5,
+        26,
+        28
+      ]
+    },
+    {
+      "id": "LUM-T14-F-12",
+      "anchor_px": [
+        16,
+        31
+      ],
+      "sort": "wall_fixture",
+      "support_rect_xywh": null,
+      "visual_bbox_xyxy_exclusive": [
+        2,
+        11,
+        30,
+        22
+      ]
+    },
+    {
+      "id": "LUM-T14-F-13",
+      "anchor_px": [
+        16,
+        31
+      ],
+      "sort": "wall_fixture",
+      "support_rect_xywh": null,
+      "visual_bbox_xyxy_exclusive": [
+        2,
+        11,
+        30,
+        22
+      ]
+    },
+    {
+      "id": "LUM-T14-F-14",
+      "anchor_px": [
+        16,
+        31
+      ],
+      "sort": "wall_fixture",
+      "support_rect_xywh": null,
+      "visual_bbox_xyxy_exclusive": [
+        8,
+        6,
+        25,
+        27
+      ]
+    },
+    {
+      "id": "LUM-T14-F-15",
+      "anchor_px": [
+        16,
+        31
+      ],
+      "sort": "wall_fixture",
+      "support_rect_xywh": null,
+      "visual_bbox_xyxy_exclusive": [
+        8,
+        7,
+        25,
+        26
+      ]
+    },
+    {
+      "id": "LUM-T14-G-00",
+      "anchor_px": [
+        32,
+        88
+      ],
+      "sort": "world_y",
+      "support_rect_xywh": [
+        5,
+        77,
+        54,
+        12
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        5,
+        5,
+        59,
+        89
+      ]
+    },
+    {
+      "id": "LUM-T14-G-01",
+      "anchor_px": [
+        32,
+        87
+      ],
+      "sort": "world_y",
+      "support_rect_xywh": [
+        8,
+        76,
+        48,
+        12
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        8,
+        7,
+        56,
+        88
+      ]
+    },
+    {
+      "id": "LUM-T14-G-02",
+      "anchor_px": [
+        32,
+        89
+      ],
+      "sort": "world_y",
+      "support_rect_xywh": [
+        9,
+        78,
+        46,
+        12
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        9,
+        5,
+        55,
+        90
+      ]
+    },
+    {
+      "id": "LUM-T14-G-03",
+      "anchor_px": [
+        32,
+        88
+      ],
+      "sort": "world_y",
+      "support_rect_xywh": [
+        5,
+        77,
+        54,
+        12
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        5,
+        6,
+        59,
+        89
+      ]
+    },
+    {
+      "id": "LUM-T14-G-04",
+      "anchor_px": [
+        32,
+        88
+      ],
+      "sort": "world_y",
+      "support_rect_xywh": [
+        5,
+        77,
+        54,
+        12
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        5,
+        6,
+        59,
+        89
+      ]
+    },
+    {
+      "id": "LUM-T14-G-05",
+      "anchor_px": [
+        32,
+        89
+      ],
+      "sort": "world_y",
+      "support_rect_xywh": [
+        6,
+        78,
+        52,
+        12
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        6,
+        7,
+        58,
+        90
+      ]
+    },
+    {
+      "id": "LUM-T14-G-06",
+      "anchor_px": [
+        32,
+        89
+      ],
+      "sort": "world_y",
+      "support_rect_xywh": [
+        5,
+        78,
+        54,
+        12
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        5,
+        6,
+        59,
+        90
+      ]
+    },
+    {
+      "id": "LUM-T14-G-07",
+      "anchor_px": [
+        32,
+        89
+      ],
+      "sort": "world_y",
+      "support_rect_xywh": [
+        5,
+        78,
+        55,
+        12
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        5,
+        8,
+        60,
+        90
+      ]
+    },
+    {
+      "id": "LUM-T14-H-00",
+      "anchor_px": [
+        32,
+        90
+      ],
+      "sort": "world_y",
+      "support_rect_xywh": [
+        9,
+        79,
+        47,
+        12
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        9,
+        7,
+        56,
+        91
+      ]
+    },
+    {
+      "id": "LUM-T14-H-01",
+      "anchor_px": [
+        32,
+        90
+      ],
+      "sort": "world_y",
+      "support_rect_xywh": [
+        9,
+        79,
+        47,
+        12
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        9,
+        7,
+        56,
+        91
+      ]
+    },
+    {
+      "id": "LUM-T14-H-02",
+      "anchor_px": [
+        32,
+        90
+      ],
+      "sort": "world_y",
+      "support_rect_xywh": [
+        9,
+        79,
+        47,
+        12
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        9,
+        9,
+        56,
+        91
+      ]
+    },
+    {
+      "id": "LUM-T14-H-03",
+      "anchor_px": [
+        32,
+        90
+      ],
+      "sort": "world_y",
+      "support_rect_xywh": [
+        3,
+        79,
+        58,
+        12
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        3,
+        4,
+        61,
+        91
+      ]
+    },
+    {
+      "id": "LUM-T14-H-04",
+      "anchor_px": [
+        32,
+        88
+      ],
+      "sort": "world_y",
+      "support_rect_xywh": [
+        4,
+        77,
+        56,
+        12
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        4,
+        10,
+        60,
+        89
+      ]
+    },
+    {
+      "id": "LUM-T14-H-05",
+      "anchor_px": [
+        32,
+        90
+      ],
+      "sort": "world_y",
+      "support_rect_xywh": [
+        5,
+        79,
+        55,
+        12
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        5,
+        10,
+        60,
+        91
+      ]
+    },
+    {
+      "id": "LUM-T14-H-06",
+      "anchor_px": [
+        32,
+        89
+      ],
+      "sort": "world_y",
+      "support_rect_xywh": [
+        5,
+        78,
+        54,
+        12
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        5,
+        6,
+        59,
+        90
+      ]
+    },
+    {
+      "id": "LUM-T14-H-07",
+      "anchor_px": [
+        32,
+        88
+      ],
+      "sort": "world_y",
+      "support_rect_xywh": [
+        12,
+        74,
+        42,
+        16
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        9,
+        29,
+        54,
+        90
+      ]
+    },
+    {
+      "id": "LUM-T14-X-00",
+      "anchor_px": [
+        32,
+        63
+      ],
+      "sort": "roof_overlay",
+      "support_rect_xywh": null,
+      "visual_bbox_xyxy_exclusive": [
+        0,
+        0,
+        64,
+        64
+      ]
+    },
+    {
+      "id": "LUM-T14-X-01",
+      "anchor_px": [
+        32,
+        63
+      ],
+      "sort": "roof_overlay",
+      "support_rect_xywh": null,
+      "visual_bbox_xyxy_exclusive": [
+        0,
+        0,
+        64,
+        64
+      ]
+    },
+    {
+      "id": "LUM-T14-X-02",
+      "anchor_px": [
+        32,
+        63
+      ],
+      "sort": "roof_overlay",
+      "support_rect_xywh": null,
+      "visual_bbox_xyxy_exclusive": [
+        6,
+        8,
+        57,
+        55
+      ]
+    },
+    {
+      "id": "LUM-T14-X-03",
+      "anchor_px": [
+        32,
+        63
+      ],
+      "sort": "roof_overlay",
+      "support_rect_xywh": null,
+      "visual_bbox_xyxy_exclusive": [
+        11,
+        11,
+        58,
+        58
+      ]
+    }
+  ]
+}

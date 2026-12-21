@@ -1,0 +1,553 @@
+{
+  "version": "1.0",
+  "status": "passed",
+  "families": {
+    "A": {
+      "atlas": "lumen_light_masks_12a.png",
+      "dimensions": [
+        512,
+        256
+      ],
+      "cell_px": 128,
+      "grid": [
+        4,
+        2
+      ],
+      "count": 8,
+      "exact_crops": 8,
+      "transparent_cells": 8,
+      "minimum_alpha_levels_including_zero": 159,
+      "edge_touches_intentional": [],
+      "unique_visible_rgb": 1,
+      "preview_nearest_factor": 3
+    },
+    "B": {
+      "atlas": "lumen_emissive_12b.png",
+      "dimensions": [
+        128,
+        128
+      ],
+      "cell_px": 32,
+      "grid": [
+        4,
+        4
+      ],
+      "count": 16,
+      "exact_crops": 16,
+      "transparent_cells": 16,
+      "minimum_alpha_levels_including_zero": 2,
+      "edge_touches_intentional": [
+        "LUM-T12-B-03",
+        "LUM-T12-B-04"
+      ],
+      "unique_visible_rgb": 15,
+      "preview_nearest_factor": 6,
+      "all_visible_rgb_in_reference_palette": true
+    },
+    "C": {
+      "atlas": "lumen_light_animations_12c.png",
+      "dimensions": [
+        192,
+        128
+      ],
+      "cell_px": 32,
+      "grid": [
+        6,
+        4
+      ],
+      "count": 24,
+      "exact_crops": 24,
+      "transparent_cells": 24,
+      "minimum_alpha_levels_including_zero": 2,
+      "edge_touches_intentional": [
+        "LUM-T12-C-06",
+        "LUM-T12-C-07",
+        "LUM-T12-C-08",
+        "LUM-T12-C-09",
+        "LUM-T12-C-10",
+        "LUM-T12-C-11"
+      ],
+      "unique_visible_rgb": 6,
+      "preview_nearest_factor": 6,
+      "all_visible_rgb_in_reference_palette": true
+    },
+    "D": {
+      "atlas": "lumen_atmosphere_12d.png",
+      "dimensions": [
+        192,
+        256
+      ],
+      "cell_px": 32,
+      "grid": [
+        6,
+        8
+      ],
+      "count": 48,
+      "exact_crops": 48,
+      "transparent_cells": 48,
+      "minimum_alpha_levels_including_zero": 2,
+      "edge_touches_intentional": [],
+      "unique_visible_rgb": 10,
+      "preview_nearest_factor": 6,
+      "all_visible_rgb_in_reference_palette": true
+    },
+    "E": {
+      "atlas": "lumen_reflections_12e.png",
+      "dimensions": [
+        128,
+        64
+      ],
+      "cell_px": 32,
+      "grid": [
+        4,
+        2
+      ],
+      "count": 8,
+      "exact_crops": 8,
+      "transparent_cells": 8,
+      "minimum_alpha_levels_including_zero": 11,
+      "edge_touches_intentional": [],
+      "unique_visible_rgb": 1,
+      "preview_nearest_factor": 6
+    }
+  },
+  "animations": {
+    "LIGHT-FLICKER": {
+      "frames": 6,
+      "distinct": 6,
+      "duration_ms": [
+        220,
+        120,
+        250,
+        170,
+        220,
+        420
+      ],
+      "repeat": "loop",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "mean_alpha_change_per_pixel_adjacent": [
+        3.3838,
+        2.2412,
+        4.1309,
+        2.2412,
+        3.6914
+      ],
+      "loop_transition_mean_alpha_change": 0.6592,
+      "fixed_emissive_geometry": true
+    },
+    "NEON-UNSTABLE": {
+      "frames": 6,
+      "distinct": 6,
+      "duration_ms": [
+        280,
+        190,
+        240,
+        180,
+        280,
+        420
+      ],
+      "repeat": "loop",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "mean_alpha_change_per_pixel_adjacent": [
+        3.75,
+        4.5938,
+        2.625,
+        6.4688,
+        2.1562
+      ],
+      "loop_transition_mean_alpha_change": 2.9062,
+      "fixed_emissive_geometry": true
+    },
+    "EMERGENCY-PULSE": {
+      "frames": 6,
+      "distinct": 6,
+      "duration_ms": [
+        180,
+        180,
+        200,
+        230,
+        200,
+        180
+      ],
+      "repeat": "loop",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "mean_alpha_change_per_pixel_adjacent": [
+        5.4375,
+        7.2188,
+        4.0312,
+        5.25,
+        7.125
+      ],
+      "loop_transition_mean_alpha_change": 4.3125,
+      "fixed_emissive_geometry": true
+    },
+    "ENERGY-SURGE": {
+      "frames": 6,
+      "distinct": 6,
+      "duration_ms": [
+        150,
+        150,
+        160,
+        200,
+        180,
+        220
+      ],
+      "repeat": "once",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "mean_alpha_change_per_pixel_adjacent": [
+        0.8467,
+        1.0459,
+        1.2783,
+        0.9297,
+        1.4775
+      ],
+      "loop_transition_mean_alpha_change": null,
+      "fixed_emissive_geometry": true
+    },
+    "poeira_suspensa": {
+      "frames": 6,
+      "distinct": 6,
+      "duration_ms": [
+        210,
+        210,
+        210,
+        210,
+        210,
+        210
+      ],
+      "repeat": "loop",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "mean_alpha_change_per_pixel_adjacent": [
+        1.0898,
+        1.1943,
+        1.2695,
+        1.0469,
+        0.9941
+      ],
+      "loop_transition_mean_alpha_change": 1.1123,
+      "fixed_emissive_geometry": false
+    },
+    "particulas_luminosas": {
+      "frames": 6,
+      "distinct": 6,
+      "duration_ms": [
+        170,
+        170,
+        170,
+        170,
+        170,
+        170
+      ],
+      "repeat": "loop",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "mean_alpha_change_per_pixel_adjacent": [
+        1.4199,
+        1.0654,
+        1.2764,
+        1.0039,
+        0.9805
+      ],
+      "loop_transition_mean_alpha_change": 0.9043,
+      "fixed_emissive_geometry": false
+    },
+    "vapor_tubulacao": {
+      "frames": 6,
+      "distinct": 6,
+      "duration_ms": [
+        150,
+        150,
+        150,
+        150,
+        150,
+        150
+      ],
+      "repeat": "loop",
+      "anchor_px": [
+        16,
+        26
+      ],
+      "mean_alpha_change_per_pixel_adjacent": [
+        8.7969,
+        9.2412,
+        9.2012,
+        9.1299,
+        9.3154
+      ],
+      "loop_transition_mean_alpha_change": 9.0752,
+      "fixed_emissive_geometry": false
+    },
+    "fumaca_industrial": {
+      "frames": 6,
+      "distinct": 6,
+      "duration_ms": [
+        190,
+        190,
+        190,
+        190,
+        190,
+        190
+      ],
+      "repeat": "loop",
+      "anchor_px": [
+        16,
+        26
+      ],
+      "mean_alpha_change_per_pixel_adjacent": [
+        9.5928,
+        9.7246,
+        10.0879,
+        10.2598,
+        10.4932
+      ],
+      "loop_transition_mean_alpha_change": 9.8672,
+      "fixed_emissive_geometry": false
+    },
+    "faiscas_ocasionais": {
+      "frames": 6,
+      "distinct": 6,
+      "duration_ms": [
+        90,
+        90,
+        100,
+        130,
+        150,
+        220
+      ],
+      "repeat": "once",
+      "anchor_px": [
+        16,
+        26
+      ],
+      "mean_alpha_change_per_pixel_adjacent": [
+        2.3926,
+        4.6191,
+        3.3867,
+        1.2422,
+        0.7031
+      ],
+      "loop_transition_mean_alpha_change": null,
+      "fixed_emissive_geometry": false
+    },
+    "gotas_agua": {
+      "frames": 6,
+      "distinct": 6,
+      "duration_ms": [
+        90,
+        90,
+        100,
+        100,
+        120,
+        180
+      ],
+      "repeat": "once",
+      "anchor_px": [
+        16,
+        26
+      ],
+      "mean_alpha_change_per_pixel_adjacent": [
+        0.6758,
+        0.6758,
+        0.6758,
+        0.8652,
+        0.7734
+      ],
+      "loop_transition_mean_alpha_change": null,
+      "fixed_emissive_geometry": false
+    },
+    "ondulacoes_agua": {
+      "frames": 6,
+      "distinct": 6,
+      "duration_ms": [
+        130,
+        130,
+        140,
+        150,
+        170,
+        190
+      ],
+      "repeat": "once",
+      "anchor_px": [
+        16,
+        19
+      ],
+      "mean_alpha_change_per_pixel_adjacent": [
+        1.125,
+        3.4648,
+        2.4922,
+        2.6523,
+        1.6133
+      ],
+      "loop_transition_mean_alpha_change": null,
+      "fixed_emissive_geometry": false
+    },
+    "fragmentos_energia": {
+      "frames": 6,
+      "distinct": 6,
+      "duration_ms": [
+        110,
+        110,
+        130,
+        150,
+        170,
+        200
+      ],
+      "repeat": "once",
+      "anchor_px": [
+        16,
+        16
+      ],
+      "mean_alpha_change_per_pixel_adjacent": [
+        2.4004,
+        2.9844,
+        2.3838,
+        1.3037,
+        0.3809
+      ],
+      "loop_transition_mean_alpha_change": null,
+      "fixed_emissive_geometry": false
+    }
+  },
+  "alignment": {
+    "LUM-T12-B-00": {
+      "method": "exact_state_delta",
+      "visible_mask_pixels": 117,
+      "pixels_on_opaque_source": 117,
+      "exact_original_rgba": true,
+      "secondary_residential_building_exact": true
+    },
+    "LUM-T12-B-01": {
+      "method": "exact_mask_subset",
+      "visible_mask_pixels": 130,
+      "pixels_on_opaque_source": 130,
+      "exact_original_rgba": true
+    },
+    "LUM-T12-B-02": {
+      "method": "exact_existing_mask",
+      "visible_mask_pixels": 260,
+      "pixels_on_opaque_source": 260,
+      "exact_original_rgba": true
+    },
+    "LUM-T12-B-03": {
+      "method": "exact_existing_mask",
+      "visible_mask_pixels": 96,
+      "pixels_on_opaque_source": 96,
+      "exact_original_rgba": true
+    },
+    "LUM-T12-B-04": {
+      "method": "exact_existing_mask",
+      "visible_mask_pixels": 96,
+      "pixels_on_opaque_source": 96,
+      "exact_original_rgba": true
+    },
+    "LUM-T12-B-05": {
+      "method": "exact_existing_mask",
+      "visible_mask_pixels": 45,
+      "pixels_on_opaque_source": 45,
+      "exact_original_rgba": true
+    },
+    "LUM-T12-B-06": {
+      "method": "exact_existing_mask",
+      "visible_mask_pixels": 112,
+      "pixels_on_opaque_source": 112,
+      "exact_original_rgba": true
+    },
+    "LUM-T12-B-07": {
+      "method": "exact_existing_mask",
+      "visible_mask_pixels": 17,
+      "pixels_on_opaque_source": 17,
+      "exact_original_rgba": true
+    },
+    "LUM-T12-B-08": {
+      "method": "new_geometry_overlay",
+      "visible_mask_pixels": 17,
+      "pixels_on_opaque_source": 17,
+      "exact_original_rgba": false,
+      "note": "Novo overlay; cobertura geométrica, sem emissividade original equivalente."
+    },
+    "LUM-T12-B-09": {
+      "method": "new_geometry_overlay",
+      "visible_mask_pixels": 85,
+      "pixels_on_opaque_source": 85,
+      "exact_original_rgba": false,
+      "note": "Novo overlay; cobertura geométrica, sem emissividade original equivalente."
+    },
+    "LUM-T12-B-10": {
+      "method": "exact_existing_mask",
+      "visible_mask_pixels": 120,
+      "pixels_on_opaque_source": 120,
+      "exact_original_rgba": true
+    },
+    "LUM-T12-B-11": {
+      "method": "exact_existing_mask",
+      "visible_mask_pixels": 60,
+      "pixels_on_opaque_source": 60,
+      "exact_original_rgba": true
+    },
+    "LUM-T12-B-12": {
+      "method": "exact_existing_mask",
+      "visible_mask_pixels": 96,
+      "pixels_on_opaque_source": 96,
+      "exact_original_rgba": true
+    },
+    "LUM-T12-B-13": {
+      "method": "exact_existing_mask",
+      "visible_mask_pixels": 170,
+      "pixels_on_opaque_source": 170,
+      "exact_original_rgba": true
+    },
+    "LUM-T12-B-14": {
+      "method": "exact_existing_mask",
+      "visible_mask_pixels": 6,
+      "pixels_on_opaque_source": 6,
+      "exact_original_rgba": true
+    },
+    "LUM-T12-B-15": {
+      "method": "new_standby_overlay",
+      "visible_mask_pixels": 6,
+      "pixels_on_opaque_source": 6,
+      "exact_original_rgba": false,
+      "note": "Novo overlay; cobertura geométrica, sem emissividade original equivalente."
+    }
+  },
+  "warnings": [
+    "B-03/B-04 and C-06..11 reach cell edges deliberately, matching original modular T08 neon; no crop spill.",
+    "B-08/B-09 are new geometry overlays and B-15 is an optional standby LED; not pre-existing emissive matches.",
+    "Preview compositing is offline and not an engine rendering; alpha/light composition and accessibility need runtime tests."
+  ],
+  "checks_executed": [
+    "PNG integrity, RGBA, sizes, all 104 exact crops, real alpha, anchors and visible bounds",
+    "Neutral alpha masks A/E, nearest previews and master equality",
+    "Grid boundaries with modular neon exception",
+    "12 animations: 72 unique frames, exact durations, fixed source geometry for C, no D clipping, seam quantitative check, GIF frame counts and durations",
+    "JSON parsing, metadata ID references, anchors, light ranges and empty approved/",
+    "12 reference ZIP SHA-256, all used source PNG hashes; exact native palette B/C/D",
+    "13 exact comparisons against existing reference or state delta; 3 new geometry-only overlays"
+  ],
+  "pending": [
+    "Aprovação artística",
+    "Integração experimental 008: Tiled/Canvas, desempenho, render e acessibilidade em execução",
+    "Validação de oclusão, energia por estado e comportamento no mapa real da Rua 9"
+  ],
+  "all_png_integrity_verified": 131,
+  "reference_archives_verified": 12,
+  "source_png_hashes_verified": 46,
+  "prior_visible_palette_rgb_count": 212
+}

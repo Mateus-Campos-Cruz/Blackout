@@ -1,0 +1,4202 @@
+{
+  "note": "Only newly delivered T13 visual resources; positions/ids and local analytic light; not game maps nor canonical residence.",
+  "demos": [
+    {
+      "name": "01_sala_residencial",
+      "size_px": [
+        384,
+        288
+      ],
+      "grid": [
+        12,
+        9
+      ],
+      "default_floor": "LUM-T13-A-00",
+      "floor_regions": [
+        {
+          "grid_rect_inclusive": [
+            0,
+            0,
+            11,
+            8
+          ],
+          "floor_id": "LUM-T13-A-00",
+          "variants": [
+            1
+          ]
+        },
+        {
+          "grid_rect_inclusive": [
+            4,
+            3,
+            8,
+            6
+          ],
+          "floor_id": "LUM-T13-A-12",
+          "variants": null
+        }
+      ],
+      "walls_and_doors": [
+        {
+          "id": "LUM-T13-B-09",
+          "grid": [
+            0,
+            0
+          ]
+        },
+        {
+          "id": "LUM-T13-B-00",
+          "grid": [
+            1,
+            0
+          ]
+        },
+        {
+          "id": "LUM-T13-B-23",
+          "grid": [
+            2,
+            0
+          ]
+        },
+        {
+          "id": "LUM-T13-B-00",
+          "grid": [
+            3,
+            0
+          ]
+        },
+        {
+          "id": "LUM-T13-B-00",
+          "grid": [
+            4,
+            0
+          ]
+        },
+        {
+          "id": "LUM-T13-B-00",
+          "grid": [
+            5,
+            0
+          ]
+        },
+        {
+          "id": "LUM-T13-B-00",
+          "grid": [
+            6,
+            0
+          ]
+        },
+        {
+          "id": "LUM-T13-B-00",
+          "grid": [
+            7,
+            0
+          ]
+        },
+        {
+          "id": "LUM-T13-B-00",
+          "grid": [
+            8,
+            0
+          ]
+        },
+        {
+          "id": "LUM-T13-B-00",
+          "grid": [
+            9,
+            0
+          ]
+        },
+        {
+          "id": "LUM-T13-B-00",
+          "grid": [
+            10,
+            0
+          ]
+        },
+        {
+          "id": "LUM-T13-B-10",
+          "grid": [
+            11,
+            0
+          ]
+        },
+        {
+          "id": "LUM-T13-B-02",
+          "grid": [
+            0,
+            1
+          ]
+        },
+        {
+          "id": "LUM-T13-B-03",
+          "grid": [
+            11,
+            1
+          ]
+        },
+        {
+          "id": "LUM-T13-B-02",
+          "grid": [
+            0,
+            2
+          ]
+        },
+        {
+          "id": "LUM-T13-B-03",
+          "grid": [
+            11,
+            2
+          ]
+        },
+        {
+          "id": "LUM-T13-B-02",
+          "grid": [
+            0,
+            3
+          ]
+        },
+        {
+          "id": "LUM-T13-B-03",
+          "grid": [
+            11,
+            3
+          ]
+        },
+        {
+          "id": "LUM-T13-B-02",
+          "grid": [
+            0,
+            4
+          ]
+        },
+        {
+          "id": "LUM-T13-B-03",
+          "grid": [
+            11,
+            4
+          ]
+        },
+        {
+          "id": "LUM-T13-B-02",
+          "grid": [
+            0,
+            5
+          ]
+        },
+        {
+          "id": "LUM-T13-B-03",
+          "grid": [
+            11,
+            5
+          ]
+        },
+        {
+          "id": "LUM-T13-B-02",
+          "grid": [
+            0,
+            6
+          ]
+        },
+        {
+          "id": "LUM-T13-B-03",
+          "grid": [
+            11,
+            6
+          ]
+        },
+        {
+          "id": "LUM-T13-B-02",
+          "grid": [
+            0,
+            7
+          ]
+        },
+        {
+          "id": "LUM-T13-B-03",
+          "grid": [
+            11,
+            7
+          ]
+        },
+        {
+          "id": "LUM-T13-B-08",
+          "grid": [
+            0,
+            8
+          ]
+        },
+        {
+          "id": "LUM-T13-B-01",
+          "grid": [
+            1,
+            8
+          ]
+        },
+        {
+          "id": "LUM-T13-B-01",
+          "grid": [
+            2,
+            8
+          ]
+        },
+        {
+          "id": "LUM-T13-B-01",
+          "grid": [
+            3,
+            8
+          ]
+        },
+        {
+          "id": "LUM-T13-B-01",
+          "grid": [
+            4,
+            8
+          ]
+        },
+        {
+          "id": "LUM-T13-B-30",
+          "grid": [
+            5,
+            8
+          ]
+        },
+        {
+          "id": "LUM-T13-B-28",
+          "grid": [
+            7,
+            8
+          ]
+        },
+        {
+          "id": "LUM-T13-B-25",
+          "grid": [
+            8,
+            8
+          ]
+        },
+        {
+          "id": "LUM-T13-B-01",
+          "grid": [
+            9,
+            8
+          ]
+        },
+        {
+          "id": "LUM-T13-B-01",
+          "grid": [
+            10,
+            8
+          ]
+        },
+        {
+          "id": "LUM-T13-B-11",
+          "grid": [
+            11,
+            8
+          ]
+        },
+        {
+          "id": "LUM-T13-C-10",
+          "grid": [
+            6,
+            8
+          ],
+          "sprite_top_left": [
+            192,
+            224
+          ]
+        }
+      ],
+      "sprites": [
+        {
+          "id": "LUM-T13-D-06",
+          "position": [
+            22,
+            18
+          ],
+          "layer": "world",
+          "sort": 73
+        },
+        {
+          "id": "LUM-T13-D-13",
+          "position": [
+            164,
+            18
+          ],
+          "layer": "world",
+          "sort": 71
+        },
+        {
+          "id": "LUM-T13-D-00",
+          "position": [
+            147,
+            148
+          ],
+          "layer": "world",
+          "sort": 199
+        },
+        {
+          "id": "LUM-T13-D-02",
+          "position": [
+            60,
+            131
+          ],
+          "layer": "world",
+          "sort": 182
+        },
+        {
+          "id": "LUM-T13-D-03",
+          "position": [
+            152,
+            95
+          ],
+          "layer": "world",
+          "sort": 140
+        },
+        {
+          "id": "LUM-T13-D-10",
+          "position": [
+            244,
+            146
+          ],
+          "layer": "world",
+          "sort": 194
+        },
+        {
+          "id": "LUM-T13-D-15",
+          "position": [
+            281,
+            22
+          ],
+          "layer": "world",
+          "sort": 75
+        },
+        {
+          "id": "LUM-T13-F-00",
+          "position": [
+            166,
+            99
+          ],
+          "layer": "surface",
+          "sort": 123
+        },
+        {
+          "id": "LUM-T13-F-03",
+          "position": [
+            185,
+            95
+          ],
+          "layer": "surface",
+          "sort": 120
+        },
+        {
+          "id": "LUM-T13-F-06",
+          "position": [
+            305,
+            126
+          ],
+          "layer": "world",
+          "sort": 154
+        },
+        {
+          "id": "LUM-T13-F-02",
+          "position": [
+            299,
+            32
+          ],
+          "layer": "surface",
+          "sort": 57
+        },
+        {
+          "id": "LUM-T13-G-05",
+          "position": [
+            261,
+            151
+          ],
+          "layer": "surface",
+          "sort": 179
+        },
+        {
+          "id": "LUM-T13-G-03",
+          "position": [
+            112,
+            4
+          ],
+          "layer": "wall",
+          "sort": 27
+        },
+        {
+          "id": "LUM-T13-G-03",
+          "position": [
+            252,
+            4
+          ],
+          "layer": "wall",
+          "sort": 27
+        },
+        {
+          "id": "LUM-T13-G-04",
+          "position": [
+            169,
+            66
+          ],
+          "layer": "ceiling",
+          "sort": 82
+        },
+        {
+          "id": "LUM-T13-G-00",
+          "position": [
+            224,
+            230
+          ],
+          "layer": "wall",
+          "sort": 254
+        },
+        {
+          "id": "LUM-T13-F-20",
+          "position": [
+            160,
+            159
+          ],
+          "layer": "surface",
+          "sort": 183
+        },
+        {
+          "id": "LUM-T13-F-07",
+          "position": [
+            45,
+            200
+          ],
+          "layer": "world",
+          "sort": 227
+        },
+        {
+          "id": "LUM-T13-F-12",
+          "position": [
+            72,
+            5
+          ],
+          "layer": "wall",
+          "sort": 27
+        },
+        {
+          "id": "LUM-T13-F-01",
+          "position": [
+            290,
+            42
+          ],
+          "layer": "surface",
+          "sort": 67
+        },
+        {
+          "id": "LUM-T13-F-11",
+          "position": [
+            249,
+            153
+          ],
+          "layer": "surface",
+          "sort": 179
+        },
+        {
+          "id": "LUM-T13-F-06",
+          "position": [
+            29,
+            83
+          ],
+          "layer": "world",
+          "sort": 111
+        }
+      ],
+      "offline": true,
+      "native": "previews/demonstrations/01_sala_residencial_native.png",
+      "illumination": "analytical local light from T13 masks and metadata; no game engine; ceiling fixtures shown as light only in roof-cutaway"
+    },
+    {
+      "name": "02_quarto",
+      "size_px": [
+        384,
+        288
+      ],
+      "grid": [
+        12,
+        9
+      ],
+      "default_floor": "LUM-T13-A-02",
+      "floor_regions": [
+        {
+          "grid_rect_inclusive": [
+            0,
+            0,
+            11,
+            8
+          ],
+          "floor_id": "LUM-T13-A-02",
+          "variants": [
+            1
+          ]
+        },
+        {
+          "grid_rect_inclusive": [
+            2,
+            2,
+            6,
+            6
+          ],
+          "floor_id": "LUM-T13-A-13",
+          "variants": null
+        }
+      ],
+      "walls_and_doors": [
+        {
+          "id": "LUM-T13-B-09",
+          "grid": [
+            0,
+            0
+          ]
+        },
+        {
+          "id": "LUM-T13-B-00",
+          "grid": [
+            1,
+            0
+          ]
+        },
+        {
+          "id": "LUM-T13-B-25",
+          "grid": [
+            2,
+            0
+          ]
+        },
+        {
+          "id": "LUM-T13-B-00",
+          "grid": [
+            3,
+            0
+          ]
+        },
+        {
+          "id": "LUM-T13-B-00",
+          "grid": [
+            4,
+            0
+          ]
+        },
+        {
+          "id": "LUM-T13-B-00",
+          "grid": [
+            5,
+            0
+          ]
+        },
+        {
+          "id": "LUM-T13-B-00",
+          "grid": [
+            6,
+            0
+          ]
+        },
+        {
+          "id": "LUM-T13-B-00",
+          "grid": [
+            7,
+            0
+          ]
+        },
+        {
+          "id": "LUM-T13-B-00",
+          "grid": [
+            8,
+            0
+          ]
+        },
+        {
+          "id": "LUM-T13-B-00",
+          "grid": [
+            9,
+            0
+          ]
+        },
+        {
+          "id": "LUM-T13-B-00",
+          "grid": [
+            10,
+            0
+          ]
+        },
+        {
+          "id": "LUM-T13-B-10",
+          "grid": [
+            11,
+            0
+          ]
+        },
+        {
+          "id": "LUM-T13-B-02",
+          "grid": [
+            0,
+            1
+          ]
+        },
+        {
+          "id": "LUM-T13-B-03",
+          "grid": [
+            11,
+            1
+          ]
+        },
+        {
+          "id": "LUM-T13-B-02",
+          "grid": [
+            0,
+            2
+          ]
+        },
+        {
+          "id": "LUM-T13-B-03",
+          "grid": [
+            11,
+            2
+          ]
+        },
+        {
+          "id": "LUM-T13-B-02",
+          "grid": [
+            0,
+            3
+          ]
+        },
+        {
+          "id": "LUM-T13-B-03",
+          "grid": [
+            11,
+            3
+          ]
+        },
+        {
+          "id": "LUM-T13-B-02",
+          "grid": [
+            0,
+            4
+          ]
+        },
+        {
+          "id": "LUM-T13-B-03",
+          "grid": [
+            11,
+            4
+          ]
+        },
+        {
+          "id": "LUM-T13-B-02",
+          "grid": [
+            0,
+            5
+          ]
+        },
+        {
+          "id": "LUM-T13-B-03",
+          "grid": [
+            11,
+            5
+          ]
+        },
+        {
+          "id": "LUM-T13-B-02",
+          "grid": [
+            0,
+            6
+          ]
+        },
+        {
+          "id": "LUM-T13-B-03",
+          "grid": [
+            11,
+            6
+          ]
+        },
+        {
+          "id": "LUM-T13-B-02",
+          "grid": [
+            0,
+            7
+          ]
+        },
+        {
+          "id": "LUM-T13-B-03",
+          "grid": [
+            11,
+            7
+          ]
+        },
+        {
+          "id": "LUM-T13-B-08",
+          "grid": [
+            0,
+            8
+          ]
+        },
+        {
+          "id": "LUM-T13-B-01",
+          "grid": [
+            1,
+            8
+          ]
+        },
+        {
+          "id": "LUM-T13-B-01",
+          "grid": [
+            2,
+            8
+          ]
+        },
+        {
+          "id": "LUM-T13-B-01",
+          "grid": [
+            3,
+            8
+          ]
+        },
+        {
+          "id": "LUM-T13-B-01",
+          "grid": [
+            4,
+            8
+          ]
+        },
+        {
+          "id": "LUM-T13-B-30",
+          "grid": [
+            5,
+            8
+          ]
+        },
+        {
+          "id": "LUM-T13-B-28",
+          "grid": [
+            7,
+            8
+          ]
+        },
+        {
+          "id": "LUM-T13-B-01",
+          "grid": [
+            8,
+            8
+          ]
+        },
+        {
+          "id": "LUM-T13-B-01",
+          "grid": [
+            9,
+            8
+          ]
+        },
+        {
+          "id": "LUM-T13-B-01",
+          "grid": [
+            10,
+            8
+          ]
+        },
+        {
+          "id": "LUM-T13-B-11",
+          "grid": [
+            11,
+            8
+          ]
+        },
+        {
+          "id": "LUM-T13-C-08",
+          "grid": [
+            6,
+            8
+          ],
+          "sprite_top_left": [
+            192,
+            224
+          ]
+        }
+      ],
+      "sprites": [
+        {
+          "id": "LUM-T13-D-08",
+          "position": [
+            88,
+            51
+          ],
+          "layer": "world",
+          "sort": 110
+        },
+        {
+          "id": "LUM-T13-D-10",
+          "position": [
+            38,
+            56
+          ],
+          "layer": "world",
+          "sort": 104
+        },
+        {
+          "id": "LUM-T13-D-10",
+          "position": [
+            144,
+            56
+          ],
+          "layer": "world",
+          "sort": 104
+        },
+        {
+          "id": "LUM-T13-D-11",
+          "position": [
+            258,
+            18
+          ],
+          "layer": "world",
+          "sort": 75
+        },
+        {
+          "id": "LUM-T13-D-12",
+          "position": [
+            249,
+            115
+          ],
+          "layer": "world",
+          "sort": 168
+        },
+        {
+          "id": "LUM-T13-D-05",
+          "position": [
+            263,
+            163
+          ],
+          "layer": "world",
+          "sort": 211
+        },
+        {
+          "id": "LUM-T13-D-07",
+          "position": [
+            27,
+            18
+          ],
+          "layer": "world",
+          "sort": 74
+        },
+        {
+          "id": "LUM-T13-F-15",
+          "position": [
+            54,
+            61
+          ],
+          "layer": "surface",
+          "sort": 88
+        },
+        {
+          "id": "LUM-T13-F-02",
+          "position": [
+            162,
+            62
+          ],
+          "layer": "surface",
+          "sort": 87
+        },
+        {
+          "id": "LUM-T13-F-09",
+          "position": [
+            105,
+            78
+          ],
+          "layer": "surface",
+          "sort": 103
+        },
+        {
+          "id": "LUM-T13-F-17",
+          "position": [
+            263,
+            121
+          ],
+          "layer": "surface",
+          "sort": 145
+        },
+        {
+          "id": "LUM-T13-F-03",
+          "position": [
+            288,
+            120
+          ],
+          "layer": "surface",
+          "sort": 145
+        },
+        {
+          "id": "LUM-T13-F-08",
+          "position": [
+            105,
+            174
+          ],
+          "layer": "world",
+          "sort": 199
+        },
+        {
+          "id": "LUM-T13-F-07",
+          "position": [
+            210,
+            188
+          ],
+          "layer": "world",
+          "sort": 215
+        },
+        {
+          "id": "LUM-T13-G-03",
+          "position": [
+            103,
+            4
+          ],
+          "layer": "wall",
+          "sort": 27
+        },
+        {
+          "id": "LUM-T13-G-04",
+          "position": [
+            175,
+            58
+          ],
+          "layer": "ceiling",
+          "sort": 74
+        },
+        {
+          "id": "LUM-T13-F-14",
+          "position": [
+            278,
+            121
+          ],
+          "layer": "surface",
+          "sort": 148
+        },
+        {
+          "id": "LUM-T13-F-12",
+          "position": [
+            214,
+            4
+          ],
+          "layer": "wall",
+          "sort": 26
+        },
+        {
+          "id": "LUM-T13-F-10",
+          "position": [
+            22,
+            170
+          ],
+          "layer": "world",
+          "sort": 196
+        },
+        {
+          "id": "LUM-T13-F-09",
+          "position": [
+            150,
+            166
+          ],
+          "layer": "surface",
+          "sort": 191
+        },
+        {
+          "id": "LUM-T13-F-06",
+          "position": [
+            306,
+            93
+          ],
+          "layer": "world",
+          "sort": 121
+        }
+      ],
+      "offline": true,
+      "native": "previews/demonstrations/02_quarto_native.png",
+      "illumination": "analytical local light from T13 masks and metadata; no game engine; ceiling fixtures shown as light only in roof-cutaway"
+    },
+    {
+      "name": "03_cozinha",
+      "size_px": [
+        384,
+        288
+      ],
+      "grid": [
+        12,
+        9
+      ],
+      "default_floor": "LUM-T13-A-09",
+      "floor_regions": [
+        {
+          "grid_rect_inclusive": [
+            0,
+            0,
+            11,
+            8
+          ],
+          "floor_id": "LUM-T13-A-09",
+          "variants": null
+        }
+      ],
+      "walls_and_doors": [
+        {
+          "id": "LUM-T13-B-09",
+          "grid": [
+            0,
+            0
+          ]
+        },
+        {
+          "id": "LUM-T13-B-00",
+          "grid": [
+            1,
+            0
+          ]
+        },
+        {
+          "id": "LUM-T13-B-00",
+          "grid": [
+            2,
+            0
+          ]
+        },
+        {
+          "id": "LUM-T13-B-00",
+          "grid": [
+            3,
+            0
+          ]
+        },
+        {
+          "id": "LUM-T13-B-00",
+          "grid": [
+            4,
+            0
+          ]
+        },
+        {
+          "id": "LUM-T13-B-00",
+          "grid": [
+            5,
+            0
+          ]
+        },
+        {
+          "id": "LUM-T13-B-26",
+          "grid": [
+            6,
+            0
+          ]
+        },
+        {
+          "id": "LUM-T13-B-00",
+          "grid": [
+            7,
+            0
+          ]
+        },
+        {
+          "id": "LUM-T13-B-00",
+          "grid": [
+            8,
+            0
+          ]
+        },
+        {
+          "id": "LUM-T13-B-00",
+          "grid": [
+            9,
+            0
+          ]
+        },
+        {
+          "id": "LUM-T13-B-00",
+          "grid": [
+            10,
+            0
+          ]
+        },
+        {
+          "id": "LUM-T13-B-10",
+          "grid": [
+            11,
+            0
+          ]
+        },
+        {
+          "id": "LUM-T13-B-02",
+          "grid": [
+            0,
+            1
+          ]
+        },
+        {
+          "id": "LUM-T13-B-03",
+          "grid": [
+            11,
+            1
+          ]
+        },
+        {
+          "id": "LUM-T13-B-02",
+          "grid": [
+            0,
+            2
+          ]
+        },
+        {
+          "id": "LUM-T13-B-03",
+          "grid": [
+            11,
+            2
+          ]
+        },
+        {
+          "id": "LUM-T13-B-02",
+          "grid": [
+            0,
+            3
+          ]
+        },
+        {
+          "id": "LUM-T13-B-03",
+          "grid": [
+            11,
+            3
+          ]
+        },
+        {
+          "id": "LUM-T13-B-02",
+          "grid": [
+            0,
+            4
+          ]
+        },
+        {
+          "id": "LUM-T13-B-03",
+          "grid": [
+            11,
+            4
+          ]
+        },
+        {
+          "id": "LUM-T13-B-02",
+          "grid": [
+            0,
+            5
+          ]
+        },
+        {
+          "id": "LUM-T13-B-03",
+          "grid": [
+            11,
+            5
+          ]
+        },
+        {
+          "id": "LUM-T13-B-02",
+          "grid": [
+            0,
+            6
+          ]
+        },
+        {
+          "id": "LUM-T13-B-03",
+          "grid": [
+            11,
+            6
+          ]
+        },
+        {
+          "id": "LUM-T13-B-02",
+          "grid": [
+            0,
+            7
+          ]
+        },
+        {
+          "id": "LUM-T13-B-03",
+          "grid": [
+            11,
+            7
+          ]
+        },
+        {
+          "id": "LUM-T13-B-08",
+          "grid": [
+            0,
+            8
+          ]
+        },
+        {
+          "id": "LUM-T13-B-01",
+          "grid": [
+            1,
+            8
+          ]
+        },
+        {
+          "id": "LUM-T13-B-01",
+          "grid": [
+            2,
+            8
+          ]
+        },
+        {
+          "id": "LUM-T13-B-01",
+          "grid": [
+            3,
+            8
+          ]
+        },
+        {
+          "id": "LUM-T13-B-01",
+          "grid": [
+            4,
+            8
+          ]
+        },
+        {
+          "id": "LUM-T13-B-30",
+          "grid": [
+            5,
+            8
+          ]
+        },
+        {
+          "id": "LUM-T13-B-28",
+          "grid": [
+            7,
+            8
+          ]
+        },
+        {
+          "id": "LUM-T13-B-01",
+          "grid": [
+            8,
+            8
+          ]
+        },
+        {
+          "id": "LUM-T13-B-01",
+          "grid": [
+            9,
+            8
+          ]
+        },
+        {
+          "id": "LUM-T13-B-01",
+          "grid": [
+            10,
+            8
+          ]
+        },
+        {
+          "id": "LUM-T13-B-11",
+          "grid": [
+            11,
+            8
+          ]
+        },
+        {
+          "id": "LUM-T13-C-10",
+          "grid": [
+            6,
+            8
+          ],
+          "sprite_top_left": [
+            192,
+            224
+          ]
+        }
+      ],
+      "sprites": [
+        {
+          "id": "LUM-T13-E-00",
+          "position": [
+            22,
+            18
+          ],
+          "layer": "world",
+          "sort": 76
+        },
+        {
+          "id": "LUM-T13-E-04",
+          "position": [
+            82,
+            18
+          ],
+          "layer": "world",
+          "sort": 71
+        },
+        {
+          "id": "LUM-T13-E-02",
+          "position": [
+            136,
+            18
+          ],
+          "layer": "world",
+          "sort": 70
+        },
+        {
+          "id": "LUM-T13-E-01",
+          "position": [
+            190,
+            18
+          ],
+          "layer": "world",
+          "sort": 70
+        },
+        {
+          "id": "LUM-T13-E-03",
+          "position": [
+            244,
+            18
+          ],
+          "layer": "world",
+          "sort": 70
+        },
+        {
+          "id": "LUM-T13-E-06",
+          "position": [
+            260,
+            17
+          ],
+          "layer": "surface",
+          "sort": 63
+        },
+        {
+          "id": "LUM-T13-D-04",
+          "position": [
+            144,
+            116
+          ],
+          "layer": "world",
+          "sort": 167
+        },
+        {
+          "id": "LUM-T13-D-05",
+          "position": [
+            93,
+            117
+          ],
+          "layer": "world",
+          "sort": 165
+        },
+        {
+          "id": "LUM-T13-D-05",
+          "position": [
+            198,
+            117
+          ],
+          "layer": "world",
+          "sort": 165
+        },
+        {
+          "id": "LUM-T13-D-05",
+          "position": [
+            143,
+            162
+          ],
+          "layer": "world",
+          "sort": 210
+        },
+        {
+          "id": "LUM-T13-F-04",
+          "position": [
+            162,
+            121
+          ],
+          "layer": "surface",
+          "sort": 146
+        },
+        {
+          "id": "LUM-T13-F-05",
+          "position": [
+            144,
+            124
+          ],
+          "layer": "surface",
+          "sort": 149
+        },
+        {
+          "id": "LUM-T13-F-03",
+          "position": [
+            180,
+            126
+          ],
+          "layer": "surface",
+          "sort": 151
+        },
+        {
+          "id": "LUM-T13-F-21",
+          "position": [
+            315,
+            78
+          ],
+          "layer": "world",
+          "sort": 105
+        },
+        {
+          "id": "LUM-T13-F-06",
+          "position": [
+            31,
+            155
+          ],
+          "layer": "world",
+          "sort": 183
+        },
+        {
+          "id": "LUM-T13-G-03",
+          "position": [
+            102,
+            4
+          ],
+          "layer": "wall",
+          "sort": 27
+        },
+        {
+          "id": "LUM-T13-G-03",
+          "position": [
+            213,
+            4
+          ],
+          "layer": "wall",
+          "sort": 27
+        },
+        {
+          "id": "LUM-T13-G-04",
+          "position": [
+            159,
+            70
+          ],
+          "layer": "ceiling",
+          "sort": 86
+        },
+        {
+          "id": "LUM-T13-G-01",
+          "position": [
+            303,
+            5
+          ],
+          "layer": "wall",
+          "sort": 31
+        },
+        {
+          "id": "LUM-T13-F-12",
+          "position": [
+            48,
+            4
+          ],
+          "layer": "wall",
+          "sort": 26
+        },
+        {
+          "id": "LUM-T13-F-06",
+          "position": [
+            295,
+            201
+          ],
+          "layer": "world",
+          "sort": 229
+        },
+        {
+          "id": "LUM-T13-F-11",
+          "position": [
+            87,
+            21
+          ],
+          "layer": "surface",
+          "sort": 47
+        }
+      ],
+      "offline": true,
+      "native": "previews/demonstrations/03_cozinha_native.png",
+      "illumination": "analytical local light from T13 masks and metadata; no game engine; ceiling fixtures shown as light only in roof-cutaway"
+    },
+    {
+      "name": "04_banheiro_corredor",
+      "size_px": [
+        384,
+        288
+      ],
+      "grid": [
+        12,
+        9
+      ],
+      "default_floor": "LUM-T13-A-04",
+      "floor_regions": [
+        {
+          "grid_rect_inclusive": [
+            0,
+            0,
+            7,
+            8
+          ],
+          "floor_id": "LUM-T13-A-08",
+          "variants": null
+        },
+        {
+          "grid_rect_inclusive": [
+            8,
+            0,
+            11,
+            8
+          ],
+          "floor_id": "LUM-T13-A-03",
+          "variants": null
+        }
+      ],
+      "walls_and_doors": [
+        {
+          "id": "LUM-T13-B-09",
+          "grid": [
+            0,
+            0
+          ]
+        },
+        {
+          "id": "LUM-T13-B-00",
+          "grid": [
+            1,
+            0
+          ]
+        },
+        {
+          "id": "LUM-T13-B-00",
+          "grid": [
+            2,
+            0
+          ]
+        },
+        {
+          "id": "LUM-T13-B-26",
+          "grid": [
+            3,
+            0
+          ]
+        },
+        {
+          "id": "LUM-T13-B-00",
+          "grid": [
+            4,
+            0
+          ]
+        },
+        {
+          "id": "LUM-T13-B-00",
+          "grid": [
+            5,
+            0
+          ]
+        },
+        {
+          "id": "LUM-T13-B-00",
+          "grid": [
+            6,
+            0
+          ]
+        },
+        {
+          "id": "LUM-T13-B-17",
+          "grid": [
+            7,
+            0
+          ]
+        },
+        {
+          "id": "LUM-T13-B-00",
+          "grid": [
+            8,
+            0
+          ]
+        },
+        {
+          "id": "LUM-T13-B-00",
+          "grid": [
+            9,
+            0
+          ]
+        },
+        {
+          "id": "LUM-T13-B-00",
+          "grid": [
+            10,
+            0
+          ]
+        },
+        {
+          "id": "LUM-T13-B-10",
+          "grid": [
+            11,
+            0
+          ]
+        },
+        {
+          "id": "LUM-T13-B-02",
+          "grid": [
+            0,
+            1
+          ]
+        },
+        {
+          "id": "LUM-T13-B-03",
+          "grid": [
+            7,
+            1
+          ]
+        },
+        {
+          "id": "LUM-T13-B-03",
+          "grid": [
+            11,
+            1
+          ]
+        },
+        {
+          "id": "LUM-T13-B-02",
+          "grid": [
+            0,
+            2
+          ]
+        },
+        {
+          "id": "LUM-T13-B-03",
+          "grid": [
+            7,
+            2
+          ]
+        },
+        {
+          "id": "LUM-T13-B-03",
+          "grid": [
+            11,
+            2
+          ]
+        },
+        {
+          "id": "LUM-T13-B-02",
+          "grid": [
+            0,
+            3
+          ]
+        },
+        {
+          "id": "LUM-T13-B-27",
+          "grid": [
+            7,
+            3
+          ]
+        },
+        {
+          "id": "LUM-T13-B-31",
+          "grid": [
+            11,
+            3
+          ]
+        },
+        {
+          "id": "LUM-T13-B-02",
+          "grid": [
+            0,
+            4
+          ]
+        },
+        {
+          "id": "LUM-T13-B-03",
+          "grid": [
+            11,
+            4
+          ]
+        },
+        {
+          "id": "LUM-T13-B-02",
+          "grid": [
+            0,
+            5
+          ]
+        },
+        {
+          "id": "LUM-T13-B-29",
+          "grid": [
+            7,
+            5
+          ]
+        },
+        {
+          "id": "LUM-T13-B-03",
+          "grid": [
+            11,
+            5
+          ]
+        },
+        {
+          "id": "LUM-T13-B-02",
+          "grid": [
+            0,
+            6
+          ]
+        },
+        {
+          "id": "LUM-T13-B-03",
+          "grid": [
+            7,
+            6
+          ]
+        },
+        {
+          "id": "LUM-T13-B-03",
+          "grid": [
+            11,
+            6
+          ]
+        },
+        {
+          "id": "LUM-T13-B-02",
+          "grid": [
+            0,
+            7
+          ]
+        },
+        {
+          "id": "LUM-T13-B-03",
+          "grid": [
+            7,
+            7
+          ]
+        },
+        {
+          "id": "LUM-T13-B-03",
+          "grid": [
+            11,
+            7
+          ]
+        },
+        {
+          "id": "LUM-T13-B-08",
+          "grid": [
+            0,
+            8
+          ]
+        },
+        {
+          "id": "LUM-T13-B-01",
+          "grid": [
+            1,
+            8
+          ]
+        },
+        {
+          "id": "LUM-T13-B-01",
+          "grid": [
+            2,
+            8
+          ]
+        },
+        {
+          "id": "LUM-T13-B-01",
+          "grid": [
+            3,
+            8
+          ]
+        },
+        {
+          "id": "LUM-T13-B-01",
+          "grid": [
+            4,
+            8
+          ]
+        },
+        {
+          "id": "LUM-T13-B-01",
+          "grid": [
+            5,
+            8
+          ]
+        },
+        {
+          "id": "LUM-T13-B-01",
+          "grid": [
+            6,
+            8
+          ]
+        },
+        {
+          "id": "LUM-T13-B-19",
+          "grid": [
+            7,
+            8
+          ]
+        },
+        {
+          "id": "LUM-T13-B-30",
+          "grid": [
+            8,
+            8
+          ]
+        },
+        {
+          "id": "LUM-T13-B-28",
+          "grid": [
+            10,
+            8
+          ]
+        },
+        {
+          "id": "LUM-T13-B-11",
+          "grid": [
+            11,
+            8
+          ]
+        },
+        {
+          "id": "LUM-T13-C-09",
+          "grid": [
+            7,
+            4
+          ],
+          "sprite_top_left": [
+            224,
+            96
+          ]
+        },
+        {
+          "id": "LUM-T13-C-10",
+          "grid": [
+            9,
+            8
+          ],
+          "sprite_top_left": [
+            288,
+            224
+          ]
+        }
+      ],
+      "sprites": [
+        {
+          "id": "LUM-T13-E-12",
+          "position": [
+            22,
+            26
+          ],
+          "layer": "world",
+          "sort": 77
+        },
+        {
+          "id": "LUM-T13-E-08",
+          "position": [
+            100,
+            22
+          ],
+          "layer": "world",
+          "sort": 76
+        },
+        {
+          "id": "LUM-T13-E-13",
+          "position": [
+            100,
+            2
+          ],
+          "layer": "wall",
+          "sort": 45
+        },
+        {
+          "id": "LUM-T13-E-09",
+          "position": [
+            159,
+            24
+          ],
+          "layer": "world",
+          "sort": 77
+        },
+        {
+          "id": "LUM-T13-E-11",
+          "position": [
+            24,
+            139
+          ],
+          "layer": "world",
+          "sort": 193
+        },
+        {
+          "id": "LUM-T13-E-10",
+          "position": [
+            25,
+            122
+          ],
+          "layer": "wall",
+          "sort": 172
+        },
+        {
+          "id": "LUM-T13-E-14",
+          "position": [
+            151,
+            137
+          ],
+          "layer": "wall",
+          "sort": 190
+        },
+        {
+          "id": "LUM-T13-F-22",
+          "position": [
+            110,
+            172
+          ],
+          "layer": "world",
+          "sort": 199
+        },
+        {
+          "id": "LUM-T13-G-03",
+          "position": [
+            86,
+            5
+          ],
+          "layer": "wall",
+          "sort": 28
+        },
+        {
+          "id": "LUM-T13-G-04",
+          "position": [
+            84,
+            82
+          ],
+          "layer": "ceiling",
+          "sort": 98
+        },
+        {
+          "id": "LUM-T13-G-00",
+          "position": [
+            244,
+            99
+          ],
+          "layer": "wall",
+          "sort": 123
+        },
+        {
+          "id": "LUM-T13-G-03",
+          "position": [
+            286,
+            4
+          ],
+          "layer": "wall",
+          "sort": 27
+        },
+        {
+          "id": "LUM-T13-G-06",
+          "position": [
+            284,
+            188
+          ],
+          "layer": "wall",
+          "sort": 210
+        },
+        {
+          "id": "LUM-T13-F-08",
+          "position": [
+            278,
+            224
+          ],
+          "layer": "world",
+          "sort": 249
+        },
+        {
+          "id": "LUM-T13-F-06",
+          "position": [
+            282,
+            75
+          ],
+          "layer": "world",
+          "sort": 103
+        },
+        {
+          "id": "LUM-T13-F-09",
+          "position": [
+            141,
+            189
+          ],
+          "layer": "surface",
+          "sort": 214
+        }
+      ],
+      "offline": true,
+      "native": "previews/demonstrations/04_banheiro_corredor_native.png",
+      "illumination": "analytical local light from T13 masks and metadata; no game engine; ceiling fixtures shown as light only in roof-cutaway"
+    },
+    {
+      "name": "05_residencia_completa",
+      "size_px": [
+        672,
+        480
+      ],
+      "grid": [
+        21,
+        15
+      ],
+      "default_floor": "LUM-T13-A-03",
+      "floor_regions": [
+        {
+          "grid_rect_inclusive": [
+            0,
+            0,
+            8,
+            7
+          ],
+          "floor_id": "LUM-T13-A-00",
+          "variants": [
+            1
+          ]
+        },
+        {
+          "grid_rect_inclusive": [
+            2,
+            2,
+            6,
+            5
+          ],
+          "floor_id": "LUM-T13-A-12",
+          "variants": null
+        },
+        {
+          "grid_rect_inclusive": [
+            0,
+            8,
+            8,
+            14
+          ],
+          "floor_id": "LUM-T13-A-02",
+          "variants": null
+        },
+        {
+          "grid_rect_inclusive": [
+            2,
+            9,
+            5,
+            12
+          ],
+          "floor_id": "LUM-T13-A-13",
+          "variants": null
+        },
+        {
+          "grid_rect_inclusive": [
+            9,
+            0,
+            11,
+            14
+          ],
+          "floor_id": "LUM-T13-A-03",
+          "variants": null
+        },
+        {
+          "grid_rect_inclusive": [
+            12,
+            0,
+            20,
+            7
+          ],
+          "floor_id": "LUM-T13-A-09",
+          "variants": null
+        },
+        {
+          "grid_rect_inclusive": [
+            12,
+            8,
+            16,
+            14
+          ],
+          "floor_id": "LUM-T13-A-08",
+          "variants": null
+        },
+        {
+          "grid_rect_inclusive": [
+            17,
+            8,
+            20,
+            14
+          ],
+          "floor_id": "LUM-T13-A-14",
+          "variants": null
+        }
+      ],
+      "walls_and_doors": [
+        {
+          "id": "LUM-T13-B-09",
+          "grid": [
+            0,
+            0
+          ]
+        },
+        {
+          "id": "LUM-T13-B-00",
+          "grid": [
+            1,
+            0
+          ]
+        },
+        {
+          "id": "LUM-T13-B-00",
+          "grid": [
+            2,
+            0
+          ]
+        },
+        {
+          "id": "LUM-T13-B-00",
+          "grid": [
+            3,
+            0
+          ]
+        },
+        {
+          "id": "LUM-T13-B-00",
+          "grid": [
+            4,
+            0
+          ]
+        },
+        {
+          "id": "LUM-T13-B-00",
+          "grid": [
+            5,
+            0
+          ]
+        },
+        {
+          "id": "LUM-T13-B-00",
+          "grid": [
+            6,
+            0
+          ]
+        },
+        {
+          "id": "LUM-T13-B-00",
+          "grid": [
+            7,
+            0
+          ]
+        },
+        {
+          "id": "LUM-T13-B-17",
+          "grid": [
+            8,
+            0
+          ]
+        },
+        {
+          "id": "LUM-T13-B-00",
+          "grid": [
+            9,
+            0
+          ]
+        },
+        {
+          "id": "LUM-T13-B-00",
+          "grid": [
+            10,
+            0
+          ]
+        },
+        {
+          "id": "LUM-T13-B-00",
+          "grid": [
+            11,
+            0
+          ]
+        },
+        {
+          "id": "LUM-T13-B-17",
+          "grid": [
+            12,
+            0
+          ]
+        },
+        {
+          "id": "LUM-T13-B-00",
+          "grid": [
+            13,
+            0
+          ]
+        },
+        {
+          "id": "LUM-T13-B-00",
+          "grid": [
+            14,
+            0
+          ]
+        },
+        {
+          "id": "LUM-T13-B-00",
+          "grid": [
+            15,
+            0
+          ]
+        },
+        {
+          "id": "LUM-T13-B-00",
+          "grid": [
+            16,
+            0
+          ]
+        },
+        {
+          "id": "LUM-T13-B-00",
+          "grid": [
+            17,
+            0
+          ]
+        },
+        {
+          "id": "LUM-T13-B-00",
+          "grid": [
+            18,
+            0
+          ]
+        },
+        {
+          "id": "LUM-T13-B-00",
+          "grid": [
+            19,
+            0
+          ]
+        },
+        {
+          "id": "LUM-T13-B-10",
+          "grid": [
+            20,
+            0
+          ]
+        },
+        {
+          "id": "LUM-T13-B-02",
+          "grid": [
+            0,
+            1
+          ]
+        },
+        {
+          "id": "LUM-T13-B-02",
+          "grid": [
+            8,
+            1
+          ]
+        },
+        {
+          "id": "LUM-T13-B-03",
+          "grid": [
+            12,
+            1
+          ]
+        },
+        {
+          "id": "LUM-T13-B-03",
+          "grid": [
+            20,
+            1
+          ]
+        },
+        {
+          "id": "LUM-T13-B-02",
+          "grid": [
+            0,
+            2
+          ]
+        },
+        {
+          "id": "LUM-T13-B-02",
+          "grid": [
+            8,
+            2
+          ]
+        },
+        {
+          "id": "LUM-T13-B-03",
+          "grid": [
+            12,
+            2
+          ]
+        },
+        {
+          "id": "LUM-T13-B-03",
+          "grid": [
+            20,
+            2
+          ]
+        },
+        {
+          "id": "LUM-T13-B-02",
+          "grid": [
+            0,
+            3
+          ]
+        },
+        {
+          "id": "LUM-T13-B-27",
+          "grid": [
+            8,
+            3
+          ]
+        },
+        {
+          "id": "LUM-T13-B-27",
+          "grid": [
+            12,
+            3
+          ]
+        },
+        {
+          "id": "LUM-T13-B-03",
+          "grid": [
+            20,
+            3
+          ]
+        },
+        {
+          "id": "LUM-T13-B-02",
+          "grid": [
+            0,
+            4
+          ]
+        },
+        {
+          "id": "LUM-T13-B-03",
+          "grid": [
+            20,
+            4
+          ]
+        },
+        {
+          "id": "LUM-T13-B-02",
+          "grid": [
+            0,
+            5
+          ]
+        },
+        {
+          "id": "LUM-T13-B-29",
+          "grid": [
+            8,
+            5
+          ]
+        },
+        {
+          "id": "LUM-T13-B-29",
+          "grid": [
+            12,
+            5
+          ]
+        },
+        {
+          "id": "LUM-T13-B-03",
+          "grid": [
+            20,
+            5
+          ]
+        },
+        {
+          "id": "LUM-T13-B-02",
+          "grid": [
+            0,
+            6
+          ]
+        },
+        {
+          "id": "LUM-T13-B-02",
+          "grid": [
+            8,
+            6
+          ]
+        },
+        {
+          "id": "LUM-T13-B-03",
+          "grid": [
+            12,
+            6
+          ]
+        },
+        {
+          "id": "LUM-T13-B-03",
+          "grid": [
+            20,
+            6
+          ]
+        },
+        {
+          "id": "LUM-T13-B-16",
+          "grid": [
+            0,
+            7
+          ]
+        },
+        {
+          "id": "LUM-T13-B-00",
+          "grid": [
+            1,
+            7
+          ]
+        },
+        {
+          "id": "LUM-T13-B-00",
+          "grid": [
+            2,
+            7
+          ]
+        },
+        {
+          "id": "LUM-T13-B-00",
+          "grid": [
+            3,
+            7
+          ]
+        },
+        {
+          "id": "LUM-T13-B-00",
+          "grid": [
+            4,
+            7
+          ]
+        },
+        {
+          "id": "LUM-T13-B-00",
+          "grid": [
+            5,
+            7
+          ]
+        },
+        {
+          "id": "LUM-T13-B-00",
+          "grid": [
+            6,
+            7
+          ]
+        },
+        {
+          "id": "LUM-T13-B-00",
+          "grid": [
+            7,
+            7
+          ]
+        },
+        {
+          "id": "LUM-T13-B-18",
+          "grid": [
+            8,
+            7
+          ]
+        },
+        {
+          "id": "LUM-T13-B-16",
+          "grid": [
+            12,
+            7
+          ]
+        },
+        {
+          "id": "LUM-T13-B-00",
+          "grid": [
+            13,
+            7
+          ]
+        },
+        {
+          "id": "LUM-T13-B-00",
+          "grid": [
+            14,
+            7
+          ]
+        },
+        {
+          "id": "LUM-T13-B-00",
+          "grid": [
+            15,
+            7
+          ]
+        },
+        {
+          "id": "LUM-T13-B-17",
+          "grid": [
+            16,
+            7
+          ]
+        },
+        {
+          "id": "LUM-T13-B-30",
+          "grid": [
+            17,
+            7
+          ]
+        },
+        {
+          "id": "LUM-T13-B-28",
+          "grid": [
+            19,
+            7
+          ]
+        },
+        {
+          "id": "LUM-T13-B-18",
+          "grid": [
+            20,
+            7
+          ]
+        },
+        {
+          "id": "LUM-T13-B-02",
+          "grid": [
+            0,
+            8
+          ]
+        },
+        {
+          "id": "LUM-T13-B-02",
+          "grid": [
+            8,
+            8
+          ]
+        },
+        {
+          "id": "LUM-T13-B-03",
+          "grid": [
+            12,
+            8
+          ]
+        },
+        {
+          "id": "LUM-T13-B-03",
+          "grid": [
+            16,
+            8
+          ]
+        },
+        {
+          "id": "LUM-T13-B-03",
+          "grid": [
+            20,
+            8
+          ]
+        },
+        {
+          "id": "LUM-T13-B-02",
+          "grid": [
+            0,
+            9
+          ]
+        },
+        {
+          "id": "LUM-T13-B-27",
+          "grid": [
+            8,
+            9
+          ]
+        },
+        {
+          "id": "LUM-T13-B-27",
+          "grid": [
+            12,
+            9
+          ]
+        },
+        {
+          "id": "LUM-T13-B-03",
+          "grid": [
+            16,
+            9
+          ]
+        },
+        {
+          "id": "LUM-T13-B-03",
+          "grid": [
+            20,
+            9
+          ]
+        },
+        {
+          "id": "LUM-T13-B-02",
+          "grid": [
+            0,
+            10
+          ]
+        },
+        {
+          "id": "LUM-T13-B-03",
+          "grid": [
+            16,
+            10
+          ]
+        },
+        {
+          "id": "LUM-T13-B-03",
+          "grid": [
+            20,
+            10
+          ]
+        },
+        {
+          "id": "LUM-T13-B-02",
+          "grid": [
+            0,
+            11
+          ]
+        },
+        {
+          "id": "LUM-T13-B-29",
+          "grid": [
+            8,
+            11
+          ]
+        },
+        {
+          "id": "LUM-T13-B-29",
+          "grid": [
+            12,
+            11
+          ]
+        },
+        {
+          "id": "LUM-T13-B-03",
+          "grid": [
+            16,
+            11
+          ]
+        },
+        {
+          "id": "LUM-T13-B-03",
+          "grid": [
+            20,
+            11
+          ]
+        },
+        {
+          "id": "LUM-T13-B-02",
+          "grid": [
+            0,
+            12
+          ]
+        },
+        {
+          "id": "LUM-T13-B-02",
+          "grid": [
+            8,
+            12
+          ]
+        },
+        {
+          "id": "LUM-T13-B-03",
+          "grid": [
+            12,
+            12
+          ]
+        },
+        {
+          "id": "LUM-T13-B-03",
+          "grid": [
+            16,
+            12
+          ]
+        },
+        {
+          "id": "LUM-T13-B-03",
+          "grid": [
+            20,
+            12
+          ]
+        },
+        {
+          "id": "LUM-T13-B-02",
+          "grid": [
+            0,
+            13
+          ]
+        },
+        {
+          "id": "LUM-T13-B-02",
+          "grid": [
+            8,
+            13
+          ]
+        },
+        {
+          "id": "LUM-T13-B-03",
+          "grid": [
+            12,
+            13
+          ]
+        },
+        {
+          "id": "LUM-T13-B-03",
+          "grid": [
+            16,
+            13
+          ]
+        },
+        {
+          "id": "LUM-T13-B-03",
+          "grid": [
+            20,
+            13
+          ]
+        },
+        {
+          "id": "LUM-T13-B-08",
+          "grid": [
+            0,
+            14
+          ]
+        },
+        {
+          "id": "LUM-T13-B-01",
+          "grid": [
+            1,
+            14
+          ]
+        },
+        {
+          "id": "LUM-T13-B-01",
+          "grid": [
+            2,
+            14
+          ]
+        },
+        {
+          "id": "LUM-T13-B-01",
+          "grid": [
+            3,
+            14
+          ]
+        },
+        {
+          "id": "LUM-T13-B-01",
+          "grid": [
+            4,
+            14
+          ]
+        },
+        {
+          "id": "LUM-T13-B-01",
+          "grid": [
+            5,
+            14
+          ]
+        },
+        {
+          "id": "LUM-T13-B-01",
+          "grid": [
+            6,
+            14
+          ]
+        },
+        {
+          "id": "LUM-T13-B-01",
+          "grid": [
+            7,
+            14
+          ]
+        },
+        {
+          "id": "LUM-T13-B-19",
+          "grid": [
+            8,
+            14
+          ]
+        },
+        {
+          "id": "LUM-T13-B-30",
+          "grid": [
+            9,
+            14
+          ]
+        },
+        {
+          "id": "LUM-T13-B-28",
+          "grid": [
+            11,
+            14
+          ]
+        },
+        {
+          "id": "LUM-T13-B-19",
+          "grid": [
+            12,
+            14
+          ]
+        },
+        {
+          "id": "LUM-T13-B-01",
+          "grid": [
+            13,
+            14
+          ]
+        },
+        {
+          "id": "LUM-T13-B-01",
+          "grid": [
+            14,
+            14
+          ]
+        },
+        {
+          "id": "LUM-T13-B-01",
+          "grid": [
+            15,
+            14
+          ]
+        },
+        {
+          "id": "LUM-T13-B-19",
+          "grid": [
+            16,
+            14
+          ]
+        },
+        {
+          "id": "LUM-T13-B-01",
+          "grid": [
+            17,
+            14
+          ]
+        },
+        {
+          "id": "LUM-T13-B-01",
+          "grid": [
+            18,
+            14
+          ]
+        },
+        {
+          "id": "LUM-T13-B-01",
+          "grid": [
+            19,
+            14
+          ]
+        },
+        {
+          "id": "LUM-T13-B-11",
+          "grid": [
+            20,
+            14
+          ]
+        },
+        {
+          "id": "LUM-T13-C-11",
+          "grid": [
+            8,
+            4
+          ],
+          "sprite_top_left": [
+            256,
+            96
+          ]
+        },
+        {
+          "id": "LUM-T13-C-09",
+          "grid": [
+            8,
+            10
+          ],
+          "sprite_top_left": [
+            256,
+            288
+          ]
+        },
+        {
+          "id": "LUM-T13-C-09",
+          "grid": [
+            12,
+            4
+          ],
+          "sprite_top_left": [
+            384,
+            96
+          ]
+        },
+        {
+          "id": "LUM-T13-C-11",
+          "grid": [
+            12,
+            10
+          ],
+          "sprite_top_left": [
+            384,
+            288
+          ]
+        },
+        {
+          "id": "LUM-T13-C-08",
+          "grid": [
+            18,
+            7
+          ],
+          "sprite_top_left": [
+            576,
+            192
+          ]
+        },
+        {
+          "id": "LUM-T13-C-10",
+          "grid": [
+            10,
+            14
+          ],
+          "sprite_top_left": [
+            320,
+            416
+          ]
+        }
+      ],
+      "sprites": [
+        {
+          "id": "LUM-T13-D-06",
+          "position": [
+            17,
+            17
+          ],
+          "layer": "world",
+          "sort": 72
+        },
+        {
+          "id": "LUM-T13-D-13",
+          "position": [
+            104,
+            17
+          ],
+          "layer": "world",
+          "sort": 70
+        },
+        {
+          "id": "LUM-T13-D-00",
+          "position": [
+            94,
+            118
+          ],
+          "layer": "world",
+          "sort": 169
+        },
+        {
+          "id": "LUM-T13-D-03",
+          "position": [
+            109,
+            76
+          ],
+          "layer": "world",
+          "sort": 121
+        },
+        {
+          "id": "LUM-T13-D-02",
+          "position": [
+            18,
+            103
+          ],
+          "layer": "world",
+          "sort": 154
+        },
+        {
+          "id": "LUM-T13-F-00",
+          "position": [
+            123,
+            80
+          ],
+          "layer": "surface",
+          "sort": 104
+        },
+        {
+          "id": "LUM-T13-F-03",
+          "position": [
+            141,
+            78
+          ],
+          "layer": "surface",
+          "sort": 103
+        },
+        {
+          "id": "LUM-T13-F-06",
+          "position": [
+            191,
+            44
+          ],
+          "layer": "world",
+          "sort": 72
+        },
+        {
+          "id": "LUM-T13-G-03",
+          "position": [
+            110,
+            4
+          ],
+          "layer": "wall",
+          "sort": 27
+        },
+        {
+          "id": "LUM-T13-G-04",
+          "position": [
+            96,
+            58
+          ],
+          "layer": "ceiling",
+          "sort": 74
+        },
+        {
+          "id": "LUM-T13-G-05",
+          "position": [
+            211,
+            112
+          ],
+          "layer": "surface",
+          "sort": 140
+        },
+        {
+          "id": "LUM-T13-F-20",
+          "position": [
+            113,
+            128
+          ],
+          "layer": "surface",
+          "sort": 152
+        },
+        {
+          "id": "LUM-T13-F-12",
+          "position": [
+            66,
+            4
+          ],
+          "layer": "wall",
+          "sort": 26
+        },
+        {
+          "id": "LUM-T13-F-01",
+          "position": [
+            185,
+            3
+          ],
+          "layer": "wall",
+          "sort": 28
+        },
+        {
+          "id": "LUM-T13-D-15",
+          "position": [
+            184,
+            111
+          ],
+          "layer": "world",
+          "sort": 164
+        },
+        {
+          "id": "LUM-T13-F-02",
+          "position": [
+            201,
+            125
+          ],
+          "layer": "surface",
+          "sort": 150
+        },
+        {
+          "id": "LUM-T13-D-08",
+          "position": [
+            69,
+            257
+          ],
+          "layer": "world",
+          "sort": 316
+        },
+        {
+          "id": "LUM-T13-D-10",
+          "position": [
+            18,
+            263
+          ],
+          "layer": "world",
+          "sort": 311
+        },
+        {
+          "id": "LUM-T13-D-10",
+          "position": [
+            120,
+            263
+          ],
+          "layer": "world",
+          "sort": 311
+        },
+        {
+          "id": "LUM-T13-D-11",
+          "position": [
+            182,
+            239
+          ],
+          "layer": "world",
+          "sort": 296
+        },
+        {
+          "id": "LUM-T13-D-12",
+          "position": [
+            172,
+            338
+          ],
+          "layer": "world",
+          "sort": 391
+        },
+        {
+          "id": "LUM-T13-D-05",
+          "position": [
+            186,
+            388
+          ],
+          "layer": "world",
+          "sort": 436
+        },
+        {
+          "id": "LUM-T13-F-15",
+          "position": [
+            35,
+            272
+          ],
+          "layer": "surface",
+          "sort": 299
+        },
+        {
+          "id": "LUM-T13-F-02",
+          "position": [
+            135,
+            269
+          ],
+          "layer": "surface",
+          "sort": 294
+        },
+        {
+          "id": "LUM-T13-F-17",
+          "position": [
+            188,
+            342
+          ],
+          "layer": "surface",
+          "sort": 366
+        },
+        {
+          "id": "LUM-T13-F-14",
+          "position": [
+            210,
+            342
+          ],
+          "layer": "surface",
+          "sort": 369
+        },
+        {
+          "id": "LUM-T13-F-08",
+          "position": [
+            81,
+            381
+          ],
+          "layer": "world",
+          "sort": 406
+        },
+        {
+          "id": "LUM-T13-G-03",
+          "position": [
+            87,
+            228
+          ],
+          "layer": "wall",
+          "sort": 251
+        },
+        {
+          "id": "LUM-T13-G-04",
+          "position": [
+            104,
+            329
+          ],
+          "layer": "ceiling",
+          "sort": 345
+        },
+        {
+          "id": "LUM-T13-F-10",
+          "position": [
+            25,
+            393
+          ],
+          "layer": "world",
+          "sort": 419
+        },
+        {
+          "id": "LUM-T13-F-09",
+          "position": [
+            91,
+            282
+          ],
+          "layer": "surface",
+          "sort": 307
+        },
+        {
+          "id": "LUM-T13-F-12",
+          "position": [
+            144,
+            228
+          ],
+          "layer": "wall",
+          "sort": 250
+        },
+        {
+          "id": "LUM-T13-E-00",
+          "position": [
+            394,
+            17
+          ],
+          "layer": "world",
+          "sort": 75
+        },
+        {
+          "id": "LUM-T13-E-02",
+          "position": [
+            448,
+            17
+          ],
+          "layer": "world",
+          "sort": 69
+        },
+        {
+          "id": "LUM-T13-E-01",
+          "position": [
+            503,
+            17
+          ],
+          "layer": "world",
+          "sort": 69
+        },
+        {
+          "id": "LUM-T13-E-03",
+          "position": [
+            558,
+            17
+          ],
+          "layer": "world",
+          "sort": 69
+        },
+        {
+          "id": "LUM-T13-E-06",
+          "position": [
+            572,
+            16
+          ],
+          "layer": "surface",
+          "sort": 62
+        },
+        {
+          "id": "LUM-T13-D-04",
+          "position": [
+            490,
+            99
+          ],
+          "layer": "world",
+          "sort": 150
+        },
+        {
+          "id": "LUM-T13-D-05",
+          "position": [
+            444,
+            103
+          ],
+          "layer": "world",
+          "sort": 151
+        },
+        {
+          "id": "LUM-T13-D-05",
+          "position": [
+            542,
+            103
+          ],
+          "layer": "world",
+          "sort": 151
+        },
+        {
+          "id": "LUM-T13-D-05",
+          "position": [
+            492,
+            143
+          ],
+          "layer": "world",
+          "sort": 191
+        },
+        {
+          "id": "LUM-T13-F-04",
+          "position": [
+            510,
+            108
+          ],
+          "layer": "surface",
+          "sort": 133
+        },
+        {
+          "id": "LUM-T13-F-03",
+          "position": [
+            532,
+            109
+          ],
+          "layer": "surface",
+          "sort": 134
+        },
+        {
+          "id": "LUM-T13-F-21",
+          "position": [
+            618,
+            117
+          ],
+          "layer": "world",
+          "sort": 144
+        },
+        {
+          "id": "LUM-T13-G-03",
+          "position": [
+            450,
+            5
+          ],
+          "layer": "wall",
+          "sort": 28
+        },
+        {
+          "id": "LUM-T13-G-03",
+          "position": [
+            555,
+            5
+          ],
+          "layer": "wall",
+          "sort": 28
+        },
+        {
+          "id": "LUM-T13-G-04",
+          "position": [
+            509,
+            65
+          ],
+          "layer": "ceiling",
+          "sort": 81
+        },
+        {
+          "id": "LUM-T13-F-12",
+          "position": [
+            420,
+            4
+          ],
+          "layer": "wall",
+          "sort": 26
+        },
+        {
+          "id": "LUM-T13-F-11",
+          "position": [
+            562,
+            30
+          ],
+          "layer": "surface",
+          "sort": 56
+        },
+        {
+          "id": "LUM-T13-E-08",
+          "position": [
+            392,
+            241
+          ],
+          "layer": "world",
+          "sort": 295
+        },
+        {
+          "id": "LUM-T13-E-13",
+          "position": [
+            392,
+            223
+          ],
+          "layer": "wall",
+          "sort": 266
+        },
+        {
+          "id": "LUM-T13-E-09",
+          "position": [
+            449,
+            240
+          ],
+          "layer": "world",
+          "sort": 293
+        },
+        {
+          "id": "LUM-T13-E-11",
+          "position": [
+            420,
+            343
+          ],
+          "layer": "world",
+          "sort": 397
+        },
+        {
+          "id": "LUM-T13-E-10",
+          "position": [
+            420,
+            326
+          ],
+          "layer": "wall",
+          "sort": 376
+        },
+        {
+          "id": "LUM-T13-G-03",
+          "position": [
+            412,
+            228
+          ],
+          "layer": "wall",
+          "sort": 251
+        },
+        {
+          "id": "LUM-T13-G-04",
+          "position": [
+            421,
+            296
+          ],
+          "layer": "ceiling",
+          "sort": 312
+        },
+        {
+          "id": "LUM-T13-E-07",
+          "position": [
+            527,
+            245
+          ],
+          "layer": "world",
+          "sort": 299
+        },
+        {
+          "id": "LUM-T13-E-15",
+          "position": [
+            584,
+            245
+          ],
+          "layer": "world",
+          "sort": 296
+        },
+        {
+          "id": "LUM-T13-E-14",
+          "position": [
+            585,
+            340
+          ],
+          "layer": "wall",
+          "sort": 393
+        },
+        {
+          "id": "LUM-T13-E-04",
+          "position": [
+            524,
+            338
+          ],
+          "layer": "world",
+          "sort": 391
+        },
+        {
+          "id": "LUM-T13-F-22",
+          "position": [
+            545,
+            406
+          ],
+          "layer": "world",
+          "sort": 433
+        },
+        {
+          "id": "LUM-T13-G-03",
+          "position": [
+            572,
+            228
+          ],
+          "layer": "wall",
+          "sort": 251
+        },
+        {
+          "id": "LUM-T13-G-13",
+          "position": [
+            606,
+            228
+          ],
+          "layer": "wall",
+          "sort": 253
+        },
+        {
+          "id": "LUM-T13-G-03",
+          "position": [
+            305,
+            5
+          ],
+          "layer": "wall",
+          "sort": 28
+        },
+        {
+          "id": "LUM-T13-G-04",
+          "position": [
+            306,
+            80
+          ],
+          "layer": "ceiling",
+          "sort": 96
+        },
+        {
+          "id": "LUM-T13-G-04",
+          "position": [
+            306,
+            210
+          ],
+          "layer": "ceiling",
+          "sort": 226
+        },
+        {
+          "id": "LUM-T13-G-04",
+          "position": [
+            306,
+            353
+          ],
+          "layer": "ceiling",
+          "sort": 369
+        },
+        {
+          "id": "LUM-T13-G-01",
+          "position": [
+            330,
+            5
+          ],
+          "layer": "wall",
+          "sort": 31
+        },
+        {
+          "id": "LUM-T13-F-07",
+          "position": [
+            281,
+            397
+          ],
+          "layer": "world",
+          "sort": 424
+        },
+        {
+          "id": "LUM-T13-F-08",
+          "position": [
+            338,
+            402
+          ],
+          "layer": "world",
+          "sort": 427
+        },
+        {
+          "id": "LUM-T13-G-00",
+          "position": [
+            343,
+            411
+          ],
+          "layer": "wall",
+          "sort": 435
+        },
+        {
+          "id": "LUM-T13-G-13",
+          "position": [
+            361,
+            338
+          ],
+          "layer": "wall",
+          "sort": 363
+        }
+      ],
+      "offline": true,
+      "native": "previews/demonstrations/05_residencia_completa_native.png",
+      "illumination": "analytical local light from T13 masks and metadata; no game engine; ceiling fixtures shown as light only in roof-cutaway",
+      "partial_power_off_regions_xyxy": [
+        [
+          16,
+          15,
+          272,
+          240
+        ],
+        [
+          384,
+          224,
+          672,
+          464
+        ],
+        [
+          256,
+          0,
+          384,
+          224
+        ]
+      ],
+      "partially_off": "same geometry; selected light source pixels suppressed or explicit off variant"
+    }
+  ],
+  "wall_test": {
+    "name": "teste_rede_paredes",
+    "size_px": [
+      448,
+      352
+    ],
+    "grid": [
+      14,
+      11
+    ],
+    "default_floor": "LUM-T13-A-04",
+    "floor_regions": [],
+    "walls_and_doors": [
+      {
+        "id": "LUM-T13-B-09",
+        "grid": [
+          0,
+          0
+        ]
+      },
+      {
+        "id": "LUM-T13-B-23",
+        "grid": [
+          1,
+          0
+        ]
+      },
+      {
+        "id": "LUM-T13-B-00",
+        "grid": [
+          2,
+          0
+        ]
+      },
+      {
+        "id": "LUM-T13-B-00",
+        "grid": [
+          3,
+          0
+        ]
+      },
+      {
+        "id": "LUM-T13-B-17",
+        "grid": [
+          4,
+          0
+        ]
+      },
+      {
+        "id": "LUM-T13-B-00",
+        "grid": [
+          5,
+          0
+        ]
+      },
+      {
+        "id": "LUM-T13-B-26",
+        "grid": [
+          6,
+          0
+        ]
+      },
+      {
+        "id": "LUM-T13-B-00",
+        "grid": [
+          7,
+          0
+        ]
+      },
+      {
+        "id": "LUM-T13-B-00",
+        "grid": [
+          8,
+          0
+        ]
+      },
+      {
+        "id": "LUM-T13-B-17",
+        "grid": [
+          9,
+          0
+        ]
+      },
+      {
+        "id": "LUM-T13-B-00",
+        "grid": [
+          10,
+          0
+        ]
+      },
+      {
+        "id": "LUM-T13-B-00",
+        "grid": [
+          11,
+          0
+        ]
+      },
+      {
+        "id": "LUM-T13-B-00",
+        "grid": [
+          12,
+          0
+        ]
+      },
+      {
+        "id": "LUM-T13-B-10",
+        "grid": [
+          13,
+          0
+        ]
+      },
+      {
+        "id": "LUM-T13-B-02",
+        "grid": [
+          0,
+          1
+        ]
+      },
+      {
+        "id": "LUM-T13-B-27",
+        "grid": [
+          4,
+          1
+        ]
+      },
+      {
+        "id": "LUM-T13-B-27",
+        "grid": [
+          9,
+          1
+        ]
+      },
+      {
+        "id": "LUM-T13-B-03",
+        "grid": [
+          13,
+          1
+        ]
+      },
+      {
+        "id": "LUM-T13-B-02",
+        "grid": [
+          0,
+          2
+        ]
+      },
+      {
+        "id": "LUM-T13-B-03",
+        "grid": [
+          13,
+          2
+        ]
+      },
+      {
+        "id": "LUM-T13-B-02",
+        "grid": [
+          0,
+          3
+        ]
+      },
+      {
+        "id": "LUM-T13-B-29",
+        "grid": [
+          4,
+          3
+        ]
+      },
+      {
+        "id": "LUM-T13-B-29",
+        "grid": [
+          9,
+          3
+        ]
+      },
+      {
+        "id": "LUM-T13-B-31",
+        "grid": [
+          13,
+          3
+        ]
+      },
+      {
+        "id": "LUM-T13-B-02",
+        "grid": [
+          0,
+          4
+        ]
+      },
+      {
+        "id": "LUM-T13-B-02",
+        "grid": [
+          4,
+          4
+        ]
+      },
+      {
+        "id": "LUM-T13-B-03",
+        "grid": [
+          9,
+          4
+        ]
+      },
+      {
+        "id": "LUM-T13-B-03",
+        "grid": [
+          13,
+          4
+        ]
+      },
+      {
+        "id": "LUM-T13-B-16",
+        "grid": [
+          0,
+          5
+        ]
+      },
+      {
+        "id": "LUM-T13-B-00",
+        "grid": [
+          1,
+          5
+        ]
+      },
+      {
+        "id": "LUM-T13-B-00",
+        "grid": [
+          2,
+          5
+        ]
+      },
+      {
+        "id": "LUM-T13-B-00",
+        "grid": [
+          3,
+          5
+        ]
+      },
+      {
+        "id": "LUM-T13-B-20",
+        "grid": [
+          4,
+          5
+        ]
+      },
+      {
+        "id": "LUM-T13-B-00",
+        "grid": [
+          5,
+          5
+        ]
+      },
+      {
+        "id": "LUM-T13-B-00",
+        "grid": [
+          6,
+          5
+        ]
+      },
+      {
+        "id": "LUM-T13-B-21",
+        "grid": [
+          7,
+          5
+        ]
+      },
+      {
+        "id": "LUM-T13-B-00",
+        "grid": [
+          8,
+          5
+        ]
+      },
+      {
+        "id": "LUM-T13-B-20",
+        "grid": [
+          9,
+          5
+        ]
+      },
+      {
+        "id": "LUM-T13-B-00",
+        "grid": [
+          10,
+          5
+        ]
+      },
+      {
+        "id": "LUM-T13-B-00",
+        "grid": [
+          11,
+          5
+        ]
+      },
+      {
+        "id": "LUM-T13-B-00",
+        "grid": [
+          12,
+          5
+        ]
+      },
+      {
+        "id": "LUM-T13-B-18",
+        "grid": [
+          13,
+          5
+        ]
+      },
+      {
+        "id": "LUM-T13-B-02",
+        "grid": [
+          0,
+          6
+        ]
+      },
+      {
+        "id": "LUM-T13-B-02",
+        "grid": [
+          4,
+          6
+        ]
+      },
+      {
+        "id": "LUM-T13-B-03",
+        "grid": [
+          9,
+          6
+        ]
+      },
+      {
+        "id": "LUM-T13-B-03",
+        "grid": [
+          13,
+          6
+        ]
+      },
+      {
+        "id": "LUM-T13-B-16",
+        "grid": [
+          0,
+          7
+        ]
+      },
+      {
+        "id": "LUM-T13-B-00",
+        "grid": [
+          1,
+          7
+        ]
+      },
+      {
+        "id": "LUM-T13-B-06",
+        "grid": [
+          2,
+          7
+        ]
+      },
+      {
+        "id": "LUM-T13-B-27",
+        "grid": [
+          4,
+          7
+        ]
+      },
+      {
+        "id": "LUM-T13-B-27",
+        "grid": [
+          9,
+          7
+        ]
+      },
+      {
+        "id": "LUM-T13-B-03",
+        "grid": [
+          13,
+          7
+        ]
+      },
+      {
+        "id": "LUM-T13-B-02",
+        "grid": [
+          0,
+          8
+        ]
+      },
+      {
+        "id": "LUM-T13-B-02",
+        "grid": [
+          2,
+          8
+        ]
+      },
+      {
+        "id": "LUM-T13-B-03",
+        "grid": [
+          13,
+          8
+        ]
+      },
+      {
+        "id": "LUM-T13-B-02",
+        "grid": [
+          0,
+          9
+        ]
+      },
+      {
+        "id": "LUM-T13-B-02",
+        "grid": [
+          2,
+          9
+        ]
+      },
+      {
+        "id": "LUM-T13-B-29",
+        "grid": [
+          4,
+          9
+        ]
+      },
+      {
+        "id": "LUM-T13-B-29",
+        "grid": [
+          9,
+          9
+        ]
+      },
+      {
+        "id": "LUM-T13-B-03",
+        "grid": [
+          13,
+          9
+        ]
+      },
+      {
+        "id": "LUM-T13-B-08",
+        "grid": [
+          0,
+          10
+        ]
+      },
+      {
+        "id": "LUM-T13-B-01",
+        "grid": [
+          1,
+          10
+        ]
+      },
+      {
+        "id": "LUM-T13-B-19",
+        "grid": [
+          2,
+          10
+        ]
+      },
+      {
+        "id": "LUM-T13-B-01",
+        "grid": [
+          3,
+          10
+        ]
+      },
+      {
+        "id": "LUM-T13-B-19",
+        "grid": [
+          4,
+          10
+        ]
+      },
+      {
+        "id": "LUM-T13-B-30",
+        "grid": [
+          5,
+          10
+        ]
+      },
+      {
+        "id": "LUM-T13-B-28",
+        "grid": [
+          7,
+          10
+        ]
+      },
+      {
+        "id": "LUM-T13-B-01",
+        "grid": [
+          8,
+          10
+        ]
+      },
+      {
+        "id": "LUM-T13-B-19",
+        "grid": [
+          9,
+          10
+        ]
+      },
+      {
+        "id": "LUM-T13-B-01",
+        "grid": [
+          10,
+          10
+        ]
+      },
+      {
+        "id": "LUM-T13-B-01",
+        "grid": [
+          11,
+          10
+        ]
+      },
+      {
+        "id": "LUM-T13-B-01",
+        "grid": [
+          12,
+          10
+        ]
+      },
+      {
+        "id": "LUM-T13-B-11",
+        "grid": [
+          13,
+          10
+        ]
+      },
+      {
+        "id": "LUM-T13-C-09",
+        "grid": [
+          4,
+          2
+        ],
+        "sprite_top_left": [
+          128,
+          32
+        ]
+      },
+      {
+        "id": "LUM-T13-C-07",
+        "grid": [
+          9,
+          2
+        ],
+        "sprite_top_left": [
+          288,
+          32
+        ]
+      },
+      {
+        "id": "LUM-T13-C-01",
+        "grid": [
+          4,
+          8
+        ],
+        "sprite_top_left": [
+          128,
+          224
+        ]
+      },
+      {
+        "id": "LUM-T13-C-11",
+        "grid": [
+          9,
+          8
+        ],
+        "sprite_top_left": [
+          288,
+          224
+        ]
+      },
+      {
+        "id": "LUM-T13-C-10",
+        "grid": [
+          6,
+          10
+        ],
+        "sprite_top_left": [
+          192,
+          288
+        ]
+      }
+    ],
+    "sprites": [],
+    "offline": true
+  }
+}

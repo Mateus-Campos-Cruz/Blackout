@@ -1,0 +1,833 @@
+{
+  "schema_version": 1,
+  "package": "LUM-PRO-C01",
+  "version": "1.0",
+  "unit": "pixel",
+  "rect_format": "xywh; bbox xyxy exclusive",
+  "native_grid": [
+    32,
+    32
+  ],
+  "approved": false,
+  "atlases": [
+    {
+      "file": "atlas/lumen_alien_device_pro_c01.png",
+      "size": [
+        96,
+        64
+      ],
+      "cell": [
+        32,
+        32
+      ],
+      "columns": 3,
+      "rows": 2,
+      "margin": 0,
+      "spacing": 0
+    },
+    {
+      "file": "atlas/lumen_alien_device_activation_pro_c01.png",
+      "size": [
+        256,
+        32
+      ],
+      "cell": [
+        32,
+        32
+      ],
+      "columns": 8,
+      "rows": 1,
+      "margin": 0,
+      "spacing": 0
+    }
+  ],
+  "assets": [
+    {
+      "id": "PRO-C01-DEVICE-00",
+      "file": "sprites/lumen_alien_device_00_inativo.png",
+      "size": [
+        32,
+        32
+      ],
+      "visual_alpha_bbox_xyxy": [
+        3,
+        3,
+        29,
+        29
+      ],
+      "category": "world_prop",
+      "anchor_xy": [
+        16,
+        27
+      ],
+      "atlas": "atlas/lumen_alien_device_pro_c01.png",
+      "local_index": 0,
+      "region_xywh": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "state": "inativo",
+      "grid": [
+        32,
+        32
+      ],
+      "power_dependency": "desconhecida; estado apenas visual"
+    },
+    {
+      "id": "PRO-C01-DEVICE-01",
+      "file": "sprites/lumen_alien_device_01_recem_impactado.png",
+      "size": [
+        32,
+        32
+      ],
+      "visual_alpha_bbox_xyxy": [
+        3,
+        3,
+        29,
+        29
+      ],
+      "category": "world_prop",
+      "anchor_xy": [
+        16,
+        27
+      ],
+      "atlas": "atlas/lumen_alien_device_pro_c01.png",
+      "local_index": 1,
+      "region_xywh": [
+        32,
+        0,
+        32,
+        32
+      ],
+      "state": "recem_impactado",
+      "grid": [
+        32,
+        32
+      ],
+      "power_dependency": "desconhecida; estado apenas visual"
+    },
+    {
+      "id": "PRO-C01-DEVICE-02",
+      "file": "sprites/lumen_alien_device_02_carregando.png",
+      "size": [
+        32,
+        32
+      ],
+      "visual_alpha_bbox_xyxy": [
+        3,
+        3,
+        29,
+        29
+      ],
+      "category": "world_prop",
+      "anchor_xy": [
+        16,
+        27
+      ],
+      "atlas": "atlas/lumen_alien_device_pro_c01.png",
+      "local_index": 2,
+      "region_xywh": [
+        64,
+        0,
+        32,
+        32
+      ],
+      "state": "carregando",
+      "grid": [
+        32,
+        32
+      ],
+      "power_dependency": "desconhecida; estado apenas visual"
+    },
+    {
+      "id": "PRO-C01-DEVICE-03",
+      "file": "sprites/lumen_alien_device_03_emissao_pem.png",
+      "size": [
+        32,
+        32
+      ],
+      "visual_alpha_bbox_xyxy": [
+        3,
+        3,
+        29,
+        29
+      ],
+      "category": "world_prop",
+      "anchor_xy": [
+        16,
+        27
+      ],
+      "atlas": "atlas/lumen_alien_device_pro_c01.png",
+      "local_index": 3,
+      "region_xywh": [
+        0,
+        32,
+        32,
+        32
+      ],
+      "state": "emissao_pem",
+      "grid": [
+        32,
+        32
+      ],
+      "power_dependency": "desconhecida; estado apenas visual"
+    },
+    {
+      "id": "PRO-C01-DEVICE-04",
+      "file": "sprites/lumen_alien_device_04_pos_pulso.png",
+      "size": [
+        32,
+        32
+      ],
+      "visual_alpha_bbox_xyxy": [
+        3,
+        3,
+        29,
+        29
+      ],
+      "category": "world_prop",
+      "anchor_xy": [
+        16,
+        27
+      ],
+      "atlas": "atlas/lumen_alien_device_pro_c01.png",
+      "local_index": 4,
+      "region_xywh": [
+        32,
+        32,
+        32,
+        32
+      ],
+      "state": "pos_pulso",
+      "grid": [
+        32,
+        32
+      ],
+      "power_dependency": "desconhecida; estado apenas visual"
+    },
+    {
+      "id": "PRO-C01-DEVICE-05",
+      "file": "sprites/lumen_alien_device_05_coleta.png",
+      "size": [
+        32,
+        32
+      ],
+      "visual_alpha_bbox_xyxy": [
+        3,
+        3,
+        29,
+        29
+      ],
+      "category": "world_prop",
+      "anchor_xy": [
+        16,
+        27
+      ],
+      "atlas": "atlas/lumen_alien_device_pro_c01.png",
+      "local_index": 5,
+      "region_xywh": [
+        64,
+        32,
+        32,
+        32
+      ],
+      "state": "coleta",
+      "grid": [
+        32,
+        32
+      ],
+      "power_dependency": "desconhecida; estado apenas visual"
+    },
+    {
+      "id": "PRO-C01-ACT-00",
+      "file": "frames/lumen_alien_device_activation_00.png",
+      "size": [
+        32,
+        32
+      ],
+      "visual_alpha_bbox_xyxy": [
+        3,
+        3,
+        29,
+        29
+      ],
+      "category": "world_prop",
+      "anchor_xy": [
+        16,
+        27
+      ],
+      "atlas": "atlas/lumen_alien_device_activation_pro_c01.png",
+      "local_index": 0,
+      "region_xywh": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "state": "activation_00",
+      "grid": [
+        32,
+        32
+      ],
+      "power_dependency": "desconhecida; estado apenas visual"
+    },
+    {
+      "id": "PRO-C01-ACT-01",
+      "file": "frames/lumen_alien_device_activation_01.png",
+      "size": [
+        32,
+        32
+      ],
+      "visual_alpha_bbox_xyxy": [
+        3,
+        3,
+        29,
+        29
+      ],
+      "category": "world_prop",
+      "anchor_xy": [
+        16,
+        27
+      ],
+      "atlas": "atlas/lumen_alien_device_activation_pro_c01.png",
+      "local_index": 1,
+      "region_xywh": [
+        32,
+        0,
+        32,
+        32
+      ],
+      "state": "activation_01",
+      "grid": [
+        32,
+        32
+      ],
+      "power_dependency": "desconhecida; estado apenas visual"
+    },
+    {
+      "id": "PRO-C01-ACT-02",
+      "file": "frames/lumen_alien_device_activation_02.png",
+      "size": [
+        32,
+        32
+      ],
+      "visual_alpha_bbox_xyxy": [
+        3,
+        3,
+        29,
+        29
+      ],
+      "category": "world_prop",
+      "anchor_xy": [
+        16,
+        27
+      ],
+      "atlas": "atlas/lumen_alien_device_activation_pro_c01.png",
+      "local_index": 2,
+      "region_xywh": [
+        64,
+        0,
+        32,
+        32
+      ],
+      "state": "activation_02",
+      "grid": [
+        32,
+        32
+      ],
+      "power_dependency": "desconhecida; estado apenas visual"
+    },
+    {
+      "id": "PRO-C01-ACT-03",
+      "file": "frames/lumen_alien_device_activation_03.png",
+      "size": [
+        32,
+        32
+      ],
+      "visual_alpha_bbox_xyxy": [
+        3,
+        3,
+        29,
+        29
+      ],
+      "category": "world_prop",
+      "anchor_xy": [
+        16,
+        27
+      ],
+      "atlas": "atlas/lumen_alien_device_activation_pro_c01.png",
+      "local_index": 3,
+      "region_xywh": [
+        96,
+        0,
+        32,
+        32
+      ],
+      "state": "activation_03",
+      "grid": [
+        32,
+        32
+      ],
+      "power_dependency": "desconhecida; estado apenas visual"
+    },
+    {
+      "id": "PRO-C01-ACT-04",
+      "file": "frames/lumen_alien_device_activation_04.png",
+      "size": [
+        32,
+        32
+      ],
+      "visual_alpha_bbox_xyxy": [
+        3,
+        3,
+        29,
+        29
+      ],
+      "category": "world_prop",
+      "anchor_xy": [
+        16,
+        27
+      ],
+      "atlas": "atlas/lumen_alien_device_activation_pro_c01.png",
+      "local_index": 4,
+      "region_xywh": [
+        128,
+        0,
+        32,
+        32
+      ],
+      "state": "activation_04",
+      "grid": [
+        32,
+        32
+      ],
+      "power_dependency": "desconhecida; estado apenas visual"
+    },
+    {
+      "id": "PRO-C01-ACT-05",
+      "file": "frames/lumen_alien_device_activation_05.png",
+      "size": [
+        32,
+        32
+      ],
+      "visual_alpha_bbox_xyxy": [
+        3,
+        3,
+        29,
+        29
+      ],
+      "category": "world_prop",
+      "anchor_xy": [
+        16,
+        27
+      ],
+      "atlas": "atlas/lumen_alien_device_activation_pro_c01.png",
+      "local_index": 5,
+      "region_xywh": [
+        160,
+        0,
+        32,
+        32
+      ],
+      "state": "activation_05",
+      "grid": [
+        32,
+        32
+      ],
+      "power_dependency": "desconhecida; estado apenas visual"
+    },
+    {
+      "id": "PRO-C01-ACT-06",
+      "file": "frames/lumen_alien_device_activation_06.png",
+      "size": [
+        32,
+        32
+      ],
+      "visual_alpha_bbox_xyxy": [
+        3,
+        3,
+        29,
+        29
+      ],
+      "category": "world_prop",
+      "anchor_xy": [
+        16,
+        27
+      ],
+      "atlas": "atlas/lumen_alien_device_activation_pro_c01.png",
+      "local_index": 6,
+      "region_xywh": [
+        192,
+        0,
+        32,
+        32
+      ],
+      "state": "activation_06",
+      "grid": [
+        32,
+        32
+      ],
+      "power_dependency": "desconhecida; estado apenas visual"
+    },
+    {
+      "id": "PRO-C01-ACT-07",
+      "file": "frames/lumen_alien_device_activation_07.png",
+      "size": [
+        32,
+        32
+      ],
+      "visual_alpha_bbox_xyxy": [
+        3,
+        3,
+        29,
+        29
+      ],
+      "category": "world_prop",
+      "anchor_xy": [
+        16,
+        27
+      ],
+      "atlas": "atlas/lumen_alien_device_activation_pro_c01.png",
+      "local_index": 7,
+      "region_xywh": [
+        224,
+        0,
+        32,
+        32
+      ],
+      "state": "activation_07",
+      "grid": [
+        32,
+        32
+      ],
+      "power_dependency": "desconhecida; estado apenas visual"
+    },
+    {
+      "id": "PRO-C01-FACADE-00",
+      "file": "sprites/lumen_candle_facade_energizada_pro_c01.png",
+      "size": [
+        128,
+        256
+      ],
+      "visual_alpha_bbox_xyxy": [
+        0,
+        0,
+        128,
+        256
+      ],
+      "category": "cinematic_only",
+      "anchor_xy": [
+        64,
+        255
+      ],
+      "state": "energizada",
+      "region_xywh": [
+        0,
+        0,
+        128,
+        256
+      ],
+      "grid": [
+        32,
+        32
+      ],
+      "reference_building": "district_03 / LUM-BLD-02",
+      "window_target_xywh": [
+        72,
+        117,
+        18,
+        28
+      ],
+      "floors": [
+        {
+          "floor": 3,
+          "region_xywh": [
+            0,
+            96,
+            128,
+            64
+          ]
+        },
+        {
+          "floor": 2,
+          "region_xywh": [
+            0,
+            160,
+            128,
+            64
+          ]
+        },
+        {
+          "floor": 1,
+          "region_xywh": [
+            0,
+            224,
+            128,
+            32
+          ]
+        }
+      ],
+      "map_replacement": false
+    },
+    {
+      "id": "PRO-C01-FACADE-01",
+      "file": "sprites/lumen_candle_facade_apagao_pro_c01.png",
+      "size": [
+        128,
+        256
+      ],
+      "visual_alpha_bbox_xyxy": [
+        0,
+        0,
+        128,
+        256
+      ],
+      "category": "cinematic_only",
+      "anchor_xy": [
+        64,
+        255
+      ],
+      "state": "apagao",
+      "region_xywh": [
+        0,
+        0,
+        128,
+        256
+      ],
+      "grid": [
+        32,
+        32
+      ],
+      "reference_building": "district_03 / LUM-BLD-02",
+      "window_target_xywh": [
+        72,
+        117,
+        18,
+        28
+      ],
+      "floors": [
+        {
+          "floor": 3,
+          "region_xywh": [
+            0,
+            96,
+            128,
+            64
+          ]
+        },
+        {
+          "floor": 2,
+          "region_xywh": [
+            0,
+            160,
+            128,
+            64
+          ]
+        },
+        {
+          "floor": 1,
+          "region_xywh": [
+            0,
+            224,
+            128,
+            32
+          ]
+        }
+      ],
+      "map_replacement": false
+    },
+    {
+      "id": "PRO-C01-FACADE-02",
+      "file": "sprites/lumen_candle_facade_apagao_vela_pro_c01.png",
+      "size": [
+        128,
+        256
+      ],
+      "visual_alpha_bbox_xyxy": [
+        0,
+        0,
+        128,
+        256
+      ],
+      "category": "cinematic_only",
+      "anchor_xy": [
+        64,
+        255
+      ],
+      "state": "apagao_vela",
+      "region_xywh": [
+        0,
+        0,
+        128,
+        256
+      ],
+      "grid": [
+        32,
+        32
+      ],
+      "reference_building": "district_03 / LUM-BLD-02",
+      "window_target_xywh": [
+        72,
+        117,
+        18,
+        28
+      ],
+      "floors": [
+        {
+          "floor": 3,
+          "region_xywh": [
+            0,
+            96,
+            128,
+            64
+          ]
+        },
+        {
+          "floor": 2,
+          "region_xywh": [
+            0,
+            160,
+            128,
+            64
+          ]
+        },
+        {
+          "floor": 1,
+          "region_xywh": [
+            0,
+            224,
+            128,
+            32
+          ]
+        }
+      ],
+      "map_replacement": false
+    }
+  ],
+  "reference_building": {
+    "map": "assets/world/lumen_artistic.tmj",
+    "entity_id": 83,
+    "name": "district_03",
+    "preset": "LUM-BLD-02",
+    "bounds_xywh": [
+      64,
+      640,
+      128,
+      128
+    ],
+    "plan": "assets/world/definitive/level-plan.json",
+    "sightline_anchor": "vela_terceiro_andar",
+    "from_anchor": "janela_observacao",
+    "floor": 3,
+    "cinematic_only": true,
+    "dimensions_reason": "128x256: roof 96, two upper floors 64 each, existing ground floor 32; native roof and ground band preserved except localized candle inside upper window.",
+    "target_window": "3rd floor right",
+    "candle_source_offset_xy": [
+      65,
+      126
+    ],
+    "candle_clip_xyxy": [
+      72,
+      117,
+      90,
+      145
+    ]
+  },
+  "source_references": [
+    {
+      "path": "docs/011-final/010-residencial-apagao.png",
+      "git_blob_sha1": "a6dbbd4d27766ff44da82cfff54281f9b8a073da",
+      "file": "010-residencial-apagao.png",
+      "sha256": "770ae13d0af09c8186424b9faa9a6999a60278ed70efdc6d2a5427da82d70b3e"
+    },
+    {
+      "path": "docs/011-final/010-residencial-energizada.png",
+      "git_blob_sha1": "610def1782faa2bb90c304270569a23acffe4f66",
+      "file": "010-residencial-energizada.png",
+      "sha256": "2755b9efcb55c5a51f03e95cdd9d9050e51dadfcb338a99891b6c0be1ad0f18d"
+    },
+    {
+      "path": "docs/011-final/010-central-apagao.png",
+      "git_blob_sha1": "fed70898adead439dc9ee7ed8511d495f69796b0",
+      "file": "010-central-apagao.png",
+      "sha256": "f18d702c42624dd5cd92637f0b45fc22a1d78e624816f658db582ec3708d02a1"
+    },
+    {
+      "path": "docs/011-final/010-central-energizada.png",
+      "git_blob_sha1": "e7c823662a3031a64798c1747879da94bf8f6067",
+      "file": "010-central-energizada.png",
+      "sha256": "68d82b299736c7449ad169bd4201b03124a5bf9f8fa903bb041a89aede7817e0"
+    },
+    {
+      "path": "docs/011-final/oficina-programacao-preservada.png",
+      "git_blob_sha1": "6ae1c73f5d61633474aa51f06557f5f94060da05",
+      "file": "oficina-programacao-preservada.png",
+      "sha256": "f463d8b1207f4743d6c1f25d2895a56ad11a8f083d059d725015e4880fa28c7f"
+    },
+    {
+      "path": "assets/world/definitive/level-plan.json",
+      "git_blob_sha1": "6d4af5ea2c16123e30ac2a8da295d4c24a5d1828",
+      "file": "level-plan.json",
+      "sha256": "4ada46f209e087b8b08acff746c2f335c030abd8bef43b8beaf68d7f57a80b5f"
+    },
+    {
+      "path": "game.js",
+      "git_blob_sha1": "3e283da0ce741526ca61212c50add17fa9ee9243",
+      "file": "game.js",
+      "sha256": "03706076b10d52179d0934cdf06a35f6ab3130d82fee1a70dfac76899890bf1b"
+    },
+    {
+      "path": "assets/world/lumen_artistic.tmj",
+      "git_blob_sha1": "05f286fd5b34e1ffff06beea8110e579bf44baec",
+      "file": "lumen_artistic.tmj",
+      "sha256": "e74d630aa912cea7699224bdb7afe1e4256980e26551d33d5149f9bae60bd851"
+    },
+    {
+      "file": "t16_refs/tiles/lumen_facades_03.png",
+      "git_blob_sha1": "e613acf2f59d9e926eddc3c313f3bd001e7580ad",
+      "sha256": "c59c926ea8c4640f2f9d0df0a17396bd609a2509bf3539a76a01877eddd778cf"
+    },
+    {
+      "file": "t16_refs/tiles/lumen_roofs_05.png",
+      "git_blob_sha1": "04c00e056595d2f894105dfbae097ae8d5d95210",
+      "sha256": "a3d7c2fc8988fc0d4e8b64df2ae334f3051cfba187c67a566327c6aad986f14d"
+    },
+    {
+      "file": "t16_refs/tiles/lumen_openings_04.png",
+      "git_blob_sha1": "b3d49b632fbd41ccdbd762e5431d9b0ebbec8e59",
+      "sha256": "6c2725ebf71c94aeeedbc82906a72705e0e8588d09a01d788614528a94d9c4b4"
+    },
+    {
+      "file": "t16_refs/tiles/lumen_building_extras_06.png",
+      "git_blob_sha1": "5cc3a56ecd90e3fc113f7277dcf43118fb65c89b",
+      "sha256": "0e4c18922e88e65119b8401d3af18602a9ca202a91a68197943b4168c582bf23"
+    },
+    {
+      "file": "t16_refs/tiles/tileset.png",
+      "git_blob_sha1": "7785294f9d5d27b41313696ea9711276a8e13b73",
+      "sha256": "fc013f0f875fa942f54f6b4e38eb208ac8e16cf0c40da12dbe65de44b1c6df3c"
+    },
+    {
+      "file": "LUM-T13/sprites/F/lumen_t13_f_13_vela_apagada.png",
+      "git_blob_sha1": "c1b2f825d1797acc720f5293aac469392f5b443d",
+      "sha256": "76c2903b262546fb1f4a7ea0e064563b37e15cadf4cfa1e356d2449cccb7ccd1"
+    },
+    {
+      "file": "LUM-T13/sprites/F/lumen_t13_f_14_vela_acesa.png",
+      "git_blob_sha1": "b0150e55a3500d092382aefeff0b23fd3e0bdeed",
+      "sha256": "aa9a9f4a174b71038c8328a2cbb0eef2a5e9077e474a20a1ea1f6c5404740a2e"
+    },
+    {
+      "file": "LUM-T13/emissive/lumen_t13_f_14_emissive.png",
+      "git_blob_sha1": "ec69d5346857855c7c035868ae3b192fbe386cc4",
+      "sha256": "36b0335c1af8bd7f33ba4f4824d772125927d2416ab7a3ef8fb9694ad05512a4"
+    },
+    {
+      "file": "LUM-T13/atlas/lumen_interior_personal_props_13f.png",
+      "git_blob_sha1": "a201f3efb92cc197d097f2cbada108f46b5c762d",
+      "sha256": "9cc80239b8c54b0a920b11df08cae46fedb965c14a4ddd16837396616219ad40"
+    }
+  ]
+}

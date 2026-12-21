@@ -1,0 +1,219 @@
+{
+  "method": "native pixel art geometry authored at final dimensions; no conceptual resizing",
+  "resource_count": 124,
+  "roof_source_crop_xywh": [
+    96,
+    32,
+    64,
+    64
+  ],
+  "palette_rgb": {
+    "ink": [
+      21,
+      21,
+      34
+    ],
+    "deep": [
+      40,
+      35,
+      53
+    ],
+    "shadow": [
+      54,
+      46,
+      66
+    ],
+    "slate": [
+      64,
+      56,
+      76
+    ],
+    "grout": [
+      72,
+      65,
+      91
+    ],
+    "plum": [
+      81,
+      68,
+      93
+    ],
+    "violet": [
+      102,
+      83,
+      107
+    ],
+    "mauve": [
+      118,
+      96,
+      125
+    ],
+    "edge": [
+      132,
+      122,
+      146
+    ],
+    "pale": [
+      153,
+      142,
+      162
+    ],
+    "cream": [
+      197,
+      187,
+      192
+    ],
+    "white": [
+      225,
+      220,
+      226
+    ],
+    "walnut": [
+      66,
+      57,
+      50
+    ],
+    "brown": [
+      81,
+      68,
+      59
+    ],
+    "wood": [
+      108,
+      81,
+      65
+    ],
+    "wood2": [
+      140,
+      98,
+      75
+    ],
+    "oak": [
+      133,
+      105,
+      65
+    ],
+    "petrol": [
+      41,
+      79,
+      92
+    ],
+    "blue": [
+      43,
+      75,
+      107
+    ],
+    "night": [
+      35,
+      49,
+      79
+    ],
+    "teal": [
+      84,
+      153,
+      163
+    ],
+    "cyan": [
+      54,
+      215,
+      218
+    ],
+    "ice": [
+      184,
+      239,
+      240
+    ],
+    "green0": [
+      37,
+      58,
+      53
+    ],
+    "green1": [
+      53,
+      72,
+      63
+    ],
+    "green2": [
+      67,
+      88,
+      77
+    ],
+    "green3": [
+      89,
+      112,
+      90
+    ],
+    "olive": [
+      114,
+      135,
+      100
+    ],
+    "leaf": [
+      144,
+      155,
+      115
+    ],
+    "amber": [
+      221,
+      174,
+      68
+    ],
+    "gold": [
+      244,
+      211,
+      94
+    ],
+    "ochre": [
+      195,
+      147,
+      54
+    ],
+    "red": [
+      201,
+      89,
+      102
+    ],
+    "wine": [
+      101,
+      51,
+      63
+    ],
+    "pink": [
+      239,
+      154,
+      148
+    ],
+    "lav": [
+      116,
+      107,
+      126
+    ],
+    "silver": [
+      169,
+      161,
+      173
+    ],
+    "gray": [
+      98,
+      84,
+      105
+    ],
+    "bluegray": [
+      35,
+      35,
+      63
+    ],
+    "mag": [
+      228,
+      77,
+      155
+    ]
+  },
+  "prior_sources": {
+    "t13_wall_sha256": "4d55a779ef926288c79f70369debf2deb3458f335c36ba50db45fa9589401570",
+    "t13_door_sha256": "c170da2534e7e6a226a5f8a87bff84a79c764ac33772d01c2126d7d053f214df",
+    "t06_roof_sha256": "9804862cc0d2082fb3a19f65c0402f5caed0b334982762941e2b77b164189190"
+  },
+  "independent_assets": "tiles/, sprites/, complements/ are canonical native masters",
+  "source_script": "originals/native_art_source.py (authoring source; requires prior references to regenerate previews)"
+}

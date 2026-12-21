@@ -1,0 +1,21 @@
+/* Keep the 16:9 canvas and touch controls inside short landscape viewports. */
+@media (pointer:coarse) and (orientation:landscape){
+ html[data-blackout-world="012"] body{align-items:flex-start;min-height:100dvh;overflow-x:hidden;}
+ html[data-blackout-world="012"] #shell{width:min(100vw,calc((100dvh - 54px)*1.666667));padding:4px;}
+ html[data-blackout-world="012"] header{padding:2px 4px;min-height:20px;}
+ html[data-blackout-world="012"] footer{display:none;}
+ html[data-blackout-world="012"] .wordmark{font-size:16px;}
+ html[data-blackout-world="012"] .wordmark small{font-size:7px;margin-left:5px;}
+ html[data-blackout-world="012"] .header-right{gap:5px;font-size:8px;}
+ html[data-blackout-world="012"] #campaign-journal{padding:5px 8px;font-size:8px;}
+ html[data-blackout-world="012"] #fullscreen{padding:2px 7px;font-size:19px;}
+ html[data-blackout-world="012"] #screen{border-width:1px;}
+ html[data-blackout-world="012"] #stick{width:44px;height:44px;bottom:4%;left:3%;border-color:#75ccdf55;background:#091e3433;}
+ html[data-blackout-world="012"] #knob{width:21px;height:21px;background:#3a77954d;border-color:#85e9f466;}
+ html[data-blackout-world="012"] #touch-actions{grid-template-columns:repeat(4,34px);gap:3px;right:2%;bottom:3%;}
+ html[data-blackout-world="012"] #touch-actions button{width:34px;height:34px;font-size:11px;background:#16345166;border:1px solid #6cdce166;}
+ html[data-blackout-world="012"] #touch-actions small{font-size:5px;}
+ html[data-blackout-world="012"] #touch-actions button:nth-child(2){border-color:#f7a35c66;}
+ html[data-blackout-world="012"] #touch-actions button:nth-child(3){border-color:#c5a1ed66;}
+ html[data-blackout-world="012"] #dialogue{bottom:22%;left:13%;right:13%;}
+}

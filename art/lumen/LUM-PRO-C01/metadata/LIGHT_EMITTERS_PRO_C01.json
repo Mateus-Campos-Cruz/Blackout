@@ -1,0 +1,258 @@
+{
+  "schema_version": 1,
+  "art_suggestions_only": true,
+  "emitters": [
+    {
+      "asset": "PRO-C01-DEVICE-00",
+      "anchor_relative_xy": [
+        16,
+        15
+      ],
+      "color": "#ac88f0",
+      "radius_px": 0,
+      "intensity": 0,
+      "suggestion_only": true,
+      "blend": "additive",
+      "mask_kind": "core",
+      "power_dependency": "estado visual do dispositivo"
+    },
+    {
+      "asset": "PRO-C01-DEVICE-01",
+      "anchor_relative_xy": [
+        16,
+        15
+      ],
+      "color": "#ac88f0",
+      "radius_px": 12,
+      "intensity": 0.12,
+      "suggestion_only": true,
+      "blend": "additive",
+      "mask_kind": "core",
+      "power_dependency": "estado visual do dispositivo"
+    },
+    {
+      "asset": "PRO-C01-DEVICE-02",
+      "anchor_relative_xy": [
+        16,
+        15
+      ],
+      "color": "#ac88f0",
+      "radius_px": 21,
+      "intensity": 0.28,
+      "suggestion_only": true,
+      "blend": "additive",
+      "mask_kind": "core",
+      "power_dependency": "estado visual do dispositivo"
+    },
+    {
+      "asset": "PRO-C01-DEVICE-03",
+      "anchor_relative_xy": [
+        16,
+        15
+      ],
+      "color": "#a4f2ff",
+      "radius_px": 35,
+      "intensity": 0.68,
+      "suggestion_only": true,
+      "blend": "additive",
+      "mask_kind": "core",
+      "power_dependency": "estado visual do dispositivo"
+    },
+    {
+      "asset": "PRO-C01-DEVICE-04",
+      "anchor_relative_xy": [
+        16,
+        15
+      ],
+      "color": "#ac88f0",
+      "radius_px": 9,
+      "intensity": 0.09,
+      "suggestion_only": true,
+      "blend": "additive",
+      "mask_kind": "core",
+      "power_dependency": "estado visual do dispositivo"
+    },
+    {
+      "asset": "PRO-C01-DEVICE-05",
+      "anchor_relative_xy": [
+        16,
+        15
+      ],
+      "color": "#ac88f0",
+      "radius_px": 12,
+      "intensity": 0.16,
+      "suggestion_only": true,
+      "blend": "additive",
+      "mask_kind": "core",
+      "power_dependency": "estado visual do dispositivo"
+    },
+    {
+      "asset": "PRO-C01-ACT-00",
+      "anchor_relative_xy": [
+        16,
+        15
+      ],
+      "color": "#ac88f0",
+      "radius_px": 12,
+      "intensity": 0.12,
+      "suggestion_only": true,
+      "blend": "additive",
+      "mask_kind": "core",
+      "power_dependency": "estado visual do dispositivo"
+    },
+    {
+      "asset": "PRO-C01-ACT-01",
+      "anchor_relative_xy": [
+        16,
+        15
+      ],
+      "color": "#ac88f0",
+      "radius_px": 21,
+      "intensity": 0.28,
+      "suggestion_only": true,
+      "blend": "additive",
+      "mask_kind": "core",
+      "power_dependency": "estado visual do dispositivo"
+    },
+    {
+      "asset": "PRO-C01-ACT-02",
+      "anchor_relative_xy": [
+        16,
+        15
+      ],
+      "color": "#ac88f0",
+      "radius_px": 29,
+      "intensity": 0.47,
+      "suggestion_only": true,
+      "blend": "additive",
+      "mask_kind": "core",
+      "power_dependency": "estado visual do dispositivo"
+    },
+    {
+      "asset": "PRO-C01-ACT-03",
+      "anchor_relative_xy": [
+        16,
+        15
+      ],
+      "color": "#a4f2ff",
+      "radius_px": 35,
+      "intensity": 0.68,
+      "suggestion_only": true,
+      "blend": "additive",
+      "mask_kind": "core",
+      "power_dependency": "estado visual do dispositivo"
+    },
+    {
+      "asset": "PRO-C01-ACT-04",
+      "anchor_relative_xy": [
+        16,
+        15
+      ],
+      "color": "#ac88f0",
+      "radius_px": 19,
+      "intensity": 0.25,
+      "suggestion_only": true,
+      "blend": "additive",
+      "mask_kind": "core",
+      "power_dependency": "estado visual do dispositivo"
+    },
+    {
+      "asset": "PRO-C01-ACT-05",
+      "anchor_relative_xy": [
+        16,
+        15
+      ],
+      "color": "#ac88f0",
+      "radius_px": 19,
+      "intensity": 0.25,
+      "suggestion_only": true,
+      "blend": "additive",
+      "mask_kind": "core",
+      "power_dependency": "estado visual do dispositivo"
+    },
+    {
+      "asset": "PRO-C01-ACT-06",
+      "anchor_relative_xy": [
+        16,
+        15
+      ],
+      "color": "#ac88f0",
+      "radius_px": 9,
+      "intensity": 0.09,
+      "suggestion_only": true,
+      "blend": "additive",
+      "mask_kind": "core",
+      "power_dependency": "estado visual do dispositivo"
+    },
+    {
+      "asset": "PRO-C01-ACT-07",
+      "anchor_relative_xy": [
+        16,
+        15
+      ],
+      "color": "#ac88f0",
+      "radius_px": 12,
+      "intensity": 0.16,
+      "suggestion_only": true,
+      "blend": "additive",
+      "mask_kind": "core",
+      "power_dependency": "estado visual do dispositivo"
+    },
+    {
+      "asset": "PRO-C01-FACADE-00",
+      "anchor_relative_xy": [
+        81,
+        126
+      ],
+      "color": "#dcb05e",
+      "radius_px": 19,
+      "intensity": 0.29,
+      "blend": "additive",
+      "mask_kind": "windows",
+      "suggestion_only": true,
+      "power_dependency": "rede ligada"
+    },
+    {
+      "asset": "PRO-C01-FACADE-00",
+      "anchor_relative_xy": [
+        17,
+        190
+      ],
+      "color": "#dcb05e",
+      "radius_px": 19,
+      "intensity": 0.29,
+      "blend": "additive",
+      "mask_kind": "windows",
+      "suggestion_only": true,
+      "power_dependency": "rede ligada"
+    },
+    {
+      "asset": "PRO-C01-FACADE-00",
+      "anchor_relative_xy": [
+        80,
+        238
+      ],
+      "color": "#dcb05e",
+      "radius_px": 19,
+      "intensity": 0.29,
+      "blend": "additive",
+      "mask_kind": "windows",
+      "suggestion_only": true,
+      "power_dependency": "rede ligada"
+    },
+    {
+      "asset": "PRO-C01-FACADE-02",
+      "anchor_relative_xy": [
+        81,
+        134
+      ],
+      "color": "#ffd487",
+      "radius_px": 12,
+      "intensity": 0.25,
+      "blend": "additive",
+      "mask_kind": "candle_flame",
+      "suggestion_only": true,
+      "power_dependency": "sem dependência da rede elétrica"
+    }
+  ]
+}

@@ -1,0 +1,716 @@
+{
+  "schema_version": 1,
+  "neutral_mask": "RGBA branco, alfa define emissividade; sem halo; máscaras com alfa zero são intencionais",
+  "masks": [
+    {
+      "asset": "PRO-C01-DEVICE-00",
+      "kind": "core",
+      "file": "emissive/pro-c01-device-00_core.png",
+      "atlas": "emissive/lumen_alien_device_states_core_pro_c01.png",
+      "region_xywh": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "source": "sprites/lumen_alien_device_00_inativo.png",
+      "alpha_bbox_xyxy": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "pixels": 0,
+      "blend": "additive",
+      "suggested_color": "#b8a0f2",
+      "state": "off"
+    },
+    {
+      "asset": "PRO-C01-DEVICE-00",
+      "kind": "indicators",
+      "file": "emissive/pro-c01-device-00_indicators.png",
+      "atlas": "emissive/lumen_alien_device_states_indicators_pro_c01.png",
+      "region_xywh": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "source": "sprites/lumen_alien_device_00_inativo.png",
+      "alpha_bbox_xyxy": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "pixels": 0,
+      "blend": "additive",
+      "suggested_color": "#b8a0f2",
+      "state": "off"
+    },
+    {
+      "asset": "PRO-C01-DEVICE-01",
+      "kind": "core",
+      "file": "emissive/pro-c01-device-01_core.png",
+      "atlas": "emissive/lumen_alien_device_states_core_pro_c01.png",
+      "region_xywh": [
+        32,
+        0,
+        32,
+        32
+      ],
+      "source": "sprites/lumen_alien_device_01_recem_impactado.png",
+      "alpha_bbox_xyxy": [
+        14,
+        14,
+        18,
+        18
+      ],
+      "pixels": 11,
+      "blend": "additive",
+      "suggested_color": "#b8a0f2",
+      "state": "emitting"
+    },
+    {
+      "asset": "PRO-C01-DEVICE-01",
+      "kind": "indicators",
+      "file": "emissive/pro-c01-device-01_indicators.png",
+      "atlas": "emissive/lumen_alien_device_states_indicators_pro_c01.png",
+      "region_xywh": [
+        32,
+        0,
+        32,
+        32
+      ],
+      "source": "sprites/lumen_alien_device_01_recem_impactado.png",
+      "alpha_bbox_xyxy": [
+        8,
+        10,
+        9,
+        11
+      ],
+      "pixels": 1,
+      "blend": "additive",
+      "suggested_color": "#b8a0f2",
+      "state": "emitting"
+    },
+    {
+      "asset": "PRO-C01-DEVICE-02",
+      "kind": "core",
+      "file": "emissive/pro-c01-device-02_core.png",
+      "atlas": "emissive/lumen_alien_device_states_core_pro_c01.png",
+      "region_xywh": [
+        64,
+        0,
+        32,
+        32
+      ],
+      "source": "sprites/lumen_alien_device_02_carregando.png",
+      "alpha_bbox_xyxy": [
+        13,
+        13,
+        19,
+        19
+      ],
+      "pixels": 24,
+      "blend": "additive",
+      "suggested_color": "#b8a0f2",
+      "state": "emitting"
+    },
+    {
+      "asset": "PRO-C01-DEVICE-02",
+      "kind": "indicators",
+      "file": "emissive/pro-c01-device-02_indicators.png",
+      "atlas": "emissive/lumen_alien_device_states_indicators_pro_c01.png",
+      "region_xywh": [
+        64,
+        0,
+        32,
+        32
+      ],
+      "source": "sprites/lumen_alien_device_02_carregando.png",
+      "alpha_bbox_xyxy": [
+        8,
+        9,
+        22,
+        11
+      ],
+      "pixels": 4,
+      "blend": "additive",
+      "suggested_color": "#b8a0f2",
+      "state": "emitting"
+    },
+    {
+      "asset": "PRO-C01-DEVICE-03",
+      "kind": "core",
+      "file": "emissive/pro-c01-device-03_core.png",
+      "atlas": "emissive/lumen_alien_device_states_core_pro_c01.png",
+      "region_xywh": [
+        0,
+        32,
+        32,
+        32
+      ],
+      "source": "sprites/lumen_alien_device_03_emissao_pem.png",
+      "alpha_bbox_xyxy": [
+        12,
+        12,
+        20,
+        20
+      ],
+      "pixels": 41,
+      "blend": "additive",
+      "suggested_color": "#a4f2ff",
+      "state": "emitting"
+    },
+    {
+      "asset": "PRO-C01-DEVICE-03",
+      "kind": "indicators",
+      "file": "emissive/pro-c01-device-03_indicators.png",
+      "atlas": "emissive/lumen_alien_device_states_indicators_pro_c01.png",
+      "region_xywh": [
+        0,
+        32,
+        32,
+        32
+      ],
+      "source": "sprites/lumen_alien_device_03_emissao_pem.png",
+      "alpha_bbox_xyxy": [
+        8,
+        9,
+        24,
+        24
+      ],
+      "pixels": 9,
+      "blend": "additive",
+      "suggested_color": "#a4f2ff",
+      "state": "emitting"
+    },
+    {
+      "asset": "PRO-C01-DEVICE-04",
+      "kind": "core",
+      "file": "emissive/pro-c01-device-04_core.png",
+      "atlas": "emissive/lumen_alien_device_states_core_pro_c01.png",
+      "region_xywh": [
+        32,
+        32,
+        32,
+        32
+      ],
+      "source": "sprites/lumen_alien_device_04_pos_pulso.png",
+      "alpha_bbox_xyxy": [
+        14,
+        14,
+        18,
+        18
+      ],
+      "pixels": 11,
+      "blend": "additive",
+      "suggested_color": "#b8a0f2",
+      "state": "emitting"
+    },
+    {
+      "asset": "PRO-C01-DEVICE-04",
+      "kind": "indicators",
+      "file": "emissive/pro-c01-device-04_indicators.png",
+      "atlas": "emissive/lumen_alien_device_states_indicators_pro_c01.png",
+      "region_xywh": [
+        32,
+        32,
+        32,
+        32
+      ],
+      "source": "sprites/lumen_alien_device_04_pos_pulso.png",
+      "alpha_bbox_xyxy": [
+        8,
+        10,
+        9,
+        11
+      ],
+      "pixels": 1,
+      "blend": "additive",
+      "suggested_color": "#b8a0f2",
+      "state": "emitting"
+    },
+    {
+      "asset": "PRO-C01-DEVICE-05",
+      "kind": "core",
+      "file": "emissive/pro-c01-device-05_core.png",
+      "atlas": "emissive/lumen_alien_device_states_core_pro_c01.png",
+      "region_xywh": [
+        64,
+        32,
+        32,
+        32
+      ],
+      "source": "sprites/lumen_alien_device_05_coleta.png",
+      "alpha_bbox_xyxy": [
+        13,
+        13,
+        19,
+        19
+      ],
+      "pixels": 24,
+      "blend": "additive",
+      "suggested_color": "#b8a0f2",
+      "state": "emitting"
+    },
+    {
+      "asset": "PRO-C01-DEVICE-05",
+      "kind": "indicators",
+      "file": "emissive/pro-c01-device-05_indicators.png",
+      "atlas": "emissive/lumen_alien_device_states_indicators_pro_c01.png",
+      "region_xywh": [
+        64,
+        32,
+        32,
+        32
+      ],
+      "source": "sprites/lumen_alien_device_05_coleta.png",
+      "alpha_bbox_xyxy": [
+        8,
+        9,
+        11,
+        11
+      ],
+      "pixels": 3,
+      "blend": "additive",
+      "suggested_color": "#b8a0f2",
+      "state": "emitting"
+    },
+    {
+      "asset": "PRO-C01-ACT-00",
+      "kind": "core",
+      "file": "emissive/pro-c01-act-00_core.png",
+      "atlas": "emissive/lumen_alien_device_activation_core_pro_c01.png",
+      "region_xywh": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "source": "frames/lumen_alien_device_activation_00.png",
+      "alpha_bbox_xyxy": [
+        14,
+        14,
+        18,
+        18
+      ],
+      "pixels": 11,
+      "blend": "additive",
+      "suggested_color": "#b8a0f2",
+      "state": "emitting"
+    },
+    {
+      "asset": "PRO-C01-ACT-00",
+      "kind": "indicators",
+      "file": "emissive/pro-c01-act-00_indicators.png",
+      "atlas": "emissive/lumen_alien_device_activation_indicators_pro_c01.png",
+      "region_xywh": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "source": "frames/lumen_alien_device_activation_00.png",
+      "alpha_bbox_xyxy": [
+        8,
+        10,
+        9,
+        11
+      ],
+      "pixels": 1,
+      "blend": "additive",
+      "suggested_color": "#b8a0f2",
+      "state": "emitting"
+    },
+    {
+      "asset": "PRO-C01-ACT-01",
+      "kind": "core",
+      "file": "emissive/pro-c01-act-01_core.png",
+      "atlas": "emissive/lumen_alien_device_activation_core_pro_c01.png",
+      "region_xywh": [
+        32,
+        0,
+        32,
+        32
+      ],
+      "source": "frames/lumen_alien_device_activation_01.png",
+      "alpha_bbox_xyxy": [
+        13,
+        13,
+        19,
+        19
+      ],
+      "pixels": 24,
+      "blend": "additive",
+      "suggested_color": "#b8a0f2",
+      "state": "emitting"
+    },
+    {
+      "asset": "PRO-C01-ACT-01",
+      "kind": "indicators",
+      "file": "emissive/pro-c01-act-01_indicators.png",
+      "atlas": "emissive/lumen_alien_device_activation_indicators_pro_c01.png",
+      "region_xywh": [
+        32,
+        0,
+        32,
+        32
+      ],
+      "source": "frames/lumen_alien_device_activation_01.png",
+      "alpha_bbox_xyxy": [
+        8,
+        9,
+        22,
+        11
+      ],
+      "pixels": 4,
+      "blend": "additive",
+      "suggested_color": "#b8a0f2",
+      "state": "emitting"
+    },
+    {
+      "asset": "PRO-C01-ACT-02",
+      "kind": "core",
+      "file": "emissive/pro-c01-act-02_core.png",
+      "atlas": "emissive/lumen_alien_device_activation_core_pro_c01.png",
+      "region_xywh": [
+        64,
+        0,
+        32,
+        32
+      ],
+      "source": "frames/lumen_alien_device_activation_02.png",
+      "alpha_bbox_xyxy": [
+        12,
+        12,
+        20,
+        20
+      ],
+      "pixels": 41,
+      "blend": "additive",
+      "suggested_color": "#b8a0f2",
+      "state": "emitting"
+    },
+    {
+      "asset": "PRO-C01-ACT-02",
+      "kind": "indicators",
+      "file": "emissive/pro-c01-act-02_indicators.png",
+      "atlas": "emissive/lumen_alien_device_activation_indicators_pro_c01.png",
+      "region_xywh": [
+        64,
+        0,
+        32,
+        32
+      ],
+      "source": "frames/lumen_alien_device_activation_02.png",
+      "alpha_bbox_xyxy": [
+        8,
+        9,
+        24,
+        23
+      ],
+      "pixels": 7,
+      "blend": "additive",
+      "suggested_color": "#b8a0f2",
+      "state": "emitting"
+    },
+    {
+      "asset": "PRO-C01-ACT-03",
+      "kind": "core",
+      "file": "emissive/pro-c01-act-03_core.png",
+      "atlas": "emissive/lumen_alien_device_activation_core_pro_c01.png",
+      "region_xywh": [
+        96,
+        0,
+        32,
+        32
+      ],
+      "source": "frames/lumen_alien_device_activation_03.png",
+      "alpha_bbox_xyxy": [
+        12,
+        12,
+        20,
+        20
+      ],
+      "pixels": 41,
+      "blend": "additive",
+      "suggested_color": "#a4f2ff",
+      "state": "emitting"
+    },
+    {
+      "asset": "PRO-C01-ACT-03",
+      "kind": "indicators",
+      "file": "emissive/pro-c01-act-03_indicators.png",
+      "atlas": "emissive/lumen_alien_device_activation_indicators_pro_c01.png",
+      "region_xywh": [
+        96,
+        0,
+        32,
+        32
+      ],
+      "source": "frames/lumen_alien_device_activation_03.png",
+      "alpha_bbox_xyxy": [
+        8,
+        9,
+        24,
+        24
+      ],
+      "pixels": 9,
+      "blend": "additive",
+      "suggested_color": "#a4f2ff",
+      "state": "emitting"
+    },
+    {
+      "asset": "PRO-C01-ACT-04",
+      "kind": "core",
+      "file": "emissive/pro-c01-act-04_core.png",
+      "atlas": "emissive/lumen_alien_device_activation_core_pro_c01.png",
+      "region_xywh": [
+        128,
+        0,
+        32,
+        32
+      ],
+      "source": "frames/lumen_alien_device_activation_04.png",
+      "alpha_bbox_xyxy": [
+        13,
+        12,
+        19,
+        19
+      ],
+      "pixels": 27,
+      "blend": "additive",
+      "suggested_color": "#b8a0f2",
+      "state": "emitting"
+    },
+    {
+      "asset": "PRO-C01-ACT-04",
+      "kind": "indicators",
+      "file": "emissive/pro-c01-act-04_indicators.png",
+      "atlas": "emissive/lumen_alien_device_activation_indicators_pro_c01.png",
+      "region_xywh": [
+        128,
+        0,
+        32,
+        32
+      ],
+      "source": "frames/lumen_alien_device_activation_04.png",
+      "alpha_bbox_xyxy": [
+        8,
+        9,
+        23,
+        11
+      ],
+      "pixels": 5,
+      "blend": "additive",
+      "suggested_color": "#b8a0f2",
+      "state": "emitting"
+    },
+    {
+      "asset": "PRO-C01-ACT-05",
+      "kind": "core",
+      "file": "emissive/pro-c01-act-05_core.png",
+      "atlas": "emissive/lumen_alien_device_activation_core_pro_c01.png",
+      "region_xywh": [
+        160,
+        0,
+        32,
+        32
+      ],
+      "source": "frames/lumen_alien_device_activation_05.png",
+      "alpha_bbox_xyxy": [
+        13,
+        13,
+        19,
+        19
+      ],
+      "pixels": 24,
+      "blend": "additive",
+      "suggested_color": "#b8a0f2",
+      "state": "emitting"
+    },
+    {
+      "asset": "PRO-C01-ACT-05",
+      "kind": "indicators",
+      "file": "emissive/pro-c01-act-05_indicators.png",
+      "atlas": "emissive/lumen_alien_device_activation_indicators_pro_c01.png",
+      "region_xywh": [
+        160,
+        0,
+        32,
+        32
+      ],
+      "source": "frames/lumen_alien_device_activation_05.png",
+      "alpha_bbox_xyxy": [
+        8,
+        9,
+        23,
+        11
+      ],
+      "pixels": 5,
+      "blend": "additive",
+      "suggested_color": "#b8a0f2",
+      "state": "emitting"
+    },
+    {
+      "asset": "PRO-C01-ACT-06",
+      "kind": "core",
+      "file": "emissive/pro-c01-act-06_core.png",
+      "atlas": "emissive/lumen_alien_device_activation_core_pro_c01.png",
+      "region_xywh": [
+        192,
+        0,
+        32,
+        32
+      ],
+      "source": "frames/lumen_alien_device_activation_06.png",
+      "alpha_bbox_xyxy": [
+        14,
+        14,
+        18,
+        18
+      ],
+      "pixels": 11,
+      "blend": "additive",
+      "suggested_color": "#b8a0f2",
+      "state": "emitting"
+    },
+    {
+      "asset": "PRO-C01-ACT-06",
+      "kind": "indicators",
+      "file": "emissive/pro-c01-act-06_indicators.png",
+      "atlas": "emissive/lumen_alien_device_activation_indicators_pro_c01.png",
+      "region_xywh": [
+        192,
+        0,
+        32,
+        32
+      ],
+      "source": "frames/lumen_alien_device_activation_06.png",
+      "alpha_bbox_xyxy": [
+        8,
+        10,
+        9,
+        11
+      ],
+      "pixels": 1,
+      "blend": "additive",
+      "suggested_color": "#b8a0f2",
+      "state": "emitting"
+    },
+    {
+      "asset": "PRO-C01-ACT-07",
+      "kind": "core",
+      "file": "emissive/pro-c01-act-07_core.png",
+      "atlas": "emissive/lumen_alien_device_activation_core_pro_c01.png",
+      "region_xywh": [
+        224,
+        0,
+        32,
+        32
+      ],
+      "source": "frames/lumen_alien_device_activation_07.png",
+      "alpha_bbox_xyxy": [
+        13,
+        13,
+        19,
+        19
+      ],
+      "pixels": 24,
+      "blend": "additive",
+      "suggested_color": "#b8a0f2",
+      "state": "emitting"
+    },
+    {
+      "asset": "PRO-C01-ACT-07",
+      "kind": "indicators",
+      "file": "emissive/pro-c01-act-07_indicators.png",
+      "atlas": "emissive/lumen_alien_device_activation_indicators_pro_c01.png",
+      "region_xywh": [
+        224,
+        0,
+        32,
+        32
+      ],
+      "source": "frames/lumen_alien_device_activation_07.png",
+      "alpha_bbox_xyxy": [
+        8,
+        9,
+        11,
+        11
+      ],
+      "pixels": 3,
+      "blend": "additive",
+      "suggested_color": "#b8a0f2",
+      "state": "emitting"
+    },
+    {
+      "asset": "PRO-C01-FACADE-00",
+      "kind": "windows",
+      "file": "emissive/pro-c01-facade-00_windows.png",
+      "source": "sprites/lumen_candle_facade_energizada_pro_c01.png",
+      "region_xywh": [
+        0,
+        0,
+        128,
+        256
+      ],
+      "alpha_bbox_xyxy": [
+        9,
+        109,
+        89,
+        244
+      ],
+      "pixels": 1016,
+      "blend": "additive",
+      "suggested_color": "#dcb05e",
+      "note": "Diferença de pixels energizado/apagado; áreas internas dos vidros."
+    },
+    {
+      "asset": "PRO-C01-FACADE-00",
+      "kind": "target_window",
+      "file": "emissive/pro-c01-facade-00_target_window.png",
+      "source": "sprites/lumen_candle_facade_energizada_pro_c01.png",
+      "region_xywh": [
+        0,
+        0,
+        128,
+        256
+      ],
+      "alpha_bbox_xyxy": [
+        73,
+        109,
+        89,
+        142
+      ],
+      "pixels": 435,
+      "blend": "additive",
+      "suggested_color": "#dcb05e",
+      "note": "target_window é subconjunto: não somar com windows."
+    },
+    {
+      "asset": "PRO-C01-FACADE-02",
+      "kind": "candle_flame",
+      "file": "emissive/pro-c01-facade-02_candle_flame.png",
+      "source": "sprites/lumen_candle_facade_apagao_vela_pro_c01.png",
+      "region_xywh": [
+        0,
+        0,
+        128,
+        256
+      ],
+      "alpha_bbox_xyxy": [
+        79,
+        130,
+        84,
+        138
+      ],
+      "pixels": 24,
+      "blend": "additive",
+      "suggested_color": "#ffd487",
+      "note": "Máscara T13 original, translação exata, oclusão de peitoril."
+    }
+  ]
+}

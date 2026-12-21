@@ -1,0 +1,204 @@
+{
+  "reference_zip_sha256": {
+    "BLACKOUT_LUM-T01_v1.0.zip": "9fd8c36b4610dfb433c9eb15242aaac837682bdd2df824f8fba55afcd49c7a54",
+    "BLACKOUT_LUM-T02-C01_v1.0.zip": "6573b19af1021001a829d143ff7ee2a7f5b6735a61e166cc0b31d36767dcd6f9",
+    "BLACKOUT_LUM-T02_v1.0.zip": "fe73feeb2fdeef75cf643b4e255a5eed5b12fa627fa03a29f9f3b2343fe213dc",
+    "BLACKOUT_LUM-T03_v1.0.zip": "f32ea8ea79e164f27d50057de5d71c58c5d73c4713a9ec5aa25e54ac8b44e843",
+    "BLACKOUT_LUM-T04_v1.0.zip": "3bc3240977fa09bf54f5f0bf9d341564fbe11eb5a28db337936ae7399f36f268",
+    "BLACKOUT_LUM-T05_v1.0.zip": "2369371ee7ed345578366fa19aea31f5dbbaada13365bb1278af13839ce87f7f",
+    "BLACKOUT_LUM-T06_v1.0.zip": "0e5ea062de4a36a2358e66eeec20339f3ce32b0b6a232fcac0d5760c89801586",
+    "BLACKOUT_LUM-T07_v1.0.zip": "0584143903ff7a5c61cd015a60d0b388572b1adc752e816ae634beab70251635",
+    "BLACKOUT_LUM-T08_v1.0.zip": "07c109fba8d989fdfba431d1e1cba8f248d4a15723f8a7d4d6e99d125baec967",
+    "BLACKOUT_LUM-T09_v1.0.zip": "b86161b63e2e6ded3a6fb735f7256d9cf9b66b066a8e9152ab3b41ecc80bca76",
+    "BLACKOUT_LUM-T10_v1.0.zip": "1006d093dc5b3f414ddc1cebba5ed3725dd33b38272631f6a5cc8f5d89f48f7d",
+    "BLACKOUT_LUM-T11_v1.0.zip": "3e93cf787517d59445e662723e231ce9585325c6b47b0cecf8a0cd80adc09393"
+  },
+  "source_files": {
+    "lumen_doors_windows_04_atlas.png": {
+      "path": "BLACKOUT_LUM-T04_v1.0/art/lumen/LUM-T04/atlas/lumen_doors_windows_04_atlas.png",
+      "sha256": "6c2725ebf71c94aeeedbc82906a72705e0e8588d09a01d788614528a94d9c4b4"
+    },
+    "lumen_bld_02_residence_emissive.png": {
+      "path": "BLACKOUT_LUM-T06_v1.0/art/lumen/LUM-T06/buildings/LUM-BLD-02/lumen_bld_02_residence_emissive.png",
+      "sha256": "1519f1fe95c17fc703b15bc20b5801517ebdb045dc9900cf26e21758f89eb253"
+    },
+    "lumen_bld_04_electronics_emissive.png": {
+      "path": "BLACKOUT_LUM-T06_v1.0/art/lumen/LUM-T06/buildings/LUM-BLD-04/lumen_bld_04_electronics_emissive.png",
+      "sha256": "da067bf3079282e215153e8f403bc807a4f7d5a5fa86bbe86ddb4e3a81f4ec05"
+    },
+    "lumen_bld_04_electronics_powered.png": {
+      "path": "BLACKOUT_LUM-T06_v1.0/art/lumen/LUM-T06/buildings/LUM-BLD-04/lumen_bld_04_electronics_powered.png",
+      "sha256": "8ff4dd574207f47c7940f81f0bb3722b1691020d65dd8dcdb5253b6786e5165d"
+    },
+    "lumen_bld_04_electronics_unpowered.png": {
+      "path": "BLACKOUT_LUM-T06_v1.0/art/lumen/LUM-T06/buildings/LUM-BLD-04/lumen_bld_04_electronics_unpowered.png",
+      "sha256": "c343451fba74e6f3d902fbabb539d01c684bd791e58dc7ac686213ba5f971968"
+    },
+    "lumen_bld_03_market_emissive.png": {
+      "path": "BLACKOUT_LUM-T06_v1.0/art/lumen/LUM-T06/buildings/LUM-BLD-03/lumen_bld_03_market_emissive.png",
+      "sha256": "ba612eeae450d41d1e581dc9968bd9e3149dc914149ac6cda7b078fccdcf7f1b"
+    },
+    "lumen_bld_03_market_powered.png": {
+      "path": "BLACKOUT_LUM-T06_v1.0/art/lumen/LUM-T06/buildings/LUM-BLD-03/lumen_bld_03_market_powered.png",
+      "sha256": "0637c9e445d8373f05d9e1d530c8599c48a5857f56549857b281db41390c13bf"
+    },
+    "lumen_bld_03_market_unpowered.png": {
+      "path": "BLACKOUT_LUM-T06_v1.0/art/lumen/LUM-T06/buildings/LUM-BLD-03/lumen_bld_03_market_unpowered.png",
+      "sha256": "9c80dc35205d4200681b956ee62541a6ed1842d5ff76a6adb03f8f988a3b166a"
+    },
+    "lumen_neon_08c_atlas_powered.png": {
+      "path": "BLACKOUT_LUM-T08_v1.0/art/lumen/LUM-T08/atlas/lumen_neon_08c_atlas_powered.png",
+      "sha256": "abb565c91ef14bff77fedcdc4ad8a331d3f409190a14aadd3ba21a12e6a5ddd2"
+    },
+    "lumen_neon_08c_atlas_emissive.png": {
+      "path": "BLACKOUT_LUM-T08_v1.0/art/lumen/LUM-T08/atlas/lumen_neon_08c_atlas_emissive.png",
+      "sha256": "4c5025f02a5e21c5c49e1d95f98ff436e1b9d030084473169c34e0c3b1a0b490"
+    },
+    "lumen_neon_08c_atlas_unpowered.png": {
+      "path": "BLACKOUT_LUM-T08_v1.0/art/lumen/LUM-T08/atlas/lumen_neon_08c_atlas_unpowered.png",
+      "sha256": "5c26e48f007ecbb83b743e65a7950c3718f5de1edb76911713e42b9718884eb0"
+    },
+    "lumen_urban_tall_07c_00_emissive.png": {
+      "path": "BLACKOUT_LUM-T07_v1.0/art/lumen/LUM-T07/emissive/lumen_urban_tall_07c_00_emissive.png",
+      "sha256": "3769ac3837f2f4440955f687256968f64f92a76ec0ac44d409aeaa21573e3cdb"
+    },
+    "lumen_urban_tall_07c_00.png": {
+      "path": "BLACKOUT_LUM-T07_v1.0/art/lumen/LUM-T07/tiles/LUM-T07-C/lumen_urban_tall_07c_00.png",
+      "sha256": "437035b660b869d31ff3b827ae2e7ac14fb885a6a3bcf2f220aca3f1add60d2c"
+    },
+    "lumen_urban_tall_07c_01.png": {
+      "path": "BLACKOUT_LUM-T07_v1.0/art/lumen/LUM-T07/tiles/LUM-T07-C/lumen_urban_tall_07c_01.png",
+      "sha256": "095e00e542067274bbc759e16f3169100413862e695860dec128858a0b6779fc"
+    },
+    "lumen_interactive_terminals_11a_powered.png": {
+      "path": "BLACKOUT_LUM-T11_v1.0/art/lumen/LUM-T11/atlas/lumen_interactive_terminals_11a_powered.png",
+      "sha256": "c852e374665010b4bdf27c7c24558b6cd0a965f31fb3b97100faff9825389048"
+    },
+    "lumen_interactive_terminals_11a_emissive.png": {
+      "path": "BLACKOUT_LUM-T11_v1.0/art/lumen/LUM-T11/atlas/lumen_interactive_terminals_11a_emissive.png",
+      "sha256": "170f3d90ecd0fd284624dec28fc579197f364d6cbf21f1bf25121a38a1a35a4f"
+    },
+    "lumen_interactive_terminals_11a_unpowered.png": {
+      "path": "BLACKOUT_LUM-T11_v1.0/art/lumen/LUM-T11/atlas/lumen_interactive_terminals_11a_unpowered.png",
+      "sha256": "f3ff9391e7d9abee1cac3951a819e43891add60b445fee235803b83382b69741"
+    },
+    "lumen_industrial_pipes_09a_00.png": {
+      "path": "BLACKOUT_LUM-T09_v1.0/art/lumen/LUM-T09/tiles/LUM-T09-A/lumen_industrial_pipes_09a_00.png",
+      "sha256": "aaea20c5ef9925c5fb1b1a0bfbde7f168e9b8ca88ac661df6874f75b0be5c1e3"
+    },
+    "lumen_terrain_01.png": {
+      "path": "BLACKOUT_LUM-T01_v1.0/LUM-T01/lumen_terrain_01.png",
+      "sha256": "7967396b2e6ba1aced5d44e1c1286f8c1a63049273a322af6a241a96dc166cf2"
+    },
+    "lumen_urban_equipment_07b_02_emissive.png": {
+      "path": "BLACKOUT_LUM-T07_v1.0/art/lumen/LUM-T07/emissive/lumen_urban_equipment_07b_02_emissive.png",
+      "sha256": "c8a54d037c15b9d7bfff2b38697b961f64d299e06c6593a6381b858e6e9e0893"
+    },
+    "lumen_urban_equipment_07b_02.png": {
+      "path": "BLACKOUT_LUM-T07_v1.0/art/lumen/LUM-T07/tiles/LUM-T07-B/lumen_urban_equipment_07b_02.png",
+      "sha256": "c27f88ba045db99706bce85b5d533bf91983001bc2df4dfd6d5f8bce5837c53d"
+    },
+    "lumen_urban_equipment_07b_03.png": {
+      "path": "BLACKOUT_LUM-T07_v1.0/art/lumen/LUM-T07/tiles/LUM-T07-B/lumen_urban_equipment_07b_03.png",
+      "sha256": "154e9a82bf9114a84c3407c26451b5975a6fa5e97881291f4c54e89c15fce7b8"
+    },
+    "lumen_terrain_02.png": {
+      "path": "BLACKOUT_LUM-T02_v1.0/lumen_terrain_02.png",
+      "sha256": "e7d2f243177333355d661bd4c14420f56efa044f279c0a9b845e25a53c846dad"
+    },
+    "lumen_bld_02_residence_powered.png": {
+      "path": "BLACKOUT_LUM-T06_v1.0/art/lumen/LUM-T06/buildings/LUM-BLD-02/lumen_bld_02_residence_powered.png",
+      "sha256": "5a4777e9b30566102c09cfddbffb73b3c648ba8925cd185769403b91f5618255"
+    },
+    "lumen_bld_02_residence_unpowered.png": {
+      "path": "BLACKOUT_LUM-T06_v1.0/art/lumen/LUM-T06/buildings/LUM-BLD-02/lumen_bld_02_residence_unpowered.png",
+      "sha256": "df6d78c159da8c648b66c26f40d98347048bc3d29e15d7cd401109cfbf643c76"
+    },
+    "lumen_bld_01_workshop_unpowered.png": {
+      "path": "BLACKOUT_LUM-T06_v1.0/art/lumen/LUM-T06/buildings/LUM-BLD-01/lumen_bld_01_workshop_unpowered.png",
+      "sha256": "10af1ad0ae07a0dffe9d378754a6674ea61225b50bc6ed1565ac2283e9a6b26a"
+    },
+    "lumen_urban_props_07a_00.png": {
+      "path": "BLACKOUT_LUM-T07_v1.0/art/lumen/LUM-T07/tiles/LUM-T07-A/lumen_urban_props_07a_00.png",
+      "sha256": "6dcfd14637de0240173fd189516db1dc48c0f8c3d8ec7275acf95de0bb5eb256"
+    },
+    "lumen_urban_props_07a_02.png": {
+      "path": "BLACKOUT_LUM-T07_v1.0/art/lumen/LUM-T07/tiles/LUM-T07-A/lumen_urban_props_07a_02.png",
+      "sha256": "7b767d60b7384b1e966f8f5c1e632d5e7b7373b42795a97e94a284f6a0099a9f"
+    },
+    "lumen_urban_props_07a_04.png": {
+      "path": "BLACKOUT_LUM-T07_v1.0/art/lumen/LUM-T07/tiles/LUM-T07-A/lumen_urban_props_07a_04.png",
+      "sha256": "854208d66b25915804d81d476320a26ebbbf21171f1963cbd0ce5bffee7eb266"
+    },
+    "lumen_urban_props_07a_14.png": {
+      "path": "BLACKOUT_LUM-T07_v1.0/art/lumen/LUM-T07/tiles/LUM-T07-A/lumen_urban_props_07a_14.png",
+      "sha256": "200825bc56cc23dd2ff8530badb008e253d8daf56f2ea4d48b8dfcfde8a3992e"
+    },
+    "lumen_urban_trees_10c_05.png": {
+      "path": "BLACKOUT_LUM-T10_v1.0/art/lumen/LUM-T10/tiles/LUM-T10-C/lumen_urban_trees_10c_05.png",
+      "sha256": "b53161a325facdf5d8f979e8432173a59d644248c75a584170df91ebeb95df4f"
+    },
+    "lumen_urban_props_07a_13.png": {
+      "path": "BLACKOUT_LUM-T07_v1.0/art/lumen/LUM-T07/tiles/LUM-T07-A/lumen_urban_props_07a_13.png",
+      "sha256": "5b60fa30d14632ea0efa9d1e674e045665a4e2782c5608fd8243fbc91b2f8ce4"
+    },
+    "lumen_urban_props_07a_03.png": {
+      "path": "BLACKOUT_LUM-T07_v1.0/art/lumen/LUM-T07/tiles/LUM-T07-A/lumen_urban_props_07a_03.png",
+      "sha256": "8954756c811a8d03ae6ca213647251ba00a01061b68d696fe63424a660525422"
+    },
+    "lumen_urban_props_07a_01.png": {
+      "path": "BLACKOUT_LUM-T07_v1.0/art/lumen/LUM-T07/tiles/LUM-T07-A/lumen_urban_props_07a_01.png",
+      "sha256": "8d633115cb449bf31e24bd8dc6c3a13cd8479d19468930e87259476b9d478eda"
+    },
+    "lumen_urban_equipment_07b_05.png": {
+      "path": "BLACKOUT_LUM-T07_v1.0/art/lumen/LUM-T07/tiles/LUM-T07-B/lumen_urban_equipment_07b_05.png",
+      "sha256": "7ad16a7f1a55ac6b5887c23d3fc2ececdf86becace64412a24a7288a92157846"
+    },
+    "lumen_urban_trees_10c_00.png": {
+      "path": "BLACKOUT_LUM-T10_v1.0/art/lumen/LUM-T10/tiles/LUM-T10-C/lumen_urban_trees_10c_00.png",
+      "sha256": "2b3bd51c1817bab3d7eebac13a8d4317f71d991d2f212c3d18b369265d5096ec"
+    },
+    "lumen_bld_05_substation_unpowered.png": {
+      "path": "BLACKOUT_LUM-T06_v1.0/art/lumen/LUM-T06/buildings/LUM-BLD-05/lumen_bld_05_substation_unpowered.png",
+      "sha256": "cbd18f455f3cb3d7ccbcff4068f3a27d613294f69e1b792542634ac032b7e1c0"
+    },
+    "lumen_bld_06_warehouse_unpowered.png": {
+      "path": "BLACKOUT_LUM-T06_v1.0/art/lumen/LUM-T06/buildings/LUM-BLD-06/lumen_bld_06_warehouse_unpowered.png",
+      "sha256": "e34f721f8e3cebe88d2d8a94d624a515e89c574928148c7b5de4f3b04407918e"
+    },
+    "lumen_industrial_pipes_09a_02.png": {
+      "path": "BLACKOUT_LUM-T09_v1.0/art/lumen/LUM-T09/tiles/LUM-T09-A/lumen_industrial_pipes_09a_02.png",
+      "sha256": "10fc91f7d27c00905e6a4c7fe0fcc22ee25669a673007bbe140060972ca47929"
+    },
+    "lumen_industrial_pipes_09a_06.png": {
+      "path": "BLACKOUT_LUM-T09_v1.0/art/lumen/LUM-T09/tiles/LUM-T09-A/lumen_industrial_pipes_09a_06.png",
+      "sha256": "e777f9dac0d2f46df79c62cacf70c6ecee3b54bdcc89951a9471aa38195561fe"
+    },
+    "lumen_energy_equipment_09c_01.png": {
+      "path": "BLACKOUT_LUM-T09_v1.0/art/lumen/LUM-T09/tiles/LUM-T09-C/lumen_energy_equipment_09c_01.png",
+      "sha256": "131755ecbcf335089a2e0cf4d223f6e06abdd55f08a0e421d2f3a31767821a0c"
+    },
+    "lumen_energy_equipment_09c_01_unpowered.png": {
+      "path": "BLACKOUT_LUM-T09_v1.0/art/lumen/LUM-T09/tiles/LUM-T09-C/lumen_energy_equipment_09c_01_unpowered.png",
+      "sha256": "b4d3d6c0a677fd9f8cad434cb930f91e11ca04c50db386eb91e604f0773891cc"
+    },
+    "lumen_energy_equipment_09c_03.png": {
+      "path": "BLACKOUT_LUM-T09_v1.0/art/lumen/LUM-T09/tiles/LUM-T09-C/lumen_energy_equipment_09c_03.png",
+      "sha256": "051577a7b8eb0db9bf584698df0124b3a82c8ff3bfa139c7a77f5c004c20119d"
+    },
+    "lumen_energy_equipment_09c_03_unpowered.png": {
+      "path": "BLACKOUT_LUM-T09_v1.0/art/lumen/LUM-T09/tiles/LUM-T09-C/lumen_energy_equipment_09c_03_unpowered.png",
+      "sha256": "d8833a18453e304d072507e8e3371aa8b9811473e18008a9f0178d5195565afb"
+    },
+    "lumen_logistics_09d_03.png": {
+      "path": "BLACKOUT_LUM-T09_v1.0/art/lumen/LUM-T09/tiles/LUM-T09-D/lumen_logistics_09d_03.png",
+      "sha256": "537bea4a2062a8f5ad0798b1cb0abb94f24ca031d5d9f6a2d1b0e14bcb619788"
+    },
+    "lumen_industrial_fences_09b_00.png": {
+      "path": "BLACKOUT_LUM-T09_v1.0/art/lumen/LUM-T09/tiles/LUM-T09-B/lumen_industrial_fences_09b_00.png",
+      "sha256": "db3c729ac38b57f9254e76e24b84b457369370ece54a7878ba00e7c0279e6cd3"
+    }
+  },
+  "reference_palette_rgb_count": 212,
+  "palette_sampling": "unique visible RGB values from prior native PNGs; excludes filenames containing preview/test/demo and folders originals/validation/previews"
+}

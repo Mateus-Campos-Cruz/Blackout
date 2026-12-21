@@ -1,0 +1,165 @@
+{
+  "version": "1.0",
+  "portraits": [
+    {
+      "id": "NPC-01",
+      "source_sprite": "spritesheets/lumen_npc_01_maia.png",
+      "portrait": "portraits/lumen_npc_01_maia_portrait.png",
+      "dimension_px": [
+        96,
+        96
+      ],
+      "bbox_xyxy_exclusive": [
+        9,
+        8,
+        88,
+        93
+      ],
+      "identity": "cabelo escuro ameixa, pele quente, casaco violeta e pequeno fecho azul-petróleo; preserva as cores do protótipo",
+      "expression": "neutra",
+      "pose": "front",
+      "background": "transparent",
+      "status": "proposal"
+    },
+    {
+      "id": "NPC-02",
+      "source_sprite": "spritesheets/lumen_npc_02_resident_a.png",
+      "portrait": "portraits/lumen_npc_02_resident_a_portrait.png",
+      "dimension_px": [
+        96,
+        96
+      ],
+      "bbox_xyxy_exclusive": [
+        8,
+        6,
+        89,
+        94
+      ],
+      "identity": "cabelo curto crespo, pele escura, jaqueta teal e bolsa de alça física no ombro esquerdo",
+      "expression": "neutra",
+      "pose": "front",
+      "background": "transparent",
+      "status": "archetype"
+    },
+    {
+      "id": "NPC-03",
+      "source_sprite": "spritesheets/lumen_npc_03_resident_b.png",
+      "portrait": "portraits/lumen_npc_03_resident_b_portrait.png",
+      "dimension_px": [
+        96,
+        96
+      ],
+      "bbox_xyxy_exclusive": [
+        10,
+        5,
+        87,
+        93
+      ],
+      "identity": "cabelo castanho-acobreado preso, pele clara, sobretudo ocre e bolsa pequena na cintura",
+      "expression": "neutra",
+      "pose": "front",
+      "background": "transparent",
+      "status": "archetype"
+    },
+    {
+      "id": "NPC-04",
+      "source_sprite": "spritesheets/lumen_npc_04_elder.png",
+      "portrait": "portraits/lumen_npc_04_elder_portrait.png",
+      "dimension_px": [
+        96,
+        96
+      ],
+      "bbox_xyxy_exclusive": [
+        9,
+        14,
+        88,
+        93
+      ],
+      "identity": "cabelo prateado, óculos, casaco oliva e cachecol vinho, postura ligeiramente inclinada",
+      "expression": "neutra",
+      "pose": "front",
+      "background": "transparent",
+      "status": "archetype"
+    },
+    {
+      "id": "NPC-05",
+      "source_sprite": "spritesheets/lumen_npc_05_merchant.png",
+      "portrait": "portraits/lumen_npc_05_merchant_portrait.png",
+      "dimension_px": [
+        96,
+        96
+      ],
+      "bbox_xyxy_exclusive": [
+        6,
+        15,
+        91,
+        93
+      ],
+      "identity": "cabeça raspada com barba curta, silhueta larga, camisa terracota e avental verde acinzentado",
+      "expression": "neutra",
+      "pose": "front",
+      "background": "transparent",
+      "status": "archetype"
+    },
+    {
+      "id": "NPC-06",
+      "source_sprite": "spritesheets/lumen_npc_06_technician.png",
+      "portrait": "portraits/lumen_npc_06_technician_portrait.png",
+      "dimension_px": [
+        96,
+        96
+      ],
+      "bbox_xyxy_exclusive": [
+        9,
+        8,
+        88,
+        93
+      ],
+      "identity": "corte assimétrico, macacão azul, bolso de ferramentas e protetor auricular no lado esquerdo",
+      "expression": "neutra",
+      "pose": "front",
+      "background": "transparent",
+      "status": "archetype"
+    },
+    {
+      "id": "NPC-07",
+      "source_sprite": "spritesheets/lumen_npc_07_industrial_worker.png",
+      "portrait": "portraits/lumen_npc_07_industrial_worker_portrait.png",
+      "dimension_px": [
+        96,
+        96
+      ],
+      "bbox_xyxy_exclusive": [
+        7,
+        8,
+        90,
+        93
+      ],
+      "identity": "capacete âmbar, macacão cinza e tiras refletivas não emissivas, luvas e botas de serviço",
+      "expression": "neutra",
+      "pose": "front",
+      "background": "transparent",
+      "status": "archetype"
+    },
+    {
+      "id": "NPC-08",
+      "source_sprite": "spritesheets/lumen_npc_08_community_resident.png",
+      "portrait": "portraits/lumen_npc_08_community_resident_portrait.png",
+      "dimension_px": [
+        96,
+        96
+      ],
+      "bbox_xyxy_exclusive": [
+        10,
+        8,
+        87,
+        94
+      ],
+      "identity": "tranças escuras, casaco vinho, lenço verde-petróleo e pequena bolsa utilitária",
+      "expression": "neutra",
+      "pose": "front",
+      "background": "transparent",
+      "status": "archetype"
+    }
+  ]
+}

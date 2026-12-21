@@ -1,0 +1,7016 @@
+{
+  "version": "1.0",
+  "count": 8,
+  "coordinates": "top-left; XYWH vs XYXY exclusive; y down; local index 0-based",
+  "characters": [
+    {
+      "id": "NPC-01",
+      "label_pt_br": "Maia",
+      "filename": "lumen_npc_01_maia.png",
+      "spritesheet": "spritesheets/lumen_npc_01_maia.png",
+      "portrait": "portraits/lumen_npc_01_maia_portrait.png",
+      "category": "moradora narrativa — proposta visual",
+      "art_identity": "cabelo escuro ameixa, pele quente, casaco violeta e pequeno fecho azul-petróleo; preserva as cores do protótipo",
+      "status": "proposta_nao_canonica",
+      "cell_px": [
+        64,
+        80
+      ],
+      "sheet_px": [
+        512,
+        320
+      ],
+      "grid_cols_rows": [
+        8,
+        4
+      ],
+      "margin_px": 0,
+      "spacing_px": 0,
+      "frames_count": 32,
+      "direction_row_order": [
+        "south",
+        "west",
+        "east",
+        "north"
+      ],
+      "anchor_px": [
+        32,
+        73
+      ],
+      "scale_world_px_per_source_px": 1.0,
+      "visual_union_bbox_xyxy_exclusive": [
+        10,
+        8,
+        55,
+        73
+      ],
+      "frames": [
+        {
+          "local_index": 0,
+          "direction": "south",
+          "animation": "idle",
+          "frame": 0,
+          "file": "frames/NPC-01/npc-01_south_idle_00.png",
+          "rect_xywh": [
+            0,
+            0,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            13,
+            9,
+            52,
+            73
+          ],
+          "visible_width_px": 39,
+          "visible_height_px": 64,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 1,
+          "direction": "south",
+          "animation": "idle",
+          "frame": 1,
+          "file": "frames/NPC-01/npc-01_south_idle_01.png",
+          "rect_xywh": [
+            64,
+            0,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            13,
+            10,
+            52,
+            73
+          ],
+          "visible_width_px": 39,
+          "visible_height_px": 63,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 2,
+          "direction": "south",
+          "animation": "walk",
+          "frame": 0,
+          "file": "frames/NPC-01/npc-01_south_walk_00.png",
+          "rect_xywh": [
+            128,
+            0,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            13,
+            9,
+            52,
+            73
+          ],
+          "visible_width_px": 39,
+          "visible_height_px": 64,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 3,
+          "direction": "south",
+          "animation": "walk",
+          "frame": 1,
+          "file": "frames/NPC-01/npc-01_south_walk_01.png",
+          "rect_xywh": [
+            192,
+            0,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            13,
+            8,
+            52,
+            73
+          ],
+          "visible_width_px": 39,
+          "visible_height_px": 65,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 4,
+          "direction": "south",
+          "animation": "walk",
+          "frame": 2,
+          "file": "frames/NPC-01/npc-01_south_walk_02.png",
+          "rect_xywh": [
+            256,
+            0,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            13,
+            9,
+            52,
+            73
+          ],
+          "visible_width_px": 39,
+          "visible_height_px": 64,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 5,
+          "direction": "south",
+          "animation": "walk",
+          "frame": 3,
+          "file": "frames/NPC-01/npc-01_south_walk_03.png",
+          "rect_xywh": [
+            320,
+            0,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            13,
+            8,
+            52,
+            73
+          ],
+          "visible_width_px": 39,
+          "visible_height_px": 65,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 6,
+          "direction": "south",
+          "animation": "talk",
+          "frame": 0,
+          "file": "frames/NPC-01/npc-01_south_talk_00.png",
+          "rect_xywh": [
+            384,
+            0,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            11,
+            9,
+            52,
+            73
+          ],
+          "visible_width_px": 41,
+          "visible_height_px": 64,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 7,
+          "direction": "south",
+          "animation": "talk",
+          "frame": 1,
+          "file": "frames/NPC-01/npc-01_south_talk_01.png",
+          "rect_xywh": [
+            448,
+            0,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            10,
+            9,
+            52,
+            73
+          ],
+          "visible_width_px": 42,
+          "visible_height_px": 64,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 8,
+          "direction": "west",
+          "animation": "idle",
+          "frame": 0,
+          "file": "frames/NPC-01/npc-01_west_idle_00.png",
+          "rect_xywh": [
+            0,
+            80,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            14,
+            9,
+            50,
+            73
+          ],
+          "visible_width_px": 36,
+          "visible_height_px": 64,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 9,
+          "direction": "west",
+          "animation": "idle",
+          "frame": 1,
+          "file": "frames/NPC-01/npc-01_west_idle_01.png",
+          "rect_xywh": [
+            64,
+            80,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            14,
+            10,
+            50,
+            73
+          ],
+          "visible_width_px": 36,
+          "visible_height_px": 63,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 10,
+          "direction": "west",
+          "animation": "walk",
+          "frame": 0,
+          "file": "frames/NPC-01/npc-01_west_walk_00.png",
+          "rect_xywh": [
+            128,
+            80,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            14,
+            9,
+            50,
+            73
+          ],
+          "visible_width_px": 36,
+          "visible_height_px": 64,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 11,
+          "direction": "west",
+          "animation": "walk",
+          "frame": 1,
+          "file": "frames/NPC-01/npc-01_west_walk_01.png",
+          "rect_xywh": [
+            192,
+            80,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            14,
+            8,
+            50,
+            73
+          ],
+          "visible_width_px": 36,
+          "visible_height_px": 65,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 12,
+          "direction": "west",
+          "animation": "walk",
+          "frame": 2,
+          "file": "frames/NPC-01/npc-01_west_walk_02.png",
+          "rect_xywh": [
+            256,
+            80,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            14,
+            9,
+            50,
+            73
+          ],
+          "visible_width_px": 36,
+          "visible_height_px": 64,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 13,
+          "direction": "west",
+          "animation": "walk",
+          "frame": 3,
+          "file": "frames/NPC-01/npc-01_west_walk_03.png",
+          "rect_xywh": [
+            320,
+            80,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            14,
+            8,
+            50,
+            73
+          ],
+          "visible_width_px": 36,
+          "visible_height_px": 65,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 14,
+          "direction": "west",
+          "animation": "talk",
+          "frame": 0,
+          "file": "frames/NPC-01/npc-01_west_talk_00.png",
+          "rect_xywh": [
+            384,
+            80,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            14,
+            9,
+            50,
+            73
+          ],
+          "visible_width_px": 36,
+          "visible_height_px": 64,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 15,
+          "direction": "west",
+          "animation": "talk",
+          "frame": 1,
+          "file": "frames/NPC-01/npc-01_west_talk_01.png",
+          "rect_xywh": [
+            448,
+            80,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            10,
+            9,
+            50,
+            73
+          ],
+          "visible_width_px": 40,
+          "visible_height_px": 64,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 16,
+          "direction": "east",
+          "animation": "idle",
+          "frame": 0,
+          "file": "frames/NPC-01/npc-01_east_idle_00.png",
+          "rect_xywh": [
+            0,
+            160,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            15,
+            9,
+            52,
+            73
+          ],
+          "visible_width_px": 37,
+          "visible_height_px": 64,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 17,
+          "direction": "east",
+          "animation": "idle",
+          "frame": 1,
+          "file": "frames/NPC-01/npc-01_east_idle_01.png",
+          "rect_xywh": [
+            64,
+            160,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            15,
+            10,
+            52,
+            73
+          ],
+          "visible_width_px": 37,
+          "visible_height_px": 63,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 18,
+          "direction": "east",
+          "animation": "walk",
+          "frame": 0,
+          "file": "frames/NPC-01/npc-01_east_walk_00.png",
+          "rect_xywh": [
+            128,
+            160,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            15,
+            9,
+            52,
+            73
+          ],
+          "visible_width_px": 37,
+          "visible_height_px": 64,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 19,
+          "direction": "east",
+          "animation": "walk",
+          "frame": 1,
+          "file": "frames/NPC-01/npc-01_east_walk_01.png",
+          "rect_xywh": [
+            192,
+            160,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            15,
+            8,
+            52,
+            73
+          ],
+          "visible_width_px": 37,
+          "visible_height_px": 65,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 20,
+          "direction": "east",
+          "animation": "walk",
+          "frame": 2,
+          "file": "frames/NPC-01/npc-01_east_walk_02.png",
+          "rect_xywh": [
+            256,
+            160,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            15,
+            9,
+            52,
+            73
+          ],
+          "visible_width_px": 37,
+          "visible_height_px": 64,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 21,
+          "direction": "east",
+          "animation": "walk",
+          "frame": 3,
+          "file": "frames/NPC-01/npc-01_east_walk_03.png",
+          "rect_xywh": [
+            320,
+            160,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            15,
+            8,
+            52,
+            73
+          ],
+          "visible_width_px": 37,
+          "visible_height_px": 65,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 22,
+          "direction": "east",
+          "animation": "talk",
+          "frame": 0,
+          "file": "frames/NPC-01/npc-01_east_talk_00.png",
+          "rect_xywh": [
+            384,
+            160,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            15,
+            9,
+            52,
+            73
+          ],
+          "visible_width_px": 37,
+          "visible_height_px": 64,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 23,
+          "direction": "east",
+          "animation": "talk",
+          "frame": 1,
+          "file": "frames/NPC-01/npc-01_east_talk_01.png",
+          "rect_xywh": [
+            448,
+            160,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            15,
+            9,
+            55,
+            73
+          ],
+          "visible_width_px": 40,
+          "visible_height_px": 64,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 24,
+          "direction": "north",
+          "animation": "idle",
+          "frame": 0,
+          "file": "frames/NPC-01/npc-01_north_idle_00.png",
+          "rect_xywh": [
+            0,
+            240,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            13,
+            10,
+            52,
+            73
+          ],
+          "visible_width_px": 39,
+          "visible_height_px": 63,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 25,
+          "direction": "north",
+          "animation": "idle",
+          "frame": 1,
+          "file": "frames/NPC-01/npc-01_north_idle_01.png",
+          "rect_xywh": [
+            64,
+            240,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            13,
+            11,
+            52,
+            73
+          ],
+          "visible_width_px": 39,
+          "visible_height_px": 62,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 26,
+          "direction": "north",
+          "animation": "walk",
+          "frame": 0,
+          "file": "frames/NPC-01/npc-01_north_walk_00.png",
+          "rect_xywh": [
+            128,
+            240,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            13,
+            10,
+            52,
+            73
+          ],
+          "visible_width_px": 39,
+          "visible_height_px": 63,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 27,
+          "direction": "north",
+          "animation": "walk",
+          "frame": 1,
+          "file": "frames/NPC-01/npc-01_north_walk_01.png",
+          "rect_xywh": [
+            192,
+            240,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            13,
+            9,
+            52,
+            73
+          ],
+          "visible_width_px": 39,
+          "visible_height_px": 64,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 28,
+          "direction": "north",
+          "animation": "walk",
+          "frame": 2,
+          "file": "frames/NPC-01/npc-01_north_walk_02.png",
+          "rect_xywh": [
+            256,
+            240,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            13,
+            10,
+            52,
+            73
+          ],
+          "visible_width_px": 39,
+          "visible_height_px": 63,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 29,
+          "direction": "north",
+          "animation": "walk",
+          "frame": 3,
+          "file": "frames/NPC-01/npc-01_north_walk_03.png",
+          "rect_xywh": [
+            320,
+            240,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            13,
+            9,
+            52,
+            73
+          ],
+          "visible_width_px": 39,
+          "visible_height_px": 64,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 30,
+          "direction": "north",
+          "animation": "talk",
+          "frame": 0,
+          "file": "frames/NPC-01/npc-01_north_talk_00.png",
+          "rect_xywh": [
+            384,
+            240,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            13,
+            10,
+            54,
+            73
+          ],
+          "visible_width_px": 41,
+          "visible_height_px": 63,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 31,
+          "direction": "north",
+          "animation": "talk",
+          "frame": 1,
+          "file": "frames/NPC-01/npc-01_north_talk_01.png",
+          "rect_xywh": [
+            448,
+            240,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            13,
+            10,
+            55,
+            73
+          ],
+          "visible_width_px": 42,
+          "visible_height_px": 63,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        }
+      ]
+    },
+    {
+      "id": "NPC-02",
+      "label_pt_br": "Morador adulto",
+      "filename": "lumen_npc_02_resident_a.png",
+      "spritesheet": "spritesheets/lumen_npc_02_resident_a.png",
+      "portrait": "portraits/lumen_npc_02_resident_a_portrait.png",
+      "category": "habitante da Rua 9",
+      "art_identity": "cabelo curto crespo, pele escura, jaqueta teal e bolsa de alça física no ombro esquerdo",
+      "status": "arquetipo_visual_sem_identidade_canonica",
+      "cell_px": [
+        64,
+        80
+      ],
+      "sheet_px": [
+        512,
+        320
+      ],
+      "grid_cols_rows": [
+        8,
+        4
+      ],
+      "margin_px": 0,
+      "spacing_px": 0,
+      "frames_count": 32,
+      "direction_row_order": [
+        "south",
+        "west",
+        "east",
+        "north"
+      ],
+      "anchor_px": [
+        32,
+        73
+      ],
+      "scale_world_px_per_source_px": 1.0,
+      "visual_union_bbox_xyxy_exclusive": [
+        9,
+        6,
+        56,
+        73
+      ],
+      "frames": [
+        {
+          "local_index": 0,
+          "direction": "south",
+          "animation": "idle",
+          "frame": 0,
+          "file": "frames/NPC-02/npc-02_south_idle_00.png",
+          "rect_xywh": [
+            0,
+            0,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            12,
+            7,
+            53,
+            73
+          ],
+          "visible_width_px": 41,
+          "visible_height_px": 66,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 1,
+          "direction": "south",
+          "animation": "idle",
+          "frame": 1,
+          "file": "frames/NPC-02/npc-02_south_idle_01.png",
+          "rect_xywh": [
+            64,
+            0,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            12,
+            8,
+            53,
+            73
+          ],
+          "visible_width_px": 41,
+          "visible_height_px": 65,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 2,
+          "direction": "south",
+          "animation": "walk",
+          "frame": 0,
+          "file": "frames/NPC-02/npc-02_south_walk_00.png",
+          "rect_xywh": [
+            128,
+            0,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            12,
+            7,
+            53,
+            73
+          ],
+          "visible_width_px": 41,
+          "visible_height_px": 66,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 3,
+          "direction": "south",
+          "animation": "walk",
+          "frame": 1,
+          "file": "frames/NPC-02/npc-02_south_walk_01.png",
+          "rect_xywh": [
+            192,
+            0,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            12,
+            6,
+            53,
+            73
+          ],
+          "visible_width_px": 41,
+          "visible_height_px": 67,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 4,
+          "direction": "south",
+          "animation": "walk",
+          "frame": 2,
+          "file": "frames/NPC-02/npc-02_south_walk_02.png",
+          "rect_xywh": [
+            256,
+            0,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            12,
+            7,
+            53,
+            73
+          ],
+          "visible_width_px": 41,
+          "visible_height_px": 66,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 5,
+          "direction": "south",
+          "animation": "walk",
+          "frame": 3,
+          "file": "frames/NPC-02/npc-02_south_walk_03.png",
+          "rect_xywh": [
+            320,
+            0,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            12,
+            6,
+            53,
+            73
+          ],
+          "visible_width_px": 41,
+          "visible_height_px": 67,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 6,
+          "direction": "south",
+          "animation": "talk",
+          "frame": 0,
+          "file": "frames/NPC-02/npc-02_south_talk_00.png",
+          "rect_xywh": [
+            384,
+            0,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            10,
+            7,
+            53,
+            73
+          ],
+          "visible_width_px": 43,
+          "visible_height_px": 66,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 7,
+          "direction": "south",
+          "animation": "talk",
+          "frame": 1,
+          "file": "frames/NPC-02/npc-02_south_talk_01.png",
+          "rect_xywh": [
+            448,
+            0,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            9,
+            7,
+            53,
+            73
+          ],
+          "visible_width_px": 44,
+          "visible_height_px": 66,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 8,
+          "direction": "west",
+          "animation": "idle",
+          "frame": 0,
+          "file": "frames/NPC-02/npc-02_west_idle_00.png",
+          "rect_xywh": [
+            0,
+            80,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            12,
+            7,
+            51,
+            73
+          ],
+          "visible_width_px": 39,
+          "visible_height_px": 66,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 9,
+          "direction": "west",
+          "animation": "idle",
+          "frame": 1,
+          "file": "frames/NPC-02/npc-02_west_idle_01.png",
+          "rect_xywh": [
+            64,
+            80,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            12,
+            8,
+            51,
+            73
+          ],
+          "visible_width_px": 39,
+          "visible_height_px": 65,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 10,
+          "direction": "west",
+          "animation": "walk",
+          "frame": 0,
+          "file": "frames/NPC-02/npc-02_west_walk_00.png",
+          "rect_xywh": [
+            128,
+            80,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            12,
+            7,
+            51,
+            73
+          ],
+          "visible_width_px": 39,
+          "visible_height_px": 66,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 11,
+          "direction": "west",
+          "animation": "walk",
+          "frame": 1,
+          "file": "frames/NPC-02/npc-02_west_walk_01.png",
+          "rect_xywh": [
+            192,
+            80,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            12,
+            6,
+            51,
+            73
+          ],
+          "visible_width_px": 39,
+          "visible_height_px": 67,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 12,
+          "direction": "west",
+          "animation": "walk",
+          "frame": 2,
+          "file": "frames/NPC-02/npc-02_west_walk_02.png",
+          "rect_xywh": [
+            256,
+            80,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            12,
+            7,
+            51,
+            73
+          ],
+          "visible_width_px": 39,
+          "visible_height_px": 66,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 13,
+          "direction": "west",
+          "animation": "walk",
+          "frame": 3,
+          "file": "frames/NPC-02/npc-02_west_walk_03.png",
+          "rect_xywh": [
+            320,
+            80,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            12,
+            6,
+            51,
+            73
+          ],
+          "visible_width_px": 39,
+          "visible_height_px": 67,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 14,
+          "direction": "west",
+          "animation": "talk",
+          "frame": 0,
+          "file": "frames/NPC-02/npc-02_west_talk_00.png",
+          "rect_xywh": [
+            384,
+            80,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            12,
+            7,
+            51,
+            73
+          ],
+          "visible_width_px": 39,
+          "visible_height_px": 66,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 15,
+          "direction": "west",
+          "animation": "talk",
+          "frame": 1,
+          "file": "frames/NPC-02/npc-02_west_talk_01.png",
+          "rect_xywh": [
+            448,
+            80,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            10,
+            7,
+            51,
+            73
+          ],
+          "visible_width_px": 41,
+          "visible_height_px": 66,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 16,
+          "direction": "east",
+          "animation": "idle",
+          "frame": 0,
+          "file": "frames/NPC-02/npc-02_east_idle_00.png",
+          "rect_xywh": [
+            0,
+            160,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            14,
+            7,
+            53,
+            73
+          ],
+          "visible_width_px": 39,
+          "visible_height_px": 66,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 17,
+          "direction": "east",
+          "animation": "idle",
+          "frame": 1,
+          "file": "frames/NPC-02/npc-02_east_idle_01.png",
+          "rect_xywh": [
+            64,
+            160,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            14,
+            8,
+            53,
+            73
+          ],
+          "visible_width_px": 39,
+          "visible_height_px": 65,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 18,
+          "direction": "east",
+          "animation": "walk",
+          "frame": 0,
+          "file": "frames/NPC-02/npc-02_east_walk_00.png",
+          "rect_xywh": [
+            128,
+            160,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            14,
+            7,
+            53,
+            73
+          ],
+          "visible_width_px": 39,
+          "visible_height_px": 66,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 19,
+          "direction": "east",
+          "animation": "walk",
+          "frame": 1,
+          "file": "frames/NPC-02/npc-02_east_walk_01.png",
+          "rect_xywh": [
+            192,
+            160,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            14,
+            6,
+            53,
+            73
+          ],
+          "visible_width_px": 39,
+          "visible_height_px": 67,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 20,
+          "direction": "east",
+          "animation": "walk",
+          "frame": 2,
+          "file": "frames/NPC-02/npc-02_east_walk_02.png",
+          "rect_xywh": [
+            256,
+            160,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            14,
+            7,
+            53,
+            73
+          ],
+          "visible_width_px": 39,
+          "visible_height_px": 66,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 21,
+          "direction": "east",
+          "animation": "walk",
+          "frame": 3,
+          "file": "frames/NPC-02/npc-02_east_walk_03.png",
+          "rect_xywh": [
+            320,
+            160,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            14,
+            6,
+            53,
+            73
+          ],
+          "visible_width_px": 39,
+          "visible_height_px": 67,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 22,
+          "direction": "east",
+          "animation": "talk",
+          "frame": 0,
+          "file": "frames/NPC-02/npc-02_east_talk_00.png",
+          "rect_xywh": [
+            384,
+            160,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            14,
+            7,
+            53,
+            73
+          ],
+          "visible_width_px": 39,
+          "visible_height_px": 66,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 23,
+          "direction": "east",
+          "animation": "talk",
+          "frame": 1,
+          "file": "frames/NPC-02/npc-02_east_talk_01.png",
+          "rect_xywh": [
+            448,
+            160,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            14,
+            7,
+            55,
+            73
+          ],
+          "visible_width_px": 41,
+          "visible_height_px": 66,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 24,
+          "direction": "north",
+          "animation": "idle",
+          "frame": 0,
+          "file": "frames/NPC-02/npc-02_north_idle_00.png",
+          "rect_xywh": [
+            0,
+            240,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            12,
+            7,
+            53,
+            73
+          ],
+          "visible_width_px": 41,
+          "visible_height_px": 66,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 25,
+          "direction": "north",
+          "animation": "idle",
+          "frame": 1,
+          "file": "frames/NPC-02/npc-02_north_idle_01.png",
+          "rect_xywh": [
+            64,
+            240,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            12,
+            8,
+            53,
+            73
+          ],
+          "visible_width_px": 41,
+          "visible_height_px": 65,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 26,
+          "direction": "north",
+          "animation": "walk",
+          "frame": 0,
+          "file": "frames/NPC-02/npc-02_north_walk_00.png",
+          "rect_xywh": [
+            128,
+            240,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            12,
+            7,
+            53,
+            73
+          ],
+          "visible_width_px": 41,
+          "visible_height_px": 66,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 27,
+          "direction": "north",
+          "animation": "walk",
+          "frame": 1,
+          "file": "frames/NPC-02/npc-02_north_walk_01.png",
+          "rect_xywh": [
+            192,
+            240,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            12,
+            6,
+            53,
+            73
+          ],
+          "visible_width_px": 41,
+          "visible_height_px": 67,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 28,
+          "direction": "north",
+          "animation": "walk",
+          "frame": 2,
+          "file": "frames/NPC-02/npc-02_north_walk_02.png",
+          "rect_xywh": [
+            256,
+            240,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            12,
+            7,
+            53,
+            73
+          ],
+          "visible_width_px": 41,
+          "visible_height_px": 66,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 29,
+          "direction": "north",
+          "animation": "walk",
+          "frame": 3,
+          "file": "frames/NPC-02/npc-02_north_walk_03.png",
+          "rect_xywh": [
+            320,
+            240,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            12,
+            6,
+            53,
+            73
+          ],
+          "visible_width_px": 41,
+          "visible_height_px": 67,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 30,
+          "direction": "north",
+          "animation": "talk",
+          "frame": 0,
+          "file": "frames/NPC-02/npc-02_north_talk_00.png",
+          "rect_xywh": [
+            384,
+            240,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            12,
+            7,
+            55,
+            73
+          ],
+          "visible_width_px": 43,
+          "visible_height_px": 66,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 31,
+          "direction": "north",
+          "animation": "talk",
+          "frame": 1,
+          "file": "frames/NPC-02/npc-02_north_talk_01.png",
+          "rect_xywh": [
+            448,
+            240,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            12,
+            7,
+            56,
+            73
+          ],
+          "visible_width_px": 44,
+          "visible_height_px": 66,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        }
+      ]
+    },
+    {
+      "id": "NPC-03",
+      "label_pt_br": "Moradora adulta",
+      "filename": "lumen_npc_03_resident_b.png",
+      "spritesheet": "spritesheets/lumen_npc_03_resident_b.png",
+      "portrait": "portraits/lumen_npc_03_resident_b_portrait.png",
+      "category": "habitante da Rua 9",
+      "art_identity": "cabelo castanho-acobreado preso, pele clara, sobretudo ocre e bolsa pequena na cintura",
+      "status": "arquetipo_visual_sem_identidade_canonica",
+      "cell_px": [
+        64,
+        80
+      ],
+      "sheet_px": [
+        512,
+        320
+      ],
+      "grid_cols_rows": [
+        8,
+        4
+      ],
+      "margin_px": 0,
+      "spacing_px": 0,
+      "frames_count": 32,
+      "direction_row_order": [
+        "south",
+        "west",
+        "east",
+        "north"
+      ],
+      "anchor_px": [
+        32,
+        73
+      ],
+      "scale_world_px_per_source_px": 1.0,
+      "visual_union_bbox_xyxy_exclusive": [
+        10,
+        5,
+        55,
+        73
+      ],
+      "frames": [
+        {
+          "local_index": 0,
+          "direction": "south",
+          "animation": "idle",
+          "frame": 0,
+          "file": "frames/NPC-03/npc-03_south_idle_00.png",
+          "rect_xywh": [
+            0,
+            0,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            14,
+            6,
+            51,
+            73
+          ],
+          "visible_width_px": 37,
+          "visible_height_px": 67,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 1,
+          "direction": "south",
+          "animation": "idle",
+          "frame": 1,
+          "file": "frames/NPC-03/npc-03_south_idle_01.png",
+          "rect_xywh": [
+            64,
+            0,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            14,
+            7,
+            51,
+            73
+          ],
+          "visible_width_px": 37,
+          "visible_height_px": 66,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 2,
+          "direction": "south",
+          "animation": "walk",
+          "frame": 0,
+          "file": "frames/NPC-03/npc-03_south_walk_00.png",
+          "rect_xywh": [
+            128,
+            0,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            14,
+            6,
+            51,
+            73
+          ],
+          "visible_width_px": 37,
+          "visible_height_px": 67,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 3,
+          "direction": "south",
+          "animation": "walk",
+          "frame": 1,
+          "file": "frames/NPC-03/npc-03_south_walk_01.png",
+          "rect_xywh": [
+            192,
+            0,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            14,
+            5,
+            51,
+            73
+          ],
+          "visible_width_px": 37,
+          "visible_height_px": 68,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 4,
+          "direction": "south",
+          "animation": "walk",
+          "frame": 2,
+          "file": "frames/NPC-03/npc-03_south_walk_02.png",
+          "rect_xywh": [
+            256,
+            0,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            14,
+            6,
+            51,
+            73
+          ],
+          "visible_width_px": 37,
+          "visible_height_px": 67,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 5,
+          "direction": "south",
+          "animation": "walk",
+          "frame": 3,
+          "file": "frames/NPC-03/npc-03_south_walk_03.png",
+          "rect_xywh": [
+            320,
+            0,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            14,
+            5,
+            51,
+            73
+          ],
+          "visible_width_px": 37,
+          "visible_height_px": 68,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 6,
+          "direction": "south",
+          "animation": "talk",
+          "frame": 0,
+          "file": "frames/NPC-03/npc-03_south_talk_00.png",
+          "rect_xywh": [
+            384,
+            0,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            14,
+            6,
+            53,
+            73
+          ],
+          "visible_width_px": 39,
+          "visible_height_px": 67,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 7,
+          "direction": "south",
+          "animation": "talk",
+          "frame": 1,
+          "file": "frames/NPC-03/npc-03_south_talk_01.png",
+          "rect_xywh": [
+            448,
+            0,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            14,
+            6,
+            54,
+            73
+          ],
+          "visible_width_px": 40,
+          "visible_height_px": 67,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 8,
+          "direction": "west",
+          "animation": "idle",
+          "frame": 0,
+          "file": "frames/NPC-03/npc-03_west_idle_00.png",
+          "rect_xywh": [
+            0,
+            80,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            15,
+            11,
+            53,
+            73
+          ],
+          "visible_width_px": 38,
+          "visible_height_px": 62,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 9,
+          "direction": "west",
+          "animation": "idle",
+          "frame": 1,
+          "file": "frames/NPC-03/npc-03_west_idle_01.png",
+          "rect_xywh": [
+            64,
+            80,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            15,
+            12,
+            53,
+            73
+          ],
+          "visible_width_px": 38,
+          "visible_height_px": 61,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 10,
+          "direction": "west",
+          "animation": "walk",
+          "frame": 0,
+          "file": "frames/NPC-03/npc-03_west_walk_00.png",
+          "rect_xywh": [
+            128,
+            80,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            15,
+            11,
+            53,
+            73
+          ],
+          "visible_width_px": 38,
+          "visible_height_px": 62,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 11,
+          "direction": "west",
+          "animation": "walk",
+          "frame": 1,
+          "file": "frames/NPC-03/npc-03_west_walk_01.png",
+          "rect_xywh": [
+            192,
+            80,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            15,
+            10,
+            53,
+            73
+          ],
+          "visible_width_px": 38,
+          "visible_height_px": 63,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 12,
+          "direction": "west",
+          "animation": "walk",
+          "frame": 2,
+          "file": "frames/NPC-03/npc-03_west_walk_02.png",
+          "rect_xywh": [
+            256,
+            80,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            15,
+            11,
+            53,
+            73
+          ],
+          "visible_width_px": 38,
+          "visible_height_px": 62,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 13,
+          "direction": "west",
+          "animation": "walk",
+          "frame": 3,
+          "file": "frames/NPC-03/npc-03_west_walk_03.png",
+          "rect_xywh": [
+            320,
+            80,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            15,
+            10,
+            53,
+            73
+          ],
+          "visible_width_px": 38,
+          "visible_height_px": 63,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 14,
+          "direction": "west",
+          "animation": "talk",
+          "frame": 0,
+          "file": "frames/NPC-03/npc-03_west_talk_00.png",
+          "rect_xywh": [
+            384,
+            80,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            14,
+            11,
+            53,
+            73
+          ],
+          "visible_width_px": 39,
+          "visible_height_px": 62,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 15,
+          "direction": "west",
+          "animation": "talk",
+          "frame": 1,
+          "file": "frames/NPC-03/npc-03_west_talk_01.png",
+          "rect_xywh": [
+            448,
+            80,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            10,
+            11,
+            53,
+            73
+          ],
+          "visible_width_px": 43,
+          "visible_height_px": 62,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 16,
+          "direction": "east",
+          "animation": "idle",
+          "frame": 0,
+          "file": "frames/NPC-03/npc-03_east_idle_00.png",
+          "rect_xywh": [
+            0,
+            160,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            12,
+            11,
+            51,
+            73
+          ],
+          "visible_width_px": 39,
+          "visible_height_px": 62,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 17,
+          "direction": "east",
+          "animation": "idle",
+          "frame": 1,
+          "file": "frames/NPC-03/npc-03_east_idle_01.png",
+          "rect_xywh": [
+            64,
+            160,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            12,
+            12,
+            51,
+            73
+          ],
+          "visible_width_px": 39,
+          "visible_height_px": 61,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 18,
+          "direction": "east",
+          "animation": "walk",
+          "frame": 0,
+          "file": "frames/NPC-03/npc-03_east_walk_00.png",
+          "rect_xywh": [
+            128,
+            160,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            12,
+            11,
+            51,
+            73
+          ],
+          "visible_width_px": 39,
+          "visible_height_px": 62,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 19,
+          "direction": "east",
+          "animation": "walk",
+          "frame": 1,
+          "file": "frames/NPC-03/npc-03_east_walk_01.png",
+          "rect_xywh": [
+            192,
+            160,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            12,
+            10,
+            51,
+            73
+          ],
+          "visible_width_px": 39,
+          "visible_height_px": 63,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 20,
+          "direction": "east",
+          "animation": "walk",
+          "frame": 2,
+          "file": "frames/NPC-03/npc-03_east_walk_02.png",
+          "rect_xywh": [
+            256,
+            160,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            12,
+            11,
+            51,
+            73
+          ],
+          "visible_width_px": 39,
+          "visible_height_px": 62,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 21,
+          "direction": "east",
+          "animation": "walk",
+          "frame": 3,
+          "file": "frames/NPC-03/npc-03_east_walk_03.png",
+          "rect_xywh": [
+            320,
+            160,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            12,
+            10,
+            51,
+            73
+          ],
+          "visible_width_px": 39,
+          "visible_height_px": 63,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 22,
+          "direction": "east",
+          "animation": "talk",
+          "frame": 0,
+          "file": "frames/NPC-03/npc-03_east_talk_00.png",
+          "rect_xywh": [
+            384,
+            160,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            12,
+            11,
+            51,
+            73
+          ],
+          "visible_width_px": 39,
+          "visible_height_px": 62,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 23,
+          "direction": "east",
+          "animation": "talk",
+          "frame": 1,
+          "file": "frames/NPC-03/npc-03_east_talk_01.png",
+          "rect_xywh": [
+            448,
+            160,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            12,
+            11,
+            55,
+            73
+          ],
+          "visible_width_px": 43,
+          "visible_height_px": 62,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 24,
+          "direction": "north",
+          "animation": "idle",
+          "frame": 0,
+          "file": "frames/NPC-03/npc-03_north_idle_00.png",
+          "rect_xywh": [
+            0,
+            240,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            14,
+            6,
+            51,
+            73
+          ],
+          "visible_width_px": 37,
+          "visible_height_px": 67,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 25,
+          "direction": "north",
+          "animation": "idle",
+          "frame": 1,
+          "file": "frames/NPC-03/npc-03_north_idle_01.png",
+          "rect_xywh": [
+            64,
+            240,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            14,
+            7,
+            51,
+            73
+          ],
+          "visible_width_px": 37,
+          "visible_height_px": 66,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 26,
+          "direction": "north",
+          "animation": "walk",
+          "frame": 0,
+          "file": "frames/NPC-03/npc-03_north_walk_00.png",
+          "rect_xywh": [
+            128,
+            240,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            14,
+            6,
+            51,
+            73
+          ],
+          "visible_width_px": 37,
+          "visible_height_px": 67,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 27,
+          "direction": "north",
+          "animation": "walk",
+          "frame": 1,
+          "file": "frames/NPC-03/npc-03_north_walk_01.png",
+          "rect_xywh": [
+            192,
+            240,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            14,
+            5,
+            51,
+            73
+          ],
+          "visible_width_px": 37,
+          "visible_height_px": 68,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 28,
+          "direction": "north",
+          "animation": "walk",
+          "frame": 2,
+          "file": "frames/NPC-03/npc-03_north_walk_02.png",
+          "rect_xywh": [
+            256,
+            240,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            14,
+            6,
+            51,
+            73
+          ],
+          "visible_width_px": 37,
+          "visible_height_px": 67,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 29,
+          "direction": "north",
+          "animation": "walk",
+          "frame": 3,
+          "file": "frames/NPC-03/npc-03_north_walk_03.png",
+          "rect_xywh": [
+            320,
+            240,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            14,
+            5,
+            51,
+            73
+          ],
+          "visible_width_px": 37,
+          "visible_height_px": 68,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 30,
+          "direction": "north",
+          "animation": "talk",
+          "frame": 0,
+          "file": "frames/NPC-03/npc-03_north_talk_00.png",
+          "rect_xywh": [
+            384,
+            240,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            12,
+            6,
+            51,
+            73
+          ],
+          "visible_width_px": 39,
+          "visible_height_px": 67,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 31,
+          "direction": "north",
+          "animation": "talk",
+          "frame": 1,
+          "file": "frames/NPC-03/npc-03_north_talk_01.png",
+          "rect_xywh": [
+            448,
+            240,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            11,
+            6,
+            51,
+            73
+          ],
+          "visible_width_px": 40,
+          "visible_height_px": 67,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        }
+      ]
+    },
+    {
+      "id": "NPC-04",
+      "label_pt_br": "Pessoa idosa",
+      "filename": "lumen_npc_04_elder.png",
+      "spritesheet": "spritesheets/lumen_npc_04_elder.png",
+      "portrait": "portraits/lumen_npc_04_elder_portrait.png",
+      "category": "moradora antiga do bairro",
+      "art_identity": "cabelo prateado, óculos, casaco oliva e cachecol vinho, postura ligeiramente inclinada",
+      "status": "arquetipo_visual_sem_identidade_canonica",
+      "cell_px": [
+        64,
+        80
+      ],
+      "sheet_px": [
+        512,
+        320
+      ],
+      "grid_cols_rows": [
+        8,
+        4
+      ],
+      "margin_px": 0,
+      "spacing_px": 0,
+      "frames_count": 32,
+      "direction_row_order": [
+        "south",
+        "west",
+        "east",
+        "north"
+      ],
+      "anchor_px": [
+        32,
+        73
+      ],
+      "scale_world_px_per_source_px": 1.0,
+      "visual_union_bbox_xyxy_exclusive": [
+        10,
+        12,
+        55,
+        73
+      ],
+      "frames": [
+        {
+          "local_index": 0,
+          "direction": "south",
+          "animation": "idle",
+          "frame": 0,
+          "file": "frames/NPC-04/npc-04_south_idle_00.png",
+          "rect_xywh": [
+            0,
+            0,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            13,
+            13,
+            52,
+            73
+          ],
+          "visible_width_px": 39,
+          "visible_height_px": 60,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 1,
+          "direction": "south",
+          "animation": "idle",
+          "frame": 1,
+          "file": "frames/NPC-04/npc-04_south_idle_01.png",
+          "rect_xywh": [
+            64,
+            0,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            13,
+            14,
+            52,
+            73
+          ],
+          "visible_width_px": 39,
+          "visible_height_px": 59,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 2,
+          "direction": "south",
+          "animation": "walk",
+          "frame": 0,
+          "file": "frames/NPC-04/npc-04_south_walk_00.png",
+          "rect_xywh": [
+            128,
+            0,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            13,
+            13,
+            52,
+            73
+          ],
+          "visible_width_px": 39,
+          "visible_height_px": 60,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 3,
+          "direction": "south",
+          "animation": "walk",
+          "frame": 1,
+          "file": "frames/NPC-04/npc-04_south_walk_01.png",
+          "rect_xywh": [
+            192,
+            0,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            13,
+            12,
+            52,
+            73
+          ],
+          "visible_width_px": 39,
+          "visible_height_px": 61,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 4,
+          "direction": "south",
+          "animation": "walk",
+          "frame": 2,
+          "file": "frames/NPC-04/npc-04_south_walk_02.png",
+          "rect_xywh": [
+            256,
+            0,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            13,
+            13,
+            52,
+            73
+          ],
+          "visible_width_px": 39,
+          "visible_height_px": 60,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 5,
+          "direction": "south",
+          "animation": "walk",
+          "frame": 3,
+          "file": "frames/NPC-04/npc-04_south_walk_03.png",
+          "rect_xywh": [
+            320,
+            0,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            13,
+            12,
+            52,
+            73
+          ],
+          "visible_width_px": 39,
+          "visible_height_px": 61,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 6,
+          "direction": "south",
+          "animation": "talk",
+          "frame": 0,
+          "file": "frames/NPC-04/npc-04_south_talk_00.png",
+          "rect_xywh": [
+            384,
+            0,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            11,
+            13,
+            52,
+            73
+          ],
+          "visible_width_px": 41,
+          "visible_height_px": 60,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 7,
+          "direction": "south",
+          "animation": "talk",
+          "frame": 1,
+          "file": "frames/NPC-04/npc-04_south_talk_01.png",
+          "rect_xywh": [
+            448,
+            0,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            10,
+            13,
+            52,
+            73
+          ],
+          "visible_width_px": 42,
+          "visible_height_px": 60,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 8,
+          "direction": "west",
+          "animation": "idle",
+          "frame": 0,
+          "file": "frames/NPC-04/npc-04_west_idle_00.png",
+          "rect_xywh": [
+            0,
+            80,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            12,
+            14,
+            46,
+            73
+          ],
+          "visible_width_px": 34,
+          "visible_height_px": 59,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 9,
+          "direction": "west",
+          "animation": "idle",
+          "frame": 1,
+          "file": "frames/NPC-04/npc-04_west_idle_01.png",
+          "rect_xywh": [
+            64,
+            80,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            12,
+            15,
+            46,
+            73
+          ],
+          "visible_width_px": 34,
+          "visible_height_px": 58,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 10,
+          "direction": "west",
+          "animation": "walk",
+          "frame": 0,
+          "file": "frames/NPC-04/npc-04_west_walk_00.png",
+          "rect_xywh": [
+            128,
+            80,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            12,
+            14,
+            46,
+            73
+          ],
+          "visible_width_px": 34,
+          "visible_height_px": 59,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 11,
+          "direction": "west",
+          "animation": "walk",
+          "frame": 1,
+          "file": "frames/NPC-04/npc-04_west_walk_01.png",
+          "rect_xywh": [
+            192,
+            80,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            12,
+            13,
+            46,
+            73
+          ],
+          "visible_width_px": 34,
+          "visible_height_px": 60,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 12,
+          "direction": "west",
+          "animation": "walk",
+          "frame": 2,
+          "file": "frames/NPC-04/npc-04_west_walk_02.png",
+          "rect_xywh": [
+            256,
+            80,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            12,
+            14,
+            46,
+            73
+          ],
+          "visible_width_px": 34,
+          "visible_height_px": 59,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 13,
+          "direction": "west",
+          "animation": "walk",
+          "frame": 3,
+          "file": "frames/NPC-04/npc-04_west_walk_03.png",
+          "rect_xywh": [
+            320,
+            80,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            12,
+            13,
+            46,
+            73
+          ],
+          "visible_width_px": 34,
+          "visible_height_px": 60,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 14,
+          "direction": "west",
+          "animation": "talk",
+          "frame": 0,
+          "file": "frames/NPC-04/npc-04_west_talk_00.png",
+          "rect_xywh": [
+            384,
+            80,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            12,
+            14,
+            46,
+            73
+          ],
+          "visible_width_px": 34,
+          "visible_height_px": 59,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 15,
+          "direction": "west",
+          "animation": "talk",
+          "frame": 1,
+          "file": "frames/NPC-04/npc-04_west_talk_01.png",
+          "rect_xywh": [
+            448,
+            80,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            10,
+            14,
+            46,
+            73
+          ],
+          "visible_width_px": 36,
+          "visible_height_px": 59,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 16,
+          "direction": "east",
+          "animation": "idle",
+          "frame": 0,
+          "file": "frames/NPC-04/npc-04_east_idle_00.png",
+          "rect_xywh": [
+            0,
+            160,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            20,
+            14,
+            54,
+            73
+          ],
+          "visible_width_px": 34,
+          "visible_height_px": 59,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 17,
+          "direction": "east",
+          "animation": "idle",
+          "frame": 1,
+          "file": "frames/NPC-04/npc-04_east_idle_01.png",
+          "rect_xywh": [
+            64,
+            160,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            20,
+            15,
+            54,
+            73
+          ],
+          "visible_width_px": 34,
+          "visible_height_px": 58,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 18,
+          "direction": "east",
+          "animation": "walk",
+          "frame": 0,
+          "file": "frames/NPC-04/npc-04_east_walk_00.png",
+          "rect_xywh": [
+            128,
+            160,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            20,
+            14,
+            54,
+            73
+          ],
+          "visible_width_px": 34,
+          "visible_height_px": 59,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 19,
+          "direction": "east",
+          "animation": "walk",
+          "frame": 1,
+          "file": "frames/NPC-04/npc-04_east_walk_01.png",
+          "rect_xywh": [
+            192,
+            160,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            20,
+            13,
+            54,
+            73
+          ],
+          "visible_width_px": 34,
+          "visible_height_px": 60,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 20,
+          "direction": "east",
+          "animation": "walk",
+          "frame": 2,
+          "file": "frames/NPC-04/npc-04_east_walk_02.png",
+          "rect_xywh": [
+            256,
+            160,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            20,
+            14,
+            54,
+            73
+          ],
+          "visible_width_px": 34,
+          "visible_height_px": 59,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 21,
+          "direction": "east",
+          "animation": "walk",
+          "frame": 3,
+          "file": "frames/NPC-04/npc-04_east_walk_03.png",
+          "rect_xywh": [
+            320,
+            160,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            20,
+            13,
+            54,
+            73
+          ],
+          "visible_width_px": 34,
+          "visible_height_px": 60,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 22,
+          "direction": "east",
+          "animation": "talk",
+          "frame": 0,
+          "file": "frames/NPC-04/npc-04_east_talk_00.png",
+          "rect_xywh": [
+            384,
+            160,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            20,
+            14,
+            54,
+            73
+          ],
+          "visible_width_px": 34,
+          "visible_height_px": 59,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 23,
+          "direction": "east",
+          "animation": "talk",
+          "frame": 1,
+          "file": "frames/NPC-04/npc-04_east_talk_01.png",
+          "rect_xywh": [
+            448,
+            160,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            20,
+            14,
+            55,
+            73
+          ],
+          "visible_width_px": 35,
+          "visible_height_px": 59,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 24,
+          "direction": "north",
+          "animation": "idle",
+          "frame": 0,
+          "file": "frames/NPC-04/npc-04_north_idle_00.png",
+          "rect_xywh": [
+            0,
+            240,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            13,
+            14,
+            52,
+            73
+          ],
+          "visible_width_px": 39,
+          "visible_height_px": 59,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 25,
+          "direction": "north",
+          "animation": "idle",
+          "frame": 1,
+          "file": "frames/NPC-04/npc-04_north_idle_01.png",
+          "rect_xywh": [
+            64,
+            240,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            13,
+            15,
+            52,
+            73
+          ],
+          "visible_width_px": 39,
+          "visible_height_px": 58,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 26,
+          "direction": "north",
+          "animation": "walk",
+          "frame": 0,
+          "file": "frames/NPC-04/npc-04_north_walk_00.png",
+          "rect_xywh": [
+            128,
+            240,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            13,
+            14,
+            52,
+            73
+          ],
+          "visible_width_px": 39,
+          "visible_height_px": 59,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 27,
+          "direction": "north",
+          "animation": "walk",
+          "frame": 1,
+          "file": "frames/NPC-04/npc-04_north_walk_01.png",
+          "rect_xywh": [
+            192,
+            240,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            13,
+            13,
+            52,
+            73
+          ],
+          "visible_width_px": 39,
+          "visible_height_px": 60,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 28,
+          "direction": "north",
+          "animation": "walk",
+          "frame": 2,
+          "file": "frames/NPC-04/npc-04_north_walk_02.png",
+          "rect_xywh": [
+            256,
+            240,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            13,
+            14,
+            52,
+            73
+          ],
+          "visible_width_px": 39,
+          "visible_height_px": 59,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 29,
+          "direction": "north",
+          "animation": "walk",
+          "frame": 3,
+          "file": "frames/NPC-04/npc-04_north_walk_03.png",
+          "rect_xywh": [
+            320,
+            240,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            13,
+            13,
+            52,
+            73
+          ],
+          "visible_width_px": 39,
+          "visible_height_px": 60,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 30,
+          "direction": "north",
+          "animation": "talk",
+          "frame": 0,
+          "file": "frames/NPC-04/npc-04_north_talk_00.png",
+          "rect_xywh": [
+            384,
+            240,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            13,
+            14,
+            54,
+            73
+          ],
+          "visible_width_px": 41,
+          "visible_height_px": 59,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 31,
+          "direction": "north",
+          "animation": "talk",
+          "frame": 1,
+          "file": "frames/NPC-04/npc-04_north_talk_01.png",
+          "rect_xywh": [
+            448,
+            240,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            13,
+            14,
+            55,
+            73
+          ],
+          "visible_width_px": 42,
+          "visible_height_px": 59,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        }
+      ]
+    },
+    {
+      "id": "NPC-05",
+      "label_pt_br": "Comerciante",
+      "filename": "lumen_npc_05_merchant.png",
+      "spritesheet": "spritesheets/lumen_npc_05_merchant.png",
+      "portrait": "portraits/lumen_npc_05_merchant_portrait.png",
+      "category": "atendimento do mercado",
+      "art_identity": "cabeça raspada com barba curta, silhueta larga, camisa terracota e avental verde acinzentado",
+      "status": "arquetipo_visual_sem_identidade_canonica",
+      "cell_px": [
+        64,
+        80
+      ],
+      "sheet_px": [
+        512,
+        320
+      ],
+      "grid_cols_rows": [
+        8,
+        4
+      ],
+      "margin_px": 0,
+      "spacing_px": 0,
+      "frames_count": 32,
+      "direction_row_order": [
+        "south",
+        "west",
+        "east",
+        "north"
+      ],
+      "anchor_px": [
+        32,
+        73
+      ],
+      "scale_world_px_per_source_px": 1.0,
+      "visual_union_bbox_xyxy_exclusive": [
+        7,
+        14,
+        58,
+        73
+      ],
+      "frames": [
+        {
+          "local_index": 0,
+          "direction": "south",
+          "animation": "idle",
+          "frame": 0,
+          "file": "frames/NPC-05/npc-05_south_idle_00.png",
+          "rect_xywh": [
+            0,
+            0,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            10,
+            15,
+            56,
+            73
+          ],
+          "visible_width_px": 46,
+          "visible_height_px": 58,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 1,
+          "direction": "south",
+          "animation": "idle",
+          "frame": 1,
+          "file": "frames/NPC-05/npc-05_south_idle_01.png",
+          "rect_xywh": [
+            64,
+            0,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            10,
+            16,
+            56,
+            73
+          ],
+          "visible_width_px": 46,
+          "visible_height_px": 57,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 2,
+          "direction": "south",
+          "animation": "walk",
+          "frame": 0,
+          "file": "frames/NPC-05/npc-05_south_walk_00.png",
+          "rect_xywh": [
+            128,
+            0,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            10,
+            15,
+            55,
+            73
+          ],
+          "visible_width_px": 45,
+          "visible_height_px": 58,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 3,
+          "direction": "south",
+          "animation": "walk",
+          "frame": 1,
+          "file": "frames/NPC-05/npc-05_south_walk_01.png",
+          "rect_xywh": [
+            192,
+            0,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            10,
+            14,
+            56,
+            73
+          ],
+          "visible_width_px": 46,
+          "visible_height_px": 59,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 4,
+          "direction": "south",
+          "animation": "walk",
+          "frame": 2,
+          "file": "frames/NPC-05/npc-05_south_walk_02.png",
+          "rect_xywh": [
+            256,
+            0,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            9,
+            15,
+            56,
+            73
+          ],
+          "visible_width_px": 47,
+          "visible_height_px": 58,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 5,
+          "direction": "south",
+          "animation": "walk",
+          "frame": 3,
+          "file": "frames/NPC-05/npc-05_south_walk_03.png",
+          "rect_xywh": [
+            320,
+            0,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            10,
+            14,
+            56,
+            73
+          ],
+          "visible_width_px": 46,
+          "visible_height_px": 59,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 6,
+          "direction": "south",
+          "animation": "talk",
+          "frame": 0,
+          "file": "frames/NPC-05/npc-05_south_talk_00.png",
+          "rect_xywh": [
+            384,
+            0,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            8,
+            15,
+            56,
+            73
+          ],
+          "visible_width_px": 48,
+          "visible_height_px": 58,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 7,
+          "direction": "south",
+          "animation": "talk",
+          "frame": 1,
+          "file": "frames/NPC-05/npc-05_south_talk_01.png",
+          "rect_xywh": [
+            448,
+            0,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            7,
+            15,
+            56,
+            73
+          ],
+          "visible_width_px": 49,
+          "visible_height_px": 58,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 8,
+          "direction": "west",
+          "animation": "idle",
+          "frame": 0,
+          "file": "frames/NPC-05/npc-05_west_idle_00.png",
+          "rect_xywh": [
+            0,
+            80,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            13,
+            16,
+            47,
+            73
+          ],
+          "visible_width_px": 34,
+          "visible_height_px": 57,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 9,
+          "direction": "west",
+          "animation": "idle",
+          "frame": 1,
+          "file": "frames/NPC-05/npc-05_west_idle_01.png",
+          "rect_xywh": [
+            64,
+            80,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            13,
+            17,
+            47,
+            73
+          ],
+          "visible_width_px": 34,
+          "visible_height_px": 56,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 10,
+          "direction": "west",
+          "animation": "walk",
+          "frame": 0,
+          "file": "frames/NPC-05/npc-05_west_walk_00.png",
+          "rect_xywh": [
+            128,
+            80,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            13,
+            16,
+            47,
+            73
+          ],
+          "visible_width_px": 34,
+          "visible_height_px": 57,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 11,
+          "direction": "west",
+          "animation": "walk",
+          "frame": 1,
+          "file": "frames/NPC-05/npc-05_west_walk_01.png",
+          "rect_xywh": [
+            192,
+            80,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            13,
+            15,
+            47,
+            73
+          ],
+          "visible_width_px": 34,
+          "visible_height_px": 58,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 12,
+          "direction": "west",
+          "animation": "walk",
+          "frame": 2,
+          "file": "frames/NPC-05/npc-05_west_walk_02.png",
+          "rect_xywh": [
+            256,
+            80,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            13,
+            16,
+            47,
+            73
+          ],
+          "visible_width_px": 34,
+          "visible_height_px": 57,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 13,
+          "direction": "west",
+          "animation": "walk",
+          "frame": 3,
+          "file": "frames/NPC-05/npc-05_west_walk_03.png",
+          "rect_xywh": [
+            320,
+            80,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            13,
+            15,
+            47,
+            73
+          ],
+          "visible_width_px": 34,
+          "visible_height_px": 58,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 14,
+          "direction": "west",
+          "animation": "talk",
+          "frame": 0,
+          "file": "frames/NPC-05/npc-05_west_talk_00.png",
+          "rect_xywh": [
+            384,
+            80,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            13,
+            16,
+            47,
+            73
+          ],
+          "visible_width_px": 34,
+          "visible_height_px": 57,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 15,
+          "direction": "west",
+          "animation": "talk",
+          "frame": 1,
+          "file": "frames/NPC-05/npc-05_west_talk_01.png",
+          "rect_xywh": [
+            448,
+            80,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            10,
+            16,
+            47,
+            73
+          ],
+          "visible_width_px": 37,
+          "visible_height_px": 57,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 16,
+          "direction": "east",
+          "animation": "idle",
+          "frame": 0,
+          "file": "frames/NPC-05/npc-05_east_idle_00.png",
+          "rect_xywh": [
+            0,
+            160,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            18,
+            16,
+            53,
+            73
+          ],
+          "visible_width_px": 35,
+          "visible_height_px": 57,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 17,
+          "direction": "east",
+          "animation": "idle",
+          "frame": 1,
+          "file": "frames/NPC-05/npc-05_east_idle_01.png",
+          "rect_xywh": [
+            64,
+            160,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            18,
+            17,
+            53,
+            73
+          ],
+          "visible_width_px": 35,
+          "visible_height_px": 56,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 18,
+          "direction": "east",
+          "animation": "walk",
+          "frame": 0,
+          "file": "frames/NPC-05/npc-05_east_walk_00.png",
+          "rect_xywh": [
+            128,
+            160,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            18,
+            16,
+            53,
+            73
+          ],
+          "visible_width_px": 35,
+          "visible_height_px": 57,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 19,
+          "direction": "east",
+          "animation": "walk",
+          "frame": 1,
+          "file": "frames/NPC-05/npc-05_east_walk_01.png",
+          "rect_xywh": [
+            192,
+            160,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            18,
+            15,
+            53,
+            73
+          ],
+          "visible_width_px": 35,
+          "visible_height_px": 58,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 20,
+          "direction": "east",
+          "animation": "walk",
+          "frame": 2,
+          "file": "frames/NPC-05/npc-05_east_walk_02.png",
+          "rect_xywh": [
+            256,
+            160,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            18,
+            16,
+            53,
+            73
+          ],
+          "visible_width_px": 35,
+          "visible_height_px": 57,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 21,
+          "direction": "east",
+          "animation": "walk",
+          "frame": 3,
+          "file": "frames/NPC-05/npc-05_east_walk_03.png",
+          "rect_xywh": [
+            320,
+            160,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            18,
+            15,
+            53,
+            73
+          ],
+          "visible_width_px": 35,
+          "visible_height_px": 58,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 22,
+          "direction": "east",
+          "animation": "talk",
+          "frame": 0,
+          "file": "frames/NPC-05/npc-05_east_talk_00.png",
+          "rect_xywh": [
+            384,
+            160,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            18,
+            16,
+            53,
+            73
+          ],
+          "visible_width_px": 35,
+          "visible_height_px": 57,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 23,
+          "direction": "east",
+          "animation": "talk",
+          "frame": 1,
+          "file": "frames/NPC-05/npc-05_east_talk_01.png",
+          "rect_xywh": [
+            448,
+            160,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            18,
+            16,
+            55,
+            73
+          ],
+          "visible_width_px": 37,
+          "visible_height_px": 57,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 24,
+          "direction": "north",
+          "animation": "idle",
+          "frame": 0,
+          "file": "frames/NPC-05/npc-05_north_idle_00.png",
+          "rect_xywh": [
+            0,
+            240,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            10,
+            15,
+            56,
+            73
+          ],
+          "visible_width_px": 46,
+          "visible_height_px": 58,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 25,
+          "direction": "north",
+          "animation": "idle",
+          "frame": 1,
+          "file": "frames/NPC-05/npc-05_north_idle_01.png",
+          "rect_xywh": [
+            64,
+            240,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            10,
+            16,
+            56,
+            73
+          ],
+          "visible_width_px": 46,
+          "visible_height_px": 57,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 26,
+          "direction": "north",
+          "animation": "walk",
+          "frame": 0,
+          "file": "frames/NPC-05/npc-05_north_walk_00.png",
+          "rect_xywh": [
+            128,
+            240,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            10,
+            15,
+            55,
+            73
+          ],
+          "visible_width_px": 45,
+          "visible_height_px": 58,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 27,
+          "direction": "north",
+          "animation": "walk",
+          "frame": 1,
+          "file": "frames/NPC-05/npc-05_north_walk_01.png",
+          "rect_xywh": [
+            192,
+            240,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            10,
+            14,
+            56,
+            73
+          ],
+          "visible_width_px": 46,
+          "visible_height_px": 59,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 28,
+          "direction": "north",
+          "animation": "walk",
+          "frame": 2,
+          "file": "frames/NPC-05/npc-05_north_walk_02.png",
+          "rect_xywh": [
+            256,
+            240,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            9,
+            15,
+            56,
+            73
+          ],
+          "visible_width_px": 47,
+          "visible_height_px": 58,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 29,
+          "direction": "north",
+          "animation": "walk",
+          "frame": 3,
+          "file": "frames/NPC-05/npc-05_north_walk_03.png",
+          "rect_xywh": [
+            320,
+            240,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            10,
+            14,
+            56,
+            73
+          ],
+          "visible_width_px": 46,
+          "visible_height_px": 59,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 30,
+          "direction": "north",
+          "animation": "talk",
+          "frame": 0,
+          "file": "frames/NPC-05/npc-05_north_talk_00.png",
+          "rect_xywh": [
+            384,
+            240,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            10,
+            15,
+            57,
+            73
+          ],
+          "visible_width_px": 47,
+          "visible_height_px": 58,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 31,
+          "direction": "north",
+          "animation": "talk",
+          "frame": 1,
+          "file": "frames/NPC-05/npc-05_north_talk_01.png",
+          "rect_xywh": [
+            448,
+            240,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            10,
+            15,
+            58,
+            73
+          ],
+          "visible_width_px": 48,
+          "visible_height_px": 58,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        }
+      ]
+    },
+    {
+      "id": "NPC-06",
+      "label_pt_br": "Técnico de eletrônica",
+      "filename": "lumen_npc_06_technician.png",
+      "spritesheet": "spritesheets/lumen_npc_06_technician.png",
+      "portrait": "portraits/lumen_npc_06_technician_portrait.png",
+      "category": "manutenção tecnológica",
+      "art_identity": "corte assimétrico, macacão azul, bolso de ferramentas e protetor auricular no lado esquerdo",
+      "status": "arquetipo_visual_sem_identidade_canonica",
+      "cell_px": [
+        64,
+        80
+      ],
+      "sheet_px": [
+        512,
+        320
+      ],
+      "grid_cols_rows": [
+        8,
+        4
+      ],
+      "margin_px": 0,
+      "spacing_px": 0,
+      "frames_count": 32,
+      "direction_row_order": [
+        "south",
+        "west",
+        "east",
+        "north"
+      ],
+      "anchor_px": [
+        32,
+        73
+      ],
+      "scale_world_px_per_source_px": 1.0,
+      "visual_union_bbox_xyxy_exclusive": [
+        10,
+        7,
+        55,
+        73
+      ],
+      "frames": [
+        {
+          "local_index": 0,
+          "direction": "south",
+          "animation": "idle",
+          "frame": 0,
+          "file": "frames/NPC-06/npc-06_south_idle_00.png",
+          "rect_xywh": [
+            0,
+            0,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            13,
+            8,
+            52,
+            73
+          ],
+          "visible_width_px": 39,
+          "visible_height_px": 65,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 1,
+          "direction": "south",
+          "animation": "idle",
+          "frame": 1,
+          "file": "frames/NPC-06/npc-06_south_idle_01.png",
+          "rect_xywh": [
+            64,
+            0,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            13,
+            9,
+            52,
+            73
+          ],
+          "visible_width_px": 39,
+          "visible_height_px": 64,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 2,
+          "direction": "south",
+          "animation": "walk",
+          "frame": 0,
+          "file": "frames/NPC-06/npc-06_south_walk_00.png",
+          "rect_xywh": [
+            128,
+            0,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            13,
+            8,
+            52,
+            73
+          ],
+          "visible_width_px": 39,
+          "visible_height_px": 65,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 3,
+          "direction": "south",
+          "animation": "walk",
+          "frame": 1,
+          "file": "frames/NPC-06/npc-06_south_walk_01.png",
+          "rect_xywh": [
+            192,
+            0,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            13,
+            7,
+            52,
+            73
+          ],
+          "visible_width_px": 39,
+          "visible_height_px": 66,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 4,
+          "direction": "south",
+          "animation": "walk",
+          "frame": 2,
+          "file": "frames/NPC-06/npc-06_south_walk_02.png",
+          "rect_xywh": [
+            256,
+            0,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            13,
+            8,
+            52,
+            73
+          ],
+          "visible_width_px": 39,
+          "visible_height_px": 65,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 5,
+          "direction": "south",
+          "animation": "walk",
+          "frame": 3,
+          "file": "frames/NPC-06/npc-06_south_walk_03.png",
+          "rect_xywh": [
+            320,
+            0,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            13,
+            7,
+            52,
+            73
+          ],
+          "visible_width_px": 39,
+          "visible_height_px": 66,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 6,
+          "direction": "south",
+          "animation": "talk",
+          "frame": 0,
+          "file": "frames/NPC-06/npc-06_south_talk_00.png",
+          "rect_xywh": [
+            384,
+            0,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            13,
+            8,
+            54,
+            73
+          ],
+          "visible_width_px": 41,
+          "visible_height_px": 65,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 7,
+          "direction": "south",
+          "animation": "talk",
+          "frame": 1,
+          "file": "frames/NPC-06/npc-06_south_talk_01.png",
+          "rect_xywh": [
+            448,
+            0,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            13,
+            8,
+            55,
+            73
+          ],
+          "visible_width_px": 42,
+          "visible_height_px": 65,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 8,
+          "direction": "west",
+          "animation": "idle",
+          "frame": 0,
+          "file": "frames/NPC-06/npc-06_west_idle_00.png",
+          "rect_xywh": [
+            0,
+            80,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            15,
+            8,
+            48,
+            73
+          ],
+          "visible_width_px": 33,
+          "visible_height_px": 65,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 9,
+          "direction": "west",
+          "animation": "idle",
+          "frame": 1,
+          "file": "frames/NPC-06/npc-06_west_idle_01.png",
+          "rect_xywh": [
+            64,
+            80,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            15,
+            9,
+            48,
+            73
+          ],
+          "visible_width_px": 33,
+          "visible_height_px": 64,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 10,
+          "direction": "west",
+          "animation": "walk",
+          "frame": 0,
+          "file": "frames/NPC-06/npc-06_west_walk_00.png",
+          "rect_xywh": [
+            128,
+            80,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            15,
+            8,
+            48,
+            73
+          ],
+          "visible_width_px": 33,
+          "visible_height_px": 65,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 11,
+          "direction": "west",
+          "animation": "walk",
+          "frame": 1,
+          "file": "frames/NPC-06/npc-06_west_walk_01.png",
+          "rect_xywh": [
+            192,
+            80,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            15,
+            7,
+            48,
+            73
+          ],
+          "visible_width_px": 33,
+          "visible_height_px": 66,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 12,
+          "direction": "west",
+          "animation": "walk",
+          "frame": 2,
+          "file": "frames/NPC-06/npc-06_west_walk_02.png",
+          "rect_xywh": [
+            256,
+            80,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            15,
+            8,
+            48,
+            73
+          ],
+          "visible_width_px": 33,
+          "visible_height_px": 65,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 13,
+          "direction": "west",
+          "animation": "walk",
+          "frame": 3,
+          "file": "frames/NPC-06/npc-06_west_walk_03.png",
+          "rect_xywh": [
+            320,
+            80,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            15,
+            7,
+            48,
+            73
+          ],
+          "visible_width_px": 33,
+          "visible_height_px": 66,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 14,
+          "direction": "west",
+          "animation": "talk",
+          "frame": 0,
+          "file": "frames/NPC-06/npc-06_west_talk_00.png",
+          "rect_xywh": [
+            384,
+            80,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            14,
+            8,
+            48,
+            73
+          ],
+          "visible_width_px": 34,
+          "visible_height_px": 65,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 15,
+          "direction": "west",
+          "animation": "talk",
+          "frame": 1,
+          "file": "frames/NPC-06/npc-06_west_talk_01.png",
+          "rect_xywh": [
+            448,
+            80,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            10,
+            8,
+            48,
+            73
+          ],
+          "visible_width_px": 38,
+          "visible_height_px": 65,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 16,
+          "direction": "east",
+          "animation": "idle",
+          "frame": 0,
+          "file": "frames/NPC-06/npc-06_east_idle_00.png",
+          "rect_xywh": [
+            0,
+            160,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            17,
+            8,
+            51,
+            73
+          ],
+          "visible_width_px": 34,
+          "visible_height_px": 65,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 17,
+          "direction": "east",
+          "animation": "idle",
+          "frame": 1,
+          "file": "frames/NPC-06/npc-06_east_idle_01.png",
+          "rect_xywh": [
+            64,
+            160,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            17,
+            9,
+            51,
+            73
+          ],
+          "visible_width_px": 34,
+          "visible_height_px": 64,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 18,
+          "direction": "east",
+          "animation": "walk",
+          "frame": 0,
+          "file": "frames/NPC-06/npc-06_east_walk_00.png",
+          "rect_xywh": [
+            128,
+            160,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            17,
+            8,
+            51,
+            73
+          ],
+          "visible_width_px": 34,
+          "visible_height_px": 65,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 19,
+          "direction": "east",
+          "animation": "walk",
+          "frame": 1,
+          "file": "frames/NPC-06/npc-06_east_walk_01.png",
+          "rect_xywh": [
+            192,
+            160,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            17,
+            7,
+            51,
+            73
+          ],
+          "visible_width_px": 34,
+          "visible_height_px": 66,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 20,
+          "direction": "east",
+          "animation": "walk",
+          "frame": 2,
+          "file": "frames/NPC-06/npc-06_east_walk_02.png",
+          "rect_xywh": [
+            256,
+            160,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            17,
+            8,
+            51,
+            73
+          ],
+          "visible_width_px": 34,
+          "visible_height_px": 65,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 21,
+          "direction": "east",
+          "animation": "walk",
+          "frame": 3,
+          "file": "frames/NPC-06/npc-06_east_walk_03.png",
+          "rect_xywh": [
+            320,
+            160,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            17,
+            7,
+            51,
+            73
+          ],
+          "visible_width_px": 34,
+          "visible_height_px": 66,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 22,
+          "direction": "east",
+          "animation": "talk",
+          "frame": 0,
+          "file": "frames/NPC-06/npc-06_east_talk_00.png",
+          "rect_xywh": [
+            384,
+            160,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            17,
+            8,
+            51,
+            73
+          ],
+          "visible_width_px": 34,
+          "visible_height_px": 65,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 23,
+          "direction": "east",
+          "animation": "talk",
+          "frame": 1,
+          "file": "frames/NPC-06/npc-06_east_talk_01.png",
+          "rect_xywh": [
+            448,
+            160,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            17,
+            8,
+            55,
+            73
+          ],
+          "visible_width_px": 38,
+          "visible_height_px": 65,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 24,
+          "direction": "north",
+          "animation": "idle",
+          "frame": 0,
+          "file": "frames/NPC-06/npc-06_north_idle_00.png",
+          "rect_xywh": [
+            0,
+            240,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            13,
+            9,
+            52,
+            73
+          ],
+          "visible_width_px": 39,
+          "visible_height_px": 64,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 25,
+          "direction": "north",
+          "animation": "idle",
+          "frame": 1,
+          "file": "frames/NPC-06/npc-06_north_idle_01.png",
+          "rect_xywh": [
+            64,
+            240,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            13,
+            10,
+            52,
+            73
+          ],
+          "visible_width_px": 39,
+          "visible_height_px": 63,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 26,
+          "direction": "north",
+          "animation": "walk",
+          "frame": 0,
+          "file": "frames/NPC-06/npc-06_north_walk_00.png",
+          "rect_xywh": [
+            128,
+            240,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            13,
+            9,
+            52,
+            73
+          ],
+          "visible_width_px": 39,
+          "visible_height_px": 64,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 27,
+          "direction": "north",
+          "animation": "walk",
+          "frame": 1,
+          "file": "frames/NPC-06/npc-06_north_walk_01.png",
+          "rect_xywh": [
+            192,
+            240,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            13,
+            8,
+            52,
+            73
+          ],
+          "visible_width_px": 39,
+          "visible_height_px": 65,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 28,
+          "direction": "north",
+          "animation": "walk",
+          "frame": 2,
+          "file": "frames/NPC-06/npc-06_north_walk_02.png",
+          "rect_xywh": [
+            256,
+            240,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            13,
+            9,
+            52,
+            73
+          ],
+          "visible_width_px": 39,
+          "visible_height_px": 64,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 29,
+          "direction": "north",
+          "animation": "walk",
+          "frame": 3,
+          "file": "frames/NPC-06/npc-06_north_walk_03.png",
+          "rect_xywh": [
+            320,
+            240,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            13,
+            8,
+            52,
+            73
+          ],
+          "visible_width_px": 39,
+          "visible_height_px": 65,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 30,
+          "direction": "north",
+          "animation": "talk",
+          "frame": 0,
+          "file": "frames/NPC-06/npc-06_north_talk_00.png",
+          "rect_xywh": [
+            384,
+            240,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            11,
+            9,
+            52,
+            73
+          ],
+          "visible_width_px": 41,
+          "visible_height_px": 64,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 31,
+          "direction": "north",
+          "animation": "talk",
+          "frame": 1,
+          "file": "frames/NPC-06/npc-06_north_talk_01.png",
+          "rect_xywh": [
+            448,
+            240,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            10,
+            9,
+            52,
+            73
+          ],
+          "visible_width_px": 42,
+          "visible_height_px": 64,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        }
+      ]
+    },
+    {
+      "id": "NPC-07",
+      "label_pt_br": "Trabalhador industrial",
+      "filename": "lumen_npc_07_industrial_worker.png",
+      "spritesheet": "spritesheets/lumen_npc_07_industrial_worker.png",
+      "portrait": "portraits/lumen_npc_07_industrial_worker_portrait.png",
+      "category": "infraestrutura e depósitos",
+      "art_identity": "capacete âmbar, macacão cinza e tiras refletivas não emissivas, luvas e botas de serviço",
+      "status": "arquetipo_visual_sem_identidade_canonica",
+      "cell_px": [
+        64,
+        80
+      ],
+      "sheet_px": [
+        512,
+        320
+      ],
+      "grid_cols_rows": [
+        8,
+        4
+      ],
+      "margin_px": 0,
+      "spacing_px": 0,
+      "frames_count": 32,
+      "direction_row_order": [
+        "south",
+        "west",
+        "east",
+        "north"
+      ],
+      "anchor_px": [
+        32,
+        73
+      ],
+      "scale_world_px_per_source_px": 1.0,
+      "visual_union_bbox_xyxy_exclusive": [
+        8,
+        8,
+        57,
+        73
+      ],
+      "frames": [
+        {
+          "local_index": 0,
+          "direction": "south",
+          "animation": "idle",
+          "frame": 0,
+          "file": "frames/NPC-07/npc-07_south_idle_00.png",
+          "rect_xywh": [
+            0,
+            0,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            11,
+            9,
+            55,
+            73
+          ],
+          "visible_width_px": 44,
+          "visible_height_px": 64,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 1,
+          "direction": "south",
+          "animation": "idle",
+          "frame": 1,
+          "file": "frames/NPC-07/npc-07_south_idle_01.png",
+          "rect_xywh": [
+            64,
+            0,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            11,
+            10,
+            55,
+            73
+          ],
+          "visible_width_px": 44,
+          "visible_height_px": 63,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 2,
+          "direction": "south",
+          "animation": "walk",
+          "frame": 0,
+          "file": "frames/NPC-07/npc-07_south_walk_00.png",
+          "rect_xywh": [
+            128,
+            0,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            11,
+            9,
+            55,
+            73
+          ],
+          "visible_width_px": 44,
+          "visible_height_px": 64,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 3,
+          "direction": "south",
+          "animation": "walk",
+          "frame": 1,
+          "file": "frames/NPC-07/npc-07_south_walk_01.png",
+          "rect_xywh": [
+            192,
+            0,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            11,
+            8,
+            55,
+            73
+          ],
+          "visible_width_px": 44,
+          "visible_height_px": 65,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 4,
+          "direction": "south",
+          "animation": "walk",
+          "frame": 2,
+          "file": "frames/NPC-07/npc-07_south_walk_02.png",
+          "rect_xywh": [
+            256,
+            0,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            11,
+            9,
+            55,
+            73
+          ],
+          "visible_width_px": 44,
+          "visible_height_px": 64,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 5,
+          "direction": "south",
+          "animation": "walk",
+          "frame": 3,
+          "file": "frames/NPC-07/npc-07_south_walk_03.png",
+          "rect_xywh": [
+            320,
+            0,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            11,
+            8,
+            55,
+            73
+          ],
+          "visible_width_px": 44,
+          "visible_height_px": 65,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 6,
+          "direction": "south",
+          "animation": "talk",
+          "frame": 0,
+          "file": "frames/NPC-07/npc-07_south_talk_00.png",
+          "rect_xywh": [
+            384,
+            0,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            9,
+            9,
+            55,
+            73
+          ],
+          "visible_width_px": 46,
+          "visible_height_px": 64,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 7,
+          "direction": "south",
+          "animation": "talk",
+          "frame": 1,
+          "file": "frames/NPC-07/npc-07_south_talk_01.png",
+          "rect_xywh": [
+            448,
+            0,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            8,
+            9,
+            55,
+            73
+          ],
+          "visible_width_px": 47,
+          "visible_height_px": 64,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 8,
+          "direction": "west",
+          "animation": "idle",
+          "frame": 0,
+          "file": "frames/NPC-07/npc-07_west_idle_00.png",
+          "rect_xywh": [
+            0,
+            80,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            9,
+            9,
+            52,
+            73
+          ],
+          "visible_width_px": 43,
+          "visible_height_px": 64,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 9,
+          "direction": "west",
+          "animation": "idle",
+          "frame": 1,
+          "file": "frames/NPC-07/npc-07_west_idle_01.png",
+          "rect_xywh": [
+            64,
+            80,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            9,
+            10,
+            52,
+            73
+          ],
+          "visible_width_px": 43,
+          "visible_height_px": 63,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 10,
+          "direction": "west",
+          "animation": "walk",
+          "frame": 0,
+          "file": "frames/NPC-07/npc-07_west_walk_00.png",
+          "rect_xywh": [
+            128,
+            80,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            9,
+            9,
+            52,
+            73
+          ],
+          "visible_width_px": 43,
+          "visible_height_px": 64,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 11,
+          "direction": "west",
+          "animation": "walk",
+          "frame": 1,
+          "file": "frames/NPC-07/npc-07_west_walk_01.png",
+          "rect_xywh": [
+            192,
+            80,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            9,
+            8,
+            52,
+            73
+          ],
+          "visible_width_px": 43,
+          "visible_height_px": 65,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 12,
+          "direction": "west",
+          "animation": "walk",
+          "frame": 2,
+          "file": "frames/NPC-07/npc-07_west_walk_02.png",
+          "rect_xywh": [
+            256,
+            80,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            9,
+            9,
+            52,
+            73
+          ],
+          "visible_width_px": 43,
+          "visible_height_px": 64,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 13,
+          "direction": "west",
+          "animation": "walk",
+          "frame": 3,
+          "file": "frames/NPC-07/npc-07_west_walk_03.png",
+          "rect_xywh": [
+            320,
+            80,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            9,
+            8,
+            52,
+            73
+          ],
+          "visible_width_px": 43,
+          "visible_height_px": 65,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 14,
+          "direction": "west",
+          "animation": "talk",
+          "frame": 0,
+          "file": "frames/NPC-07/npc-07_west_talk_00.png",
+          "rect_xywh": [
+            384,
+            80,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            9,
+            9,
+            52,
+            73
+          ],
+          "visible_width_px": 43,
+          "visible_height_px": 64,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 15,
+          "direction": "west",
+          "animation": "talk",
+          "frame": 1,
+          "file": "frames/NPC-07/npc-07_west_talk_01.png",
+          "rect_xywh": [
+            448,
+            80,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            9,
+            9,
+            52,
+            73
+          ],
+          "visible_width_px": 43,
+          "visible_height_px": 64,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 16,
+          "direction": "east",
+          "animation": "idle",
+          "frame": 0,
+          "file": "frames/NPC-07/npc-07_east_idle_00.png",
+          "rect_xywh": [
+            0,
+            160,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            13,
+            9,
+            56,
+            73
+          ],
+          "visible_width_px": 43,
+          "visible_height_px": 64,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 17,
+          "direction": "east",
+          "animation": "idle",
+          "frame": 1,
+          "file": "frames/NPC-07/npc-07_east_idle_01.png",
+          "rect_xywh": [
+            64,
+            160,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            13,
+            10,
+            56,
+            73
+          ],
+          "visible_width_px": 43,
+          "visible_height_px": 63,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 18,
+          "direction": "east",
+          "animation": "walk",
+          "frame": 0,
+          "file": "frames/NPC-07/npc-07_east_walk_00.png",
+          "rect_xywh": [
+            128,
+            160,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            13,
+            9,
+            56,
+            73
+          ],
+          "visible_width_px": 43,
+          "visible_height_px": 64,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 19,
+          "direction": "east",
+          "animation": "walk",
+          "frame": 1,
+          "file": "frames/NPC-07/npc-07_east_walk_01.png",
+          "rect_xywh": [
+            192,
+            160,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            13,
+            8,
+            56,
+            73
+          ],
+          "visible_width_px": 43,
+          "visible_height_px": 65,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 20,
+          "direction": "east",
+          "animation": "walk",
+          "frame": 2,
+          "file": "frames/NPC-07/npc-07_east_walk_02.png",
+          "rect_xywh": [
+            256,
+            160,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            13,
+            9,
+            56,
+            73
+          ],
+          "visible_width_px": 43,
+          "visible_height_px": 64,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 21,
+          "direction": "east",
+          "animation": "walk",
+          "frame": 3,
+          "file": "frames/NPC-07/npc-07_east_walk_03.png",
+          "rect_xywh": [
+            320,
+            160,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            13,
+            8,
+            56,
+            73
+          ],
+          "visible_width_px": 43,
+          "visible_height_px": 65,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 22,
+          "direction": "east",
+          "animation": "talk",
+          "frame": 0,
+          "file": "frames/NPC-07/npc-07_east_talk_00.png",
+          "rect_xywh": [
+            384,
+            160,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            13,
+            9,
+            56,
+            73
+          ],
+          "visible_width_px": 43,
+          "visible_height_px": 64,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 23,
+          "direction": "east",
+          "animation": "talk",
+          "frame": 1,
+          "file": "frames/NPC-07/npc-07_east_talk_01.png",
+          "rect_xywh": [
+            448,
+            160,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            13,
+            9,
+            56,
+            73
+          ],
+          "visible_width_px": 43,
+          "visible_height_px": 64,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 24,
+          "direction": "north",
+          "animation": "idle",
+          "frame": 0,
+          "file": "frames/NPC-07/npc-07_north_idle_00.png",
+          "rect_xywh": [
+            0,
+            240,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            11,
+            9,
+            55,
+            73
+          ],
+          "visible_width_px": 44,
+          "visible_height_px": 64,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 25,
+          "direction": "north",
+          "animation": "idle",
+          "frame": 1,
+          "file": "frames/NPC-07/npc-07_north_idle_01.png",
+          "rect_xywh": [
+            64,
+            240,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            11,
+            10,
+            55,
+            73
+          ],
+          "visible_width_px": 44,
+          "visible_height_px": 63,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 26,
+          "direction": "north",
+          "animation": "walk",
+          "frame": 0,
+          "file": "frames/NPC-07/npc-07_north_walk_00.png",
+          "rect_xywh": [
+            128,
+            240,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            11,
+            9,
+            55,
+            73
+          ],
+          "visible_width_px": 44,
+          "visible_height_px": 64,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 27,
+          "direction": "north",
+          "animation": "walk",
+          "frame": 1,
+          "file": "frames/NPC-07/npc-07_north_walk_01.png",
+          "rect_xywh": [
+            192,
+            240,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            11,
+            8,
+            55,
+            73
+          ],
+          "visible_width_px": 44,
+          "visible_height_px": 65,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 28,
+          "direction": "north",
+          "animation": "walk",
+          "frame": 2,
+          "file": "frames/NPC-07/npc-07_north_walk_02.png",
+          "rect_xywh": [
+            256,
+            240,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            11,
+            9,
+            55,
+            73
+          ],
+          "visible_width_px": 44,
+          "visible_height_px": 64,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 29,
+          "direction": "north",
+          "animation": "walk",
+          "frame": 3,
+          "file": "frames/NPC-07/npc-07_north_walk_03.png",
+          "rect_xywh": [
+            320,
+            240,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            11,
+            8,
+            55,
+            73
+          ],
+          "visible_width_px": 44,
+          "visible_height_px": 65,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 30,
+          "direction": "north",
+          "animation": "talk",
+          "frame": 0,
+          "file": "frames/NPC-07/npc-07_north_talk_00.png",
+          "rect_xywh": [
+            384,
+            240,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            11,
+            9,
+            56,
+            73
+          ],
+          "visible_width_px": 45,
+          "visible_height_px": 64,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 31,
+          "direction": "north",
+          "animation": "talk",
+          "frame": 1,
+          "file": "frames/NPC-07/npc-07_north_talk_01.png",
+          "rect_xywh": [
+            448,
+            240,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            11,
+            9,
+            57,
+            73
+          ],
+          "visible_width_px": 46,
+          "visible_height_px": 64,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        }
+      ]
+    },
+    {
+      "id": "NPC-08",
+      "label_pt_br": "Integrante da comunidade",
+      "filename": "lumen_npc_08_community_resident.png",
+      "spritesheet": "spritesheets/lumen_npc_08_community_resident.png",
+      "portrait": "portraits/lumen_npc_08_community_resident_portrait.png",
+      "category": "habitante e cooperação comunitária",
+      "art_identity": "tranças escuras, casaco vinho, lenço verde-petróleo e pequena bolsa utilitária",
+      "status": "arquetipo_visual_sem_identidade_canonica",
+      "cell_px": [
+        64,
+        80
+      ],
+      "sheet_px": [
+        512,
+        320
+      ],
+      "grid_cols_rows": [
+        8,
+        4
+      ],
+      "margin_px": 0,
+      "spacing_px": 0,
+      "frames_count": 32,
+      "direction_row_order": [
+        "south",
+        "west",
+        "east",
+        "north"
+      ],
+      "anchor_px": [
+        32,
+        73
+      ],
+      "scale_world_px_per_source_px": 1.0,
+      "visual_union_bbox_xyxy_exclusive": [
+        10,
+        8,
+        55,
+        73
+      ],
+      "frames": [
+        {
+          "local_index": 0,
+          "direction": "south",
+          "animation": "idle",
+          "frame": 0,
+          "file": "frames/NPC-08/npc-08_south_idle_00.png",
+          "rect_xywh": [
+            0,
+            0,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            14,
+            9,
+            51,
+            73
+          ],
+          "visible_width_px": 37,
+          "visible_height_px": 64,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 1,
+          "direction": "south",
+          "animation": "idle",
+          "frame": 1,
+          "file": "frames/NPC-08/npc-08_south_idle_01.png",
+          "rect_xywh": [
+            64,
+            0,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            14,
+            10,
+            51,
+            73
+          ],
+          "visible_width_px": 37,
+          "visible_height_px": 63,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 2,
+          "direction": "south",
+          "animation": "walk",
+          "frame": 0,
+          "file": "frames/NPC-08/npc-08_south_walk_00.png",
+          "rect_xywh": [
+            128,
+            0,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            14,
+            9,
+            51,
+            73
+          ],
+          "visible_width_px": 37,
+          "visible_height_px": 64,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 3,
+          "direction": "south",
+          "animation": "walk",
+          "frame": 1,
+          "file": "frames/NPC-08/npc-08_south_walk_01.png",
+          "rect_xywh": [
+            192,
+            0,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            14,
+            8,
+            51,
+            73
+          ],
+          "visible_width_px": 37,
+          "visible_height_px": 65,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 4,
+          "direction": "south",
+          "animation": "walk",
+          "frame": 2,
+          "file": "frames/NPC-08/npc-08_south_walk_02.png",
+          "rect_xywh": [
+            256,
+            0,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            14,
+            9,
+            51,
+            73
+          ],
+          "visible_width_px": 37,
+          "visible_height_px": 64,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 5,
+          "direction": "south",
+          "animation": "walk",
+          "frame": 3,
+          "file": "frames/NPC-08/npc-08_south_walk_03.png",
+          "rect_xywh": [
+            320,
+            0,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            14,
+            8,
+            51,
+            73
+          ],
+          "visible_width_px": 37,
+          "visible_height_px": 65,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 6,
+          "direction": "south",
+          "animation": "talk",
+          "frame": 0,
+          "file": "frames/NPC-08/npc-08_south_talk_00.png",
+          "rect_xywh": [
+            384,
+            0,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            14,
+            9,
+            53,
+            73
+          ],
+          "visible_width_px": 39,
+          "visible_height_px": 64,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 7,
+          "direction": "south",
+          "animation": "talk",
+          "frame": 1,
+          "file": "frames/NPC-08/npc-08_south_talk_01.png",
+          "rect_xywh": [
+            448,
+            0,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            14,
+            9,
+            54,
+            73
+          ],
+          "visible_width_px": 40,
+          "visible_height_px": 64,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 8,
+          "direction": "west",
+          "animation": "idle",
+          "frame": 0,
+          "file": "frames/NPC-08/npc-08_west_idle_00.png",
+          "rect_xywh": [
+            0,
+            80,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            14,
+            9,
+            51,
+            73
+          ],
+          "visible_width_px": 37,
+          "visible_height_px": 64,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 9,
+          "direction": "west",
+          "animation": "idle",
+          "frame": 1,
+          "file": "frames/NPC-08/npc-08_west_idle_01.png",
+          "rect_xywh": [
+            64,
+            80,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            14,
+            10,
+            51,
+            73
+          ],
+          "visible_width_px": 37,
+          "visible_height_px": 63,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 10,
+          "direction": "west",
+          "animation": "walk",
+          "frame": 0,
+          "file": "frames/NPC-08/npc-08_west_walk_00.png",
+          "rect_xywh": [
+            128,
+            80,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            14,
+            9,
+            51,
+            73
+          ],
+          "visible_width_px": 37,
+          "visible_height_px": 64,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 11,
+          "direction": "west",
+          "animation": "walk",
+          "frame": 1,
+          "file": "frames/NPC-08/npc-08_west_walk_01.png",
+          "rect_xywh": [
+            192,
+            80,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            14,
+            8,
+            51,
+            73
+          ],
+          "visible_width_px": 37,
+          "visible_height_px": 65,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 12,
+          "direction": "west",
+          "animation": "walk",
+          "frame": 2,
+          "file": "frames/NPC-08/npc-08_west_walk_02.png",
+          "rect_xywh": [
+            256,
+            80,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            14,
+            9,
+            51,
+            73
+          ],
+          "visible_width_px": 37,
+          "visible_height_px": 64,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 13,
+          "direction": "west",
+          "animation": "walk",
+          "frame": 3,
+          "file": "frames/NPC-08/npc-08_west_walk_03.png",
+          "rect_xywh": [
+            320,
+            80,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            14,
+            8,
+            51,
+            73
+          ],
+          "visible_width_px": 37,
+          "visible_height_px": 65,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 14,
+          "direction": "west",
+          "animation": "talk",
+          "frame": 0,
+          "file": "frames/NPC-08/npc-08_west_talk_00.png",
+          "rect_xywh": [
+            384,
+            80,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            14,
+            9,
+            51,
+            73
+          ],
+          "visible_width_px": 37,
+          "visible_height_px": 64,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 15,
+          "direction": "west",
+          "animation": "talk",
+          "frame": 1,
+          "file": "frames/NPC-08/npc-08_west_talk_01.png",
+          "rect_xywh": [
+            448,
+            80,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            10,
+            9,
+            51,
+            73
+          ],
+          "visible_width_px": 41,
+          "visible_height_px": 64,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 16,
+          "direction": "east",
+          "animation": "idle",
+          "frame": 0,
+          "file": "frames/NPC-08/npc-08_east_idle_00.png",
+          "rect_xywh": [
+            0,
+            160,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            15,
+            9,
+            52,
+            73
+          ],
+          "visible_width_px": 37,
+          "visible_height_px": 64,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 17,
+          "direction": "east",
+          "animation": "idle",
+          "frame": 1,
+          "file": "frames/NPC-08/npc-08_east_idle_01.png",
+          "rect_xywh": [
+            64,
+            160,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            15,
+            10,
+            52,
+            73
+          ],
+          "visible_width_px": 37,
+          "visible_height_px": 63,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 18,
+          "direction": "east",
+          "animation": "walk",
+          "frame": 0,
+          "file": "frames/NPC-08/npc-08_east_walk_00.png",
+          "rect_xywh": [
+            128,
+            160,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            15,
+            9,
+            52,
+            73
+          ],
+          "visible_width_px": 37,
+          "visible_height_px": 64,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 19,
+          "direction": "east",
+          "animation": "walk",
+          "frame": 1,
+          "file": "frames/NPC-08/npc-08_east_walk_01.png",
+          "rect_xywh": [
+            192,
+            160,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            15,
+            8,
+            52,
+            73
+          ],
+          "visible_width_px": 37,
+          "visible_height_px": 65,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 20,
+          "direction": "east",
+          "animation": "walk",
+          "frame": 2,
+          "file": "frames/NPC-08/npc-08_east_walk_02.png",
+          "rect_xywh": [
+            256,
+            160,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            15,
+            9,
+            52,
+            73
+          ],
+          "visible_width_px": 37,
+          "visible_height_px": 64,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 21,
+          "direction": "east",
+          "animation": "walk",
+          "frame": 3,
+          "file": "frames/NPC-08/npc-08_east_walk_03.png",
+          "rect_xywh": [
+            320,
+            160,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            15,
+            8,
+            52,
+            73
+          ],
+          "visible_width_px": 37,
+          "visible_height_px": 65,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 22,
+          "direction": "east",
+          "animation": "talk",
+          "frame": 0,
+          "file": "frames/NPC-08/npc-08_east_talk_00.png",
+          "rect_xywh": [
+            384,
+            160,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            15,
+            9,
+            52,
+            73
+          ],
+          "visible_width_px": 37,
+          "visible_height_px": 64,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 23,
+          "direction": "east",
+          "animation": "talk",
+          "frame": 1,
+          "file": "frames/NPC-08/npc-08_east_talk_01.png",
+          "rect_xywh": [
+            448,
+            160,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            15,
+            9,
+            55,
+            73
+          ],
+          "visible_width_px": 40,
+          "visible_height_px": 64,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 24,
+          "direction": "north",
+          "animation": "idle",
+          "frame": 0,
+          "file": "frames/NPC-08/npc-08_north_idle_00.png",
+          "rect_xywh": [
+            0,
+            240,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            14,
+            9,
+            51,
+            73
+          ],
+          "visible_width_px": 37,
+          "visible_height_px": 64,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 25,
+          "direction": "north",
+          "animation": "idle",
+          "frame": 1,
+          "file": "frames/NPC-08/npc-08_north_idle_01.png",
+          "rect_xywh": [
+            64,
+            240,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            14,
+            10,
+            51,
+            73
+          ],
+          "visible_width_px": 37,
+          "visible_height_px": 63,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 26,
+          "direction": "north",
+          "animation": "walk",
+          "frame": 0,
+          "file": "frames/NPC-08/npc-08_north_walk_00.png",
+          "rect_xywh": [
+            128,
+            240,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            14,
+            9,
+            51,
+            73
+          ],
+          "visible_width_px": 37,
+          "visible_height_px": 64,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 27,
+          "direction": "north",
+          "animation": "walk",
+          "frame": 1,
+          "file": "frames/NPC-08/npc-08_north_walk_01.png",
+          "rect_xywh": [
+            192,
+            240,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            14,
+            8,
+            51,
+            73
+          ],
+          "visible_width_px": 37,
+          "visible_height_px": 65,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 28,
+          "direction": "north",
+          "animation": "walk",
+          "frame": 2,
+          "file": "frames/NPC-08/npc-08_north_walk_02.png",
+          "rect_xywh": [
+            256,
+            240,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            14,
+            9,
+            51,
+            73
+          ],
+          "visible_width_px": 37,
+          "visible_height_px": 64,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 29,
+          "direction": "north",
+          "animation": "walk",
+          "frame": 3,
+          "file": "frames/NPC-08/npc-08_north_walk_03.png",
+          "rect_xywh": [
+            320,
+            240,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            14,
+            8,
+            51,
+            73
+          ],
+          "visible_width_px": 37,
+          "visible_height_px": 65,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 30,
+          "direction": "north",
+          "animation": "talk",
+          "frame": 0,
+          "file": "frames/NPC-08/npc-08_north_talk_00.png",
+          "rect_xywh": [
+            384,
+            240,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            12,
+            9,
+            51,
+            73
+          ],
+          "visible_width_px": 39,
+          "visible_height_px": 64,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        },
+        {
+          "local_index": 31,
+          "direction": "north",
+          "animation": "talk",
+          "frame": 1,
+          "file": "frames/NPC-08/npc-08_north_talk_01.png",
+          "rect_xywh": [
+            448,
+            240,
+            64,
+            80
+          ],
+          "visual_bbox_xyxy_exclusive": [
+            11,
+            9,
+            51,
+            73
+          ],
+          "visible_width_px": 40,
+          "visible_height_px": 64,
+          "foot_anchor_px": [
+            32,
+            73
+          ],
+          "ground_contact_in_last_opaque_row": 72
+        }
+      ]
+    }
+  ],
+  "canon_note": "Maia: proposta visual baseada no placeholder de game.js; demais arquétipos sem nome ou biografia."
+}

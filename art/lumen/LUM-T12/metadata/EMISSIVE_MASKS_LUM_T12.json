@@ -1,0 +1,481 @@
+{
+  "notes": "Correspondências específicas por recorte; não substituir máscaras grandes completas. RGB fonte preservado quando possível; máscaras novas identificadas.",
+  "masks": [
+    {
+      "id": "LUM-T12-B-00",
+      "method": "exact_state_delta",
+      "source_sprite": "lumen_doors_windows_04_atlas.png",
+      "source_package_path": "BLACKOUT_LUM-T04_v1.0/art/lumen/LUM-T04/atlas/lumen_doors_windows_04_atlas.png",
+      "source_crop_xyxy": [
+        32,
+        32,
+        64,
+        64
+      ],
+      "mask_bbox_xyxy": [
+        9,
+        11,
+        24,
+        20
+      ],
+      "mask_visible_pixels": 117,
+      "pixels_on_source_opaque": 117,
+      "rgb_equal_source_pixels": 117,
+      "source_sha256": "6c2725ebf71c94aeeedbc82906a72705e0e8588d09a01d788614528a94d9c4b4",
+      "reference_mask": null,
+      "reference_off": null,
+      "selection_xyxy": null,
+      "notes": "Diferença dos tiles T04-05/04, sem moldura; crop do estado apagado registrado abaixo.",
+      "off_crop_xyxy": [
+        0,
+        32,
+        32,
+        64
+      ],
+      "powered_unpowered_difference_pixels": 117,
+      "mask_pixels_on_state_difference": 117,
+      "secondary_alignment": {
+        "source_sprite": "lumen_bld_02_residence_powered.png",
+        "reference_mask": "lumen_bld_02_residence_emissive.png",
+        "source_crop_xyxy": [
+          64,
+          96,
+          96,
+          128
+        ],
+        "mask_rgba_exact": true
+      }
+    },
+    {
+      "id": "LUM-T12-B-01",
+      "method": "exact_mask_subset",
+      "source_sprite": "lumen_bld_04_electronics_powered.png",
+      "source_package_path": "BLACKOUT_LUM-T06_v1.0/art/lumen/LUM-T06/buildings/LUM-BLD-04/lumen_bld_04_electronics_powered.png",
+      "source_crop_xyxy": [
+        32,
+        96,
+        64,
+        128
+      ],
+      "mask_bbox_xyxy": [
+        2,
+        11,
+        15,
+        21
+      ],
+      "mask_visible_pixels": 130,
+      "pixels_on_source_opaque": 130,
+      "rgb_equal_source_pixels": 130,
+      "source_sha256": "8ff4dd574207f47c7940f81f0bb3722b1691020d65dd8dcdb5253b6786e5165d",
+      "reference_mask": "lumen_bld_04_electronics_emissive.png",
+      "reference_off": "lumen_bld_04_electronics_unpowered.png",
+      "selection_xyxy": [
+        0,
+        0,
+        16,
+        32
+      ],
+      "notes": "Uma folha da janela comercial; origem local do recorte (32,96).",
+      "existing_mask_rgba_exact": true,
+      "powered_unpowered_difference_pixels": 260,
+      "mask_pixels_on_state_difference": 130
+    },
+    {
+      "id": "LUM-T12-B-02",
+      "method": "exact_existing_mask",
+      "source_sprite": "lumen_bld_03_market_powered.png",
+      "source_package_path": "BLACKOUT_LUM-T06_v1.0/art/lumen/LUM-T06/buildings/LUM-BLD-03/lumen_bld_03_market_powered.png",
+      "source_crop_xyxy": [
+        64,
+        96,
+        96,
+        128
+      ],
+      "mask_bbox_xyxy": [
+        2,
+        11,
+        30,
+        21
+      ],
+      "mask_visible_pixels": 260,
+      "pixels_on_source_opaque": 260,
+      "rgb_equal_source_pixels": 260,
+      "source_sha256": "0637c9e445d8373f05d9e1d530c8599c48a5857f56549857b281db41390c13bf",
+      "reference_mask": "lumen_bld_03_market_emissive.png",
+      "reference_off": "lumen_bld_03_market_unpowered.png",
+      "selection_xyxy": null,
+      "notes": "",
+      "existing_mask_rgba_exact": true,
+      "powered_unpowered_difference_pixels": 260,
+      "mask_pixels_on_state_difference": 260
+    },
+    {
+      "id": "LUM-T12-B-03",
+      "method": "exact_existing_mask",
+      "source_sprite": "lumen_neon_08c_atlas_powered.png",
+      "source_package_path": "BLACKOUT_LUM-T08_v1.0/art/lumen/LUM-T08/atlas/lumen_neon_08c_atlas_powered.png",
+      "source_crop_xyxy": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "mask_bbox_xyxy": [
+        0,
+        14,
+        32,
+        17
+      ],
+      "mask_visible_pixels": 96,
+      "pixels_on_source_opaque": 96,
+      "rgb_equal_source_pixels": 96,
+      "source_sha256": "abb565c91ef14bff77fedcdc4ad8a331d3f409190a14aadd3ba21a12e6a5ddd2",
+      "reference_mask": "lumen_neon_08c_atlas_emissive.png",
+      "reference_off": "lumen_neon_08c_atlas_unpowered.png",
+      "selection_xyxy": null,
+      "notes": "",
+      "existing_mask_rgba_exact": true,
+      "powered_unpowered_difference_pixels": 96,
+      "mask_pixels_on_state_difference": 96
+    },
+    {
+      "id": "LUM-T12-B-04",
+      "method": "exact_existing_mask",
+      "source_sprite": "lumen_neon_08c_atlas_powered.png",
+      "source_package_path": "BLACKOUT_LUM-T08_v1.0/art/lumen/LUM-T08/atlas/lumen_neon_08c_atlas_powered.png",
+      "source_crop_xyxy": [
+        32,
+        0,
+        64,
+        32
+      ],
+      "mask_bbox_xyxy": [
+        14,
+        0,
+        17,
+        32
+      ],
+      "mask_visible_pixels": 96,
+      "pixels_on_source_opaque": 96,
+      "rgb_equal_source_pixels": 96,
+      "source_sha256": "abb565c91ef14bff77fedcdc4ad8a331d3f409190a14aadd3ba21a12e6a5ddd2",
+      "reference_mask": "lumen_neon_08c_atlas_emissive.png",
+      "reference_off": "lumen_neon_08c_atlas_unpowered.png",
+      "selection_xyxy": null,
+      "notes": "",
+      "existing_mask_rgba_exact": true,
+      "powered_unpowered_difference_pixels": 96,
+      "mask_pixels_on_state_difference": 96
+    },
+    {
+      "id": "LUM-T12-B-05",
+      "method": "exact_existing_mask",
+      "source_sprite": "lumen_urban_tall_07c_00.png",
+      "source_package_path": "BLACKOUT_LUM-T07_v1.0/art/lumen/LUM-T07/tiles/LUM-T07-C/lumen_urban_tall_07c_00.png",
+      "source_crop_xyxy": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "mask_bbox_xyxy": [
+        9,
+        10,
+        24,
+        13
+      ],
+      "mask_visible_pixels": 45,
+      "pixels_on_source_opaque": 45,
+      "rgb_equal_source_pixels": 45,
+      "source_sha256": "437035b660b869d31ff3b827ae2e7ac14fb885a6a3bcf2f220aca3f1add60d2c",
+      "reference_mask": "lumen_urban_tall_07c_00_emissive.png",
+      "reference_off": "lumen_urban_tall_07c_01.png",
+      "selection_xyxy": null,
+      "notes": "Metade superior do poste 32×64; não centralizar sobre o pé.",
+      "existing_mask_rgba_exact": true,
+      "powered_unpowered_difference_pixels": 45,
+      "mask_pixels_on_state_difference": 45
+    },
+    {
+      "id": "LUM-T12-B-06",
+      "method": "exact_existing_mask",
+      "source_sprite": "lumen_neon_08c_atlas_powered.png",
+      "source_package_path": "BLACKOUT_LUM-T08_v1.0/art/lumen/LUM-T08/atlas/lumen_neon_08c_atlas_powered.png",
+      "source_crop_xyxy": [
+        64,
+        64,
+        96,
+        96
+      ],
+      "mask_bbox_xyxy": [
+        10,
+        10,
+        22,
+        22
+      ],
+      "mask_visible_pixels": 112,
+      "pixels_on_source_opaque": 112,
+      "rgb_equal_source_pixels": 112,
+      "source_sha256": "abb565c91ef14bff77fedcdc4ad8a331d3f409190a14aadd3ba21a12e6a5ddd2",
+      "reference_mask": "lumen_neon_08c_atlas_emissive.png",
+      "reference_off": "lumen_neon_08c_atlas_unpowered.png",
+      "selection_xyxy": null,
+      "notes": "",
+      "existing_mask_rgba_exact": true,
+      "powered_unpowered_difference_pixels": 112,
+      "mask_pixels_on_state_difference": 112
+    },
+    {
+      "id": "LUM-T12-B-07",
+      "method": "exact_existing_mask",
+      "source_sprite": "lumen_interactive_terminals_11a_powered.png",
+      "source_package_path": "BLACKOUT_LUM-T11_v1.0/art/lumen/LUM-T11/atlas/lumen_interactive_terminals_11a_powered.png",
+      "source_crop_xyxy": [
+        96,
+        32,
+        128,
+        64
+      ],
+      "mask_bbox_xyxy": [
+        12,
+        10,
+        24,
+        25
+      ],
+      "mask_visible_pixels": 17,
+      "pixels_on_source_opaque": 17,
+      "rgb_equal_source_pixels": 17,
+      "source_sha256": "c852e374665010b4bdf27c7c24558b6cd0a965f31fb3b97100faff9825389048",
+      "reference_mask": "lumen_interactive_terminals_11a_emissive.png",
+      "reference_off": "lumen_interactive_terminals_11a_unpowered.png",
+      "selection_xyxy": null,
+      "notes": "",
+      "existing_mask_rgba_exact": true,
+      "powered_unpowered_difference_pixels": 17,
+      "mask_pixels_on_state_difference": 17
+    },
+    {
+      "id": "LUM-T12-B-08",
+      "method": "new_geometry_overlay",
+      "source_sprite": "lumen_industrial_pipes_09a_00.png",
+      "source_package_path": "BLACKOUT_LUM-T09_v1.0/art/lumen/LUM-T09/tiles/LUM-T09-A/lumen_industrial_pipes_09a_00.png",
+      "source_crop_xyxy": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "mask_bbox_xyxy": [
+        7,
+        12,
+        25,
+        14
+      ],
+      "mask_visible_pixels": 17,
+      "pixels_on_source_opaque": 17,
+      "rgb_equal_source_pixels": 0,
+      "source_sha256": "aaea20c5ef9925c5fb1b1a0bfbde7f168e9b8ca88ac661df6874f75b0be5c1e3",
+      "reference_mask": null,
+      "reference_off": null,
+      "selection_xyxy": null,
+      "notes": "Acento novo sobre os realces existentes, sem estado energizado original; não é máscara histórica."
+    },
+    {
+      "id": "LUM-T12-B-09",
+      "method": "new_geometry_overlay",
+      "source_sprite": "lumen_terrain_01.png",
+      "source_package_path": "BLACKOUT_LUM-T01_v1.0/LUM-T01/lumen_terrain_01.png",
+      "source_crop_xyxy": [
+        96,
+        64,
+        128,
+        96
+      ],
+      "mask_bbox_xyxy": [
+        4,
+        3,
+        27,
+        28
+      ],
+      "mask_visible_pixels": 85,
+      "pixels_on_source_opaque": 85,
+      "rgb_equal_source_pixels": 0,
+      "source_sha256": "7967396b2e6ba1aced5d44e1c1286f8c1a63049273a322af6a241a96dc166cf2",
+      "reference_mask": null,
+      "reference_off": null,
+      "selection_xyxy": null,
+      "notes": "Overlay novo alinhado às barras físicas do piso gradeado T01-11. Usar só em grade energizada definida pelo mapa."
+    },
+    {
+      "id": "LUM-T12-B-10",
+      "method": "exact_existing_mask",
+      "source_sprite": "lumen_neon_08c_atlas_powered.png",
+      "source_package_path": "BLACKOUT_LUM-T08_v1.0/art/lumen/LUM-T08/atlas/lumen_neon_08c_atlas_powered.png",
+      "source_crop_xyxy": [
+        0,
+        96,
+        32,
+        128
+      ],
+      "mask_bbox_xyxy": [
+        6,
+        13,
+        26,
+        19
+      ],
+      "mask_visible_pixels": 120,
+      "pixels_on_source_opaque": 120,
+      "rgb_equal_source_pixels": 120,
+      "source_sha256": "abb565c91ef14bff77fedcdc4ad8a331d3f409190a14aadd3ba21a12e6a5ddd2",
+      "reference_mask": "lumen_neon_08c_atlas_emissive.png",
+      "reference_off": "lumen_neon_08c_atlas_unpowered.png",
+      "selection_xyxy": null,
+      "notes": "",
+      "existing_mask_rgba_exact": true,
+      "powered_unpowered_difference_pixels": 120,
+      "mask_pixels_on_state_difference": 120
+    },
+    {
+      "id": "LUM-T12-B-11",
+      "method": "exact_existing_mask",
+      "source_sprite": "lumen_interactive_terminals_11a_powered.png",
+      "source_package_path": "BLACKOUT_LUM-T11_v1.0/art/lumen/LUM-T11/atlas/lumen_interactive_terminals_11a_powered.png",
+      "source_crop_xyxy": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "mask_bbox_xyxy": [
+        11,
+        10,
+        21,
+        16
+      ],
+      "mask_visible_pixels": 60,
+      "pixels_on_source_opaque": 60,
+      "rgb_equal_source_pixels": 60,
+      "source_sha256": "c852e374665010b4bdf27c7c24558b6cd0a965f31fb3b97100faff9825389048",
+      "reference_mask": "lumen_interactive_terminals_11a_emissive.png",
+      "reference_off": "lumen_interactive_terminals_11a_unpowered.png",
+      "selection_xyxy": null,
+      "notes": "",
+      "existing_mask_rgba_exact": true,
+      "powered_unpowered_difference_pixels": 60,
+      "mask_pixels_on_state_difference": 60
+    },
+    {
+      "id": "LUM-T12-B-12",
+      "method": "exact_existing_mask",
+      "source_sprite": "lumen_neon_08c_atlas_powered.png",
+      "source_package_path": "BLACKOUT_LUM-T08_v1.0/art/lumen/LUM-T08/atlas/lumen_neon_08c_atlas_powered.png",
+      "source_crop_xyxy": [
+        64,
+        96,
+        96,
+        128
+      ],
+      "mask_bbox_xyxy": [
+        10,
+        11,
+        22,
+        20
+      ],
+      "mask_visible_pixels": 96,
+      "pixels_on_source_opaque": 96,
+      "rgb_equal_source_pixels": 96,
+      "source_sha256": "abb565c91ef14bff77fedcdc4ad8a331d3f409190a14aadd3ba21a12e6a5ddd2",
+      "reference_mask": "lumen_neon_08c_atlas_emissive.png",
+      "reference_off": "lumen_neon_08c_atlas_unpowered.png",
+      "selection_xyxy": null,
+      "notes": "",
+      "existing_mask_rgba_exact": true,
+      "powered_unpowered_difference_pixels": 96,
+      "mask_pixels_on_state_difference": 96
+    },
+    {
+      "id": "LUM-T12-B-13",
+      "method": "exact_existing_mask",
+      "source_sprite": "lumen_neon_08c_atlas_powered.png",
+      "source_package_path": "BLACKOUT_LUM-T08_v1.0/art/lumen/LUM-T08/atlas/lumen_neon_08c_atlas_powered.png",
+      "source_crop_xyxy": [
+        96,
+        96,
+        128,
+        128
+      ],
+      "mask_bbox_xyxy": [
+        6,
+        11,
+        26,
+        21
+      ],
+      "mask_visible_pixels": 170,
+      "pixels_on_source_opaque": 170,
+      "rgb_equal_source_pixels": 170,
+      "source_sha256": "abb565c91ef14bff77fedcdc4ad8a331d3f409190a14aadd3ba21a12e6a5ddd2",
+      "reference_mask": "lumen_neon_08c_atlas_emissive.png",
+      "reference_off": "lumen_neon_08c_atlas_unpowered.png",
+      "selection_xyxy": null,
+      "notes": "",
+      "existing_mask_rgba_exact": true,
+      "powered_unpowered_difference_pixels": 170,
+      "mask_pixels_on_state_difference": 170
+    },
+    {
+      "id": "LUM-T12-B-14",
+      "method": "exact_existing_mask",
+      "source_sprite": "lumen_urban_equipment_07b_02.png",
+      "source_package_path": "BLACKOUT_LUM-T07_v1.0/art/lumen/LUM-T07/tiles/LUM-T07-B/lumen_urban_equipment_07b_02.png",
+      "source_crop_xyxy": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "mask_bbox_xyxy": [
+        19,
+        14,
+        22,
+        16
+      ],
+      "mask_visible_pixels": 6,
+      "pixels_on_source_opaque": 6,
+      "rgb_equal_source_pixels": 6,
+      "source_sha256": "c27f88ba045db99706bce85b5d533bf91983001bc2df4dfd6d5f8bce5837c53d",
+      "reference_mask": "lumen_urban_equipment_07b_02_emissive.png",
+      "reference_off": "lumen_urban_equipment_07b_03.png",
+      "selection_xyxy": null,
+      "notes": "",
+      "existing_mask_rgba_exact": true,
+      "powered_unpowered_difference_pixels": 6,
+      "mask_pixels_on_state_difference": 6
+    },
+    {
+      "id": "LUM-T12-B-15",
+      "method": "new_standby_overlay",
+      "source_sprite": "lumen_urban_equipment_07b_03.png",
+      "source_package_path": "BLACKOUT_LUM-T07_v1.0/art/lumen/LUM-T07/tiles/LUM-T07-B/lumen_urban_equipment_07b_03.png",
+      "source_crop_xyxy": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "mask_bbox_xyxy": [
+        19,
+        14,
+        22,
+        16
+      ],
+      "mask_visible_pixels": 6,
+      "pixels_on_source_opaque": 6,
+      "rgb_equal_source_pixels": 0,
+      "source_sha256": "154e9a82bf9114a84c3407c26451b5975a6fa5e97881291f4c54e89c15fce7b8",
+      "reference_mask": null,
+      "reference_off": null,
+      "selection_xyxy": null,
+      "notes": "LED de standby de intensidade baixa, sobre a posição do indicador ativo; desligamento total = ocultar overlay. Não é emissão original do estado inativo."
+    }
+  ]
+}

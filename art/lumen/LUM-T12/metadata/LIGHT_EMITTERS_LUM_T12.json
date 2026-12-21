@@ -1,0 +1,309 @@
+{
+  "notes": "Sugestões artísticas; intensidade normalizada, raio nominal em pixels do mundo; não são regras de gameplay.",
+  "emitters": [
+    {
+      "overlay": "LUM-T12-B-00",
+      "mask_id": "LUM-T12-A-03",
+      "light_anchor_in_overlay_px": [
+        16.0,
+        15.0
+      ],
+      "light_anchor_in_source_px": [
+        48.0,
+        47.0
+      ],
+      "color_suggested": "#DDAE44",
+      "radius_px_suggested": 42,
+      "intensity_suggested": 0.29,
+      "blend": "additive_local_light_buffer",
+      "state": "powered",
+      "requires_energy": true,
+      "note": "ajustável; sem GID"
+    },
+    {
+      "overlay": "LUM-T12-B-01",
+      "mask_id": "LUM-T12-A-03",
+      "light_anchor_in_overlay_px": [
+        8.0,
+        15.5
+      ],
+      "light_anchor_in_source_px": [
+        40.0,
+        111.5
+      ],
+      "color_suggested": "#36D7DA",
+      "radius_px_suggested": 35,
+      "intensity_suggested": 0.2,
+      "blend": "additive_local_light_buffer",
+      "state": "powered",
+      "requires_energy": true,
+      "note": "ajustável; sem GID"
+    },
+    {
+      "overlay": "LUM-T12-B-02",
+      "mask_id": "LUM-T12-A-03",
+      "light_anchor_in_overlay_px": [
+        15.5,
+        15.5
+      ],
+      "light_anchor_in_source_px": [
+        79.5,
+        111.5
+      ],
+      "color_suggested": "#36D7DA",
+      "radius_px_suggested": 44,
+      "intensity_suggested": 0.26,
+      "blend": "additive_local_light_buffer",
+      "state": "powered",
+      "requires_energy": true,
+      "note": "ajustável; sem GID"
+    },
+    {
+      "overlay": "LUM-T12-B-03",
+      "mask_id": "LUM-T12-A-03",
+      "light_anchor_in_overlay_px": [
+        15.5,
+        15.0
+      ],
+      "light_anchor_in_source_px": [
+        15.5,
+        15.0
+      ],
+      "color_suggested": "#E44D9B",
+      "radius_px_suggested": 48,
+      "intensity_suggested": 0.38,
+      "blend": "additive_local_light_buffer",
+      "state": "powered",
+      "requires_energy": true,
+      "note": "ajustável; sem GID"
+    },
+    {
+      "overlay": "LUM-T12-B-04",
+      "mask_id": "LUM-T12-A-04",
+      "light_anchor_in_overlay_px": [
+        15.0,
+        15.5
+      ],
+      "light_anchor_in_source_px": [
+        47.0,
+        15.5
+      ],
+      "color_suggested": "#36D7DA",
+      "radius_px_suggested": 40,
+      "intensity_suggested": 0.33,
+      "blend": "additive_local_light_buffer",
+      "state": "powered",
+      "requires_energy": true,
+      "note": "ajustável; sem GID"
+    },
+    {
+      "overlay": "LUM-T12-B-05",
+      "mask_id": "LUM-T12-A-06",
+      "light_anchor_in_overlay_px": [
+        16.0,
+        11.0
+      ],
+      "light_anchor_in_source_px": [
+        16.0,
+        11.0
+      ],
+      "color_suggested": "#DDAE44",
+      "radius_px_suggested": 72,
+      "intensity_suggested": 0.52,
+      "blend": "additive_local_light_buffer",
+      "state": "powered",
+      "requires_energy": true,
+      "note": "ajustável; sem GID"
+    },
+    {
+      "overlay": "LUM-T12-B-06",
+      "mask_id": "LUM-T12-A-01",
+      "light_anchor_in_overlay_px": [
+        15.5,
+        15.5
+      ],
+      "light_anchor_in_source_px": [
+        79.5,
+        79.5
+      ],
+      "color_suggested": "#36D7DA",
+      "radius_px_suggested": 18,
+      "intensity_suggested": 0.16,
+      "blend": "additive_local_light_buffer",
+      "state": "powered",
+      "requires_energy": true,
+      "note": "ajustável; sem GID"
+    },
+    {
+      "overlay": "LUM-T12-B-07",
+      "mask_id": "LUM-T12-A-01",
+      "light_anchor_in_overlay_px": [
+        17.5,
+        17.0
+      ],
+      "light_anchor_in_source_px": [
+        113.5,
+        49.0
+      ],
+      "color_suggested": "#36D7DA",
+      "radius_px_suggested": 30,
+      "intensity_suggested": 0.22,
+      "blend": "additive_local_light_buffer",
+      "state": "powered",
+      "requires_energy": true,
+      "note": "ajustável; sem GID"
+    },
+    {
+      "overlay": "LUM-T12-B-08",
+      "mask_id": "LUM-T12-A-03",
+      "light_anchor_in_overlay_px": [
+        15.5,
+        12.5
+      ],
+      "light_anchor_in_source_px": [
+        15.5,
+        12.5
+      ],
+      "color_suggested": "#36D7DA",
+      "radius_px_suggested": 29,
+      "intensity_suggested": 0.22,
+      "blend": "additive_local_light_buffer",
+      "state": "powered",
+      "requires_energy": true,
+      "note": "ajustável; sem GID"
+    },
+    {
+      "overlay": "LUM-T12-B-09",
+      "mask_id": "LUM-T12-A-03",
+      "light_anchor_in_overlay_px": [
+        15.0,
+        15.0
+      ],
+      "light_anchor_in_source_px": [
+        111.0,
+        79.0
+      ],
+      "color_suggested": "#36D7DA",
+      "radius_px_suggested": 25,
+      "intensity_suggested": 0.15,
+      "blend": "additive_local_light_buffer",
+      "state": "powered",
+      "requires_energy": true,
+      "note": "ajustável; sem GID"
+    },
+    {
+      "overlay": "LUM-T12-B-10",
+      "mask_id": "LUM-T12-A-03",
+      "light_anchor_in_overlay_px": [
+        15.5,
+        15.5
+      ],
+      "light_anchor_in_source_px": [
+        15.5,
+        111.5
+      ],
+      "color_suggested": "#C5BBC0",
+      "radius_px_suggested": 38,
+      "intensity_suggested": 0.23,
+      "blend": "additive_local_light_buffer",
+      "state": "powered",
+      "requires_energy": true,
+      "note": "ajustável; sem GID"
+    },
+    {
+      "overlay": "LUM-T12-B-11",
+      "mask_id": "LUM-T12-A-01",
+      "light_anchor_in_overlay_px": [
+        15.5,
+        12.5
+      ],
+      "light_anchor_in_source_px": [
+        15.5,
+        12.5
+      ],
+      "color_suggested": "#36D7DA",
+      "radius_px_suggested": 28,
+      "intensity_suggested": 0.23,
+      "blend": "additive_local_light_buffer",
+      "state": "powered",
+      "requires_energy": true,
+      "note": "ajustável; sem GID"
+    },
+    {
+      "overlay": "LUM-T12-B-12",
+      "mask_id": "LUM-T12-A-01",
+      "light_anchor_in_overlay_px": [
+        15.5,
+        15.0
+      ],
+      "light_anchor_in_source_px": [
+        79.5,
+        111.0
+      ],
+      "color_suggested": "#C95966",
+      "radius_px_suggested": 44,
+      "intensity_suggested": 0.37,
+      "blend": "additive_local_light_buffer",
+      "state": "powered",
+      "requires_energy": true,
+      "note": "ajustável; sem GID"
+    },
+    {
+      "overlay": "LUM-T12-B-13",
+      "mask_id": "LUM-T12-A-07",
+      "light_anchor_in_overlay_px": [
+        15.5,
+        15.5
+      ],
+      "light_anchor_in_source_px": [
+        111.5,
+        111.5
+      ],
+      "color_suggested": "#DDAE44",
+      "radius_px_suggested": 52,
+      "intensity_suggested": 0.4,
+      "blend": "additive_local_light_buffer",
+      "state": "powered",
+      "requires_energy": true,
+      "note": "ajustável; sem GID"
+    },
+    {
+      "overlay": "LUM-T12-B-14",
+      "mask_id": "LUM-T12-A-01",
+      "light_anchor_in_overlay_px": [
+        20.0,
+        14.5
+      ],
+      "light_anchor_in_source_px": [
+        20.0,
+        14.5
+      ],
+      "color_suggested": "#5499A3",
+      "radius_px_suggested": 17,
+      "intensity_suggested": 0.12,
+      "blend": "additive_local_light_buffer",
+      "state": "powered",
+      "requires_energy": true,
+      "note": "ajustável; sem GID"
+    },
+    {
+      "overlay": "LUM-T12-B-15",
+      "mask_id": "LUM-T12-A-01",
+      "light_anchor_in_overlay_px": [
+        20.0,
+        14.5
+      ],
+      "light_anchor_in_source_px": [
+        20.0,
+        14.5
+      ],
+      "color_suggested": "#C95966",
+      "radius_px_suggested": 0,
+      "intensity_suggested": 0,
+      "blend": "additive_local_light_buffer",
+      "state": "standby_optional",
+      "requires_energy": true,
+      "note": "raio 0 = sem halo por padrão"
+    }
+  ]
+}

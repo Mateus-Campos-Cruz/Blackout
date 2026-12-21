@@ -1,0 +1,358 @@
+{
+  "technique": "pixel art original gerada por geometria e clusters no tamanho nativo; retratos redesenhados por formas nativas, não redimensionamento do sprite raster",
+  "characters": [
+    {
+      "id": "NPC-01",
+      "slug": "maia",
+      "label": "Maia",
+      "role": "moradora narrativa — proposta visual",
+      "hair": "bob",
+      "skin": [
+        "#774359",
+        "#9c6456",
+        "#df9c79",
+        "#f2bb97"
+      ],
+      "hairc": [
+        "#2b1c3d",
+        "#442b51",
+        "#674363",
+        "#8c637f"
+      ],
+      "cloth": [
+        "#392a49",
+        "#673d6c",
+        "#8e64b8",
+        "#b082c5"
+      ],
+      "accent": [
+        "#303c5b",
+        "#4b5c83",
+        "#78a0ad",
+        "#9bc2b9"
+      ],
+      "pants": [
+        "#292633",
+        "#433648",
+        "#62536a",
+        "#867387"
+      ],
+      "height": 0,
+      "head": 0,
+      "body": 0,
+      "feature": "maia",
+      "desc": "cabelo escuro ameixa, pele quente, casaco violeta e pequeno fecho azul-petróleo; preserva as cores do protótipo",
+      "gest": "right"
+    },
+    {
+      "id": "NPC-02",
+      "slug": "resident_a",
+      "label": "Morador adulto",
+      "role": "habitante da Rua 9",
+      "hair": "curls",
+      "skin": [
+        "#452b31",
+        "#724139",
+        "#a26b50",
+        "#c28f68"
+      ],
+      "hairc": [
+        "#231d29",
+        "#362a32",
+        "#553934",
+        "#745047"
+      ],
+      "cloth": [
+        "#253947",
+        "#315664",
+        "#45808a",
+        "#6ca3a2"
+      ],
+      "accent": [
+        "#3c2a2c",
+        "#764839",
+        "#b18359",
+        "#cda475"
+      ],
+      "pants": [
+        "#272a39",
+        "#3b414d",
+        "#555c64",
+        "#76767a"
+      ],
+      "height": -1,
+      "head": 1,
+      "body": 1,
+      "feature": "satchel",
+      "desc": "cabelo curto crespo, pele escura, jaqueta teal e bolsa de alça física no ombro esquerdo",
+      "gest": "right"
+    },
+    {
+      "id": "NPC-03",
+      "slug": "resident_b",
+      "label": "Moradora adulta",
+      "role": "habitante da Rua 9",
+      "hair": "bun",
+      "skin": [
+        "#80574e",
+        "#b68060",
+        "#e9b68c",
+        "#f4d0a2"
+      ],
+      "hairc": [
+        "#39252e",
+        "#633537",
+        "#94503e",
+        "#b56f4c"
+      ],
+      "cloth": [
+        "#4a3430",
+        "#805f3d",
+        "#b08755",
+        "#d2aa71"
+      ],
+      "accent": [
+        "#303849",
+        "#485b69",
+        "#76929c",
+        "#a0b0b0"
+      ],
+      "pants": [
+        "#302631",
+        "#503b50",
+        "#755871",
+        "#9a7a86"
+      ],
+      "height": 1,
+      "head": -1,
+      "body": -1,
+      "feature": "coat",
+      "desc": "cabelo castanho-acobreado preso, pele clara, sobretudo ocre e bolsa pequena na cintura",
+      "gest": "left"
+    },
+    {
+      "id": "NPC-04",
+      "slug": "elder",
+      "label": "Pessoa idosa",
+      "role": "moradora antiga do bairro",
+      "hair": "silver",
+      "skin": [
+        "#654844",
+        "#a87658",
+        "#d3a078",
+        "#ebbf97"
+      ],
+      "hairc": [
+        "#413e4c",
+        "#746f80",
+        "#aca5b0",
+        "#d7cdd0"
+      ],
+      "cloth": [
+        "#263d40",
+        "#455c54",
+        "#71856a",
+        "#9ca582"
+      ],
+      "accent": [
+        "#593341",
+        "#895361",
+        "#b07677",
+        "#d3978d"
+      ],
+      "pants": [
+        "#30292d",
+        "#483d41",
+        "#65535a",
+        "#80717a"
+      ],
+      "height": 5,
+      "head": 0,
+      "body": 0,
+      "feature": "glasses",
+      "desc": "cabelo prateado, óculos, casaco oliva e cachecol vinho, postura ligeiramente inclinada",
+      "gest": "right"
+    },
+    {
+      "id": "NPC-05",
+      "slug": "merchant",
+      "label": "Comerciante",
+      "role": "atendimento do mercado",
+      "hair": "bald",
+      "skin": [
+        "#63423b",
+        "#9f6950",
+        "#d2966b",
+        "#edbe8b"
+      ],
+      "hairc": [
+        "#30252c",
+        "#493237",
+        "#694841",
+        "#87624c"
+      ],
+      "cloth": [
+        "#473536",
+        "#724941",
+        "#a66b55",
+        "#c88d69"
+      ],
+      "accent": [
+        "#30413f",
+        "#4b6d62",
+        "#799886",
+        "#a0b397"
+      ],
+      "pants": [
+        "#2a2831",
+        "#453e46",
+        "#65595f",
+        "#87777b"
+      ],
+      "height": 2,
+      "head": 2,
+      "body": 3,
+      "feature": "apron",
+      "desc": "cabeça raspada com barba curta, silhueta larga, camisa terracota e avental verde acinzentado",
+      "gest": "right"
+    },
+    {
+      "id": "NPC-06",
+      "slug": "technician",
+      "label": "Técnico de eletrônica",
+      "role": "manutenção tecnológica",
+      "hair": "undercut",
+      "skin": [
+        "#59403e",
+        "#8c5a48",
+        "#c79370",
+        "#e9b08a"
+      ],
+      "hairc": [
+        "#292732",
+        "#403c44",
+        "#65515a",
+        "#8f6b68"
+      ],
+      "cloth": [
+        "#293145",
+        "#374e70",
+        "#527597",
+        "#7b9eb4"
+      ],
+      "accent": [
+        "#4b353e",
+        "#815343",
+        "#c28a52",
+        "#d9b16b"
+      ],
+      "pants": [
+        "#282935",
+        "#3d4053",
+        "#596478",
+        "#7d8a96"
+      ],
+      "height": -1,
+      "head": -1,
+      "body": 0,
+      "feature": "tech",
+      "desc": "corte assimétrico, macacão azul, bolso de ferramentas e protetor auricular no lado esquerdo",
+      "gest": "left"
+    },
+    {
+      "id": "NPC-07",
+      "slug": "industrial_worker",
+      "label": "Trabalhador industrial",
+      "role": "infraestrutura e depósitos",
+      "hair": "helmet",
+      "skin": [
+        "#49303a",
+        "#794d43",
+        "#b47b5e",
+        "#d29e74"
+      ],
+      "hairc": [
+        "#25232d",
+        "#3d2c32",
+        "#614548",
+        "#855f52"
+      ],
+      "cloth": [
+        "#303b43",
+        "#53616d",
+        "#7b8790",
+        "#aeb5b0"
+      ],
+      "accent": [
+        "#634231",
+        "#9d6736",
+        "#d6a350",
+        "#edca74"
+      ],
+      "pants": [
+        "#252b35",
+        "#3e4851",
+        "#59656e",
+        "#79848b"
+      ],
+      "height": -1,
+      "head": 1,
+      "body": 2,
+      "feature": "industrial",
+      "desc": "capacete âmbar, macacão cinza e tiras refletivas não emissivas, luvas e botas de serviço",
+      "gest": "right"
+    },
+    {
+      "id": "NPC-08",
+      "slug": "community_resident",
+      "label": "Integrante da comunidade",
+      "role": "habitante e cooperação comunitária",
+      "hair": "braids",
+      "skin": [
+        "#48313a",
+        "#81503e",
+        "#ae7454",
+        "#d29b70"
+      ],
+      "hairc": [
+        "#2c202e",
+        "#49303d",
+        "#694448",
+        "#89634e"
+      ],
+      "cloth": [
+        "#462d3c",
+        "#744455",
+        "#a1636e",
+        "#c58988"
+      ],
+      "accent": [
+        "#283b41",
+        "#416069",
+        "#71928f",
+        "#a3b4a1"
+      ],
+      "pants": [
+        "#302b37",
+        "#4b4057",
+        "#6a6072",
+        "#8d7a91"
+      ],
+      "height": 0,
+      "head": 0,
+      "body": -1,
+      "feature": "scarf",
+      "desc": "tranças escuras, casaco vinho, lenço verde-petróleo e pequena bolsa utilitária",
+      "gest": "left"
+    }
+  ],
+  "foot_anchor_px": [
+    32,
+    73
+  ],
+  "notes": [
+    "Sem nomes definitivos ou lore adicional",
+    "Arte de Maia preserva cores observáveis do placeholder, interpretação proposta do cabelo/roupa/rosto",
+    "Acessórios assimétricos desenhados explicitamente em cada orientação; transparência inteira, não há sombra global permanente."
+  ]
+}

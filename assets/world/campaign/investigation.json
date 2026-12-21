@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "initial": "maia",
+  "states": [
+    {"id":"maia","mission":"investigation","missionTitle":"A investigação começa","objective":"Converse com Maia","on":{"maia_contact":"barrier"}},
+    {"id":"barrier","mission":"barrier","missionTitle":"A barreira tecnológica","objective":"Descubra como liberar a passagem","on":{"robot_solved":"beyond_barrier"}},
+    {"id":"beyond_barrier","mission":"beyond_barrier","missionTitle":"Além da barreira","objective":"Investigue a área após a passagem","on":{"record_recovered":"docks_access"}},
+    {"id":"docks_access","mission":"record","missionTitle":"Registro 19-A","objective":"Encontre o acesso às Docas de Ferrugem","on":{"lumen_investigated":"complete"}},
+    {"id":"complete","mission":"lumen_complete","missionTitle":"Lúmen investigada","objective":"A investigação em Lúmen foi concluída. Você pode continuar explorando."}
+  ],
+  "areas": [
+    {"id":"rua9","name":"Rua 9","availableAt":"maia"},
+    {"id":"rua9_beyond_barrier","name":"Área além da barreira","availableAt":"beyond_barrier"},
+    {"id":"oficina_matteo","name":"Oficina de Matteo","availableAt":"maia"},
+    {"id":"mercado","name":"Mercado","availableAt":"maia"},
+    {"id":"eletronica","name":"Eletrônica","availableAt":"maia"},
+    {"id":"deposito","name":"Depósito","availableAt":"maia"},
+    {"id":"residencia_demo","name":"Residência","availableAt":"maia"}
+  ],
+  "clues": [
+    {"id":"street_unrecognized","title":"Rua 9 ausente do mapa","text":"Às 18h44, o sistema administrativo deixou de reconhecer a Rua 9. A rua continua no lugar.","source":"Terminal administrativo da oficina","when":"street_arrival"},
+    {"id":"patrol_docks","title":"Ordem de patrulha","text":"Depois de reiniciar, o drone repetiu uma ordem de patrulha relacionada às Docas de Ferrugem.","source":"Transmissão do drone","when":"street_arrival"},
+    {"id":"maia_testimony","title":"Moradores continuam aqui","text":"Maia confirma que a Rua 9 continua habitada, apesar do que o mapa oficial informa.","source":"Conversa com Maia","when":"maia_contact"},
+    {"id":"robot_barrier","title":"Passagem liberada","text":"O terminal aceitou a variável consultada no droide e abriu a barreira.","source":"Computador da barreira","when":"robot_solved"},
+    {"id":"record_19a","title":"Registro 19-A","text":"A interrupção da energia foi autorizada após a retirada preventiva de geradores e reservas. O registro aponta uma origem logística nas Docas de Ferrugem.","source":"Registro recuperado além da barreira","when":"record_recovered"}
+  ]
+}

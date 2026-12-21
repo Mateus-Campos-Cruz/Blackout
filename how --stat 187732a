@@ -1,0 +1,16 @@
+[33mcommit 421f0e86451c6317aebee46f6c7685e9b9235af7[m
+Author: lil muf <mateusfelipecamposdacruz@gmail.com>
+Date:   Thu Dec 3 16:39:22 2026 -0300
+
+    Adiciona suporte ao mapa Tiled
+
+ assets/world/lumen.tmj       | 2857 [32m++++++++++++++++++++++++++++++++++++++++++[m
+ assets/world/lumen.tsj       |   14 [32m+[m
+ game.js                      |    2 [32m+[m[31m-[m
+ index.html                   |    2 [32m+[m[31m-[m
+ map-adapter.js               |  122 [32m++[m
+ tests/tiled-tests.js         |  170 [32m+++[m
+ tests/tiled.html             |    4 [32m+[m
+ tiled/BLACKOUT.tiled-project |   14 [32m+[m
+ tiled/BLACKOUT.tiled-session |   12 [32m+[m
+ 9 files changed, 3195 insertions(+), 2 deletions(-)

@@ -1,0 +1,212 @@
+{
+  "repository": "Mateus-Campos-Cruz/Blackout",
+  "ref": "main",
+  "tree_sha": "b5838a4424c292802258d497f575f8f842d2de67",
+  "matteo_sources": [
+    {
+      "path": "assets/sprites/mateus_down_idle.png",
+      "git_blob_sha1": "4655a048eb137f033d5504d8e8a16b5277be99ea",
+      "local_file": "mateus_down_idle.png",
+      "native_px": [
+        64,
+        80
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        13,
+        10,
+        53,
+        72
+      ]
+    },
+    {
+      "path": "assets/sprites/mateus_down_walk_0.png",
+      "git_blob_sha1": "81efa3676354437fe80dc7b8de840b0c6d5c9415",
+      "local_file": "mateus_down_walk_0.png",
+      "native_px": [
+        64,
+        80
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        14,
+        14,
+        53,
+        72
+      ]
+    },
+    {
+      "path": "assets/sprites/mateus_down_walk_1.png",
+      "git_blob_sha1": "02f82e6494c62c57e33911d857eb2bda37c4de5d",
+      "local_file": "mateus_down_walk_1.png",
+      "native_px": [
+        64,
+        80
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        14,
+        14,
+        52,
+        73
+      ]
+    },
+    {
+      "path": "assets/sprites/mateus_up_idle.png",
+      "git_blob_sha1": "f9f196b9c121dd314bf1b49dcbe579f4de484383",
+      "local_file": "mateus_up_idle.png",
+      "native_px": [
+        64,
+        80
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        14,
+        13,
+        53,
+        70
+      ]
+    },
+    {
+      "path": "assets/sprites/mateus_up_walk_0.png",
+      "git_blob_sha1": "75d84a69296caeb01e14d4d56f0ff92642c2ef01",
+      "local_file": "mateus_up_walk_0.png",
+      "native_px": [
+        64,
+        80
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        14,
+        12,
+        52,
+        74
+      ]
+    },
+    {
+      "path": "assets/sprites/mateus_up_walk_1.png",
+      "git_blob_sha1": "a54f206567db26ad8fecad397a499e5e877325b4",
+      "local_file": "mateus_up_walk_1.png",
+      "native_px": [
+        64,
+        80
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        14,
+        12,
+        51,
+        73
+      ]
+    },
+    {
+      "path": "assets/sprites/mateus_left_idle.png",
+      "git_blob_sha1": "0e28f6b3e60dd4515ea8347ca379a073adc256bc",
+      "local_file": "mateus_left_idle.png",
+      "native_px": [
+        64,
+        80
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        13,
+        16,
+        51,
+        73
+      ]
+    },
+    {
+      "path": "assets/sprites/mateus_left_walk_0.png",
+      "git_blob_sha1": "eddc4e1924a28580705f0715272ac8da99aebe62",
+      "local_file": "mateus_left_walk_0.png",
+      "native_px": [
+        64,
+        80
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        12,
+        14,
+        50,
+        78
+      ]
+    },
+    {
+      "path": "assets/sprites/mateus_left_walk_1.png",
+      "git_blob_sha1": "bd62fa09cea1a7c2d8ec39a5920901d09517f58f",
+      "local_file": "mateus_left_walk_1.png",
+      "native_px": [
+        64,
+        80
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        13,
+        8,
+        50,
+        78
+      ]
+    },
+    {
+      "path": "assets/sprites/mateus_right_idle.png",
+      "git_blob_sha1": "bc013be00e3249700b923b871958234a30baf486",
+      "local_file": "mateus_right_idle.png",
+      "native_px": [
+        64,
+        80
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        16,
+        13,
+        53,
+        71
+      ]
+    },
+    {
+      "path": "assets/sprites/mateus_right_walk_0.png",
+      "git_blob_sha1": "00cb8a1389b3922452b368e3a27da115695da377",
+      "local_file": "mateus_right_walk_0.png",
+      "native_px": [
+        64,
+        80
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        16,
+        12,
+        54,
+        78
+      ]
+    },
+    {
+      "path": "assets/sprites/mateus_right_walk_1.png",
+      "git_blob_sha1": "20345f5a1472060aaa50a771d33500d307e11f7d",
+      "local_file": "mateus_right_walk_1.png",
+      "native_px": [
+        64,
+        80
+      ],
+      "visual_bbox_xyxy_exclusive": [
+        16,
+        12,
+        53,
+        78
+      ]
+    }
+  ],
+  "maia_render_source": {
+    "path": "game.js",
+    "git_blob_sha1": "807988c7cb4968343b6dd98e7db19edb576496c8",
+    "local_file": "game_source.js",
+    "representation": "placeholder de formas px() com tons #673d6c, #df9c79, #2b1c3d, #8e64b8",
+    "verified_available_colors": [
+      "#673d6c",
+      "#df9c79",
+      "#2b1c3d",
+      "#8e64b8"
+    ],
+    "note": "Maia aparece como placeholder desenhado no código; sem sprite dedicado na árvore main consultada. O novo visual é proposta, não substituição autorizada."
+  },
+  "maia_screenshot": {
+    "path": "docs/007c-validacao/maia.png",
+    "git_blob_sha1": "2def9e7f77c4e84e405d823cd6995eae4ff337db",
+    "local_file": "maia_007c.png"
+  },
+  "map_source": {
+    "path": "assets/world/lumen_artistic.tmj",
+    "git_blob_sha1": "05f286fd5b34e1ffff06beea8110e579bf44baec",
+    "local_file": "lumen_artistic_source.tmj"
+  },
+  "matteo_render_note": "game.js renderiza idle/walk a 64×80 com drawImage de base pl.y+22; atlas de combate tem dimensões variadas. O pivô do novo pacote é distinto e deve ser integrado explicitamente; comparação visual usa última linha visível, sem alterar Matteo.",
+  "reference_only": "Nenhum PNG original de Matteo, screenshot, mapa ou tileset de referência é entregue como runtime de T16. Somente pranchas demonstrativas e hashes."
+}

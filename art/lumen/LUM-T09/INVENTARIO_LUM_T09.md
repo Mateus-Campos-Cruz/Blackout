@@ -1,0 +1,64 @@
+# Inventário LUM-T09
+
+- T09-A-00 — Tubulação horizontal — [32, 32] — industrial-pipe — tiles/LUM-T09-A/lumen_industrial_pipes_09a_00.png
+- T09-A-01 — Tubulação vertical — [32, 32] — industrial-pipe — tiles/LUM-T09-A/lumen_industrial_pipes_09a_01.png
+- T09-A-02 — Extremidade esquerda — [32, 32] — industrial-pipe — tiles/LUM-T09-A/lumen_industrial_pipes_09a_02.png
+- T09-A-03 — Extremidade direita — [32, 32] — industrial-pipe — tiles/LUM-T09-A/lumen_industrial_pipes_09a_03.png
+- T09-A-04 — Extremidade superior — [32, 32] — industrial-pipe — tiles/LUM-T09-A/lumen_industrial_pipes_09a_04.png
+- T09-A-05 — Extremidade inferior — [32, 32] — industrial-pipe — tiles/LUM-T09-A/lumen_industrial_pipes_09a_05.png
+- T09-A-06 — Curva superior esquerda — [32, 32] — industrial-pipe — tiles/LUM-T09-A/lumen_industrial_pipes_09a_06.png
+- T09-A-07 — Curva superior direita — [32, 32] — industrial-pipe — tiles/LUM-T09-A/lumen_industrial_pipes_09a_07.png
+- T09-A-08 — Curva inferior esquerda — [32, 32] — industrial-pipe — tiles/LUM-T09-A/lumen_industrial_pipes_09a_08.png
+- T09-A-09 — Curva inferior direita — [32, 32] — industrial-pipe — tiles/LUM-T09-A/lumen_industrial_pipes_09a_09.png
+- T09-A-10 — T norte — [32, 32] — industrial-pipe — tiles/LUM-T09-A/lumen_industrial_pipes_09a_10.png
+- T09-A-11 — T sul — [32, 32] — industrial-pipe — tiles/LUM-T09-A/lumen_industrial_pipes_09a_11.png
+- T09-A-12 — T oeste — [32, 32] — industrial-pipe — tiles/LUM-T09-A/lumen_industrial_pipes_09a_12.png
+- T09-A-13 — T leste — [32, 32] — industrial-pipe — tiles/LUM-T09-A/lumen_industrial_pipes_09a_13.png
+- T09-A-14 — Cruzamento — [32, 32] — industrial-pipe — tiles/LUM-T09-A/lumen_industrial_pipes_09a_14.png
+- T09-A-15 — Válvula horizontal — [32, 32] — industrial-pipe — tiles/LUM-T09-A/lumen_industrial_pipes_09a_15.png
+- T09-B-00 — Cerca horizontal — [32, 32] — industrial-fence — tiles/LUM-T09-B/lumen_industrial_fences_09b_00.png
+- T09-B-01 — Cerca vertical — [32, 32] — industrial-fence — tiles/LUM-T09-B/lumen_industrial_fences_09b_01.png
+- T09-B-02 — Extremidade esquerda — [32, 32] — industrial-fence — tiles/LUM-T09-B/lumen_industrial_fences_09b_02.png
+- T09-B-03 — Extremidade direita — [32, 32] — industrial-fence — tiles/LUM-T09-B/lumen_industrial_fences_09b_03.png
+- T09-B-04 — Extremidade superior — [32, 32] — industrial-fence — tiles/LUM-T09-B/lumen_industrial_fences_09b_04.png
+- T09-B-05 — Extremidade inferior — [32, 32] — industrial-fence — tiles/LUM-T09-B/lumen_industrial_fences_09b_05.png
+- T09-B-06 — Canto superior esquerdo — [32, 32] — industrial-fence — tiles/LUM-T09-B/lumen_industrial_fences_09b_06.png
+- T09-B-07 — Canto superior direito — [32, 32] — industrial-fence — tiles/LUM-T09-B/lumen_industrial_fences_09b_07.png
+- T09-B-08 — Canto inferior esquerdo — [32, 32] — industrial-fence — tiles/LUM-T09-B/lumen_industrial_fences_09b_08.png
+- T09-B-09 — Canto inferior direito — [32, 32] — industrial-fence — tiles/LUM-T09-B/lumen_industrial_fences_09b_09.png
+- T09-B-10 — Portão esquerdo — [32, 32] — industrial-fence — tiles/LUM-T09-B/lumen_industrial_fences_09b_10.png
+- T09-B-11 — Portão direito — [32, 32] — industrial-fence — tiles/LUM-T09-B/lumen_industrial_fences_09b_11.png
+- T09-B-12 — Barreira de concreto — [32, 32] — industrial-barrier — tiles/LUM-T09-B/lumen_industrial_fences_09b_12.png
+- T09-B-13 — Barreira metálica — [32, 32] — industrial-barrier — tiles/LUM-T09-B/lumen_industrial_fences_09b_13.png
+- T09-B-14 — Cerca horizontal deteriorada — [32, 32] — industrial-fence — tiles/LUM-T09-B/lumen_industrial_fences_09b_14.png
+- T09-B-15 — Cerca vertical deteriorada — [32, 32] — industrial-fence — tiles/LUM-T09-B/lumen_industrial_fences_09b_15.png
+- T09-C-00 — Transformador — [64, 64] — energy-equipment — tiles/LUM-T09-C/lumen_energy_equipment_09c_00.png
+- T09-C-01 — Distribuidor — [64, 64] — energy-equipment — tiles/LUM-T09-C/lumen_energy_equipment_09c_01.png
+- T09-C-02 — Banco de baterias — [64, 64] — energy-equipment — tiles/LUM-T09-C/lumen_energy_equipment_09c_02.png
+- T09-C-03 — Gerador — [64, 64] — energy-equipment — tiles/LUM-T09-C/lumen_energy_equipment_09c_03.png
+- T09-C-04 — Painel central — [64, 64] — energy-equipment — tiles/LUM-T09-C/lumen_energy_equipment_09c_04.png
+- T09-C-05 — Estação de monitoramento — [64, 64] — energy-equipment — tiles/LUM-T09-C/lumen_energy_equipment_09c_05.png
+- T09-C-06 — Regulador — [64, 64] — energy-equipment — tiles/LUM-T09-C/lumen_energy_equipment_09c_06.png
+- T09-C-07 — Armário reforçado — [64, 64] — energy-equipment — tiles/LUM-T09-C/lumen_energy_equipment_09c_07.png
+- T09-C-08 — Refrigeração — [64, 64] — energy-equipment — tiles/LUM-T09-C/lumen_energy_equipment_09c_08.png
+- T09-C-09 — Compressor — [64, 64] — energy-equipment — tiles/LUM-T09-C/lumen_energy_equipment_09c_09.png
+- T09-C-10 — Bomba — [64, 64] — energy-equipment — tiles/LUM-T09-C/lumen_energy_equipment_09c_10.png
+- T09-C-11 — Filtragem — [64, 64] — energy-equipment — tiles/LUM-T09-C/lumen_energy_equipment_09c_11.png
+- T09-C-12 — Manutenção energética — [64, 64] — energy-equipment — tiles/LUM-T09-C/lumen_energy_equipment_09c_12.png
+- T09-C-13 — Unidade danificada — [64, 64] — energy-equipment — tiles/LUM-T09-C/lumen_energy_equipment_09c_13.png
+- T09-C-14 — Armazenamento energético — [64, 64] — energy-equipment — tiles/LUM-T09-C/lumen_energy_equipment_09c_14.png
+- T09-C-15 — Distribuição permanentemente desativada — [64, 64] — energy-equipment — tiles/LUM-T09-C/lumen_energy_equipment_09c_15.png
+- T09-D-00 — Contêiner fechado — [64, 64] — logistics-prop — tiles/LUM-T09-D/lumen_logistics_09d_00.png
+- T09-D-01 — Contêiner desgastado — [64, 64] — logistics-prop — tiles/LUM-T09-D/lumen_logistics_09d_01.png
+- T09-D-02 — Cargas empilhadas — [64, 64] — logistics-prop — tiles/LUM-T09-D/lumen_logistics_09d_02.png
+- T09-D-03 — Barris — [64, 64] — logistics-prop — tiles/LUM-T09-D/lumen_logistics_09d_03.png
+- T09-D-04 — Estante metálica — [64, 64] — logistics-prop — tiles/LUM-T09-D/lumen_logistics_09d_04.png
+- T09-D-05 — Tanque compacto — [64, 64] — logistics-prop — tiles/LUM-T09-D/lumen_logistics_09d_05.png
+- T09-D-06 — Plataforma de carga — [64, 64] — logistics-prop — tiles/LUM-T09-D/lumen_logistics_09d_06.png
+- T09-D-07 — Movimentador estacionário — [64, 64] — logistics-prop — tiles/LUM-T09-D/lumen_logistics_09d_07.png
+- LUM-IND-01 — Transformador principal — [96, 96] — industrial-equipment — structures/LUM-IND-01/lumen_ind_01_powered.png
+- LUM-IND-02 — Estação de distribuição — [128, 96] — industrial-equipment — structures/LUM-IND-02/lumen_ind_02_powered.png
+- LUM-IND-03 — Tanque grande — [96, 96] — industrial-equipment — structures/LUM-IND-03/lumen_ind_03.png
+- LUM-IND-04 — Torre de comunicação — [96, 160] — tall-industrial — structures/LUM-IND-04/lumen_ind_04_powered.png
+- LUM-IND-05 — Estrutura de carga — [128, 128] — overhead-structure — structures/LUM-IND-05/lumen_ind_05.png
+- LUM-IND-06 — Tubulações elevadas — [128, 96] — overhead-structure — structures/LUM-IND-06/lumen_ind_06.png

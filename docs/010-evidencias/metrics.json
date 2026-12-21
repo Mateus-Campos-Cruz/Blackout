@@ -1,0 +1,990 @@
+{
+  "steps": 10056,
+  "loops": 1,
+  "active": "oficina_matteo",
+  "diagnostics": {
+    "loads": 13,
+    "transitions": 24,
+    "cancelled": 0,
+    "lastLoadMs": 44.09999990463257,
+    "lastTransitionMs": 0.30000007152557373,
+    "active": "oficina_matteo",
+    "cached": [
+      "rua9",
+      "oficina_matteo"
+    ],
+    "pending": 0,
+    "images": 98,
+    "busy": false,
+    "cityPowered": true,
+    "states": {
+      "oficina_matteo": {
+        "entities": {
+          "porta_externa": {
+            "open": true
+          }
+        },
+        "checkpoint": {
+          "x": 464,
+          "y": 656
+        }
+      },
+      "rua9": {
+        "entities": {
+          "painel_energia": {
+            "on": true
+          },
+          "recompensa_beco": {
+            "collected": true
+          }
+        },
+        "checkpoint": {
+          "x": 1872,
+          "y": 944
+        }
+      },
+      "mercado": {
+        "entities": {
+          "porta_externa": {
+            "open": true
+          }
+        },
+        "checkpoint": {
+          "x": 272,
+          "y": 400
+        }
+      },
+      "eletronica": {
+        "entities": {
+          "porta_externa": {
+            "open": true
+          }
+        },
+        "checkpoint": {
+          "x": 272,
+          "y": 400
+        }
+      },
+      "residencia_demo": {
+        "entities": {
+          "door_00": {
+            "open": false
+          },
+          "door_01": {
+            "open": true
+          },
+          "door_02": {
+            "open": true
+          },
+          "door_03": {
+            "open": true
+          },
+          "door_04": {
+            "open": true
+          },
+          "door_05": {
+            "open": true
+          },
+          "luz_residencial": {
+            "on": true
+          },
+          "caixa_visitante": {
+            "collected": false
+          }
+        },
+        "checkpoint": {
+          "x": 336,
+          "y": 432
+        }
+      },
+      "deposito": {
+        "entities": {
+          "porta_externa": {
+            "open": true
+          },
+          "painel_deposito": {
+            "on": true
+          }
+        },
+        "checkpoint": {
+          "x": 336,
+          "y": 464
+        }
+      }
+    }
+  },
+  "travel": [
+    {
+      "loads": 3,
+      "transitions": 4,
+      "cancelled": 0,
+      "lastLoadMs": 148.19999992847443,
+      "lastTransitionMs": 0.2999999523162842,
+      "active": "mercado",
+      "cached": [
+        "rua9",
+        "mercado"
+      ],
+      "pending": 0,
+      "images": 75,
+      "busy": false,
+      "cityPowered": false,
+      "states": {
+        "oficina_matteo": {
+          "entities": {
+            "porta_externa": {
+              "open": true
+            }
+          },
+          "checkpoint": {
+            "x": 464,
+            "y": 656
+          }
+        },
+        "rua9": {
+          "entities": {
+            "painel_energia": {
+              "on": false
+            },
+            "recompensa_beco": {
+              "collected": false
+            }
+          },
+          "checkpoint": {
+            "x": 368,
+            "y": 1104
+          }
+        },
+        "mercado": {
+          "entities": {
+            "porta_externa": {
+              "open": true
+            }
+          },
+          "checkpoint": {
+            "x": 272,
+            "y": 400
+          }
+        }
+      }
+    },
+    {
+      "loads": 6,
+      "transitions": 8,
+      "cancelled": 0,
+      "lastLoadMs": 43.299999952316284,
+      "lastTransitionMs": 0.20000004768371582,
+      "active": "eletronica",
+      "cached": [
+        "rua9",
+        "eletronica"
+      ],
+      "pending": 0,
+      "images": 77,
+      "busy": false,
+      "cityPowered": false,
+      "states": {
+        "oficina_matteo": {
+          "entities": {
+            "porta_externa": {
+              "open": true
+            }
+          },
+          "checkpoint": {
+            "x": 464,
+            "y": 656
+          }
+        },
+        "rua9": {
+          "entities": {
+            "painel_energia": {
+              "on": false
+            },
+            "recompensa_beco": {
+              "collected": false
+            }
+          },
+          "checkpoint": {
+            "x": 368,
+            "y": 1104
+          }
+        },
+        "mercado": {
+          "entities": {
+            "porta_externa": {
+              "open": true
+            }
+          },
+          "checkpoint": {
+            "x": 272,
+            "y": 400
+          }
+        },
+        "eletronica": {
+          "entities": {
+            "porta_externa": {
+              "open": true
+            }
+          },
+          "checkpoint": {
+            "x": 272,
+            "y": 400
+          }
+        },
+        "residencia_demo": {
+          "entities": {
+            "door_00": {
+              "open": false
+            },
+            "door_01": {
+              "open": true
+            },
+            "door_02": {
+              "open": true
+            },
+            "door_03": {
+              "open": true
+            },
+            "door_04": {
+              "open": true
+            },
+            "door_05": {
+              "open": true
+            },
+            "luz_residencial": {
+              "on": true
+            },
+            "caixa_visitante": {
+              "collected": false
+            }
+          },
+          "checkpoint": {
+            "x": 336,
+            "y": 432
+          }
+        }
+      }
+    },
+    {
+      "loads": 7,
+      "transitions": 10,
+      "cancelled": 0,
+      "lastLoadMs": 192.89999997615814,
+      "lastTransitionMs": 0.19999992847442627,
+      "active": "residencia_demo",
+      "cached": [
+        "rua9",
+        "residencia_demo"
+      ],
+      "pending": 0,
+      "images": 96,
+      "busy": false,
+      "cityPowered": false,
+      "states": {
+        "oficina_matteo": {
+          "entities": {
+            "porta_externa": {
+              "open": true
+            }
+          },
+          "checkpoint": {
+            "x": 464,
+            "y": 656
+          }
+        },
+        "rua9": {
+          "entities": {
+            "painel_energia": {
+              "on": false
+            },
+            "recompensa_beco": {
+              "collected": false
+            }
+          },
+          "checkpoint": {
+            "x": 368,
+            "y": 1104
+          }
+        },
+        "mercado": {
+          "entities": {
+            "porta_externa": {
+              "open": true
+            }
+          },
+          "checkpoint": {
+            "x": 272,
+            "y": 400
+          }
+        },
+        "eletronica": {
+          "entities": {
+            "porta_externa": {
+              "open": true
+            }
+          },
+          "checkpoint": {
+            "x": 272,
+            "y": 400
+          }
+        },
+        "residencia_demo": {
+          "entities": {
+            "door_00": {
+              "open": false
+            },
+            "door_01": {
+              "open": true
+            },
+            "door_02": {
+              "open": true
+            },
+            "door_03": {
+              "open": true
+            },
+            "door_04": {
+              "open": true
+            },
+            "door_05": {
+              "open": true
+            },
+            "luz_residencial": {
+              "on": true
+            },
+            "caixa_visitante": {
+              "collected": false
+            }
+          },
+          "checkpoint": {
+            "x": 336,
+            "y": 432
+          }
+        }
+      }
+    },
+    {
+      "loads": 10,
+      "transitions": 14,
+      "cancelled": 0,
+      "lastLoadMs": 47.10000002384186,
+      "lastTransitionMs": 0,
+      "active": "deposito",
+      "cached": [
+        "rua9",
+        "deposito"
+      ],
+      "pending": 0,
+      "images": 98,
+      "busy": false,
+      "cityPowered": true,
+      "states": {
+        "oficina_matteo": {
+          "entities": {
+            "porta_externa": {
+              "open": true
+            }
+          },
+          "checkpoint": {
+            "x": 464,
+            "y": 656
+          }
+        },
+        "rua9": {
+          "entities": {
+            "painel_energia": {
+              "on": true
+            },
+            "recompensa_beco": {
+              "collected": false
+            }
+          },
+          "checkpoint": {
+            "x": 368,
+            "y": 1104
+          }
+        },
+        "mercado": {
+          "entities": {
+            "porta_externa": {
+              "open": true
+            }
+          },
+          "checkpoint": {
+            "x": 272,
+            "y": 400
+          }
+        },
+        "eletronica": {
+          "entities": {
+            "porta_externa": {
+              "open": true
+            }
+          },
+          "checkpoint": {
+            "x": 272,
+            "y": 400
+          }
+        },
+        "residencia_demo": {
+          "entities": {
+            "door_00": {
+              "open": false
+            },
+            "door_01": {
+              "open": true
+            },
+            "door_02": {
+              "open": true
+            },
+            "door_03": {
+              "open": true
+            },
+            "door_04": {
+              "open": true
+            },
+            "door_05": {
+              "open": true
+            },
+            "luz_residencial": {
+              "on": true
+            },
+            "caixa_visitante": {
+              "collected": false
+            }
+          },
+          "checkpoint": {
+            "x": 336,
+            "y": 432
+          }
+        },
+        "deposito": {
+          "entities": {
+            "porta_externa": {
+              "open": true
+            },
+            "painel_deposito": {
+              "on": true
+            }
+          },
+          "checkpoint": {
+            "x": 336,
+            "y": 464
+          }
+        }
+      }
+    },
+    {
+      "loads": 13,
+      "transitions": 20,
+      "cancelled": 0,
+      "lastLoadMs": 44.09999990463257,
+      "lastTransitionMs": 0.20000004768371582,
+      "active": "oficina_matteo",
+      "cached": [
+        "rua9",
+        "oficina_matteo"
+      ],
+      "pending": 0,
+      "images": 98,
+      "busy": false,
+      "cityPowered": true,
+      "states": {
+        "oficina_matteo": {
+          "entities": {
+            "porta_externa": {
+              "open": true
+            }
+          },
+          "checkpoint": {
+            "x": 464,
+            "y": 656
+          }
+        },
+        "rua9": {
+          "entities": {
+            "painel_energia": {
+              "on": true
+            },
+            "recompensa_beco": {
+              "collected": true
+            }
+          },
+          "checkpoint": {
+            "x": 1872,
+            "y": 944
+          }
+        },
+        "mercado": {
+          "entities": {
+            "porta_externa": {
+              "open": true
+            }
+          },
+          "checkpoint": {
+            "x": 272,
+            "y": 400
+          }
+        },
+        "eletronica": {
+          "entities": {
+            "porta_externa": {
+              "open": true
+            }
+          },
+          "checkpoint": {
+            "x": 272,
+            "y": 400
+          }
+        },
+        "residencia_demo": {
+          "entities": {
+            "door_00": {
+              "open": false
+            },
+            "door_01": {
+              "open": true
+            },
+            "door_02": {
+              "open": true
+            },
+            "door_03": {
+              "open": true
+            },
+            "door_04": {
+              "open": true
+            },
+            "door_05": {
+              "open": true
+            },
+            "luz_residencial": {
+              "on": true
+            },
+            "caixa_visitante": {
+              "collected": false
+            }
+          },
+          "checkpoint": {
+            "x": 336,
+            "y": 432
+          }
+        },
+        "deposito": {
+          "entities": {
+            "porta_externa": {
+              "open": true
+            },
+            "painel_deposito": {
+              "on": true
+            }
+          },
+          "checkpoint": {
+            "x": 336,
+            "y": 464
+          }
+        }
+      }
+    },
+    {
+      "loads": 13,
+      "transitions": 22,
+      "cancelled": 0,
+      "lastLoadMs": 44.09999990463257,
+      "lastTransitionMs": 0.10000002384185791,
+      "active": "oficina_matteo",
+      "cached": [
+        "rua9",
+        "oficina_matteo"
+      ],
+      "pending": 0,
+      "images": 98,
+      "busy": false,
+      "cityPowered": true,
+      "states": {
+        "oficina_matteo": {
+          "entities": {
+            "porta_externa": {
+              "open": true
+            }
+          },
+          "checkpoint": {
+            "x": 464,
+            "y": 656
+          }
+        },
+        "rua9": {
+          "entities": {
+            "painel_energia": {
+              "on": true
+            },
+            "recompensa_beco": {
+              "collected": true
+            }
+          },
+          "checkpoint": {
+            "x": 1872,
+            "y": 944
+          }
+        },
+        "mercado": {
+          "entities": {
+            "porta_externa": {
+              "open": true
+            }
+          },
+          "checkpoint": {
+            "x": 272,
+            "y": 400
+          }
+        },
+        "eletronica": {
+          "entities": {
+            "porta_externa": {
+              "open": true
+            }
+          },
+          "checkpoint": {
+            "x": 272,
+            "y": 400
+          }
+        },
+        "residencia_demo": {
+          "entities": {
+            "door_00": {
+              "open": false
+            },
+            "door_01": {
+              "open": true
+            },
+            "door_02": {
+              "open": true
+            },
+            "door_03": {
+              "open": true
+            },
+            "door_04": {
+              "open": true
+            },
+            "door_05": {
+              "open": true
+            },
+            "luz_residencial": {
+              "on": true
+            },
+            "caixa_visitante": {
+              "collected": false
+            }
+          },
+          "checkpoint": {
+            "x": 336,
+            "y": 432
+          }
+        },
+        "deposito": {
+          "entities": {
+            "porta_externa": {
+              "open": true
+            },
+            "painel_deposito": {
+              "on": true
+            }
+          },
+          "checkpoint": {
+            "x": 336,
+            "y": 464
+          }
+        }
+      }
+    },
+    {
+      "loads": 13,
+      "transitions": 24,
+      "cancelled": 0,
+      "lastLoadMs": 44.09999990463257,
+      "lastTransitionMs": 0.30000007152557373,
+      "active": "oficina_matteo",
+      "cached": [
+        "rua9",
+        "oficina_matteo"
+      ],
+      "pending": 0,
+      "images": 98,
+      "busy": false,
+      "cityPowered": true,
+      "states": {
+        "oficina_matteo": {
+          "entities": {
+            "porta_externa": {
+              "open": true
+            }
+          },
+          "checkpoint": {
+            "x": 464,
+            "y": 656
+          }
+        },
+        "rua9": {
+          "entities": {
+            "painel_energia": {
+              "on": true
+            },
+            "recompensa_beco": {
+              "collected": true
+            }
+          },
+          "checkpoint": {
+            "x": 1872,
+            "y": 944
+          }
+        },
+        "mercado": {
+          "entities": {
+            "porta_externa": {
+              "open": true
+            }
+          },
+          "checkpoint": {
+            "x": 272,
+            "y": 400
+          }
+        },
+        "eletronica": {
+          "entities": {
+            "porta_externa": {
+              "open": true
+            }
+          },
+          "checkpoint": {
+            "x": 272,
+            "y": 400
+          }
+        },
+        "residencia_demo": {
+          "entities": {
+            "door_00": {
+              "open": false
+            },
+            "door_01": {
+              "open": true
+            },
+            "door_02": {
+              "open": true
+            },
+            "door_03": {
+              "open": true
+            },
+            "door_04": {
+              "open": true
+            },
+            "door_05": {
+              "open": true
+            },
+            "luz_residencial": {
+              "on": true
+            },
+            "caixa_visitante": {
+              "collected": false
+            }
+          },
+          "checkpoint": {
+            "x": 336,
+            "y": 432
+          }
+        },
+        "deposito": {
+          "entities": {
+            "porta_externa": {
+              "open": true
+            },
+            "painel_deposito": {
+              "on": true
+            }
+          },
+          "checkpoint": {
+            "x": 336,
+            "y": 464
+          }
+        }
+      }
+    }
+  ],
+  "heap": [
+    24633224,
+    21858810
+  ],
+  "benchLight": {
+    "dark": {
+      "start": 3497.1999999284744,
+      "lights": 3,
+      "emissions": 2,
+      "particles": 0,
+      "reflections": 0,
+      "walls": 99,
+      "ms": 2.9000000953674316,
+      "sources": 4,
+      "cachedMasks": 4,
+      "settings": {
+        "ambient": "#787888",
+        "opacity": 0.55,
+        "intensity": 1.35,
+        "occlusion": true,
+        "maxLights": 48,
+        "maxAtmosphere": 8,
+        "quality": "high",
+        "enabled": true,
+        "reducedMotion": false
+      },
+      "visible": [
+        {
+          "key": "ion",
+          "x": 213.95210275499676,
+          "y": 157.74953485276168,
+          "intensity": 0.78
+        },
+        {
+          "key": "lumen_interior_infrastructure_14f|32,160|0",
+          "x": 48,
+          "y": 173.5,
+          "intensity": 0.24
+        },
+        {
+          "key": "lumen_interior_infrastructure_14f|896,544|0",
+          "x": 912,
+          "y": 557.5,
+          "intensity": 0.24
+        }
+      ]
+    },
+    "light": {
+      "start": 3511.399999976158,
+      "lights": 18,
+      "emissions": 17,
+      "particles": 0,
+      "reflections": 0,
+      "walls": 99,
+      "ms": 3.100000023841858,
+      "sources": 19,
+      "cachedMasks": 4,
+      "settings": {
+        "ambient": "#787888",
+        "opacity": 0.55,
+        "intensity": 1.35,
+        "occlusion": true,
+        "maxLights": 48,
+        "maxAtmosphere": 8,
+        "quality": "high",
+        "enabled": true,
+        "reducedMotion": false
+      },
+      "visible": [
+        {
+          "key": "ion",
+          "x": 213.95210275499676,
+          "y": 157.74953485276168,
+          "intensity": 0.78
+        },
+        {
+          "key": "lumen_interior_infrastructure_14f|128,32|0",
+          "x": 143.5,
+          "y": 46.5,
+          "intensity": 0.65
+        },
+        {
+          "key": "lumen_interior_infrastructure_14f|256,32|0",
+          "x": 271.5,
+          "y": 46.5,
+          "intensity": 0.65
+        },
+        {
+          "key": "lumen_interior_infrastructure_14f|704,256|0",
+          "x": 719.5,
+          "y": 270.5,
+          "intensity": 0.65
+        },
+        {
+          "key": "lumen_interior_infrastructure_14f|320,448|0",
+          "x": 335.5,
+          "y": 462.5,
+          "intensity": 0.65
+        },
+        {
+          "key": "lumen_matteo_workshop_14c|288,96|0",
+          "x": 321.5,
+          "y": 128.5,
+          "intensity": 0.34
+        },
+        {
+          "key": "lumen_matteo_workshop_14c|192,96|0",
+          "x": 223.5,
+          "y": 115,
+          "intensity": 0.34
+        },
+        {
+          "key": "lumen_matteo_workshop_14c|96,96|0",
+          "x": 126,
+          "y": 123,
+          "intensity": 0.34
+        },
+        {
+          "key": "lumen_matteo_workshop_14c|96,192|0",
+          "x": 144.5,
+          "y": 207,
+          "intensity": 0.34
+        },
+        {
+          "key": "lumen_matteo_workshop_14c|224,192|0",
+          "x": 271.5,
+          "y": 220,
+          "intensity": 0.34
+        },
+        {
+          "key": "lumen_matteo_workshop_14c|704,320|0",
+          "x": 735.5,
+          "y": 354,
+          "intensity": 0.34
+        },
+        {
+          "key": "lumen_matteo_workshop_14c|800,320|0",
+          "x": 833,
+          "y": 341.5,
+          "intensity": 0.34
+        },
+        {
+          "key": "lumen_matteo_workshop_14c|704,448|0",
+          "x": 735.5,
+          "y": 479.5,
+          "intensity": 0.34
+        },
+        {
+          "key": "lumen_robotics_assembly_14h|288,480|0",
+          "x": 319,
+          "y": 521,
+          "intensity": 0.34
+        },
+        {
+          "key": "lumen_workshop_structures_14g|800,544|0",
+          "x": 818,
+          "y": 588.5,
+          "intensity": 0.34
+        },
+        {
+          "key": "lumen_matteo_workshop_14c|672,576|0",
+          "x": 691,
+          "y": 608.5,
+          "intensity": 0.34
+        },
+        {
+          "key": "lumen_interior_infrastructure_14f|32,160|0",
+          "x": 48,
+          "y": 173.5,
+          "intensity": 0.24
+        },
+        {
+          "key": "lumen_interior_infrastructure_14f|896,544|0",
+          "x": 912,
+          "y": 557.5,
+          "intensity": 0.24
+        }
+      ]
+    }
+  }
+}

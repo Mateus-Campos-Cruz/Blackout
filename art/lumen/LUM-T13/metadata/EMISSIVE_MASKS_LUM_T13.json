@@ -1,0 +1,321 @@
+{
+  "version": "1.0",
+  "encoding": "RGBA source RGB + exact alpha on authored light pixels; empty atlas slots are non-emitting. F14/15 supplemental masks. No light baked in surfaces.",
+  "masks": [
+    {
+      "id": "LUM-T13-F-14",
+      "source": "sprites/F/lumen_t13_f_14_vela_acesa.png",
+      "overlay": "emissive/lumen_t13_f_14_emissive.png",
+      "mask_atlas": "emissive/lumen_interior_f_emissive.png",
+      "mask_rect_xywh": [
+        64,
+        64,
+        32,
+        32
+      ],
+      "visible_pixel_count": 24,
+      "exact_source_rgba": true,
+      "bbox_xyxy_exclusive": [
+        14,
+        4,
+        19,
+        12
+      ],
+      "source_visual_state": "acesa"
+    },
+    {
+      "id": "LUM-T13-F-15",
+      "source": "sprites/F/lumen_t13_f_15_luminaria_mesa.png",
+      "overlay": "emissive/lumen_t13_f_15_emissive.png",
+      "mask_atlas": "emissive/lumen_interior_f_emissive.png",
+      "mask_rect_xywh": [
+        96,
+        64,
+        32,
+        32
+      ],
+      "visible_pixel_count": 33,
+      "exact_source_rgba": true,
+      "bbox_xyxy_exclusive": [
+        10,
+        12,
+        23,
+        15
+      ],
+      "source_visual_state": "static"
+    },
+    {
+      "id": "LUM-T13-G-01",
+      "source": "sprites/G/lumen_t13_g_01_painel_energia_residencial.png",
+      "overlay": "emissive/lumen_t13_g_01_emissive.png",
+      "mask_atlas": "emissive/lumen_interior_g_emissive.png",
+      "mask_rect_xywh": [
+        32,
+        0,
+        32,
+        32
+      ],
+      "visible_pixel_count": 13,
+      "exact_source_rgba": true,
+      "bbox_xyxy_exclusive": [
+        10,
+        9,
+        23,
+        11
+      ],
+      "source_visual_state": "static"
+    },
+    {
+      "id": "LUM-T13-G-03",
+      "source": "sprites/G/lumen_t13_g_03_luminaria_parede.png",
+      "overlay": "emissive/lumen_t13_g_03_emissive.png",
+      "mask_atlas": "emissive/lumen_interior_g_emissive.png",
+      "mask_rect_xywh": [
+        96,
+        0,
+        32,
+        32
+      ],
+      "visible_pixel_count": 42,
+      "exact_source_rgba": true,
+      "bbox_xyxy_exclusive": [
+        9,
+        14,
+        23,
+        17
+      ],
+      "source_visual_state": "static"
+    },
+    {
+      "id": "LUM-T13-G-04",
+      "source": "sprites/G/lumen_t13_g_04_luminaria_teto.png",
+      "overlay": "emissive/lumen_t13_g_04_emissive.png",
+      "mask_atlas": "emissive/lumen_interior_g_emissive.png",
+      "mask_rect_xywh": [
+        0,
+        32,
+        32,
+        32
+      ],
+      "visible_pixel_count": 112,
+      "exact_source_rgba": true,
+      "bbox_xyxy_exclusive": [
+        10,
+        10,
+        22,
+        22
+      ],
+      "source_visual_state": "static"
+    },
+    {
+      "id": "LUM-T13-G-05",
+      "source": "sprites/G/lumen_t13_g_05_abajur.png",
+      "overlay": "emissive/lumen_t13_g_05_emissive.png",
+      "mask_atlas": "emissive/lumen_interior_g_emissive.png",
+      "mask_rect_xywh": [
+        32,
+        32,
+        32,
+        32
+      ],
+      "visible_pixel_count": 33,
+      "exact_source_rgba": true,
+      "bbox_xyxy_exclusive": [
+        10,
+        14,
+        23,
+        17
+      ],
+      "source_visual_state": "static"
+    },
+    {
+      "id": "LUM-T13-G-06",
+      "source": "sprites/G/lumen_t13_g_06_indicador_energia.png",
+      "overlay": "emissive/lumen_t13_g_06_emissive.png",
+      "mask_atlas": "emissive/lumen_interior_g_emissive.png",
+      "mask_rect_xywh": [
+        64,
+        32,
+        32,
+        32
+      ],
+      "visible_pixel_count": 28,
+      "exact_source_rgba": true,
+      "bbox_xyxy_exclusive": [
+        13,
+        14,
+        20,
+        18
+      ],
+      "source_visual_state": "static"
+    },
+    {
+      "id": "LUM-T13-G-07",
+      "source": "sprites/G/lumen_t13_g_07_interfone.png",
+      "overlay": "emissive/lumen_t13_g_07_emissive.png",
+      "mask_atlas": "emissive/lumen_interior_g_emissive.png",
+      "mask_rect_xywh": [
+        96,
+        32,
+        32,
+        32
+      ],
+      "visible_pixel_count": 1,
+      "exact_source_rgba": true,
+      "bbox_xyxy_exclusive": [
+        19,
+        11,
+        20,
+        12
+      ],
+      "source_visual_state": "static"
+    },
+    {
+      "id": "LUM-T13-G-08",
+      "source": "sprites/G/lumen_t13_g_08_detector_ambiental.png",
+      "overlay": "emissive/lumen_t13_g_08_emissive.png",
+      "mask_atlas": "emissive/lumen_interior_g_emissive.png",
+      "mask_rect_xywh": [
+        0,
+        64,
+        32,
+        32
+      ],
+      "visible_pixel_count": 1,
+      "exact_source_rgba": true,
+      "bbox_xyxy_exclusive": [
+        16,
+        16,
+        17,
+        17
+      ],
+      "source_visual_state": "static"
+    },
+    {
+      "id": "LUM-T13-G-09",
+      "source": "sprites/G/lumen_t13_g_09_painel_controle_domestico.png",
+      "overlay": "emissive/lumen_t13_g_09_emissive.png",
+      "mask_atlas": "emissive/lumen_interior_g_emissive.png",
+      "mask_rect_xywh": [
+        32,
+        64,
+        32,
+        32
+      ],
+      "visible_pixel_count": 20,
+      "exact_source_rgba": true,
+      "bbox_xyxy_exclusive": [
+        11,
+        13,
+        21,
+        15
+      ],
+      "source_visual_state": "static"
+    },
+    {
+      "id": "LUM-T13-G-10",
+      "source": "sprites/G/lumen_t13_g_10_tela_comunicacao.png",
+      "overlay": "emissive/lumen_t13_g_10_emissive.png",
+      "mask_atlas": "emissive/lumen_interior_g_emissive.png",
+      "mask_rect_xywh": [
+        64,
+        64,
+        32,
+        32
+      ],
+      "visible_pixel_count": 29,
+      "exact_source_rgba": true,
+      "bbox_xyxy_exclusive": [
+        9,
+        11,
+        25,
+        23
+      ],
+      "source_visual_state": "static"
+    },
+    {
+      "id": "LUM-T13-G-12",
+      "source": "sprites/G/lumen_t13_g_12_equipamento_ligado.png",
+      "overlay": "emissive/lumen_t13_g_12_emissive.png",
+      "mask_atlas": "emissive/lumen_interior_g_emissive.png",
+      "mask_rect_xywh": [
+        0,
+        96,
+        32,
+        32
+      ],
+      "visible_pixel_count": 25,
+      "exact_source_rgba": true,
+      "bbox_xyxy_exclusive": [
+        12,
+        16,
+        23,
+        22
+      ],
+      "source_visual_state": "ligado"
+    },
+    {
+      "id": "LUM-T13-G-13",
+      "source": "sprites/G/lumen_t13_g_13_energia_emergencia.png",
+      "overlay": "emissive/lumen_t13_g_13_emissive.png",
+      "mask_atlas": "emissive/lumen_interior_g_emissive.png",
+      "mask_rect_xywh": [
+        32,
+        96,
+        32,
+        32
+      ],
+      "visible_pixel_count": 27,
+      "exact_source_rgba": true,
+      "bbox_xyxy_exclusive": [
+        12,
+        12,
+        21,
+        15
+      ],
+      "source_visual_state": "static"
+    },
+    {
+      "id": "LUM-T13-G-14",
+      "source": "sprites/G/lumen_t13_g_14_indicador_ambar.png",
+      "overlay": "emissive/lumen_t13_g_14_emissive.png",
+      "mask_atlas": "emissive/lumen_interior_g_emissive.png",
+      "mask_rect_xywh": [
+        64,
+        96,
+        32,
+        32
+      ],
+      "visible_pixel_count": 36,
+      "exact_source_rgba": true,
+      "bbox_xyxy_exclusive": [
+        12,
+        14,
+        21,
+        18
+      ],
+      "source_visual_state": "static"
+    },
+    {
+      "id": "LUM-T13-G-15",
+      "source": "sprites/G/lumen_t13_g_15_indicador_ciano.png",
+      "overlay": "emissive/lumen_t13_g_15_emissive.png",
+      "mask_atlas": "emissive/lumen_interior_g_emissive.png",
+      "mask_rect_xywh": [
+        96,
+        96,
+        32,
+        32
+      ],
+      "visible_pixel_count": 36,
+      "exact_source_rgba": true,
+      "bbox_xyxy_exclusive": [
+        12,
+        14,
+        21,
+        18
+      ],
+      "source_visual_state": "static"
+    }
+  ]
+}

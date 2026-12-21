@@ -1,0 +1,2383 @@
+[
+  {
+    "id": "T09-A-00",
+    "nome": "Tubulação horizontal",
+    "dimensoes": [
+      32,
+      32
+    ],
+    "origem": [
+      0,
+      0
+    ],
+    "limites_visuais": [
+      0,
+      9,
+      32,
+      22
+    ],
+    "ancora_sugerida": [
+      16,
+      21
+    ],
+    "apoio": [
+      16,
+      21
+    ],
+    "contato_sugerido": null,
+    "categoria": "industrial-pipe",
+    "arquivo": "tiles/LUM-T09-A/lumen_industrial_pipes_09a_00.png",
+    "colisao": "tubulação decorativa ou elevada; avaliar",
+    "extensao_superior_px": 12,
+    "portas": [
+      "E",
+      "W"
+    ]
+  },
+  {
+    "id": "T09-A-01",
+    "nome": "Tubulação vertical",
+    "dimensoes": [
+      32,
+      32
+    ],
+    "origem": [
+      0,
+      0
+    ],
+    "limites_visuais": [
+      9,
+      0,
+      22,
+      32
+    ],
+    "ancora_sugerida": [
+      15,
+      31
+    ],
+    "apoio": [
+      15,
+      31
+    ],
+    "contato_sugerido": null,
+    "categoria": "industrial-pipe",
+    "arquivo": "tiles/LUM-T09-A/lumen_industrial_pipes_09a_01.png",
+    "colisao": "tubulação decorativa ou elevada; avaliar",
+    "extensao_superior_px": 31,
+    "portas": [
+      "N",
+      "S"
+    ]
+  },
+  {
+    "id": "T09-A-02",
+    "nome": "Extremidade esquerda",
+    "dimensoes": [
+      32,
+      32
+    ],
+    "origem": [
+      0,
+      0
+    ],
+    "limites_visuais": [
+      9,
+      9,
+      32,
+      22
+    ],
+    "ancora_sugerida": [
+      20,
+      21
+    ],
+    "apoio": [
+      20,
+      21
+    ],
+    "contato_sugerido": null,
+    "categoria": "industrial-pipe",
+    "arquivo": "tiles/LUM-T09-A/lumen_industrial_pipes_09a_02.png",
+    "colisao": "tubulação decorativa ou elevada; avaliar",
+    "extensao_superior_px": 12,
+    "portas": [
+      "E"
+    ]
+  },
+  {
+    "id": "T09-A-03",
+    "nome": "Extremidade direita",
+    "dimensoes": [
+      32,
+      32
+    ],
+    "origem": [
+      0,
+      0
+    ],
+    "limites_visuais": [
+      0,
+      9,
+      22,
+      22
+    ],
+    "ancora_sugerida": [
+      11,
+      21
+    ],
+    "apoio": [
+      11,
+      21
+    ],
+    "contato_sugerido": null,
+    "categoria": "industrial-pipe",
+    "arquivo": "tiles/LUM-T09-A/lumen_industrial_pipes_09a_03.png",
+    "colisao": "tubulação decorativa ou elevada; avaliar",
+    "extensao_superior_px": 12,
+    "portas": [
+      "W"
+    ]
+  },
+  {
+    "id": "T09-A-04",
+    "nome": "Extremidade superior",
+    "dimensoes": [
+      32,
+      32
+    ],
+    "origem": [
+      0,
+      0
+    ],
+    "limites_visuais": [
+      9,
+      9,
+      22,
+      32
+    ],
+    "ancora_sugerida": [
+      15,
+      31
+    ],
+    "apoio": [
+      15,
+      31
+    ],
+    "contato_sugerido": null,
+    "categoria": "industrial-pipe",
+    "arquivo": "tiles/LUM-T09-A/lumen_industrial_pipes_09a_04.png",
+    "colisao": "tubulação decorativa ou elevada; avaliar",
+    "extensao_superior_px": 22,
+    "portas": [
+      "S"
+    ]
+  },
+  {
+    "id": "T09-A-05",
+    "nome": "Extremidade inferior",
+    "dimensoes": [
+      32,
+      32
+    ],
+    "origem": [
+      0,
+      0
+    ],
+    "limites_visuais": [
+      9,
+      0,
+      22,
+      22
+    ],
+    "ancora_sugerida": [
+      15,
+      21
+    ],
+    "apoio": [
+      15,
+      21
+    ],
+    "contato_sugerido": null,
+    "categoria": "industrial-pipe",
+    "arquivo": "tiles/LUM-T09-A/lumen_industrial_pipes_09a_05.png",
+    "colisao": "tubulação decorativa ou elevada; avaliar",
+    "extensao_superior_px": 21,
+    "portas": [
+      "N"
+    ]
+  },
+  {
+    "id": "T09-A-06",
+    "nome": "Curva superior esquerda",
+    "dimensoes": [
+      32,
+      32
+    ],
+    "origem": [
+      0,
+      0
+    ],
+    "limites_visuais": [
+      9,
+      9,
+      32,
+      32
+    ],
+    "ancora_sugerida": [
+      20,
+      31
+    ],
+    "apoio": [
+      20,
+      31
+    ],
+    "contato_sugerido": null,
+    "categoria": "industrial-pipe",
+    "arquivo": "tiles/LUM-T09-A/lumen_industrial_pipes_09a_06.png",
+    "colisao": "tubulação decorativa ou elevada; avaliar",
+    "extensao_superior_px": 22,
+    "portas": [
+      "E",
+      "S"
+    ]
+  },
+  {
+    "id": "T09-A-07",
+    "nome": "Curva superior direita",
+    "dimensoes": [
+      32,
+      32
+    ],
+    "origem": [
+      0,
+      0
+    ],
+    "limites_visuais": [
+      0,
+      9,
+      22,
+      32
+    ],
+    "ancora_sugerida": [
+      11,
+      31
+    ],
+    "apoio": [
+      11,
+      31
+    ],
+    "contato_sugerido": null,
+    "categoria": "industrial-pipe",
+    "arquivo": "tiles/LUM-T09-A/lumen_industrial_pipes_09a_07.png",
+    "colisao": "tubulação decorativa ou elevada; avaliar",
+    "extensao_superior_px": 22,
+    "portas": [
+      "W",
+      "S"
+    ]
+  },
+  {
+    "id": "T09-A-08",
+    "nome": "Curva inferior esquerda",
+    "dimensoes": [
+      32,
+      32
+    ],
+    "origem": [
+      0,
+      0
+    ],
+    "limites_visuais": [
+      9,
+      0,
+      32,
+      22
+    ],
+    "ancora_sugerida": [
+      20,
+      21
+    ],
+    "apoio": [
+      20,
+      21
+    ],
+    "contato_sugerido": null,
+    "categoria": "industrial-pipe",
+    "arquivo": "tiles/LUM-T09-A/lumen_industrial_pipes_09a_08.png",
+    "colisao": "tubulação decorativa ou elevada; avaliar",
+    "extensao_superior_px": 21,
+    "portas": [
+      "E",
+      "N"
+    ]
+  },
+  {
+    "id": "T09-A-09",
+    "nome": "Curva inferior direita",
+    "dimensoes": [
+      32,
+      32
+    ],
+    "origem": [
+      0,
+      0
+    ],
+    "limites_visuais": [
+      0,
+      0,
+      22,
+      22
+    ],
+    "ancora_sugerida": [
+      11,
+      21
+    ],
+    "apoio": [
+      11,
+      21
+    ],
+    "contato_sugerido": null,
+    "categoria": "industrial-pipe",
+    "arquivo": "tiles/LUM-T09-A/lumen_industrial_pipes_09a_09.png",
+    "colisao": "tubulação decorativa ou elevada; avaliar",
+    "extensao_superior_px": 21,
+    "portas": [
+      "W",
+      "N"
+    ]
+  },
+  {
+    "id": "T09-A-10",
+    "nome": "T norte",
+    "dimensoes": [
+      32,
+      32
+    ],
+    "origem": [
+      0,
+      0
+    ],
+    "limites_visuais": [
+      0,
+      0,
+      32,
+      22
+    ],
+    "ancora_sugerida": [
+      16,
+      21
+    ],
+    "apoio": [
+      16,
+      21
+    ],
+    "contato_sugerido": null,
+    "categoria": "industrial-pipe",
+    "arquivo": "tiles/LUM-T09-A/lumen_industrial_pipes_09a_10.png",
+    "colisao": "tubulação decorativa ou elevada; avaliar",
+    "extensao_superior_px": 21,
+    "portas": [
+      "N",
+      "E",
+      "W"
+    ]
+  },
+  {
+    "id": "T09-A-11",
+    "nome": "T sul",
+    "dimensoes": [
+      32,
+      32
+    ],
+    "origem": [
+      0,
+      0
+    ],
+    "limites_visuais": [
+      0,
+      9,
+      32,
+      32
+    ],
+    "ancora_sugerida": [
+      16,
+      31
+    ],
+    "apoio": [
+      16,
+      31
+    ],
+    "contato_sugerido": null,
+    "categoria": "industrial-pipe",
+    "arquivo": "tiles/LUM-T09-A/lumen_industrial_pipes_09a_11.png",
+    "colisao": "tubulação decorativa ou elevada; avaliar",
+    "extensao_superior_px": 22,
+    "portas": [
+      "S",
+      "E",
+      "W"
+    ]
+  },
+  {
+    "id": "T09-A-12",
+    "nome": "T oeste",
+    "dimensoes": [
+      32,
+      32
+    ],
+    "origem": [
+      0,
+      0
+    ],
+    "limites_visuais": [
+      0,
+      0,
+      22,
+      32
+    ],
+    "ancora_sugerida": [
+      11,
+      31
+    ],
+    "apoio": [
+      11,
+      31
+    ],
+    "contato_sugerido": null,
+    "categoria": "industrial-pipe",
+    "arquivo": "tiles/LUM-T09-A/lumen_industrial_pipes_09a_12.png",
+    "colisao": "tubulação decorativa ou elevada; avaliar",
+    "extensao_superior_px": 31,
+    "portas": [
+      "N",
+      "S",
+      "W"
+    ]
+  },
+  {
+    "id": "T09-A-13",
+    "nome": "T leste",
+    "dimensoes": [
+      32,
+      32
+    ],
+    "origem": [
+      0,
+      0
+    ],
+    "limites_visuais": [
+      9,
+      0,
+      32,
+      32
+    ],
+    "ancora_sugerida": [
+      20,
+      31
+    ],
+    "apoio": [
+      20,
+      31
+    ],
+    "contato_sugerido": null,
+    "categoria": "industrial-pipe",
+    "arquivo": "tiles/LUM-T09-A/lumen_industrial_pipes_09a_13.png",
+    "colisao": "tubulação decorativa ou elevada; avaliar",
+    "extensao_superior_px": 31,
+    "portas": [
+      "N",
+      "S",
+      "E"
+    ]
+  },
+  {
+    "id": "T09-A-14",
+    "nome": "Cruzamento",
+    "dimensoes": [
+      32,
+      32
+    ],
+    "origem": [
+      0,
+      0
+    ],
+    "limites_visuais": [
+      0,
+      0,
+      32,
+      32
+    ],
+    "ancora_sugerida": [
+      16,
+      31
+    ],
+    "apoio": [
+      16,
+      31
+    ],
+    "contato_sugerido": null,
+    "categoria": "industrial-pipe",
+    "arquivo": "tiles/LUM-T09-A/lumen_industrial_pipes_09a_14.png",
+    "colisao": "tubulação decorativa ou elevada; avaliar",
+    "extensao_superior_px": 31,
+    "portas": [
+      "N",
+      "S",
+      "E",
+      "W"
+    ]
+  },
+  {
+    "id": "T09-A-15",
+    "nome": "Válvula horizontal",
+    "dimensoes": [
+      32,
+      32
+    ],
+    "origem": [
+      0,
+      0
+    ],
+    "limites_visuais": [
+      0,
+      8,
+      32,
+      23
+    ],
+    "ancora_sugerida": [
+      16,
+      22
+    ],
+    "apoio": [
+      16,
+      22
+    ],
+    "contato_sugerido": null,
+    "categoria": "industrial-pipe",
+    "arquivo": "tiles/LUM-T09-A/lumen_industrial_pipes_09a_15.png",
+    "colisao": "tubulação decorativa ou elevada; avaliar",
+    "extensao_superior_px": 14,
+    "portas": [
+      "E",
+      "W"
+    ]
+  },
+  {
+    "id": "T09-B-00",
+    "nome": "Cerca horizontal",
+    "dimensoes": [
+      32,
+      32
+    ],
+    "origem": [
+      0,
+      0
+    ],
+    "limites_visuais": [
+      0,
+      8,
+      32,
+      25
+    ],
+    "ancora_sugerida": [
+      16,
+      24
+    ],
+    "apoio": [
+      16,
+      24
+    ],
+    "contato_sugerido": [
+      0,
+      17,
+      32,
+      25
+    ],
+    "categoria": "industrial-fence",
+    "arquivo": "tiles/LUM-T09-B/lumen_industrial_fences_09b_00.png",
+    "colisao": "possível obstáculo; definir na camada Collision",
+    "extensao_superior_px": 16,
+    "portas": [
+      "E",
+      "W"
+    ]
+  },
+  {
+    "id": "T09-B-01",
+    "nome": "Cerca vertical",
+    "dimensoes": [
+      32,
+      32
+    ],
+    "origem": [
+      0,
+      0
+    ],
+    "limites_visuais": [
+      8,
+      0,
+      23,
+      32
+    ],
+    "ancora_sugerida": [
+      10,
+      31
+    ],
+    "apoio": [
+      10,
+      31
+    ],
+    "contato_sugerido": [
+      8,
+      24,
+      23,
+      32
+    ],
+    "categoria": "industrial-fence",
+    "arquivo": "tiles/LUM-T09-B/lumen_industrial_fences_09b_01.png",
+    "colisao": "possível obstáculo; definir na camada Collision",
+    "extensao_superior_px": 31,
+    "portas": [
+      "N",
+      "S"
+    ]
+  },
+  {
+    "id": "T09-B-02",
+    "nome": "Extremidade esquerda",
+    "dimensoes": [
+      32,
+      32
+    ],
+    "origem": [
+      0,
+      0
+    ],
+    "limites_visuais": [
+      12,
+      8,
+      32,
+      25
+    ],
+    "ancora_sugerida": [
+      22,
+      24
+    ],
+    "apoio": [
+      22,
+      24
+    ],
+    "contato_sugerido": [
+      12,
+      17,
+      32,
+      25
+    ],
+    "categoria": "industrial-fence",
+    "arquivo": "tiles/LUM-T09-B/lumen_industrial_fences_09b_02.png",
+    "colisao": "possível obstáculo; definir na camada Collision",
+    "extensao_superior_px": 16,
+    "portas": [
+      "E"
+    ]
+  },
+  {
+    "id": "T09-B-03",
+    "nome": "Extremidade direita",
+    "dimensoes": [
+      32,
+      32
+    ],
+    "origem": [
+      0,
+      0
+    ],
+    "limites_visuais": [
+      0,
+      8,
+      19,
+      25
+    ],
+    "ancora_sugerida": [
+      9,
+      24
+    ],
+    "apoio": [
+      9,
+      24
+    ],
+    "contato_sugerido": [
+      0,
+      17,
+      19,
+      25
+    ],
+    "categoria": "industrial-fence",
+    "arquivo": "tiles/LUM-T09-B/lumen_industrial_fences_09b_03.png",
+    "colisao": "possível obstáculo; definir na camada Collision",
+    "extensao_superior_px": 16,
+    "portas": [
+      "W"
+    ]
+  },
+  {
+    "id": "T09-B-04",
+    "nome": "Extremidade superior",
+    "dimensoes": [
+      32,
+      32
+    ],
+    "origem": [
+      0,
+      0
+    ],
+    "limites_visuais": [
+      8,
+      8,
+      23,
+      32
+    ],
+    "ancora_sugerida": [
+      10,
+      31
+    ],
+    "apoio": [
+      10,
+      31
+    ],
+    "contato_sugerido": [
+      8,
+      24,
+      23,
+      32
+    ],
+    "categoria": "industrial-fence",
+    "arquivo": "tiles/LUM-T09-B/lumen_industrial_fences_09b_04.png",
+    "colisao": "possível obstáculo; definir na camada Collision",
+    "extensao_superior_px": 23,
+    "portas": [
+      "S"
+    ]
+  },
+  {
+    "id": "T09-B-05",
+    "nome": "Extremidade inferior",
+    "dimensoes": [
+      32,
+      32
+    ],
+    "origem": [
+      0,
+      0
+    ],
+    "limites_visuais": [
+      8,
+      0,
+      23,
+      25
+    ],
+    "ancora_sugerida": [
+      15,
+      24
+    ],
+    "apoio": [
+      15,
+      24
+    ],
+    "contato_sugerido": [
+      8,
+      17,
+      23,
+      25
+    ],
+    "categoria": "industrial-fence",
+    "arquivo": "tiles/LUM-T09-B/lumen_industrial_fences_09b_05.png",
+    "colisao": "possível obstáculo; definir na camada Collision",
+    "extensao_superior_px": 24,
+    "portas": [
+      "N"
+    ]
+  },
+  {
+    "id": "T09-B-06",
+    "nome": "Canto superior esquerdo",
+    "dimensoes": [
+      32,
+      32
+    ],
+    "origem": [
+      0,
+      0
+    ],
+    "limites_visuais": [
+      8,
+      8,
+      32,
+      32
+    ],
+    "ancora_sugerida": [
+      20,
+      31
+    ],
+    "apoio": [
+      20,
+      31
+    ],
+    "contato_sugerido": [
+      8,
+      24,
+      32,
+      32
+    ],
+    "categoria": "industrial-fence",
+    "arquivo": "tiles/LUM-T09-B/lumen_industrial_fences_09b_06.png",
+    "colisao": "possível obstáculo; definir na camada Collision",
+    "extensao_superior_px": 23,
+    "portas": [
+      "E",
+      "S"
+    ]
+  },
+  {
+    "id": "T09-B-07",
+    "nome": "Canto superior direito",
+    "dimensoes": [
+      32,
+      32
+    ],
+    "origem": [
+      0,
+      0
+    ],
+    "limites_visuais": [
+      0,
+      8,
+      23,
+      32
+    ],
+    "ancora_sugerida": [
+      10,
+      31
+    ],
+    "apoio": [
+      10,
+      31
+    ],
+    "contato_sugerido": [
+      0,
+      24,
+      23,
+      32
+    ],
+    "categoria": "industrial-fence",
+    "arquivo": "tiles/LUM-T09-B/lumen_industrial_fences_09b_07.png",
+    "colisao": "possível obstáculo; definir na camada Collision",
+    "extensao_superior_px": 23,
+    "portas": [
+      "W",
+      "S"
+    ]
+  },
+  {
+    "id": "T09-B-08",
+    "nome": "Canto inferior esquerdo",
+    "dimensoes": [
+      32,
+      32
+    ],
+    "origem": [
+      0,
+      0
+    ],
+    "limites_visuais": [
+      8,
+      0,
+      32,
+      25
+    ],
+    "ancora_sugerida": [
+      20,
+      24
+    ],
+    "apoio": [
+      20,
+      24
+    ],
+    "contato_sugerido": [
+      8,
+      17,
+      32,
+      25
+    ],
+    "categoria": "industrial-fence",
+    "arquivo": "tiles/LUM-T09-B/lumen_industrial_fences_09b_08.png",
+    "colisao": "possível obstáculo; definir na camada Collision",
+    "extensao_superior_px": 24,
+    "portas": [
+      "E",
+      "N"
+    ]
+  },
+  {
+    "id": "T09-B-09",
+    "nome": "Canto inferior direito",
+    "dimensoes": [
+      32,
+      32
+    ],
+    "origem": [
+      0,
+      0
+    ],
+    "limites_visuais": [
+      0,
+      0,
+      23,
+      25
+    ],
+    "ancora_sugerida": [
+      11,
+      24
+    ],
+    "apoio": [
+      11,
+      24
+    ],
+    "contato_sugerido": [
+      0,
+      17,
+      23,
+      25
+    ],
+    "categoria": "industrial-fence",
+    "arquivo": "tiles/LUM-T09-B/lumen_industrial_fences_09b_09.png",
+    "colisao": "possível obstáculo; definir na camada Collision",
+    "extensao_superior_px": 24,
+    "portas": [
+      "W",
+      "N"
+    ]
+  },
+  {
+    "id": "T09-B-10",
+    "nome": "Portão esquerdo",
+    "dimensoes": [
+      32,
+      32
+    ],
+    "origem": [
+      0,
+      0
+    ],
+    "limites_visuais": [
+      0,
+      8,
+      32,
+      25
+    ],
+    "ancora_sugerida": [
+      16,
+      24
+    ],
+    "apoio": [
+      16,
+      24
+    ],
+    "contato_sugerido": [
+      0,
+      17,
+      32,
+      25
+    ],
+    "categoria": "industrial-fence",
+    "arquivo": "tiles/LUM-T09-B/lumen_industrial_fences_09b_10.png",
+    "colisao": "possível obstáculo; definir na camada Collision",
+    "extensao_superior_px": 16,
+    "portas": [
+      "E",
+      "W"
+    ]
+  },
+  {
+    "id": "T09-B-11",
+    "nome": "Portão direito",
+    "dimensoes": [
+      32,
+      32
+    ],
+    "origem": [
+      0,
+      0
+    ],
+    "limites_visuais": [
+      0,
+      8,
+      32,
+      25
+    ],
+    "ancora_sugerida": [
+      16,
+      24
+    ],
+    "apoio": [
+      16,
+      24
+    ],
+    "contato_sugerido": [
+      0,
+      17,
+      32,
+      25
+    ],
+    "categoria": "industrial-fence",
+    "arquivo": "tiles/LUM-T09-B/lumen_industrial_fences_09b_11.png",
+    "colisao": "possível obstáculo; definir na camada Collision",
+    "extensao_superior_px": 16,
+    "portas": [
+      "E",
+      "W"
+    ]
+  },
+  {
+    "id": "T09-B-12",
+    "nome": "Barreira de concreto",
+    "dimensoes": [
+      32,
+      32
+    ],
+    "origem": [
+      0,
+      0
+    ],
+    "limites_visuais": [
+      2,
+      12,
+      30,
+      27
+    ],
+    "ancora_sugerida": [
+      16,
+      26
+    ],
+    "apoio": [
+      16,
+      26
+    ],
+    "contato_sugerido": [
+      2,
+      19,
+      30,
+      27
+    ],
+    "categoria": "industrial-barrier",
+    "arquivo": "tiles/LUM-T09-B/lumen_industrial_fences_09b_12.png",
+    "colisao": "possível obstáculo; definir na camada Collision",
+    "extensao_superior_px": 14,
+    "portas": []
+  },
+  {
+    "id": "T09-B-13",
+    "nome": "Barreira metálica",
+    "dimensoes": [
+      32,
+      32
+    ],
+    "origem": [
+      0,
+      0
+    ],
+    "limites_visuais": [
+      2,
+      12,
+      30,
+      27
+    ],
+    "ancora_sugerida": [
+      16,
+      26
+    ],
+    "apoio": [
+      16,
+      26
+    ],
+    "contato_sugerido": [
+      2,
+      19,
+      30,
+      27
+    ],
+    "categoria": "industrial-barrier",
+    "arquivo": "tiles/LUM-T09-B/lumen_industrial_fences_09b_13.png",
+    "colisao": "possível obstáculo; definir na camada Collision",
+    "extensao_superior_px": 14,
+    "portas": []
+  },
+  {
+    "id": "T09-B-14",
+    "nome": "Cerca horizontal deteriorada",
+    "dimensoes": [
+      32,
+      32
+    ],
+    "origem": [
+      0,
+      0
+    ],
+    "limites_visuais": [
+      0,
+      8,
+      32,
+      25
+    ],
+    "ancora_sugerida": [
+      16,
+      24
+    ],
+    "apoio": [
+      16,
+      24
+    ],
+    "contato_sugerido": [
+      0,
+      17,
+      32,
+      25
+    ],
+    "categoria": "industrial-fence",
+    "arquivo": "tiles/LUM-T09-B/lumen_industrial_fences_09b_14.png",
+    "colisao": "possível obstáculo; definir na camada Collision",
+    "extensao_superior_px": 16,
+    "portas": [
+      "E",
+      "W"
+    ]
+  },
+  {
+    "id": "T09-B-15",
+    "nome": "Cerca vertical deteriorada",
+    "dimensoes": [
+      32,
+      32
+    ],
+    "origem": [
+      0,
+      0
+    ],
+    "limites_visuais": [
+      8,
+      0,
+      23,
+      32
+    ],
+    "ancora_sugerida": [
+      10,
+      31
+    ],
+    "apoio": [
+      10,
+      31
+    ],
+    "contato_sugerido": [
+      8,
+      24,
+      23,
+      32
+    ],
+    "categoria": "industrial-fence",
+    "arquivo": "tiles/LUM-T09-B/lumen_industrial_fences_09b_15.png",
+    "colisao": "possível obstáculo; definir na camada Collision",
+    "extensao_superior_px": 31,
+    "portas": [
+      "N",
+      "S"
+    ]
+  },
+  {
+    "id": "T09-C-00",
+    "nome": "Transformador",
+    "dimensoes": [
+      64,
+      64
+    ],
+    "origem": [
+      0,
+      0
+    ],
+    "limites_visuais": [
+      7,
+      10,
+      57,
+      55
+    ],
+    "ancora_sugerida": [
+      32,
+      54
+    ],
+    "apoio": [
+      32,
+      54
+    ],
+    "contato_sugerido": [
+      7,
+      47,
+      57,
+      55
+    ],
+    "categoria": "energy-equipment",
+    "arquivo": "tiles/LUM-T09-C/lumen_energy_equipment_09c_00.png",
+    "colisao": "independente; sugestão, não implementada",
+    "extensao_superior_px": 44,
+    "estado": "energizável",
+    "unpowered": "tiles/LUM-T09-C/lumen_energy_equipment_09c_00_unpowered.png",
+    "powered": "tiles/LUM-T09-C/lumen_energy_equipment_09c_00.png",
+    "emissive": "emissive/LUM-T09-C/lumen_energy_equipment_09c_00_emissive.png"
+  },
+  {
+    "id": "T09-C-01",
+    "nome": "Distribuidor",
+    "dimensoes": [
+      64,
+      64
+    ],
+    "origem": [
+      0,
+      0
+    ],
+    "limites_visuais": [
+      9,
+      15,
+      55,
+      61
+    ],
+    "ancora_sugerida": [
+      33,
+      60
+    ],
+    "apoio": [
+      33,
+      60
+    ],
+    "contato_sugerido": [
+      9,
+      53,
+      55,
+      61
+    ],
+    "categoria": "energy-equipment",
+    "arquivo": "tiles/LUM-T09-C/lumen_energy_equipment_09c_01.png",
+    "colisao": "independente; sugestão, não implementada",
+    "extensao_superior_px": 45,
+    "estado": "energizável",
+    "unpowered": "tiles/LUM-T09-C/lumen_energy_equipment_09c_01_unpowered.png",
+    "powered": "tiles/LUM-T09-C/lumen_energy_equipment_09c_01.png",
+    "emissive": "emissive/LUM-T09-C/lumen_energy_equipment_09c_01_emissive.png"
+  },
+  {
+    "id": "T09-C-02",
+    "nome": "Banco de baterias",
+    "dimensoes": [
+      64,
+      64
+    ],
+    "origem": [
+      0,
+      0
+    ],
+    "limites_visuais": [
+      5,
+      18,
+      59,
+      58
+    ],
+    "ancora_sugerida": [
+      32,
+      57
+    ],
+    "apoio": [
+      32,
+      57
+    ],
+    "contato_sugerido": [
+      5,
+      50,
+      59,
+      58
+    ],
+    "categoria": "energy-equipment",
+    "arquivo": "tiles/LUM-T09-C/lumen_energy_equipment_09c_02.png",
+    "colisao": "independente; sugestão, não implementada",
+    "extensao_superior_px": 39,
+    "estado": "energizável",
+    "unpowered": "tiles/LUM-T09-C/lumen_energy_equipment_09c_02_unpowered.png",
+    "powered": "tiles/LUM-T09-C/lumen_energy_equipment_09c_02.png",
+    "emissive": "emissive/LUM-T09-C/lumen_energy_equipment_09c_02_emissive.png"
+  },
+  {
+    "id": "T09-C-03",
+    "nome": "Gerador",
+    "dimensoes": [
+      64,
+      64
+    ],
+    "origem": [
+      0,
+      0
+    ],
+    "limites_visuais": [
+      5,
+      23,
+      59,
+      57
+    ],
+    "ancora_sugerida": [
+      32,
+      56
+    ],
+    "apoio": [
+      32,
+      56
+    ],
+    "contato_sugerido": [
+      5,
+      49,
+      59,
+      57
+    ],
+    "categoria": "energy-equipment",
+    "arquivo": "tiles/LUM-T09-C/lumen_energy_equipment_09c_03.png",
+    "colisao": "independente; sugestão, não implementada",
+    "extensao_superior_px": 33,
+    "estado": "energizável",
+    "unpowered": "tiles/LUM-T09-C/lumen_energy_equipment_09c_03_unpowered.png",
+    "powered": "tiles/LUM-T09-C/lumen_energy_equipment_09c_03.png",
+    "emissive": "emissive/LUM-T09-C/lumen_energy_equipment_09c_03_emissive.png"
+  },
+  {
+    "id": "T09-C-04",
+    "nome": "Painel central",
+    "dimensoes": [
+      64,
+      64
+    ],
+    "origem": [
+      0,
+      0
+    ],
+    "limites_visuais": [
+      7,
+      14,
+      57,
+      57
+    ],
+    "ancora_sugerida": [
+      32,
+      56
+    ],
+    "apoio": [
+      32,
+      56
+    ],
+    "contato_sugerido": [
+      7,
+      49,
+      57,
+      57
+    ],
+    "categoria": "energy-equipment",
+    "arquivo": "tiles/LUM-T09-C/lumen_energy_equipment_09c_04.png",
+    "colisao": "independente; sugestão, não implementada",
+    "extensao_superior_px": 42,
+    "estado": "energizável",
+    "unpowered": "tiles/LUM-T09-C/lumen_energy_equipment_09c_04_unpowered.png",
+    "powered": "tiles/LUM-T09-C/lumen_energy_equipment_09c_04.png",
+    "emissive": "emissive/LUM-T09-C/lumen_energy_equipment_09c_04_emissive.png"
+  },
+  {
+    "id": "T09-C-05",
+    "nome": "Estação de monitoramento",
+    "dimensoes": [
+      64,
+      64
+    ],
+    "origem": [
+      0,
+      0
+    ],
+    "limites_visuais": [
+      12,
+      3,
+      52,
+      56
+    ],
+    "ancora_sugerida": [
+      32,
+      55
+    ],
+    "apoio": [
+      32,
+      55
+    ],
+    "contato_sugerido": [
+      12,
+      48,
+      52,
+      56
+    ],
+    "categoria": "energy-equipment",
+    "arquivo": "tiles/LUM-T09-C/lumen_energy_equipment_09c_05.png",
+    "colisao": "independente; sugestão, não implementada",
+    "extensao_superior_px": 52,
+    "estado": "energizável",
+    "unpowered": "tiles/LUM-T09-C/lumen_energy_equipment_09c_05_unpowered.png",
+    "powered": "tiles/LUM-T09-C/lumen_energy_equipment_09c_05.png",
+    "emissive": "emissive/LUM-T09-C/lumen_energy_equipment_09c_05_emissive.png"
+  },
+  {
+    "id": "T09-C-06",
+    "nome": "Regulador",
+    "dimensoes": [
+      64,
+      64
+    ],
+    "origem": [
+      0,
+      0
+    ],
+    "limites_visuais": [
+      7,
+      16,
+      57,
+      55
+    ],
+    "ancora_sugerida": [
+      42,
+      54
+    ],
+    "apoio": [
+      42,
+      54
+    ],
+    "contato_sugerido": [
+      7,
+      47,
+      57,
+      55
+    ],
+    "categoria": "energy-equipment",
+    "arquivo": "tiles/LUM-T09-C/lumen_energy_equipment_09c_06.png",
+    "colisao": "independente; sugestão, não implementada",
+    "extensao_superior_px": 38,
+    "estado": "energizável",
+    "unpowered": "tiles/LUM-T09-C/lumen_energy_equipment_09c_06_unpowered.png",
+    "powered": "tiles/LUM-T09-C/lumen_energy_equipment_09c_06.png",
+    "emissive": "emissive/LUM-T09-C/lumen_energy_equipment_09c_06_emissive.png"
+  },
+  {
+    "id": "T09-C-07",
+    "nome": "Armário reforçado",
+    "dimensoes": [
+      64,
+      64
+    ],
+    "origem": [
+      0,
+      0
+    ],
+    "limites_visuais": [
+      12,
+      8,
+      52,
+      57
+    ],
+    "ancora_sugerida": [
+      32,
+      56
+    ],
+    "apoio": [
+      32,
+      56
+    ],
+    "contato_sugerido": [
+      12,
+      49,
+      52,
+      57
+    ],
+    "categoria": "energy-equipment",
+    "arquivo": "tiles/LUM-T09-C/lumen_energy_equipment_09c_07.png",
+    "colisao": "independente; sugestão, não implementada",
+    "extensao_superior_px": 48,
+    "estado": "energizável",
+    "unpowered": "tiles/LUM-T09-C/lumen_energy_equipment_09c_07_unpowered.png",
+    "powered": "tiles/LUM-T09-C/lumen_energy_equipment_09c_07.png",
+    "emissive": "emissive/LUM-T09-C/lumen_energy_equipment_09c_07_emissive.png"
+  },
+  {
+    "id": "T09-C-08",
+    "nome": "Refrigeração",
+    "dimensoes": [
+      64,
+      64
+    ],
+    "origem": [
+      0,
+      0
+    ],
+    "limites_visuais": [
+      6,
+      21,
+      58,
+      56
+    ],
+    "ancora_sugerida": [
+      32,
+      55
+    ],
+    "apoio": [
+      32,
+      55
+    ],
+    "contato_sugerido": [
+      6,
+      48,
+      58,
+      56
+    ],
+    "categoria": "energy-equipment",
+    "arquivo": "tiles/LUM-T09-C/lumen_energy_equipment_09c_08.png",
+    "colisao": "independente; sugestão, não implementada",
+    "extensao_superior_px": 34,
+    "estado": "energizável",
+    "unpowered": "tiles/LUM-T09-C/lumen_energy_equipment_09c_08_unpowered.png",
+    "powered": "tiles/LUM-T09-C/lumen_energy_equipment_09c_08.png",
+    "emissive": "emissive/LUM-T09-C/lumen_energy_equipment_09c_08_emissive.png"
+  },
+  {
+    "id": "T09-C-09",
+    "nome": "Compressor",
+    "dimensoes": [
+      64,
+      64
+    ],
+    "origem": [
+      0,
+      0
+    ],
+    "limites_visuais": [
+      7,
+      14,
+      57,
+      57
+    ],
+    "ancora_sugerida": [
+      32,
+      56
+    ],
+    "apoio": [
+      32,
+      56
+    ],
+    "contato_sugerido": [
+      7,
+      49,
+      57,
+      57
+    ],
+    "categoria": "energy-equipment",
+    "arquivo": "tiles/LUM-T09-C/lumen_energy_equipment_09c_09.png",
+    "colisao": "independente; sugestão, não implementada",
+    "extensao_superior_px": 42,
+    "estado": "energizável",
+    "unpowered": "tiles/LUM-T09-C/lumen_energy_equipment_09c_09_unpowered.png",
+    "powered": "tiles/LUM-T09-C/lumen_energy_equipment_09c_09.png",
+    "emissive": "emissive/LUM-T09-C/lumen_energy_equipment_09c_09_emissive.png"
+  },
+  {
+    "id": "T09-C-10",
+    "nome": "Bomba",
+    "dimensoes": [
+      64,
+      64
+    ],
+    "origem": [
+      0,
+      0
+    ],
+    "limites_visuais": [
+      10,
+      6,
+      56,
+      57
+    ],
+    "ancora_sugerida": [
+      33,
+      56
+    ],
+    "apoio": [
+      33,
+      56
+    ],
+    "contato_sugerido": [
+      10,
+      49,
+      56,
+      57
+    ],
+    "categoria": "energy-equipment",
+    "arquivo": "tiles/LUM-T09-C/lumen_energy_equipment_09c_10.png",
+    "colisao": "independente; sugestão, não implementada",
+    "extensao_superior_px": 50,
+    "estado": "energizável",
+    "unpowered": "tiles/LUM-T09-C/lumen_energy_equipment_09c_10_unpowered.png",
+    "powered": "tiles/LUM-T09-C/lumen_energy_equipment_09c_10.png",
+    "emissive": "emissive/LUM-T09-C/lumen_energy_equipment_09c_10_emissive.png"
+  },
+  {
+    "id": "T09-C-11",
+    "nome": "Filtragem",
+    "dimensoes": [
+      64,
+      64
+    ],
+    "origem": [
+      0,
+      0
+    ],
+    "limites_visuais": [
+      6,
+      6,
+      58,
+      58
+    ],
+    "ancora_sugerida": [
+      32,
+      57
+    ],
+    "apoio": [
+      32,
+      57
+    ],
+    "contato_sugerido": [
+      6,
+      50,
+      58,
+      58
+    ],
+    "categoria": "energy-equipment",
+    "arquivo": "tiles/LUM-T09-C/lumen_energy_equipment_09c_11.png",
+    "colisao": "independente; sugestão, não implementada",
+    "extensao_superior_px": 51,
+    "estado": "estático"
+  },
+  {
+    "id": "T09-C-12",
+    "nome": "Manutenção energética",
+    "dimensoes": [
+      64,
+      64
+    ],
+    "origem": [
+      0,
+      0
+    ],
+    "limites_visuais": [
+      2,
+      15,
+      56,
+      56
+    ],
+    "ancora_sugerida": [
+      29,
+      55
+    ],
+    "apoio": [
+      29,
+      55
+    ],
+    "contato_sugerido": [
+      2,
+      48,
+      56,
+      56
+    ],
+    "categoria": "energy-equipment",
+    "arquivo": "tiles/LUM-T09-C/lumen_energy_equipment_09c_12.png",
+    "colisao": "independente; sugestão, não implementada",
+    "extensao_superior_px": 40,
+    "estado": "energizável",
+    "unpowered": "tiles/LUM-T09-C/lumen_energy_equipment_09c_12_unpowered.png",
+    "powered": "tiles/LUM-T09-C/lumen_energy_equipment_09c_12.png",
+    "emissive": "emissive/LUM-T09-C/lumen_energy_equipment_09c_12_emissive.png"
+  },
+  {
+    "id": "T09-C-13",
+    "nome": "Unidade danificada",
+    "dimensoes": [
+      64,
+      64
+    ],
+    "origem": [
+      0,
+      0
+    ],
+    "limites_visuais": [
+      8,
+      17,
+      56,
+      57
+    ],
+    "ancora_sugerida": [
+      32,
+      56
+    ],
+    "apoio": [
+      32,
+      56
+    ],
+    "contato_sugerido": [
+      8,
+      49,
+      56,
+      57
+    ],
+    "categoria": "energy-equipment",
+    "arquivo": "tiles/LUM-T09-C/lumen_energy_equipment_09c_13.png",
+    "colisao": "independente; sugestão, não implementada",
+    "extensao_superior_px": 39,
+    "estado": "estático"
+  },
+  {
+    "id": "T09-C-14",
+    "nome": "Armazenamento energético",
+    "dimensoes": [
+      64,
+      64
+    ],
+    "origem": [
+      0,
+      0
+    ],
+    "limites_visuais": [
+      8,
+      19,
+      56,
+      57
+    ],
+    "ancora_sugerida": [
+      32,
+      56
+    ],
+    "apoio": [
+      32,
+      56
+    ],
+    "contato_sugerido": [
+      8,
+      49,
+      56,
+      57
+    ],
+    "categoria": "energy-equipment",
+    "arquivo": "tiles/LUM-T09-C/lumen_energy_equipment_09c_14.png",
+    "colisao": "independente; sugestão, não implementada",
+    "extensao_superior_px": 37,
+    "estado": "energizável",
+    "unpowered": "tiles/LUM-T09-C/lumen_energy_equipment_09c_14_unpowered.png",
+    "powered": "tiles/LUM-T09-C/lumen_energy_equipment_09c_14.png",
+    "emissive": "emissive/LUM-T09-C/lumen_energy_equipment_09c_14_emissive.png"
+  },
+  {
+    "id": "T09-C-15",
+    "nome": "Distribuição permanentemente desativada",
+    "dimensoes": [
+      64,
+      64
+    ],
+    "origem": [
+      0,
+      0
+    ],
+    "limites_visuais": [
+      7,
+      17,
+      57,
+      57
+    ],
+    "ancora_sugerida": [
+      32,
+      56
+    ],
+    "apoio": [
+      32,
+      56
+    ],
+    "contato_sugerido": [
+      7,
+      49,
+      57,
+      57
+    ],
+    "categoria": "energy-equipment",
+    "arquivo": "tiles/LUM-T09-C/lumen_energy_equipment_09c_15.png",
+    "colisao": "independente; sugestão, não implementada",
+    "extensao_superior_px": 39,
+    "estado": "estático"
+  },
+  {
+    "id": "T09-D-00",
+    "nome": "Contêiner fechado",
+    "dimensoes": [
+      64,
+      64
+    ],
+    "origem": [
+      0,
+      0
+    ],
+    "limites_visuais": [
+      5,
+      12,
+      59,
+      58
+    ],
+    "ancora_sugerida": [
+      32,
+      57
+    ],
+    "apoio": [
+      32,
+      57
+    ],
+    "contato_sugerido": [
+      5,
+      50,
+      59,
+      58
+    ],
+    "categoria": "logistics-prop",
+    "arquivo": "tiles/LUM-T09-D/lumen_logistics_09d_00.png",
+    "colisao": "independente; sugestão, não implementada",
+    "extensao_superior_px": 45
+  },
+  {
+    "id": "T09-D-01",
+    "nome": "Contêiner desgastado",
+    "dimensoes": [
+      64,
+      64
+    ],
+    "origem": [
+      0,
+      0
+    ],
+    "limites_visuais": [
+      5,
+      12,
+      59,
+      58
+    ],
+    "ancora_sugerida": [
+      32,
+      57
+    ],
+    "apoio": [
+      32,
+      57
+    ],
+    "contato_sugerido": [
+      5,
+      50,
+      59,
+      58
+    ],
+    "categoria": "logistics-prop",
+    "arquivo": "tiles/LUM-T09-D/lumen_logistics_09d_01.png",
+    "colisao": "independente; sugestão, não implementada",
+    "extensao_superior_px": 45
+  },
+  {
+    "id": "T09-D-02",
+    "nome": "Cargas empilhadas",
+    "dimensoes": [
+      64,
+      64
+    ],
+    "origem": [
+      0,
+      0
+    ],
+    "limites_visuais": [
+      5,
+      10,
+      59,
+      57
+    ],
+    "ancora_sugerida": [
+      32,
+      56
+    ],
+    "apoio": [
+      32,
+      56
+    ],
+    "contato_sugerido": [
+      5,
+      49,
+      59,
+      57
+    ],
+    "categoria": "logistics-prop",
+    "arquivo": "tiles/LUM-T09-D/lumen_logistics_09d_02.png",
+    "colisao": "independente; sugestão, não implementada",
+    "extensao_superior_px": 46
+  },
+  {
+    "id": "T09-D-03",
+    "nome": "Barris",
+    "dimensoes": [
+      64,
+      64
+    ],
+    "origem": [
+      0,
+      0
+    ],
+    "limites_visuais": [
+      9,
+      13,
+      55,
+      58
+    ],
+    "ancora_sugerida": [
+      32,
+      57
+    ],
+    "apoio": [
+      32,
+      57
+    ],
+    "contato_sugerido": [
+      9,
+      50,
+      55,
+      58
+    ],
+    "categoria": "logistics-prop",
+    "arquivo": "tiles/LUM-T09-D/lumen_logistics_09d_03.png",
+    "colisao": "independente; sugestão, não implementada",
+    "extensao_superior_px": 44
+  },
+  {
+    "id": "T09-D-04",
+    "nome": "Estante metálica",
+    "dimensoes": [
+      64,
+      64
+    ],
+    "origem": [
+      0,
+      0
+    ],
+    "limites_visuais": [
+      7,
+      9,
+      58,
+      58
+    ],
+    "ancora_sugerida": [
+      12,
+      57
+    ],
+    "apoio": [
+      12,
+      57
+    ],
+    "contato_sugerido": [
+      7,
+      50,
+      58,
+      58
+    ],
+    "categoria": "logistics-prop",
+    "arquivo": "tiles/LUM-T09-D/lumen_logistics_09d_04.png",
+    "colisao": "independente; sugestão, não implementada",
+    "extensao_superior_px": 48
+  },
+  {
+    "id": "T09-D-05",
+    "nome": "Tanque compacto",
+    "dimensoes": [
+      64,
+      64
+    ],
+    "origem": [
+      0,
+      0
+    ],
+    "limites_visuais": [
+      6,
+      3,
+      58,
+      57
+    ],
+    "ancora_sugerida": [
+      32,
+      56
+    ],
+    "apoio": [
+      32,
+      56
+    ],
+    "contato_sugerido": [
+      6,
+      49,
+      58,
+      57
+    ],
+    "categoria": "logistics-prop",
+    "arquivo": "tiles/LUM-T09-D/lumen_logistics_09d_05.png",
+    "colisao": "independente; sugestão, não implementada",
+    "extensao_superior_px": 53
+  },
+  {
+    "id": "T09-D-06",
+    "nome": "Plataforma de carga",
+    "dimensoes": [
+      64,
+      64
+    ],
+    "origem": [
+      0,
+      0
+    ],
+    "limites_visuais": [
+      4,
+      24,
+      60,
+      56
+    ],
+    "ancora_sugerida": [
+      32,
+      55
+    ],
+    "apoio": [
+      32,
+      55
+    ],
+    "contato_sugerido": [
+      4,
+      48,
+      60,
+      56
+    ],
+    "categoria": "logistics-prop",
+    "arquivo": "tiles/LUM-T09-D/lumen_logistics_09d_06.png",
+    "colisao": "independente; sugestão, não implementada",
+    "extensao_superior_px": 31
+  },
+  {
+    "id": "T09-D-07",
+    "nome": "Movimentador estacionário",
+    "dimensoes": [
+      64,
+      64
+    ],
+    "origem": [
+      0,
+      0
+    ],
+    "limites_visuais": [
+      6,
+      12,
+      58,
+      57
+    ],
+    "ancora_sugerida": [
+      32,
+      56
+    ],
+    "apoio": [
+      32,
+      56
+    ],
+    "contato_sugerido": [
+      6,
+      49,
+      58,
+      57
+    ],
+    "categoria": "logistics-prop",
+    "arquivo": "tiles/LUM-T09-D/lumen_logistics_09d_07.png",
+    "colisao": "independente; sugestão, não implementada",
+    "extensao_superior_px": 44
+  },
+  {
+    "id": "LUM-IND-01",
+    "nome": "Transformador principal",
+    "dimensoes": [
+      96,
+      96
+    ],
+    "origem": [
+      0,
+      0
+    ],
+    "limites_visuais": [
+      8,
+      14,
+      88,
+      88
+    ],
+    "ancora_sugerida": [
+      48,
+      87
+    ],
+    "apoio": [
+      48,
+      87
+    ],
+    "contato_sugerido": [
+      8,
+      80,
+      88,
+      88
+    ],
+    "categoria": "industrial-equipment",
+    "arquivo": "structures/LUM-IND-01/lumen_ind_01_powered.png",
+    "colisao": "independente; sugestão, não implementada",
+    "extensao_superior_px": 73,
+    "base": "structures/LUM-IND-01/lumen_ind_01_base.png",
+    "unpowered": "structures/LUM-IND-01/lumen_ind_01_unpowered.png",
+    "powered": "structures/LUM-IND-01/lumen_ind_01_powered.png",
+    "emissive": "emissive/LUM-T09-E/lumen_ind_01_emissive.png"
+  },
+  {
+    "id": "LUM-IND-02",
+    "nome": "Estação de distribuição",
+    "dimensoes": [
+      128,
+      96
+    ],
+    "origem": [
+      0,
+      0
+    ],
+    "limites_visuais": [
+      5,
+      6,
+      123,
+      86
+    ],
+    "ancora_sugerida": [
+      64,
+      85
+    ],
+    "apoio": [
+      64,
+      85
+    ],
+    "contato_sugerido": [
+      5,
+      78,
+      123,
+      86
+    ],
+    "categoria": "industrial-equipment",
+    "arquivo": "structures/LUM-IND-02/lumen_ind_02_powered.png",
+    "colisao": "independente; sugestão, não implementada",
+    "extensao_superior_px": 79,
+    "base": "structures/LUM-IND-02/lumen_ind_02_base.png",
+    "unpowered": "structures/LUM-IND-02/lumen_ind_02_unpowered.png",
+    "powered": "structures/LUM-IND-02/lumen_ind_02_powered.png",
+    "emissive": "emissive/LUM-T09-E/lumen_ind_02_emissive.png"
+  },
+  {
+    "id": "LUM-IND-03",
+    "nome": "Tanque grande",
+    "dimensoes": [
+      96,
+      96
+    ],
+    "origem": [
+      0,
+      0
+    ],
+    "limites_visuais": [
+      8,
+      1,
+      88,
+      88
+    ],
+    "ancora_sugerida": [
+      48,
+      87
+    ],
+    "apoio": [
+      48,
+      87
+    ],
+    "contato_sugerido": [
+      8,
+      80,
+      88,
+      88
+    ],
+    "categoria": "industrial-equipment",
+    "arquivo": "structures/LUM-IND-03/lumen_ind_03.png",
+    "colisao": "independente; sugestão, não implementada",
+    "extensao_superior_px": 86,
+    "base": "structures/LUM-IND-03/lumen_ind_03_base.png"
+  },
+  {
+    "id": "LUM-IND-04",
+    "nome": "Torre de comunicação",
+    "dimensoes": [
+      96,
+      160
+    ],
+    "origem": [
+      0,
+      0
+    ],
+    "limites_visuais": [
+      18,
+      4,
+      79,
+      154
+    ],
+    "ancora_sugerida": [
+      48,
+      153
+    ],
+    "apoio": [
+      48,
+      153
+    ],
+    "contato_sugerido": [
+      27,
+      139,
+      69,
+      154
+    ],
+    "categoria": "tall-industrial",
+    "arquivo": "structures/LUM-IND-04/lumen_ind_04_powered.png",
+    "colisao": "independente; sugestão, não implementada",
+    "extensao_superior_px": 149,
+    "base": "structures/LUM-IND-04/lumen_ind_04_base.png",
+    "elevated": "structures/LUM-IND-04/lumen_ind_04_elevated.png",
+    "apoios_separados": [
+      [
+        27,
+        139,
+        69,
+        154
+      ]
+    ],
+    "unpowered": "structures/LUM-IND-04/lumen_ind_04_unpowered.png",
+    "powered": "structures/LUM-IND-04/lumen_ind_04_powered.png",
+    "emissive": "emissive/LUM-T09-E/lumen_ind_04_emissive.png"
+  },
+  {
+    "id": "LUM-IND-05",
+    "nome": "Estrutura de carga",
+    "dimensoes": [
+      128,
+      128
+    ],
+    "origem": [
+      0,
+      0
+    ],
+    "limites_visuais": [
+      7,
+      17,
+      121,
+      121
+    ],
+    "ancora_sugerida": [
+      103,
+      120
+    ],
+    "apoio": [
+      103,
+      120
+    ],
+    "contato_sugerido": [
+      7,
+      100,
+      121,
+      121
+    ],
+    "categoria": "overhead-structure",
+    "arquivo": "structures/LUM-IND-05/lumen_ind_05.png",
+    "colisao": "independente; sugestão, não implementada",
+    "extensao_superior_px": 103,
+    "base": "structures/LUM-IND-05/lumen_ind_05_base.png",
+    "elevated": "structures/LUM-IND-05/lumen_ind_05_elevated.png",
+    "apoios_separados": [
+      [
+        7,
+        100,
+        25,
+        121
+      ],
+      [
+        103,
+        100,
+        121,
+        121
+      ]
+    ]
+  },
+  {
+    "id": "LUM-IND-06",
+    "nome": "Tubulações elevadas",
+    "dimensoes": [
+      128,
+      96
+    ],
+    "origem": [
+      0,
+      0
+    ],
+    "limites_visuais": [
+      6,
+      10,
+      122,
+      89
+    ],
+    "ancora_sugerida": [
+      100,
+      88
+    ],
+    "apoio": [
+      100,
+      88
+    ],
+    "contato_sugerido": [
+      12,
+      71,
+      116,
+      89
+    ],
+    "categoria": "overhead-structure",
+    "arquivo": "structures/LUM-IND-06/lumen_ind_06.png",
+    "colisao": "independente; sugestão, não implementada",
+    "extensao_superior_px": 78,
+    "base": "structures/LUM-IND-06/lumen_ind_06_base.png",
+    "elevated": "structures/LUM-IND-06/lumen_ind_06_elevated.png",
+    "apoios_separados": [
+      [
+        12,
+        71,
+        28,
+        89
+      ],
+      [
+        100,
+        71,
+        116,
+        89
+      ]
+    ]
+  }
+]

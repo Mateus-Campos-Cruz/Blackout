@@ -1,0 +1,247 @@
+{
+  "source": "Mateus-Campos-Cruz/Blackout main assets/sprites/ion_hover_0.png .. ion_hover_7.png, game.js hover render 65x58",
+  "test": "8 bbox checks with original sprites rendered at 65x58 nearest; demonstration only",
+  "frames": [
+    {
+      "frame": 0,
+      "source": "ion_hover_0.png",
+      "git_blob_sha1": "b773822a3c51d99206051a82ec8f4c3c644fc4ac",
+      "native_px": [
+        72,
+        58
+      ],
+      "render_px": [
+        65,
+        58
+      ],
+      "visible_bbox_in_platform": [
+        4,
+        12,
+        59,
+        50
+      ],
+      "pad_rect_xywh": [
+        4,
+        8,
+        56,
+        44
+      ],
+      "comparison_translation_px": [
+        -1,
+        -1
+      ],
+      "fits": true
+    },
+    {
+      "frame": 1,
+      "source": "ion_hover_1.png",
+      "git_blob_sha1": "70c9f10bc451959eecbbe4e5a3dd57924c37ba0e",
+      "native_px": [
+        72,
+        58
+      ],
+      "render_px": [
+        65,
+        58
+      ],
+      "visible_bbox_in_platform": [
+        4,
+        11,
+        59,
+        51
+      ],
+      "pad_rect_xywh": [
+        4,
+        8,
+        56,
+        44
+      ],
+      "comparison_translation_px": [
+        -1,
+        -1
+      ],
+      "fits": true
+    },
+    {
+      "frame": 2,
+      "source": "ion_hover_2.png",
+      "git_blob_sha1": "5383f1d9a2dd73a1bd254631e830149ab394a6cb",
+      "native_px": [
+        72,
+        58
+      ],
+      "render_px": [
+        65,
+        58
+      ],
+      "visible_bbox_in_platform": [
+        5,
+        9,
+        58,
+        50
+      ],
+      "pad_rect_xywh": [
+        4,
+        8,
+        56,
+        44
+      ],
+      "comparison_translation_px": [
+        -1,
+        -1
+      ],
+      "fits": true
+    },
+    {
+      "frame": 3,
+      "source": "ion_hover_3.png",
+      "git_blob_sha1": "d45943174443ecd0b7bbac8aaa8601ab27b9fb3f",
+      "native_px": [
+        72,
+        58
+      ],
+      "render_px": [
+        65,
+        58
+      ],
+      "visible_bbox_in_platform": [
+        4,
+        11,
+        59,
+        51
+      ],
+      "pad_rect_xywh": [
+        4,
+        8,
+        56,
+        44
+      ],
+      "comparison_translation_px": [
+        -1,
+        -1
+      ],
+      "fits": true
+    },
+    {
+      "frame": 4,
+      "source": "ion_hover_4.png",
+      "git_blob_sha1": "5383f1d9a2dd73a1bd254631e830149ab394a6cb",
+      "native_px": [
+        72,
+        58
+      ],
+      "render_px": [
+        65,
+        58
+      ],
+      "visible_bbox_in_platform": [
+        5,
+        9,
+        58,
+        50
+      ],
+      "pad_rect_xywh": [
+        4,
+        8,
+        56,
+        44
+      ],
+      "comparison_translation_px": [
+        -1,
+        -1
+      ],
+      "fits": true
+    },
+    {
+      "frame": 5,
+      "source": "ion_hover_5.png",
+      "git_blob_sha1": "70c9f10bc451959eecbbe4e5a3dd57924c37ba0e",
+      "native_px": [
+        72,
+        58
+      ],
+      "render_px": [
+        65,
+        58
+      ],
+      "visible_bbox_in_platform": [
+        4,
+        11,
+        59,
+        51
+      ],
+      "pad_rect_xywh": [
+        4,
+        8,
+        56,
+        44
+      ],
+      "comparison_translation_px": [
+        -1,
+        -1
+      ],
+      "fits": true
+    },
+    {
+      "frame": 6,
+      "source": "ion_hover_6.png",
+      "git_blob_sha1": "b773822a3c51d99206051a82ec8f4c3c644fc4ac",
+      "native_px": [
+        72,
+        58
+      ],
+      "render_px": [
+        65,
+        58
+      ],
+      "visible_bbox_in_platform": [
+        4,
+        12,
+        59,
+        50
+      ],
+      "pad_rect_xywh": [
+        4,
+        8,
+        56,
+        44
+      ],
+      "comparison_translation_px": [
+        -1,
+        -1
+      ],
+      "fits": true
+    },
+    {
+      "frame": 7,
+      "source": "ion_hover_7.png",
+      "git_blob_sha1": "70c9f10bc451959eecbbe4e5a3dd57924c37ba0e",
+      "native_px": [
+        72,
+        58
+      ],
+      "render_px": [
+        65,
+        58
+      ],
+      "visible_bbox_in_platform": [
+        4,
+        11,
+        59,
+        51
+      ],
+      "pad_rect_xywh": [
+        4,
+        8,
+        56,
+        44
+      ],
+      "comparison_translation_px": [
+        -1,
+        -1
+      ],
+      "fits": true
+    }
+  ],
+  "limitations": "laser render width 72 not validated; no gameplay or landing test"
+}

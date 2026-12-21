@@ -1,0 +1,678 @@
+{
+  "version": "1.0",
+  "suggestions_only": true,
+  "emitters": [
+    {
+      "id": "LUM-T14-B-01",
+      "mask": "emissive/masks/LUM-T14-B-01_caixa_registradora.png",
+      "center_px": [
+        31.5,
+        20.0
+      ],
+      "suggested_color": "#5499a3",
+      "suggested_radius_world_px": 32,
+      "suggested_intensity": 0.24,
+      "composition": "surface emission + separate local light buffer",
+      "energy_dependency": "local_power",
+      "source_mask_suggestion": "LUM-T12-A-00",
+      "state": "powered",
+      "suggestions_only": true
+    },
+    {
+      "id": "LUM-T14-B-05",
+      "mask": "emissive/masks/LUM-T14-B-05_geladeira_comercial.png",
+      "center_px": [
+        19.5,
+        27.5
+      ],
+      "suggested_color": "#5499a3",
+      "suggested_radius_world_px": 32,
+      "suggested_intensity": 0.24,
+      "composition": "surface emission + separate local light buffer",
+      "energy_dependency": "local_power",
+      "source_mask_suggestion": "LUM-T12-A-00",
+      "state": "powered",
+      "suggestions_only": true
+    },
+    {
+      "id": "LUM-T14-B-06",
+      "mask": "emissive/masks/LUM-T14-B-06_vitrine_expositora.png",
+      "center_px": [
+        31.5,
+        23.0
+      ],
+      "suggested_color": "#5499a3",
+      "suggested_radius_world_px": 32,
+      "suggested_intensity": 0.24,
+      "composition": "surface emission + separate local light buffer",
+      "energy_dependency": "local_power",
+      "source_mask_suggestion": "LUM-T12-A-00",
+      "state": "powered",
+      "suggestions_only": true
+    },
+    {
+      "id": "LUM-T14-B-07",
+      "mask": "emissive/masks/LUM-T14-B-07_terminal_pagamento.png",
+      "center_px": [
+        32.5,
+        35.5
+      ],
+      "suggested_color": "#5499a3",
+      "suggested_radius_world_px": 32,
+      "suggested_intensity": 0.24,
+      "composition": "surface emission + separate local light buffer",
+      "energy_dependency": "local_power",
+      "source_mask_suggestion": "LUM-T12-A-00",
+      "state": "powered",
+      "suggestions_only": true
+    },
+    {
+      "id": "LUM-T14-B-08",
+      "mask": "emissive/masks/LUM-T14-B-08_mesa_atendimento.png",
+      "center_px": [
+        44.0,
+        20.5
+      ],
+      "suggested_color": "#5499a3",
+      "suggested_radius_world_px": 32,
+      "suggested_intensity": 0.24,
+      "composition": "surface emission + separate local light buffer",
+      "energy_dependency": "local_power",
+      "source_mask_suggestion": "LUM-T12-A-00",
+      "state": "powered",
+      "suggestions_only": true
+    },
+    {
+      "id": "LUM-T14-B-10",
+      "mask": "emissive/masks/LUM-T14-B-10_maquina_venda_automatica.png",
+      "center_px": [
+        31.0,
+        27.5
+      ],
+      "suggested_color": "#5499a3",
+      "suggested_radius_world_px": 32,
+      "suggested_intensity": 0.24,
+      "composition": "surface emission + separate local light buffer",
+      "energy_dependency": "local_power",
+      "source_mask_suggestion": "LUM-T12-A-00",
+      "state": "powered",
+      "suggestions_only": true
+    },
+    {
+      "id": "LUM-T14-B-12",
+      "mask": "emissive/masks/LUM-T14-B-12_balcao_eletronicos.png",
+      "center_px": [
+        31.5,
+        21.0
+      ],
+      "suggested_color": "#5499a3",
+      "suggested_radius_world_px": 32,
+      "suggested_intensity": 0.24,
+      "composition": "surface emission + separate local light buffer",
+      "energy_dependency": "local_power",
+      "source_mask_suggestion": "LUM-T12-A-00",
+      "state": "powered",
+      "suggestions_only": true
+    },
+    {
+      "id": "LUM-T14-C-00",
+      "mask": "emissive/masks/LUM-T14-C-00_bancada_programacao.png",
+      "center_px": [
+        30.0,
+        27.0
+      ],
+      "suggested_color": "#5499a3",
+      "suggested_radius_world_px": 45,
+      "suggested_intensity": 0.34,
+      "composition": "surface emission + separate local light buffer",
+      "energy_dependency": "local_power",
+      "source_mask_suggestion": "LUM-T12-A-00",
+      "state": "powered",
+      "suggestions_only": true
+    },
+    {
+      "id": "LUM-T14-C-01",
+      "mask": "emissive/masks/LUM-T14-C-01_mesa_monitores.png",
+      "center_px": [
+        31.5,
+        19.0
+      ],
+      "suggested_color": "#5499a3",
+      "suggested_radius_world_px": 45,
+      "suggested_intensity": 0.34,
+      "composition": "surface emission + separate local light buffer",
+      "energy_dependency": "local_power",
+      "source_mask_suggestion": "LUM-T12-A-00",
+      "state": "powered",
+      "suggestions_only": true
+    },
+    {
+      "id": "LUM-T14-C-02",
+      "mask": "emissive/masks/LUM-T14-C-02_computador_manutencao.png",
+      "center_px": [
+        33.5,
+        32.5
+      ],
+      "suggested_color": "#5499a3",
+      "suggested_radius_world_px": 45,
+      "suggested_intensity": 0.34,
+      "composition": "surface emission + separate local light buffer",
+      "energy_dependency": "local_power",
+      "source_mask_suggestion": "LUM-T12-A-00",
+      "state": "powered",
+      "suggestions_only": true
+    },
+    {
+      "id": "LUM-T14-C-03",
+      "mask": "emissive/masks/LUM-T14-C-03_bancada_eletronica.png",
+      "center_px": [
+        48.5,
+        15.0
+      ],
+      "suggested_color": "#5499a3",
+      "suggested_radius_world_px": 45,
+      "suggested_intensity": 0.34,
+      "composition": "surface emission + separate local light buffer",
+      "energy_dependency": "local_power",
+      "source_mask_suggestion": "LUM-T12-A-00",
+      "state": "powered",
+      "suggestions_only": true
+    },
+    {
+      "id": "LUM-T14-C-04",
+      "mask": "emissive/masks/LUM-T14-C-04_mesa_soldagem.png",
+      "center_px": [
+        47.5,
+        28.0
+      ],
+      "suggested_color": "#5499a3",
+      "suggested_radius_world_px": 45,
+      "suggested_intensity": 0.34,
+      "composition": "surface emission + separate local light buffer",
+      "energy_dependency": "local_power",
+      "source_mask_suggestion": "LUM-T12-A-00",
+      "state": "powered",
+      "suggestions_only": true
+    },
+    {
+      "id": "LUM-T14-C-05",
+      "mask": "emissive/masks/LUM-T14-C-05_estacao_diagnostico.png",
+      "center_px": [
+        33.0,
+        21.5
+      ],
+      "suggested_color": "#5499a3",
+      "suggested_radius_world_px": 45,
+      "suggested_intensity": 0.34,
+      "composition": "surface emission + separate local light buffer",
+      "energy_dependency": "local_power",
+      "source_mask_suggestion": "LUM-T12-A-00",
+      "state": "powered",
+      "suggestions_only": true
+    },
+    {
+      "id": "LUM-T14-C-06",
+      "mask": "emissive/masks/LUM-T14-C-06_inspecao_robotica.png",
+      "center_px": [
+        31.5,
+        31.5
+      ],
+      "suggested_color": "#5499a3",
+      "suggested_radius_world_px": 45,
+      "suggested_intensity": 0.34,
+      "composition": "surface emission + separate local light buffer",
+      "energy_dependency": "local_power",
+      "source_mask_suggestion": "LUM-T12-A-00",
+      "state": "powered",
+      "suggestions_only": true
+    },
+    {
+      "id": "LUM-T14-C-07",
+      "mask": "emissive/masks/LUM-T14-C-07_plataforma_ion.png",
+      "center_px": [
+        31.5,
+        34.0
+      ],
+      "suggested_color": "#5499a3",
+      "suggested_radius_world_px": 45,
+      "suggested_intensity": 0.34,
+      "composition": "surface emission + separate local light buffer",
+      "energy_dependency": "local_power",
+      "source_mask_suggestion": "LUM-T12-A-00",
+      "state": "powered",
+      "suggestions_only": true
+    },
+    {
+      "id": "LUM-T14-C-10",
+      "mask": "emissive/masks/LUM-T14-C-10_carregador_tecnologico.png",
+      "center_px": [
+        33.0,
+        22.5
+      ],
+      "suggested_color": "#5499a3",
+      "suggested_radius_world_px": 45,
+      "suggested_intensity": 0.34,
+      "composition": "surface emission + separate local light buffer",
+      "energy_dependency": "local_power",
+      "source_mask_suggestion": "LUM-T12-A-00",
+      "state": "powered",
+      "suggestions_only": true
+    },
+    {
+      "id": "LUM-T14-C-11",
+      "mask": "emissive/masks/LUM-T14-C-11_fonte_alimentacao.png",
+      "center_px": [
+        25.5,
+        35.5
+      ],
+      "suggested_color": "#ddae44",
+      "suggested_radius_world_px": 45,
+      "suggested_intensity": 0.34,
+      "composition": "surface emission + separate local light buffer",
+      "energy_dependency": "local_power",
+      "source_mask_suggestion": "LUM-T12-A-00",
+      "state": "powered",
+      "suggestions_only": true
+    },
+    {
+      "id": "LUM-T14-C-12",
+      "mask": "emissive/masks/LUM-T14-C-12_osciloscopio.png",
+      "center_px": [
+        32.0,
+        36.0
+      ],
+      "suggested_color": "#5499a3",
+      "suggested_radius_world_px": 45,
+      "suggested_intensity": 0.34,
+      "composition": "surface emission + separate local light buffer",
+      "energy_dependency": "local_power",
+      "source_mask_suggestion": "LUM-T12-A-00",
+      "state": "powered",
+      "suggestions_only": true
+    },
+    {
+      "id": "LUM-T14-C-15",
+      "mask": "emissive/masks/LUM-T14-C-15_armazenamento_eletronico.png",
+      "center_px": [
+        19.0,
+        32.5
+      ],
+      "suggested_color": "#5499a3",
+      "suggested_radius_world_px": 45,
+      "suggested_intensity": 0.34,
+      "composition": "surface emission + separate local light buffer",
+      "energy_dependency": "local_power",
+      "source_mask_suggestion": "LUM-T12-A-00",
+      "state": "powered",
+      "suggestions_only": true
+    },
+    {
+      "id": "LUM-T14-D-00",
+      "mask": "emissive/masks/LUM-T14-D-00_gerador.png",
+      "center_px": [
+        48.0,
+        32.5
+      ],
+      "suggested_color": "#ddae44",
+      "suggested_radius_world_px": 45,
+      "suggested_intensity": 0.34,
+      "composition": "surface emission + separate local light buffer",
+      "energy_dependency": "local_power",
+      "source_mask_suggestion": "LUM-T12-A-00",
+      "state": "powered",
+      "suggestions_only": true
+    },
+    {
+      "id": "LUM-T14-D-04",
+      "mask": "emissive/masks/LUM-T14-D-04_painel_manutencao.png",
+      "center_px": [
+        31.5,
+        31.5
+      ],
+      "suggested_color": "#5499a3",
+      "suggested_radius_world_px": 45,
+      "suggested_intensity": 0.34,
+      "composition": "surface emission + separate local light buffer",
+      "energy_dependency": "local_power",
+      "source_mask_suggestion": "LUM-T12-A-00",
+      "state": "powered",
+      "suggestions_only": true
+    },
+    {
+      "id": "LUM-T14-D-05",
+      "mask": "emissive/masks/LUM-T14-D-05_quadro_eletrico.png",
+      "center_px": [
+        32.0,
+        45.5
+      ],
+      "suggested_color": "#5499a3",
+      "suggested_radius_world_px": 45,
+      "suggested_intensity": 0.34,
+      "composition": "surface emission + separate local light buffer",
+      "energy_dependency": "local_power",
+      "source_mask_suggestion": "LUM-T12-A-00",
+      "state": "powered",
+      "suggestions_only": true
+    },
+    {
+      "id": "LUM-T14-D-07",
+      "mask": "emissive/masks/LUM-T14-D-07_bateria_industrial.png",
+      "center_px": [
+        30.5,
+        26.5
+      ],
+      "suggested_color": "#ddae44",
+      "suggested_radius_world_px": 45,
+      "suggested_intensity": 0.34,
+      "composition": "surface emission + separate local light buffer",
+      "energy_dependency": "local_power",
+      "source_mask_suggestion": "LUM-T12-A-00",
+      "state": "powered",
+      "suggestions_only": true
+    },
+    {
+      "id": "LUM-T14-D-08",
+      "mask": "emissive/masks/LUM-T14-D-08_refrigeracao.png",
+      "center_px": [
+        47.5,
+        14.5
+      ],
+      "suggested_color": "#5499a3",
+      "suggested_radius_world_px": 45,
+      "suggested_intensity": 0.34,
+      "composition": "surface emission + separate local light buffer",
+      "energy_dependency": "local_power",
+      "source_mask_suggestion": "LUM-T12-A-00",
+      "state": "powered",
+      "suggestions_only": true
+    },
+    {
+      "id": "LUM-T14-D-09",
+      "mask": "emissive/masks/LUM-T14-D-09_maquina_inspecao.png",
+      "center_px": [
+        31.5,
+        29.5
+      ],
+      "suggested_color": "#5499a3",
+      "suggested_radius_world_px": 45,
+      "suggested_intensity": 0.34,
+      "composition": "surface emission + separate local light buffer",
+      "energy_dependency": "local_power",
+      "source_mask_suggestion": "LUM-T12-A-00",
+      "state": "powered",
+      "suggestions_only": true
+    },
+    {
+      "id": "LUM-T14-D-10",
+      "mask": "emissive/masks/LUM-T14-D-10_estacao_diagnostico.png",
+      "center_px": [
+        32.5,
+        32.5
+      ],
+      "suggested_color": "#5499a3",
+      "suggested_radius_world_px": 45,
+      "suggested_intensity": 0.34,
+      "composition": "surface emission + separate local light buffer",
+      "energy_dependency": "local_power",
+      "source_mask_suggestion": "LUM-T12-A-00",
+      "state": "powered",
+      "suggestions_only": true
+    },
+    {
+      "id": "LUM-T14-D-12",
+      "mask": "emissive/masks/LUM-T14-D-12_estacao_carregamento.png",
+      "center_px": [
+        32.0,
+        23.5
+      ],
+      "suggested_color": "#5499a3",
+      "suggested_radius_world_px": 45,
+      "suggested_intensity": 0.34,
+      "composition": "surface emission + separate local light buffer",
+      "energy_dependency": "local_power",
+      "source_mask_suggestion": "LUM-T12-A-00",
+      "state": "powered",
+      "suggestions_only": true
+    },
+    {
+      "id": "LUM-T14-D-14",
+      "mask": "emissive/masks/LUM-T14-D-14_caixa_distribuicao.png",
+      "center_px": [
+        31.5,
+        25.5
+      ],
+      "suggested_color": "#5499a3",
+      "suggested_radius_world_px": 45,
+      "suggested_intensity": 0.34,
+      "composition": "surface emission + separate local light buffer",
+      "energy_dependency": "local_power",
+      "source_mask_suggestion": "LUM-T12-A-00",
+      "state": "powered",
+      "suggestions_only": true
+    },
+    {
+      "id": "LUM-T14-E-10",
+      "mask": "emissive/masks/LUM-T14-E-10_monitores_pequenos.png",
+      "center_px": [
+        16.0,
+        14.0
+      ],
+      "suggested_color": "#5499a3",
+      "suggested_radius_world_px": 32,
+      "suggested_intensity": 0.24,
+      "composition": "surface emission + separate local light buffer",
+      "energy_dependency": "local_power",
+      "source_mask_suggestion": "LUM-T12-A-00",
+      "state": "powered",
+      "suggestions_only": true
+    },
+    {
+      "id": "LUM-T14-F-00",
+      "mask": "emissive/masks/LUM-T14-F-00_painel_parede.png",
+      "center_px": [
+        16.0,
+        17.0
+      ],
+      "suggested_color": "#5499a3",
+      "suggested_radius_world_px": 32,
+      "suggested_intensity": 0.24,
+      "composition": "surface emission + separate local light buffer",
+      "energy_dependency": "local_power",
+      "source_mask_suggestion": "LUM-T12-A-00",
+      "state": "powered",
+      "suggestions_only": true
+    },
+    {
+      "id": "LUM-T14-F-01",
+      "mask": "emissive/masks/LUM-T14-F-01_extensao_eletrica.png",
+      "center_px": [
+        25.5,
+        14.5
+      ],
+      "suggested_color": "#5499a3",
+      "suggested_radius_world_px": 32,
+      "suggested_intensity": 0.24,
+      "composition": "surface emission + separate local light buffer",
+      "energy_dependency": "local_power",
+      "source_mask_suggestion": "LUM-T12-A-00",
+      "state": "powered",
+      "suggestions_only": true
+    },
+    {
+      "id": "LUM-T14-F-10",
+      "mask": "emissive/masks/LUM-T14-F-10_suporte_monitor.png",
+      "center_px": [
+        16.0,
+        13.5
+      ],
+      "suggested_color": "#5499a3",
+      "suggested_radius_world_px": 32,
+      "suggested_intensity": 0.24,
+      "composition": "surface emission + separate local light buffer",
+      "energy_dependency": "local_power",
+      "source_mask_suggestion": "LUM-T12-A-00",
+      "state": "powered",
+      "suggestions_only": true
+    },
+    {
+      "id": "LUM-T14-F-11",
+      "mask": "emissive/masks/LUM-T14-F-11_interruptor_industrial.png",
+      "center_px": [
+        21.0,
+        23.5
+      ],
+      "suggested_color": "#5499a3",
+      "suggested_radius_world_px": 32,
+      "suggested_intensity": 0.24,
+      "composition": "surface emission + separate local light buffer",
+      "energy_dependency": "local_power",
+      "source_mask_suggestion": "LUM-T12-A-00",
+      "state": "powered",
+      "suggestions_only": true
+    },
+    {
+      "id": "LUM-T14-F-12",
+      "mask": "emissive/masks/LUM-T14-F-12_luminaria_comercial.png",
+      "center_px": [
+        15.5,
+        14.5
+      ],
+      "suggested_color": "#b8eff0",
+      "suggested_radius_world_px": 76,
+      "suggested_intensity": 0.65,
+      "composition": "surface emission + separate local light buffer",
+      "energy_dependency": "local_power",
+      "source_mask_suggestion": "LUM-T12-A-00",
+      "state": "powered",
+      "suggestions_only": true
+    },
+    {
+      "id": "LUM-T14-F-13",
+      "mask": "emissive/masks/LUM-T14-F-13_luminaria_oficina.png",
+      "center_px": [
+        15.5,
+        14.5
+      ],
+      "suggested_color": "#ddae44",
+      "suggested_radius_world_px": 76,
+      "suggested_intensity": 0.65,
+      "composition": "surface emission + separate local light buffer",
+      "energy_dependency": "local_power",
+      "source_mask_suggestion": "LUM-T12-A-00",
+      "state": "powered",
+      "suggestions_only": true
+    },
+    {
+      "id": "LUM-T14-F-14",
+      "mask": "emissive/masks/LUM-T14-F-14_sinalizador_emergencia.png",
+      "center_px": [
+        16.0,
+        13.5
+      ],
+      "suggested_color": "#c95966",
+      "suggested_radius_world_px": 32,
+      "suggested_intensity": 0.24,
+      "composition": "surface emission + separate local light buffer",
+      "energy_dependency": "emergency_bus_optional",
+      "source_mask_suggestion": "LUM-T12-A-00",
+      "state": "powered",
+      "suggestions_only": true
+    },
+    {
+      "id": "LUM-T14-F-15",
+      "mask": "emissive/masks/LUM-T14-F-15_indicador_energia.png",
+      "center_px": [
+        16.0,
+        16.5
+      ],
+      "suggested_color": "#5499a3",
+      "suggested_radius_world_px": 32,
+      "suggested_intensity": 0.24,
+      "composition": "surface emission + separate local light buffer",
+      "energy_dependency": "local_power",
+      "source_mask_suggestion": "LUM-T12-A-00",
+      "state": "powered",
+      "suggestions_only": true
+    },
+    {
+      "id": "LUM-T14-G-02",
+      "mask": "emissive/masks/LUM-T14-G-02_servidor_informatica.png",
+      "center_px": [
+        18.0,
+        44.5
+      ],
+      "suggested_color": "#5499a3",
+      "suggested_radius_world_px": 45,
+      "suggested_intensity": 0.34,
+      "composition": "surface emission + separate local light buffer",
+      "energy_dependency": "local_power",
+      "source_mask_suggestion": "LUM-T12-A-00",
+      "state": "powered",
+      "suggestions_only": true
+    },
+    {
+      "id": "LUM-T14-G-03",
+      "mask": "emissive/masks/LUM-T14-G-03_rack_manutencao.png",
+      "center_px": [
+        19.0,
+        45.5
+      ],
+      "suggested_color": "#5499a3",
+      "suggested_radius_world_px": 45,
+      "suggested_intensity": 0.34,
+      "composition": "surface emission + separate local light buffer",
+      "energy_dependency": "local_power",
+      "source_mask_suggestion": "LUM-T12-A-00",
+      "state": "powered",
+      "suggestions_only": true
+    },
+    {
+      "id": "LUM-T14-G-04",
+      "mask": "emissive/masks/LUM-T14-G-04_maquina_industrial_vertical.png",
+      "center_px": [
+        29.5,
+        63.5
+      ],
+      "suggested_color": "#5499a3",
+      "suggested_radius_world_px": 45,
+      "suggested_intensity": 0.34,
+      "composition": "surface emission + separate local light buffer",
+      "energy_dependency": "local_power",
+      "source_mask_suggestion": "LUM-T12-A-00",
+      "state": "powered",
+      "suggestions_only": true
+    },
+    {
+      "id": "LUM-T14-G-06",
+      "mask": "emissive/masks/LUM-T14-G-06_estacao_equipamentos.png",
+      "center_px": [
+        30.5,
+        22.0
+      ],
+      "suggested_color": "#5499a3",
+      "suggested_radius_world_px": 45,
+      "suggested_intensity": 0.34,
+      "composition": "surface emission + separate local light buffer",
+      "energy_dependency": "local_power",
+      "source_mask_suggestion": "LUM-T12-A-00",
+      "state": "powered",
+      "suggestions_only": true
+    },
+    {
+      "id": "LUM-T14-H-05",
+      "mask": "emissive/masks/LUM-T14-H-05_programacao_diagnostico_humanoides.png",
+      "center_px": [
+        31.0,
+        41.0
+      ],
+      "suggested_color": "#5499a3",
+      "suggested_radius_world_px": 45,
+      "suggested_intensity": 0.34,
+      "composition": "surface emission + separate local light buffer",
+      "energy_dependency": "local_power",
+      "source_mask_suggestion": "LUM-T12-A-00",
+      "state": "powered",
+      "suggestions_only": true
+    }
+  ]
+}

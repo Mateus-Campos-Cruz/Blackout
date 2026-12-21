@@ -1,0 +1,247 @@
+{
+  "version": "1.0",
+  "suggestions_only": true,
+  "sampling": "nearest, straight alpha; tint halo independently; never sum same emissive surface twice",
+  "emitters": [
+    {
+      "sprite": "LUM-T13-F-14",
+      "mask": "emissive/lumen_t13_f_14_emissive.png",
+      "center_px": [
+        16.0,
+        7.5
+      ],
+      "suggested_color": "#ddae44",
+      "suggested_radius_world_px": 34,
+      "suggested_intensity": 0.38,
+      "blend": "emissive_surface_plus_additive_local_light_buffer",
+      "energy_dependency": "none_combustion",
+      "compatible_light_mask_suggestion": "LUM-T12-A-00",
+      "state": "enabled_when_power_or_flame_active",
+      "note": "Valores sugeridos, não regras de gameplay."
+    },
+    {
+      "sprite": "LUM-T13-F-15",
+      "mask": "emissive/lumen_t13_f_15_emissive.png",
+      "center_px": [
+        16.0,
+        13.0
+      ],
+      "suggested_color": "#ddae44",
+      "suggested_radius_world_px": 50,
+      "suggested_intensity": 0.52,
+      "blend": "emissive_surface_plus_additive_local_light_buffer",
+      "energy_dependency": "powered",
+      "compatible_light_mask_suggestion": "LUM-T12-A-00",
+      "state": "enabled_when_power_or_flame_active",
+      "note": "Valores sugeridos, não regras de gameplay."
+    },
+    {
+      "sprite": "LUM-T13-G-01",
+      "mask": "emissive/lumen_t13_g_01_emissive.png",
+      "center_px": [
+        16.0,
+        9.5
+      ],
+      "suggested_color": "#5499a3",
+      "suggested_radius_world_px": 13,
+      "suggested_intensity": 0.12,
+      "blend": "emissive_surface_plus_additive_local_light_buffer",
+      "energy_dependency": "powered",
+      "compatible_light_mask_suggestion": "LUM-T12-A-00",
+      "state": "enabled_when_power_or_flame_active",
+      "note": "Valores sugeridos, não regras de gameplay."
+    },
+    {
+      "sprite": "LUM-T13-G-03",
+      "mask": "emissive/lumen_t13_g_03_emissive.png",
+      "center_px": [
+        15.5,
+        15.0
+      ],
+      "suggested_color": "#ddae44",
+      "suggested_radius_world_px": 64,
+      "suggested_intensity": 0.58,
+      "blend": "emissive_surface_plus_additive_local_light_buffer",
+      "energy_dependency": "powered",
+      "compatible_light_mask_suggestion": "LUM-T12-A-00",
+      "state": "enabled_when_power_or_flame_active",
+      "note": "Valores sugeridos, não regras de gameplay."
+    },
+    {
+      "sprite": "LUM-T13-G-04",
+      "mask": "emissive/lumen_t13_g_04_emissive.png",
+      "center_px": [
+        15.5,
+        15.5
+      ],
+      "suggested_color": "#c5bbc0",
+      "suggested_radius_world_px": 78,
+      "suggested_intensity": 0.58,
+      "blend": "emissive_surface_plus_additive_local_light_buffer",
+      "energy_dependency": "powered",
+      "compatible_light_mask_suggestion": "LUM-T12-A-00",
+      "state": "enabled_when_power_or_flame_active",
+      "note": "Valores sugeridos, não regras de gameplay."
+    },
+    {
+      "sprite": "LUM-T13-G-05",
+      "mask": "emissive/lumen_t13_g_05_emissive.png",
+      "center_px": [
+        16.0,
+        15.0
+      ],
+      "suggested_color": "#ddae44",
+      "suggested_radius_world_px": 55,
+      "suggested_intensity": 0.48,
+      "blend": "emissive_surface_plus_additive_local_light_buffer",
+      "energy_dependency": "powered",
+      "compatible_light_mask_suggestion": "LUM-T12-A-00",
+      "state": "enabled_when_power_or_flame_active",
+      "note": "Valores sugeridos, não regras de gameplay."
+    },
+    {
+      "sprite": "LUM-T13-G-06",
+      "mask": "emissive/lumen_t13_g_06_emissive.png",
+      "center_px": [
+        16.0,
+        15.5
+      ],
+      "suggested_color": "#5499a3",
+      "suggested_radius_world_px": 13,
+      "suggested_intensity": 0.13,
+      "blend": "emissive_surface_plus_additive_local_light_buffer",
+      "energy_dependency": "powered",
+      "compatible_light_mask_suggestion": "LUM-T12-A-00",
+      "state": "enabled_when_power_or_flame_active",
+      "note": "Valores sugeridos, não regras de gameplay."
+    },
+    {
+      "sprite": "LUM-T13-G-07",
+      "mask": "emissive/lumen_t13_g_07_emissive.png",
+      "center_px": [
+        19.0,
+        11.0
+      ],
+      "suggested_color": "#5499a3",
+      "suggested_radius_world_px": 8,
+      "suggested_intensity": 0.08,
+      "blend": "emissive_surface_plus_additive_local_light_buffer",
+      "energy_dependency": "powered",
+      "compatible_light_mask_suggestion": "LUM-T12-A-00",
+      "state": "enabled_when_power_or_flame_active",
+      "note": "Valores sugeridos, não regras de gameplay."
+    },
+    {
+      "sprite": "LUM-T13-G-08",
+      "mask": "emissive/lumen_t13_g_08_emissive.png",
+      "center_px": [
+        16.0,
+        16.0
+      ],
+      "suggested_color": "#ddae44",
+      "suggested_radius_world_px": 8,
+      "suggested_intensity": 0.08,
+      "blend": "emissive_surface_plus_additive_local_light_buffer",
+      "energy_dependency": "powered",
+      "compatible_light_mask_suggestion": "LUM-T12-A-00",
+      "state": "enabled_when_power_or_flame_active",
+      "note": "Valores sugeridos, não regras de gameplay."
+    },
+    {
+      "sprite": "LUM-T13-G-09",
+      "mask": "emissive/lumen_t13_g_09_emissive.png",
+      "center_px": [
+        15.5,
+        13.5
+      ],
+      "suggested_color": "#5499a3",
+      "suggested_radius_world_px": 21,
+      "suggested_intensity": 0.19,
+      "blend": "emissive_surface_plus_additive_local_light_buffer",
+      "energy_dependency": "powered",
+      "compatible_light_mask_suggestion": "LUM-T12-A-00",
+      "state": "enabled_when_power_or_flame_active",
+      "note": "Valores sugeridos, não regras de gameplay."
+    },
+    {
+      "sprite": "LUM-T13-G-10",
+      "mask": "emissive/lumen_t13_g_10_emissive.png",
+      "center_px": [
+        16.5,
+        16.5
+      ],
+      "suggested_color": "#5499a3",
+      "suggested_radius_world_px": 31,
+      "suggested_intensity": 0.23,
+      "blend": "emissive_surface_plus_additive_local_light_buffer",
+      "energy_dependency": "powered",
+      "compatible_light_mask_suggestion": "LUM-T12-A-00",
+      "state": "enabled_when_power_or_flame_active",
+      "note": "Valores sugeridos, não regras de gameplay."
+    },
+    {
+      "sprite": "LUM-T13-G-12",
+      "mask": "emissive/lumen_t13_g_12_emissive.png",
+      "center_px": [
+        17.0,
+        18.5
+      ],
+      "suggested_color": "#36d7da",
+      "suggested_radius_world_px": 20,
+      "suggested_intensity": 0.21,
+      "blend": "emissive_surface_plus_additive_local_light_buffer",
+      "energy_dependency": "powered",
+      "compatible_light_mask_suggestion": "LUM-T12-A-00",
+      "state": "enabled_when_power_or_flame_active",
+      "note": "Valores sugeridos, não regras de gameplay."
+    },
+    {
+      "sprite": "LUM-T13-G-13",
+      "mask": "emissive/lumen_t13_g_13_emissive.png",
+      "center_px": [
+        16.0,
+        13.0
+      ],
+      "suggested_color": "#c95966",
+      "suggested_radius_world_px": 35,
+      "suggested_intensity": 0.34,
+      "blend": "emissive_surface_plus_additive_local_light_buffer",
+      "energy_dependency": "separate_emergency_bus_optional",
+      "compatible_light_mask_suggestion": "LUM-T12-A-00",
+      "state": "enabled_when_power_or_flame_active",
+      "note": "Valores sugeridos, não regras de gameplay."
+    },
+    {
+      "sprite": "LUM-T13-G-14",
+      "mask": "emissive/lumen_t13_g_14_emissive.png",
+      "center_px": [
+        16.0,
+        15.5
+      ],
+      "suggested_color": "#ddae44",
+      "suggested_radius_world_px": 25,
+      "suggested_intensity": 0.23,
+      "blend": "emissive_surface_plus_additive_local_light_buffer",
+      "energy_dependency": "powered",
+      "compatible_light_mask_suggestion": "LUM-T12-A-00",
+      "state": "enabled_when_power_or_flame_active",
+      "note": "Valores sugeridos, não regras de gameplay."
+    },
+    {
+      "sprite": "LUM-T13-G-15",
+      "mask": "emissive/lumen_t13_g_15_emissive.png",
+      "center_px": [
+        16.0,
+        15.5
+      ],
+      "suggested_color": "#36d7da",
+      "suggested_radius_world_px": 25,
+      "suggested_intensity": 0.23,
+      "blend": "emissive_surface_plus_additive_local_light_buffer",
+      "energy_dependency": "powered",
+      "compatible_light_mask_suggestion": "LUM-T12-A-00",
+      "state": "enabled_when_power_or_flame_active",
+      "note": "Valores sugeridos, não regras de gameplay."
+    }
+  ]
+}

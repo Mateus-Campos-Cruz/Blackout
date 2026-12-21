@@ -1,0 +1,126 @@
+{
+  "status": "suggested_only",
+  "entries": [
+    {
+      "id": "NPC-01",
+      "suggested_local_rect_xywh": [
+        22,
+        68,
+        20,
+        6
+      ],
+      "anchor_px": [
+        32,
+        73
+      ],
+      "final_collision_defined": false,
+      "reason": "aproximação da base dos pés; ajuste pelo motor após teste de passagem"
+    },
+    {
+      "id": "NPC-02",
+      "suggested_local_rect_xywh": [
+        21,
+        68,
+        22,
+        6
+      ],
+      "anchor_px": [
+        32,
+        73
+      ],
+      "final_collision_defined": false,
+      "reason": "aproximação da base dos pés; ajuste pelo motor após teste de passagem"
+    },
+    {
+      "id": "NPC-03",
+      "suggested_local_rect_xywh": [
+        22,
+        68,
+        20,
+        6
+      ],
+      "anchor_px": [
+        32,
+        73
+      ],
+      "final_collision_defined": false,
+      "reason": "aproximação da base dos pés; ajuste pelo motor após teste de passagem"
+    },
+    {
+      "id": "NPC-04",
+      "suggested_local_rect_xywh": [
+        22,
+        68,
+        20,
+        6
+      ],
+      "anchor_px": [
+        32,
+        73
+      ],
+      "final_collision_defined": false,
+      "reason": "aproximação da base dos pés; ajuste pelo motor após teste de passagem"
+    },
+    {
+      "id": "NPC-05",
+      "suggested_local_rect_xywh": [
+        19,
+        68,
+        26,
+        6
+      ],
+      "anchor_px": [
+        32,
+        73
+      ],
+      "final_collision_defined": false,
+      "reason": "aproximação da base dos pés; ajuste pelo motor após teste de passagem"
+    },
+    {
+      "id": "NPC-06",
+      "suggested_local_rect_xywh": [
+        22,
+        68,
+        20,
+        6
+      ],
+      "anchor_px": [
+        32,
+        73
+      ],
+      "final_collision_defined": false,
+      "reason": "aproximação da base dos pés; ajuste pelo motor após teste de passagem"
+    },
+    {
+      "id": "NPC-07",
+      "suggested_local_rect_xywh": [
+        20,
+        68,
+        24,
+        6
+      ],
+      "anchor_px": [
+        32,
+        73
+      ],
+      "final_collision_defined": false,
+      "reason": "aproximação da base dos pés; ajuste pelo motor após teste de passagem"
+    },
+    {
+      "id": "NPC-08",
+      "suggested_local_rect_xywh": [
+        22,
+        68,
+        20,
+        6
+      ],
+      "anchor_px": [
+        32,
+        73
+      ],
+      "final_collision_defined": false,
+      "reason": "aproximação da base dos pés; ajuste pelo motor após teste de passagem"
+    }
+  ],
+  "no_game_collisions_defined": true
+}

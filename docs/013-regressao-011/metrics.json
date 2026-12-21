@@ -1,0 +1,2018 @@
+{
+  "comparisons": [
+    {
+      "region": "residencial",
+      "state": "apagao",
+      "x": 10,
+      "y": 12,
+      "camx": 0,
+      "camy": 112,
+      "changedChannels": 20460,
+      "unexpectedChangedChannels": 0,
+      "maxDelta": 95
+    },
+    {
+      "region": "residencial",
+      "state": "energizada",
+      "x": 10,
+      "y": 12,
+      "camx": 0,
+      "camy": 112,
+      "changedChannels": 20460,
+      "unexpectedChangedChannels": 0,
+      "maxDelta": 95
+    },
+    {
+      "region": "comercial",
+      "state": "apagao",
+      "x": 30,
+      "y": 10,
+      "camx": 496,
+      "camy": 48,
+      "changedChannels": 20514,
+      "unexpectedChangedChannels": 0,
+      "maxDelta": 95
+    },
+    {
+      "region": "comercial",
+      "state": "energizada",
+      "x": 30,
+      "y": 10,
+      "camx": 496,
+      "camy": 48,
+      "changedChannels": 20514,
+      "unexpectedChangedChannels": 0,
+      "maxDelta": 95
+    },
+    {
+      "region": "central",
+      "state": "apagao",
+      "x": 32,
+      "y": 19,
+      "camx": 560,
+      "camy": 336,
+      "changedChannels": 29739,
+      "unexpectedChangedChannels": 0,
+      "maxDelta": 91
+    },
+    {
+      "region": "central",
+      "state": "energizada",
+      "x": 32,
+      "y": 19,
+      "camx": 560,
+      "camy": 336,
+      "changedChannels": 29739,
+      "unexpectedChangedChannels": 0,
+      "maxDelta": 91
+    },
+    {
+      "region": "industrial",
+      "state": "apagao",
+      "x": 53,
+      "y": 10,
+      "camx": 1088,
+      "camy": 48,
+      "changedChannels": 9189,
+      "unexpectedChangedChannels": 0,
+      "maxDelta": 76
+    },
+    {
+      "region": "industrial",
+      "state": "energizada",
+      "x": 53,
+      "y": 10,
+      "camx": 1088,
+      "camy": 48,
+      "changedChannels": 9189,
+      "unexpectedChangedChannels": 0,
+      "maxDelta": 76
+    },
+    {
+      "region": "cruzamento-sul",
+      "state": "apagao",
+      "x": 20,
+      "y": 33,
+      "camx": 176,
+      "camy": 784,
+      "changedChannels": 23190,
+      "unexpectedChangedChannels": 0,
+      "maxDelta": 136
+    },
+    {
+      "region": "cruzamento-sul",
+      "state": "energizada",
+      "x": 20,
+      "y": 33,
+      "camx": 176,
+      "camy": 784,
+      "changedChannels": 23190,
+      "unexpectedChangedChannels": 0,
+      "maxDelta": 138
+    }
+  ],
+  "loads": [
+    {
+      "loads": 1,
+      "transitions": 3,
+      "cancelled": 0,
+      "lastLoadMs": 445.6000000014901,
+      "lastTransitionMs": 0.8000000044703484,
+      "active": "oficina_matteo",
+      "cached": [
+        "rua9",
+        "oficina_matteo"
+      ],
+      "pending": 0,
+      "images": 62,
+      "busy": false,
+      "cityPowered": false,
+      "states": {
+        "rua9": {
+          "entities": {
+            "archive": {
+              "collected": true
+            },
+            "cell": {
+              "collected": false
+            },
+            "enemy_0": {
+              "dead": true
+            },
+            "enemy_1": {
+              "dead": true
+            },
+            "enemy_2": {
+              "dead": true
+            },
+            "enemy_3": {
+              "dead": false
+            },
+            "enemy_4": {
+              "dead": true
+            },
+            "enemy_5": {
+              "dead": false
+            },
+            "gate": {
+              "open": true
+            },
+            "switch": {
+              "on": true
+            }
+          },
+          "checkpoint": {
+            "x": 336,
+            "y": 400
+          }
+        },
+        "oficina_matteo": {
+          "entities": {
+            "porta_externa": {
+              "open": true
+            },
+            "droide_desativado": {
+              "on": false,
+              "x": 96,
+              "y": 664,
+              "soundElapsed": 0
+            }
+          },
+          "checkpoint": {
+            "x": 464,
+            "y": 656
+          }
+        }
+      },
+      "npcs": {
+        "activeMap": "oficina_matteo",
+        "actors": 0,
+        "plans": 0,
+        "samples": 1,
+        "lastMs": 0,
+        "meanMs": 0,
+        "events": [
+          {
+            "type": "conversation_completed",
+            "mapId": "rua9",
+            "npcId": "npc",
+            "dialogueId": "maia_initial"
+          }
+        ],
+        "loadedImages": 14,
+        "enabled": true
+      }
+    },
+    {
+      "loads": 1,
+      "transitions": 7,
+      "cancelled": 0,
+      "lastLoadMs": 445.6000000014901,
+      "lastTransitionMs": 0.6000000014901161,
+      "active": "oficina_matteo",
+      "cached": [
+        "rua9",
+        "oficina_matteo"
+      ],
+      "pending": 0,
+      "images": 62,
+      "busy": false,
+      "cityPowered": false,
+      "states": {
+        "rua9": {
+          "entities": {
+            "archive": {
+              "collected": true
+            },
+            "cell": {
+              "collected": false
+            },
+            "enemy_0": {
+              "dead": true
+            },
+            "enemy_1": {
+              "dead": true
+            },
+            "enemy_2": {
+              "dead": true
+            },
+            "enemy_3": {
+              "dead": true
+            },
+            "enemy_4": {
+              "dead": true
+            },
+            "enemy_5": {
+              "dead": false
+            },
+            "gate": {
+              "open": true
+            },
+            "switch": {
+              "on": true
+            }
+          },
+          "checkpoint": {
+            "x": 336,
+            "y": 400
+          }
+        },
+        "oficina_matteo": {
+          "entities": {
+            "porta_externa": {
+              "open": true
+            },
+            "droide_desativado": {
+              "on": false,
+              "x": 96,
+              "y": 664,
+              "soundElapsed": 0
+            }
+          },
+          "checkpoint": {
+            "x": 464,
+            "y": 656
+          }
+        }
+      },
+      "npcs": {
+        "activeMap": "oficina_matteo",
+        "actors": 0,
+        "plans": 0,
+        "samples": 243,
+        "lastMs": 0,
+        "meanMs": 0,
+        "events": [
+          {
+            "type": "conversation_completed",
+            "mapId": "rua9",
+            "npcId": "npc",
+            "dialogueId": "maia_initial"
+          }
+        ],
+        "loadedImages": 14,
+        "enabled": true
+      }
+    },
+    {
+      "loads": 2,
+      "transitions": 11,
+      "cancelled": 0,
+      "lastLoadMs": 176.5,
+      "lastTransitionMs": 0.6000000014901161,
+      "active": "residencia_demo",
+      "cached": [
+        "rua9",
+        "residencia_demo"
+      ],
+      "pending": 0,
+      "images": 82,
+      "busy": false,
+      "cityPowered": false,
+      "states": {
+        "rua9": {
+          "entities": {
+            "archive": {
+              "collected": true
+            },
+            "cell": {
+              "collected": false
+            },
+            "enemy_0": {
+              "dead": true
+            },
+            "enemy_1": {
+              "dead": true
+            },
+            "enemy_2": {
+              "dead": true
+            },
+            "enemy_3": {
+              "dead": true
+            },
+            "enemy_4": {
+              "dead": true
+            },
+            "enemy_5": {
+              "dead": false
+            },
+            "gate": {
+              "open": true
+            },
+            "switch": {
+              "on": true
+            }
+          },
+          "checkpoint": {
+            "x": 336,
+            "y": 400
+          }
+        },
+        "oficina_matteo": {
+          "entities": {
+            "porta_externa": {
+              "open": true
+            },
+            "droide_desativado": {
+              "on": false,
+              "x": 96,
+              "y": 664,
+              "soundElapsed": 0
+            }
+          },
+          "checkpoint": {
+            "x": 464,
+            "y": 656
+          }
+        },
+        "residencia_demo": {
+          "entities": {
+            "door_00": {
+              "open": true
+            },
+            "door_01": {
+              "open": true
+            },
+            "door_02": {
+              "open": true
+            },
+            "door_03": {
+              "open": true
+            },
+            "door_04": {
+              "open": true
+            },
+            "door_05": {
+              "open": true
+            },
+            "luz_residencial": {
+              "on": true
+            },
+            "caixa_visitante": {
+              "collected": false
+            }
+          },
+          "checkpoint": {
+            "x": 336,
+            "y": 432
+          }
+        },
+        "mercado": {
+          "entities": {
+            "porta_externa": {
+              "open": true
+            }
+          },
+          "checkpoint": {
+            "x": 272,
+            "y": 400
+          }
+        },
+        "eletronica": {
+          "entities": {
+            "porta_externa": {
+              "open": true
+            }
+          },
+          "checkpoint": {
+            "x": 272,
+            "y": 400
+          }
+        },
+        "deposito": {
+          "entities": {
+            "porta_externa": {
+              "open": true
+            },
+            "painel_deposito": {
+              "on": true
+            }
+          },
+          "checkpoint": {
+            "x": 336,
+            "y": 464
+          }
+        }
+      },
+      "npcs": {
+        "activeMap": "residencia_demo",
+        "actors": 0,
+        "plans": 0,
+        "samples": 1,
+        "lastMs": 0,
+        "meanMs": 0,
+        "events": [
+          {
+            "type": "conversation_completed",
+            "mapId": "rua9",
+            "npcId": "npc",
+            "dialogueId": "maia_initial"
+          }
+        ],
+        "loadedImages": 14,
+        "enabled": true
+      }
+    },
+    {
+      "loads": 3,
+      "transitions": 13,
+      "cancelled": 0,
+      "lastLoadMs": 77,
+      "lastTransitionMs": 0.20000000298023224,
+      "active": "mercado",
+      "cached": [
+        "rua9",
+        "mercado"
+      ],
+      "pending": 0,
+      "images": 88,
+      "busy": false,
+      "cityPowered": false,
+      "states": {
+        "rua9": {
+          "entities": {
+            "archive": {
+              "collected": true
+            },
+            "cell": {
+              "collected": false
+            },
+            "enemy_0": {
+              "dead": true
+            },
+            "enemy_1": {
+              "dead": true
+            },
+            "enemy_2": {
+              "dead": true
+            },
+            "enemy_3": {
+              "dead": true
+            },
+            "enemy_4": {
+              "dead": true
+            },
+            "enemy_5": {
+              "dead": false
+            },
+            "gate": {
+              "open": true
+            },
+            "switch": {
+              "on": true
+            }
+          },
+          "checkpoint": {
+            "x": 336,
+            "y": 400
+          }
+        },
+        "oficina_matteo": {
+          "entities": {
+            "porta_externa": {
+              "open": true
+            },
+            "droide_desativado": {
+              "on": false,
+              "x": 96,
+              "y": 664,
+              "soundElapsed": 0
+            }
+          },
+          "checkpoint": {
+            "x": 464,
+            "y": 656
+          }
+        },
+        "residencia_demo": {
+          "entities": {
+            "door_00": {
+              "open": true
+            },
+            "door_01": {
+              "open": true
+            },
+            "door_02": {
+              "open": true
+            },
+            "door_03": {
+              "open": true
+            },
+            "door_04": {
+              "open": true
+            },
+            "door_05": {
+              "open": true
+            },
+            "luz_residencial": {
+              "on": true
+            },
+            "caixa_visitante": {
+              "collected": false
+            }
+          },
+          "checkpoint": {
+            "x": 336,
+            "y": 432
+          }
+        },
+        "mercado": {
+          "entities": {
+            "porta_externa": {
+              "open": true
+            }
+          },
+          "checkpoint": {
+            "x": 272,
+            "y": 400
+          }
+        },
+        "eletronica": {
+          "entities": {
+            "porta_externa": {
+              "open": true
+            }
+          },
+          "checkpoint": {
+            "x": 272,
+            "y": 400
+          }
+        },
+        "deposito": {
+          "entities": {
+            "porta_externa": {
+              "open": true
+            },
+            "painel_deposito": {
+              "on": true
+            }
+          },
+          "checkpoint": {
+            "x": 336,
+            "y": 464
+          }
+        }
+      },
+      "npcs": {
+        "activeMap": "mercado",
+        "actors": 1,
+        "plans": 0,
+        "samples": 1,
+        "lastMs": 0.10000000149011612,
+        "meanMs": 0.10000000149011612,
+        "events": [
+          {
+            "type": "conversation_completed",
+            "mapId": "rua9",
+            "npcId": "npc",
+            "dialogueId": "maia_initial"
+          }
+        ],
+        "loadedImages": 14,
+        "enabled": true
+      }
+    },
+    {
+      "loads": 4,
+      "transitions": 15,
+      "cancelled": 0,
+      "lastLoadMs": 60.5,
+      "lastTransitionMs": 0.3999999985098839,
+      "active": "eletronica",
+      "cached": [
+        "rua9",
+        "eletronica"
+      ],
+      "pending": 0,
+      "images": 90,
+      "busy": false,
+      "cityPowered": false,
+      "states": {
+        "rua9": {
+          "entities": {
+            "archive": {
+              "collected": true
+            },
+            "cell": {
+              "collected": false
+            },
+            "enemy_0": {
+              "dead": true
+            },
+            "enemy_1": {
+              "dead": true
+            },
+            "enemy_2": {
+              "dead": true
+            },
+            "enemy_3": {
+              "dead": true
+            },
+            "enemy_4": {
+              "dead": true
+            },
+            "enemy_5": {
+              "dead": false
+            },
+            "gate": {
+              "open": true
+            },
+            "switch": {
+              "on": true
+            }
+          },
+          "checkpoint": {
+            "x": 336,
+            "y": 400
+          }
+        },
+        "oficina_matteo": {
+          "entities": {
+            "porta_externa": {
+              "open": true
+            },
+            "droide_desativado": {
+              "on": false,
+              "x": 96,
+              "y": 664,
+              "soundElapsed": 0
+            }
+          },
+          "checkpoint": {
+            "x": 464,
+            "y": 656
+          }
+        },
+        "residencia_demo": {
+          "entities": {
+            "door_00": {
+              "open": true
+            },
+            "door_01": {
+              "open": true
+            },
+            "door_02": {
+              "open": true
+            },
+            "door_03": {
+              "open": true
+            },
+            "door_04": {
+              "open": true
+            },
+            "door_05": {
+              "open": true
+            },
+            "luz_residencial": {
+              "on": true
+            },
+            "caixa_visitante": {
+              "collected": false
+            }
+          },
+          "checkpoint": {
+            "x": 336,
+            "y": 432
+          }
+        },
+        "mercado": {
+          "entities": {
+            "porta_externa": {
+              "open": true
+            }
+          },
+          "checkpoint": {
+            "x": 272,
+            "y": 400
+          }
+        },
+        "eletronica": {
+          "entities": {
+            "porta_externa": {
+              "open": true
+            }
+          },
+          "checkpoint": {
+            "x": 272,
+            "y": 400
+          }
+        },
+        "deposito": {
+          "entities": {
+            "porta_externa": {
+              "open": true
+            },
+            "painel_deposito": {
+              "on": true
+            }
+          },
+          "checkpoint": {
+            "x": 336,
+            "y": 464
+          }
+        }
+      },
+      "npcs": {
+        "activeMap": "eletronica",
+        "actors": 1,
+        "plans": 0,
+        "samples": 1,
+        "lastMs": 0,
+        "meanMs": 0,
+        "events": [
+          {
+            "type": "conversation_completed",
+            "mapId": "rua9",
+            "npcId": "npc",
+            "dialogueId": "maia_initial"
+          }
+        ],
+        "loadedImages": 14,
+        "enabled": true
+      }
+    },
+    {
+      "loads": 5,
+      "transitions": 17,
+      "cancelled": 0,
+      "lastLoadMs": 292.79999999701977,
+      "lastTransitionMs": 0.29999999701976776,
+      "active": "deposito",
+      "cached": [
+        "rua9",
+        "deposito"
+      ],
+      "pending": 0,
+      "images": 95,
+      "busy": false,
+      "cityPowered": false,
+      "states": {
+        "rua9": {
+          "entities": {
+            "archive": {
+              "collected": true
+            },
+            "cell": {
+              "collected": false
+            },
+            "enemy_0": {
+              "dead": true
+            },
+            "enemy_1": {
+              "dead": true
+            },
+            "enemy_2": {
+              "dead": true
+            },
+            "enemy_3": {
+              "dead": true
+            },
+            "enemy_4": {
+              "dead": true
+            },
+            "enemy_5": {
+              "dead": false
+            },
+            "gate": {
+              "open": true
+            },
+            "switch": {
+              "on": true
+            }
+          },
+          "checkpoint": {
+            "x": 336,
+            "y": 400
+          }
+        },
+        "oficina_matteo": {
+          "entities": {
+            "porta_externa": {
+              "open": true
+            },
+            "droide_desativado": {
+              "on": false,
+              "x": 96,
+              "y": 664,
+              "soundElapsed": 0
+            }
+          },
+          "checkpoint": {
+            "x": 464,
+            "y": 656
+          }
+        },
+        "residencia_demo": {
+          "entities": {
+            "door_00": {
+              "open": true
+            },
+            "door_01": {
+              "open": true
+            },
+            "door_02": {
+              "open": true
+            },
+            "door_03": {
+              "open": true
+            },
+            "door_04": {
+              "open": true
+            },
+            "door_05": {
+              "open": true
+            },
+            "luz_residencial": {
+              "on": true
+            },
+            "caixa_visitante": {
+              "collected": false
+            }
+          },
+          "checkpoint": {
+            "x": 336,
+            "y": 432
+          }
+        },
+        "mercado": {
+          "entities": {
+            "porta_externa": {
+              "open": true
+            }
+          },
+          "checkpoint": {
+            "x": 272,
+            "y": 400
+          }
+        },
+        "eletronica": {
+          "entities": {
+            "porta_externa": {
+              "open": true
+            }
+          },
+          "checkpoint": {
+            "x": 272,
+            "y": 400
+          }
+        },
+        "deposito": {
+          "entities": {
+            "porta_externa": {
+              "open": true
+            },
+            "painel_deposito": {
+              "on": true
+            }
+          },
+          "checkpoint": {
+            "x": 336,
+            "y": 464
+          }
+        }
+      },
+      "npcs": {
+        "activeMap": "deposito",
+        "actors": 1,
+        "plans": 1,
+        "samples": 1,
+        "lastMs": 0.20000000298023224,
+        "meanMs": 0.20000000298023224,
+        "events": [
+          {
+            "type": "conversation_completed",
+            "mapId": "rua9",
+            "npcId": "npc",
+            "dialogueId": "maia_initial"
+          }
+        ],
+        "loadedImages": 14,
+        "enabled": true
+      }
+    },
+    {
+      "loads": 6,
+      "transitions": 21,
+      "cancelled": 0,
+      "lastLoadMs": 46.70000000298023,
+      "lastTransitionMs": 0.6000000014901161,
+      "active": "oficina_matteo",
+      "cached": [
+        "rua9",
+        "oficina_matteo"
+      ],
+      "pending": 0,
+      "images": 95,
+      "busy": false,
+      "cityPowered": true,
+      "states": {
+        "rua9": {
+          "entities": {
+            "archive": {
+              "collected": true
+            },
+            "cell": {
+              "collected": true
+            },
+            "enemy_0": {
+              "dead": true
+            },
+            "enemy_1": {
+              "dead": true
+            },
+            "enemy_2": {
+              "dead": true
+            },
+            "enemy_3": {
+              "dead": true
+            },
+            "enemy_4": {
+              "dead": true
+            },
+            "enemy_5": {
+              "dead": true
+            },
+            "gate": {
+              "open": true
+            },
+            "switch": {
+              "on": true
+            }
+          },
+          "checkpoint": {
+            "x": 336,
+            "y": 400
+          }
+        },
+        "oficina_matteo": {
+          "entities": {
+            "porta_externa": {
+              "open": true
+            },
+            "droide_desativado": {
+              "on": false,
+              "x": 96,
+              "y": 664,
+              "soundElapsed": 0
+            }
+          },
+          "checkpoint": {
+            "x": 464,
+            "y": 592
+          }
+        },
+        "residencia_demo": {
+          "entities": {
+            "door_00": {
+              "open": true
+            },
+            "door_01": {
+              "open": true
+            },
+            "door_02": {
+              "open": true
+            },
+            "door_03": {
+              "open": true
+            },
+            "door_04": {
+              "open": true
+            },
+            "door_05": {
+              "open": true
+            },
+            "luz_residencial": {
+              "on": true
+            },
+            "caixa_visitante": {
+              "collected": false
+            }
+          },
+          "checkpoint": {
+            "x": 336,
+            "y": 432
+          }
+        },
+        "mercado": {
+          "entities": {
+            "porta_externa": {
+              "open": true
+            }
+          },
+          "checkpoint": {
+            "x": 272,
+            "y": 400
+          }
+        },
+        "eletronica": {
+          "entities": {
+            "porta_externa": {
+              "open": true
+            }
+          },
+          "checkpoint": {
+            "x": 272,
+            "y": 400
+          }
+        },
+        "deposito": {
+          "entities": {
+            "porta_externa": {
+              "open": true
+            },
+            "painel_deposito": {
+              "on": true
+            }
+          },
+          "checkpoint": {
+            "x": 336,
+            "y": 464
+          }
+        }
+      },
+      "npcs": {
+        "activeMap": "oficina_matteo",
+        "actors": 0,
+        "plans": 0,
+        "samples": 1,
+        "lastMs": 0,
+        "meanMs": 0,
+        "events": [
+          {
+            "type": "conversation_completed",
+            "mapId": "rua9",
+            "npcId": "npc",
+            "dialogueId": "maia_initial"
+          }
+        ],
+        "loadedImages": 14,
+        "enabled": true
+      }
+    },
+    {
+      "loads": 6,
+      "transitions": 25,
+      "cancelled": 0,
+      "lastLoadMs": 46.70000000298023,
+      "lastTransitionMs": 0.4000000059604645,
+      "active": "oficina_matteo",
+      "cached": [
+        "rua9",
+        "oficina_matteo"
+      ],
+      "pending": 0,
+      "images": 95,
+      "busy": false,
+      "cityPowered": true,
+      "states": {
+        "rua9": {
+          "entities": {
+            "archive": {
+              "collected": true
+            },
+            "cell": {
+              "collected": true
+            },
+            "enemy_0": {
+              "dead": true
+            },
+            "enemy_1": {
+              "dead": true
+            },
+            "enemy_2": {
+              "dead": true
+            },
+            "enemy_3": {
+              "dead": true
+            },
+            "enemy_4": {
+              "dead": true
+            },
+            "enemy_5": {
+              "dead": true
+            },
+            "gate": {
+              "open": true
+            },
+            "switch": {
+              "on": true
+            }
+          },
+          "checkpoint": {
+            "x": 336,
+            "y": 400
+          }
+        },
+        "oficina_matteo": {
+          "entities": {
+            "porta_externa": {
+              "open": true
+            },
+            "droide_desativado": {
+              "on": true,
+              "x": 464,
+              "y": 194.00000000000065,
+              "soundElapsed": 1.666666666666242
+            }
+          },
+          "checkpoint": {
+            "x": 464,
+            "y": 592
+          }
+        },
+        "residencia_demo": {
+          "entities": {
+            "door_00": {
+              "open": true
+            },
+            "door_01": {
+              "open": true
+            },
+            "door_02": {
+              "open": true
+            },
+            "door_03": {
+              "open": true
+            },
+            "door_04": {
+              "open": true
+            },
+            "door_05": {
+              "open": true
+            },
+            "luz_residencial": {
+              "on": true
+            },
+            "caixa_visitante": {
+              "collected": false
+            }
+          },
+          "checkpoint": {
+            "x": 336,
+            "y": 432
+          }
+        },
+        "mercado": {
+          "entities": {
+            "porta_externa": {
+              "open": true
+            }
+          },
+          "checkpoint": {
+            "x": 272,
+            "y": 400
+          }
+        },
+        "eletronica": {
+          "entities": {
+            "porta_externa": {
+              "open": true
+            }
+          },
+          "checkpoint": {
+            "x": 272,
+            "y": 400
+          }
+        },
+        "deposito": {
+          "entities": {
+            "porta_externa": {
+              "open": true
+            },
+            "painel_deposito": {
+              "on": true
+            }
+          },
+          "checkpoint": {
+            "x": 336,
+            "y": 464
+          }
+        }
+      },
+      "npcs": {
+        "activeMap": "oficina_matteo",
+        "actors": 0,
+        "plans": 0,
+        "samples": 51,
+        "lastMs": 0,
+        "meanMs": 0.0019607843429434533,
+        "events": [
+          {
+            "type": "conversation_completed",
+            "mapId": "rua9",
+            "npcId": "npc",
+            "dialogueId": "maia_initial"
+          }
+        ],
+        "loadedImages": 14,
+        "enabled": true
+      }
+    },
+    {
+      "loads": 6,
+      "transitions": 29,
+      "cancelled": 0,
+      "lastLoadMs": 46.70000000298023,
+      "lastTransitionMs": 0.5,
+      "active": "oficina_matteo",
+      "cached": [
+        "rua9",
+        "oficina_matteo"
+      ],
+      "pending": 0,
+      "images": 95,
+      "busy": false,
+      "cityPowered": true,
+      "states": {
+        "rua9": {
+          "entities": {
+            "archive": {
+              "collected": true
+            },
+            "cell": {
+              "collected": true
+            },
+            "enemy_0": {
+              "dead": true
+            },
+            "enemy_1": {
+              "dead": true
+            },
+            "enemy_2": {
+              "dead": true
+            },
+            "enemy_3": {
+              "dead": true
+            },
+            "enemy_4": {
+              "dead": true
+            },
+            "enemy_5": {
+              "dead": true
+            },
+            "gate": {
+              "open": true
+            },
+            "switch": {
+              "on": true
+            }
+          },
+          "checkpoint": {
+            "x": 336,
+            "y": 400
+          }
+        },
+        "oficina_matteo": {
+          "entities": {
+            "porta_externa": {
+              "open": true
+            },
+            "droide_desativado": {
+              "on": false,
+              "x": 286.0883534136551,
+              "y": 272,
+              "soundElapsed": 0
+            }
+          },
+          "checkpoint": {
+            "x": 464,
+            "y": 592
+          }
+        },
+        "residencia_demo": {
+          "entities": {
+            "door_00": {
+              "open": true
+            },
+            "door_01": {
+              "open": true
+            },
+            "door_02": {
+              "open": true
+            },
+            "door_03": {
+              "open": true
+            },
+            "door_04": {
+              "open": true
+            },
+            "door_05": {
+              "open": true
+            },
+            "luz_residencial": {
+              "on": true
+            },
+            "caixa_visitante": {
+              "collected": false
+            }
+          },
+          "checkpoint": {
+            "x": 336,
+            "y": 432
+          }
+        },
+        "mercado": {
+          "entities": {
+            "porta_externa": {
+              "open": true
+            }
+          },
+          "checkpoint": {
+            "x": 272,
+            "y": 400
+          }
+        },
+        "eletronica": {
+          "entities": {
+            "porta_externa": {
+              "open": true
+            }
+          },
+          "checkpoint": {
+            "x": 272,
+            "y": 400
+          }
+        },
+        "deposito": {
+          "entities": {
+            "porta_externa": {
+              "open": true
+            },
+            "painel_deposito": {
+              "on": true
+            }
+          },
+          "checkpoint": {
+            "x": 336,
+            "y": 464
+          }
+        }
+      },
+      "npcs": {
+        "activeMap": "oficina_matteo",
+        "actors": 0,
+        "plans": 0,
+        "samples": 2193,
+        "lastMs": 0,
+        "meanMs": 0.0002735978084995602,
+        "events": [
+          {
+            "type": "conversation_completed",
+            "mapId": "rua9",
+            "npcId": "npc",
+            "dialogueId": "maia_initial"
+          }
+        ],
+        "loadedImages": 14,
+        "enabled": true
+      }
+    },
+    {
+      "loads": 7,
+      "transitions": 36,
+      "cancelled": 0,
+      "lastLoadMs": 42.80000000447035,
+      "lastTransitionMs": 0.19999999552965164,
+      "active": "mercado",
+      "cached": [
+        "rua9",
+        "mercado"
+      ],
+      "pending": 0,
+      "images": 95,
+      "busy": false,
+      "cityPowered": true,
+      "states": {
+        "rua9": {
+          "entities": {
+            "archive": {
+              "collected": false
+            },
+            "cell": {
+              "collected": false
+            },
+            "enemy_0": {
+              "dead": true
+            },
+            "enemy_1": {
+              "dead": false
+            },
+            "enemy_2": {
+              "dead": false
+            },
+            "enemy_3": {
+              "dead": false
+            },
+            "enemy_4": {
+              "dead": false
+            },
+            "enemy_5": {
+              "dead": false
+            },
+            "gate": {
+              "open": false
+            },
+            "switch": {
+              "on": false
+            }
+          },
+          "checkpoint": {
+            "x": 336,
+            "y": 400
+          }
+        },
+        "mercado": {
+          "entities": {
+            "porta_externa": {
+              "open": true
+            }
+          },
+          "checkpoint": {
+            "x": 272,
+            "y": 400
+          }
+        }
+      },
+      "npcs": {
+        "activeMap": "mercado",
+        "actors": 1,
+        "plans": 0,
+        "samples": 1,
+        "lastMs": 0,
+        "meanMs": 0,
+        "events": [
+          {
+            "type": "conversation_completed",
+            "mapId": "rua9",
+            "npcId": "npc",
+            "dialogueId": "maia_initial"
+          },
+          {
+            "type": "choice_selected",
+            "mapId": "rua9",
+            "npcId": "elder_rua9_01",
+            "dialogueId": "elder_initial",
+            "nodeId": "question",
+            "choiceId": "services"
+          },
+          {
+            "type": "choice_selected",
+            "mapId": "rua9",
+            "npcId": "elder_rua9_01",
+            "dialogueId": "elder_initial",
+            "nodeId": "followup",
+            "choiceId": "leave"
+          },
+          {
+            "type": "conversation_completed",
+            "mapId": "rua9",
+            "npcId": "elder_rua9_01",
+            "dialogueId": "elder_initial"
+          }
+        ],
+        "loadedImages": 14,
+        "enabled": true
+      }
+    }
+  ],
+  "crosswalks": {
+    "reference": "lumen_artistic.tmj",
+    "map": "rua9_review_010.tmj",
+    "removed": [
+      [
+        18,
+        15
+      ],
+      [
+        19,
+        15
+      ],
+      [
+        20,
+        15
+      ],
+      [
+        21,
+        15
+      ],
+      [
+        41,
+        15
+      ],
+      [
+        42,
+        15
+      ],
+      [
+        43,
+        15
+      ],
+      [
+        18,
+        18
+      ],
+      [
+        19,
+        18
+      ],
+      [
+        20,
+        18
+      ],
+      [
+        21,
+        18
+      ],
+      [
+        41,
+        18
+      ],
+      [
+        42,
+        18
+      ],
+      [
+        43,
+        18
+      ],
+      [
+        18,
+        31
+      ],
+      [
+        22,
+        31
+      ],
+      [
+        18,
+        32
+      ],
+      [
+        22,
+        32
+      ],
+      [
+        18,
+        33
+      ],
+      [
+        22,
+        33
+      ],
+      [
+        18,
+        34
+      ],
+      [
+        22,
+        34
+      ]
+    ],
+    "paint": [
+      {
+        "x": 19,
+        "y": 13,
+        "orientation": "east_west",
+        "gid": 29
+      },
+      {
+        "x": 20,
+        "y": 13,
+        "orientation": "east_west",
+        "gid": 29
+      },
+      {
+        "x": 19,
+        "y": 20,
+        "orientation": "east_west",
+        "gid": 29
+      },
+      {
+        "x": 20,
+        "y": 20,
+        "orientation": "east_west",
+        "gid": 29
+      },
+      {
+        "x": 42,
+        "y": 13,
+        "orientation": "east_west",
+        "gid": 29
+      },
+      {
+        "x": 42,
+        "y": 20,
+        "orientation": "east_west",
+        "gid": 29
+      },
+      {
+        "x": 16,
+        "y": 16,
+        "orientation": "north_south",
+        "gid": 54
+      },
+      {
+        "x": 16,
+        "y": 17,
+        "orientation": "north_south",
+        "gid": 55
+      },
+      {
+        "x": 23,
+        "y": 16,
+        "orientation": "north_south",
+        "gid": 54
+      },
+      {
+        "x": 23,
+        "y": 17,
+        "orientation": "north_south",
+        "gid": 55
+      },
+      {
+        "x": 39,
+        "y": 16,
+        "orientation": "north_south",
+        "gid": 54
+      },
+      {
+        "x": 39,
+        "y": 17,
+        "orientation": "north_south",
+        "gid": 55
+      },
+      {
+        "x": 45,
+        "y": 16,
+        "orientation": "north_south",
+        "gid": 54
+      },
+      {
+        "x": 45,
+        "y": 17,
+        "orientation": "north_south",
+        "gid": 55
+      },
+      {
+        "x": 19,
+        "y": 29,
+        "orientation": "east_west",
+        "gid": 29
+      },
+      {
+        "x": 20,
+        "y": 29,
+        "orientation": "east_west",
+        "gid": 29
+      },
+      {
+        "x": 19,
+        "y": 35,
+        "orientation": "east_west",
+        "gid": 29
+      },
+      {
+        "x": 20,
+        "y": 35,
+        "orientation": "east_west",
+        "gid": 29
+      },
+      {
+        "x": 16,
+        "y": 32,
+        "orientation": "north_south",
+        "gid": 54
+      },
+      {
+        "x": 16,
+        "y": 33,
+        "orientation": "north_south",
+        "gid": 55
+      },
+      {
+        "x": 23,
+        "y": 32,
+        "orientation": "north_south",
+        "gid": 54
+      },
+      {
+        "x": 23,
+        "y": 33,
+        "orientation": "north_south",
+        "gid": 55
+      }
+    ],
+    "collisionChanged": false
+  },
+  "programming": {
+    "variable": "Robot",
+    "wrongAnswerRejected": true,
+    "eraseKey": "L",
+    "laserBypassBlocked": true,
+    "saved": true
+  },
+  "workshopDroid": {
+    "secondsTested": 31.66666666666615,
+    "onOff": true,
+    "persisted": true,
+    "saved": true
+  },
+  "continueMovement": [
+    {
+      "complete": false,
+      "before": 144,
+      "after": 74.96059999999997,
+      "errors": []
+    },
+    {
+      "complete": true,
+      "before": 144,
+      "after": 59.70519999925787,
+      "errors": []
+    },
+    {
+      "complete": true,
+      "before": 144,
+      "after": 55.5552,
+      "errors": []
+    }
+  ],
+  "narrative": {
+    "choices": true,
+    "energy": true,
+    "save": true,
+    "merchant": true,
+    "mobile": true,
+    "diagnostics": {
+      "activeMap": "rua9",
+      "actors": 5,
+      "plans": 105,
+      "samples": 6111,
+      "lastMs": 0.10000000149011612,
+      "meanMs": 0.07812142039531382,
+      "events": [
+        {
+          "type": "conversation_completed",
+          "mapId": "rua9",
+          "npcId": "npc",
+          "dialogueId": "maia_initial"
+        },
+        {
+          "type": "choice_selected",
+          "mapId": "rua9",
+          "npcId": "elder_rua9_01",
+          "dialogueId": "elder_initial",
+          "nodeId": "question",
+          "choiceId": "services"
+        },
+        {
+          "type": "choice_selected",
+          "mapId": "rua9",
+          "npcId": "elder_rua9_01",
+          "dialogueId": "elder_initial",
+          "nodeId": "followup",
+          "choiceId": "leave"
+        },
+        {
+          "type": "conversation_completed",
+          "mapId": "rua9",
+          "npcId": "elder_rua9_01",
+          "dialogueId": "elder_initial"
+        }
+      ],
+      "loadedImages": 14,
+      "enabled": true
+    },
+    "safeCombat": true
+  },
+  "npcPerformance": {
+    "render": [
+      {
+        "enabled": false,
+        "medianMs": 5.030000000074506,
+        "samples": [
+          4.7,
+          4.735000000149012,
+          5.030000000074506,
+          5.314999999850988,
+          6.369999999925494
+        ]
+      },
+      {
+        "enabled": true,
+        "medianMs": 4.935000000149012,
+        "samples": [
+          4.294999999925494,
+          4.714999999850988,
+          4.935000000149012,
+          4.939999999850988,
+          5.875
+        ]
+      }
+    ],
+    "simulation": {
+      "activeMap": "rua9",
+      "actors": 5,
+      "plans": 113,
+      "samples": 6735,
+      "lastMs": 0.10000000149011612,
+      "meanMs": 0.07731254640316733,
+      "events": [
+        {
+          "type": "conversation_completed",
+          "mapId": "rua9",
+          "npcId": "npc",
+          "dialogueId": "maia_initial"
+        },
+        {
+          "type": "choice_selected",
+          "mapId": "rua9",
+          "npcId": "elder_rua9_01",
+          "dialogueId": "elder_initial",
+          "nodeId": "question",
+          "choiceId": "services"
+        },
+        {
+          "type": "choice_selected",
+          "mapId": "rua9",
+          "npcId": "elder_rua9_01",
+          "dialogueId": "elder_initial",
+          "nodeId": "followup",
+          "choiceId": "leave"
+        },
+        {
+          "type": "conversation_completed",
+          "mapId": "rua9",
+          "npcId": "elder_rua9_01",
+          "dialogueId": "elder_initial"
+        }
+      ],
+      "loadedImages": 14,
+      "enabled": true
+    },
+    "camera": [
+      16,
+      80
+    ],
+    "lighting": {
+      "ambient": "#434f76",
+      "opacity": 0.88,
+      "intensity": 1.6,
+      "occlusion": true,
+      "maxLights": 48,
+      "maxAtmosphere": 8,
+      "quality": "high",
+      "enabled": true,
+      "reducedMotion": true
+    }
+  },
+  "steps": 9271,
+  "loops": 1,
+  "diagnostics": {
+    "loads": 7,
+    "transitions": 37,
+    "cancelled": 0,
+    "lastLoadMs": 42.80000000447035,
+    "lastTransitionMs": 0.6000000014901161,
+    "active": "rua9",
+    "cached": [
+      "mercado",
+      "rua9"
+    ],
+    "pending": 0,
+    "images": 95,
+    "busy": false,
+    "cityPowered": true,
+    "states": {
+      "rua9": {
+        "entities": {
+          "archive": {
+            "collected": false
+          },
+          "cell": {
+            "collected": false
+          },
+          "enemy_0": {
+            "dead": true
+          },
+          "enemy_1": {
+            "dead": false
+          },
+          "enemy_2": {
+            "dead": false
+          },
+          "enemy_3": {
+            "dead": false
+          },
+          "enemy_4": {
+            "dead": false
+          },
+          "enemy_5": {
+            "dead": false
+          },
+          "gate": {
+            "open": false
+          },
+          "switch": {
+            "on": false
+          }
+        },
+        "checkpoint": {
+          "x": 336,
+          "y": 400
+        }
+      },
+      "mercado": {
+        "entities": {
+          "porta_externa": {
+            "open": true
+          }
+        },
+        "checkpoint": {
+          "x": 272,
+          "y": 400
+        }
+      }
+    },
+    "npcs": {
+      "activeMap": "rua9",
+      "actors": 5,
+      "plans": 113,
+      "samples": 6735,
+      "lastMs": 0.10000000149011612,
+      "meanMs": 0.07731254640316733,
+      "events": [
+        {
+          "type": "conversation_completed",
+          "mapId": "rua9",
+          "npcId": "npc",
+          "dialogueId": "maia_initial"
+        },
+        {
+          "type": "choice_selected",
+          "mapId": "rua9",
+          "npcId": "elder_rua9_01",
+          "dialogueId": "elder_initial",
+          "nodeId": "question",
+          "choiceId": "services"
+        },
+        {
+          "type": "choice_selected",
+          "mapId": "rua9",
+          "npcId": "elder_rua9_01",
+          "dialogueId": "elder_initial",
+          "nodeId": "followup",
+          "choiceId": "leave"
+        },
+        {
+          "type": "conversation_completed",
+          "mapId": "rua9",
+          "npcId": "elder_rua9_01",
+          "dialogueId": "elder_initial"
+        }
+      ],
+      "loadedImages": 14,
+      "enabled": true
+    }
+  }
+}

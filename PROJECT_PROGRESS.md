@@ -1,5 +1,13 @@
 # BLACKOUT — progresso
 
+## Implementação 013 — Ato I: investigação em Lúmen
+
+Pronta para avaliação manual, sem commit/push e sem iniciar a 014. A campanha retoma `campaign.html` no checkpoint `street` e amplia de forma aditiva `blackout_campaign_012_v1`. Progressão global, áreas, conversas e pistas ficam em módulo e dados próprios; a tela **PISTAS · I** permite rever descobertas. A campanha migra saves 012 antes e depois de Robot, reconhece barreira/arquivo/conclusão e não reproduz cenas do prólogo.
+
+Maia inicia a investigação com conteúdo canônico; conversas 011 continuam opcionais. Robot e o terminal aprovados permanecem intactos. O Registro 19-A apresenta somente a informação já existente e conduz ao acesso atual às Docas; o jogo não cria mapa das Docas nem antecipa seu conteúdo. Combatentes e mecânicas existentes, mapas, Collision, NPCs e diálogos não foram alterados.
+
+Chrome real: percurso integrado **6/6**, regressão 011 **9/9** e regressão 009 **8/8**. Passaram ainda **217 testes JavaScript** e **53 testes Python**. O teste legado da 001 foi apontado para `index-legacy.html`, que guarda a entrada original depois da configuração de Pages. Ver evidências e limites em [IMPLEMENTACAO_013.md](docs/IMPLEMENTACAO_013.md), com o modelo de migração em [013_PROGRESSAO_E_SALVAMENTOS.md](docs/013_PROGRESSAO_E_SALVAMENTOS.md).
+
 ## Implementação 012 — prólogo jogável para avaliação manual
 
 Base: 011 aprovada e versionada em `29ecea6`. Bíblia Narrativa Oficial v1.1 localizada e consultada em `docs/BÍBLIA-NARRATIVA-OFICIAL.txt`. A campanha separada está em `campaign.html`, com save `blackout_campaign_012_v1`; os protótipos e seus salvamentos permanecem independentes.
