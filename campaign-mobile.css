@@ -1,5 +1,5 @@
 /* Keep the 16:9 canvas and touch controls inside short landscape viewports. */
-@media (orientation:landscape) and (hover:none){
+@media (orientation:landscape) and (hover:none), (orientation:landscape) and (pointer:coarse){
  html[data-blackout-world="012"] body{align-items:flex-start;min-height:100dvh;overflow-x:hidden;}
  html[data-blackout-world="012"] #shell{width:min(100vw,calc((100dvh - 54px)*1.666667));padding:4px;}
  html[data-blackout-world="012"] header{padding:2px 4px;min-height:20px;}
