@@ -152,8 +152,9 @@ def chrome(root, server, page, overrides, fail_once=(), delayed=()):
     profile = tempfile.mkdtemp(prefix="browser-", dir=root)
     if page.startswith("tests/tileset-images.html") or page == "tests/tiled.html":
         return run(root, "node", ROOT / "tests/chrome-real.js", CHROME, profile, url, timeout=90)
-    return run(root, CHROME, "--headless", "--no-first-run", "--user-data-dir=" + profile,
-               ("--virtual-time-budget=120000" if page.startswith("tests/tileset-images.html") else "--virtual-time-budget=20000"), "--dump-dom", url, timeout=60)
+    # Wait for boot completion in real time. A virtual-time dump may precede
+    # network/decoder completion and leave Chrome holding its temporary profile.
+    return run(root, "node", ROOT / "tests/chrome-real.js", CHROME, profile, url, "", "boot", timeout=90)
 
 
 def browser_tests(root, profiles):

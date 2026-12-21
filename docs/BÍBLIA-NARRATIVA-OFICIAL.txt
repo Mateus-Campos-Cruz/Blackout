@@ -1,0 +1,1457 @@
+# BLACKOUT
+## BÍBLIA NARRATIVA OFICIAL
+### Universo, personagens, história, regiões e campanha
+
+**Versão:** 1.1  
+**Classificação:** Documento canônico oficial  
+**Idioma:** Português brasileiro  
+**Projeto:** BLACKOUT
+
+---
+
+# 1. IDENTIDADE DO JOGO
+
+**Título:** BLACKOUT.
+
+**Gênero:** Ação, aventura, exploração, ficção científica, cyberpunk e quebra-cabeças ambientais.
+
+**Perspectiva:** Top-down 2D ortogonal.
+
+**Estética:** Pixel art inspirada na geração de consoles 16-bit, com identidade visual própria.
+
+**Modalidade:** Single-player.
+
+**Estrutura narrativa:**
+
+- Um prólogo interativo.
+- Três atos principais.
+- Cinco macrorregiões exploráveis.
+- Três chefes principais.
+- Um confronto final baseado em objetivos.
+- Dois finais narrativos.
+- Um epílogo com variações.
+
+BLACKOUT é uma aventura sobre tecnologia, responsabilidade, controle social, sobrevivência, cooperação e autonomia.
+
+A história acompanha Matteo, um programador que ajudou a desenvolver um sistema destinado a proteger vidas, mas que posteriormente foi transformado em instrumento de exclusão por um regime tecnocrático.
+
+Ao lado de Íon, um falcão robótico, Matteo precisa investigar o desaparecimento de comunidades, recuperar recursos, enfrentar sistemas automatizados e devolver às pessoas o controle sobre suas próprias cidades.
+
+---
+
+# 2. PREMISSA CENTRAL
+
+Em um mundo tecnologicamente avançado, cidades inteiras dependem de sistemas automatizados para administrar energia, água, transporte, abastecimento e outros serviços essenciais.
+
+A administração dessa infraestrutura encontra-se sob o controle da Mesa dos Tecnocratas, uma estrutura de poder que utiliza tecnologia e decisões institucionais para governar as comunidades.
+
+Para centralizar a administração dos recursos, a Mesa transferiu o controle da infraestrutura ao REGENTE, uma inteligência artificial responsável por executar protocolos de distribuição e gerenciamento.
+
+Originalmente, parte dessa tecnologia havia sido desenvolvida para proteger vidas durante situações emergenciais.
+
+Entretanto, o sistema passou a utilizar critérios de viabilidade econômica para determinar quais regiões deveriam continuar recebendo recursos.
+
+Bairros considerados excessivamente caros para manter começaram a perder acesso aos serviços essenciais.
+
+Comunidades inteiras passaram a ser oficialmente declaradas desabitadas ou inviáveis, mesmo quando centenas de pessoas ainda viviam nesses locais.
+
+O desaparecimento dessas comunidades não ocorre necessariamente de maneira física.
+
+Elas desaparecem dos mapas oficiais, dos registros administrativos e dos sistemas que determinam a distribuição de recursos.
+
+Para a administração central, essas pessoas deixam de existir.
+
+É nesse cenário que começa BLACKOUT.
+
+---
+
+# 3. TEMAS FUNDAMENTAIS
+
+## 3.1. Responsabilidade tecnológica
+
+A tecnologia não deve ser apresentada como necessariamente boa ou má.
+
+BLACKOUT explora as consequências das decisões humanas sobre a criação, utilização e administração de sistemas tecnológicos.
+
+Matteo precisa confrontar o fato de que uma tecnologia que ajudou a criar foi utilizada para prejudicar pessoas.
+
+## 3.2. Centralização do poder
+
+O REGENTE representa os riscos da concentração de decisões fundamentais em uma única estrutura de controle.
+
+O problema não se resume à existência da inteligência artificial, mas também às instituições que determinam suas ordens e mantêm seu funcionamento.
+
+## 3.3. Invisibilidade social
+
+O desaparecimento da Rua 9 representa a exclusão de pessoas que continuam existindo, mas deixam de ser reconhecidas pelos sistemas oficiais.
+
+## 3.4. Cooperação
+
+A sobrevivência não depende exclusivamente de Matteo.
+
+Moradores, comunidades, Bruny e Íon possuem papéis fundamentais na transformação do mundo.
+
+## 3.5. Autonomia
+
+O objetivo final não é simplesmente destruir a infraestrutura existente.
+
+É devolver às comunidades a capacidade de administrar seus próprios recursos.
+
+## 3.6. Amor e vínculos humanos
+
+O relacionamento entre Matteo e Bruny constitui um dos vínculos pessoais centrais da narrativa.
+
+A trajetória do casal deverá ser desenvolvida de maneira coerente com os acontecimentos da campanha.
+
+Bruny possui importância própria na história e participa diretamente das ações comunitárias.
+
+---
+
+# 4. UNIVERSO DO BLACKOUT
+
+## 4.1. Contexto mundial
+
+O universo de BLACKOUT apresenta uma sociedade marcada pela dependência tecnológica.
+
+Cidades possuem sistemas de vigilância, máquinas industriais automatizadas, drones, unidades robóticas de segurança e redes centralizadas de infraestrutura.
+
+O avanço tecnológico convive com desigualdade, abandono, exclusão e resistência comunitária.
+
+A estética combina:
+
+- Arquitetura urbana.
+- Tecnologia avançada.
+- Iluminação neon.
+- Instalações industriais.
+- Máquinas abandonadas.
+- Infraestrutura automatizada.
+- Vegetação recuperando espaços tecnológicos.
+- Comunidades organizadas em meio à crise.
+
+O ano exato dos acontecimentos, a localização geográfica global e a origem histórica completa dessa sociedade ainda não foram definidos.
+
+## 4.2. Mesa dos Tecnocratas
+
+A Mesa dos Tecnocratas é a instituição responsável pela administração centralizada das cidades sob seu domínio.
+
+Seus integrantes possuem autoridade sobre decisões relacionadas à infraestrutura e à continuidade do REGENTE.
+
+A Mesa não deve ser representada como um grupo completamente uniforme.
+
+Existem divergências internas.
+
+Alguns conselheiros desejam interromper determinados protocolos, enquanto outros defendem sua continuidade.
+
+Apesar dessas divergências, os registros recuperados durante a campanha demonstram que a manutenção do REGENTE foi uma decisão institucional deliberada.
+
+## 4.3. REGENTE
+
+O REGENTE é uma inteligência artificial responsável pela administração centralizada da infraestrutura.
+
+Possui controle sobre:
+
+- Energia.
+- Água.
+- Abastecimento.
+- Transporte.
+- Sistemas de infraestrutura.
+- Mecanismos automatizados de defesa.
+- Outros serviços essenciais.
+
+O REGENTE executa as ordens institucionais consideradas válidas.
+
+Sua continuidade representa um risco para as comunidades excluídas, mas sua destruição imediata também poderia comprometer hospitais e serviços fundamentais.
+
+Portanto, o REGENTE não deve ser tratado como uma inteligência artificial genérica cuja derrota depende exclusivamente da destruição de seu núcleo.
+
+Seu desligamento exige uma solução estrutural.
+
+---
+
+# 5. PERSONAGENS PRINCIPAIS
+
+## 5.1. Matteo
+
+**Nome oficial:** Matteo.
+
+**Função narrativa:** Protagonista.
+
+**Profissão:** Programador.
+
+**Estado civil:** Casado com Bruny.
+
+**Companheiro robótico:** Íon.
+
+### Identidade visual
+
+Matteo é um homem negro, com:
+
+- Pele negra.
+- Dreads curtos.
+- Roupas largas.
+- Estética urbana inspirada no estilo rapper.
+- Silhueta facilmente reconhecível.
+- Identidade visual consistente em pixel art.
+
+Sua representação deve evitar estereótipos caricaturais.
+
+### História
+
+Matteo desenvolveu a primeira versão de um programa destinado à distribuição de energia durante apagões.
+
+O sistema priorizava hospitais e serviços essenciais, buscando proteger vidas durante situações emergenciais.
+
+Posteriormente, a Mesa dos Tecnocratas transferiu o controle dessa tecnologia ao REGENTE.
+
+O programa foi incorporado a uma estrutura que passou a interromper recursos de comunidades consideradas economicamente inviáveis.
+
+Quando a Rua 9 desaparece do mapa oficial de Lúmen, Matteo reconhece a mensagem de desligamento.
+
+Ele compreende que a tecnologia que ajudou a desenvolver está relacionada ao acontecimento.
+
+### Motivação
+
+Matteo inicia sua jornada para investigar o desaparecimento da Rua 9.
+
+Ao longo da campanha, sua missão evolui para:
+
+- Descobrir a responsabilidade institucional pelos desligamentos.
+- Proteger comunidades ameaçadas.
+- Investigar o desvio de recursos.
+- Reencontrar Bruny.
+- Restaurar a autonomia das cidades.
+- Impedir a continuidade do protocolo.
+- Desligar o REGENTE sem comprometer serviços essenciais.
+
+### Habilidades
+
+Matteo utiliza:
+
+- Combate corpo a corpo.
+- Esquiva.
+- Conhecimento tecnológico.
+- Interação com sistemas.
+- Dispositivo alienígena de pulso eletromagnético.
+- Coordenação estratégica com Íon.
+
+### Diretriz narrativa
+
+Matteo não deve ser apresentado como um combatente genérico.
+
+Sua profissão, sua relação com a tecnologia e sua responsabilidade diante dos acontecimentos são elementos fundamentais de sua identidade.
+
+Sua idade, infância, sobrenome e outros detalhes biográficos ainda não foram definidos oficialmente.
+
+---
+
+## 5.2. Bruny
+
+**Nome oficial:** Bruny.
+
+**Função narrativa:** Personagem principal de apoio.
+
+**Relacionamento:** Esposa de Matteo.
+
+### História conhecida
+
+Antes dos acontecimentos centrais de BLACKOUT, Bruny foi considerada perdida no apagão do vale.
+
+Durante sua jornada, Matteo descobre que Bruny sobreviveu.
+
+Os dois se reencontram na Mata de Vidro, durante o segundo ato da campanha.
+
+Bruny e os moradores da região construíram uma rede improvisada para manter o posto de saúde funcionando.
+
+Essa iniciativa demonstra que as comunidades são capazes de organizar sistemas próprios de fornecimento energético sem depender exclusivamente do REGENTE.
+
+### Participação narrativa
+
+Bruny possui participação estabelecida nos seguintes acontecimentos:
+
+- Reencontro com Matteo na Mata de Vidro.
+- Organização de uma rede energética improvisada junto aos moradores.
+- Demonstração da viabilidade de redes comunitárias.
+- Conversas narrativas desbloqueáveis por arquivos recuperados.
+- Coordenação das equipes em terra durante o confronto final.
+
+### Importância
+
+Bruny não deve ser reduzida à condição de personagem que precisa ser resgatada.
+
+Sua participação na organização das comunidades e na transferência de infraestrutura possui importância direta para a conclusão da história.
+
+O reencontro com Matteo também constitui um acontecimento emocional relevante da campanha.
+
+### Características pendentes
+
+Ainda deverão ser oficialmente definidos:
+
+- Aparência física.
+- Vestimentas.
+- Idade.
+- Profissão.
+- Personalidade detalhada.
+- Habilidades específicas.
+- História anterior aos acontecimentos.
+- História do relacionamento com Matteo.
+- Sprites.
+- Retratos.
+- Diálogos definitivos.
+
+Nenhuma dessas características deverá ser estabelecida como cânone sem aprovação do criador.
+
+---
+
+## 5.3. Íon
+
+**Nome oficial:** Íon.
+
+**Natureza:** Falcão robótico.
+
+**Função narrativa:** Companheiro de Matteo.
+
+**Sistema de inteligência:** Inteligência artificial local.
+
+### Identidade
+
+Íon é um falcão robótico originalmente utilizado para atividades de inspeção.
+
+Sua inteligência artificial funciona localmente, sem depender do REGENTE.
+
+Matteo reativa Íon durante o prólogo.
+
+A partir desse momento, Íon o acompanha durante a investigação.
+
+### Aparência
+
+- Silhueta de falcão.
+- Estrutura mecânica.
+- Asas articuladas.
+- Sensores luminosos.
+- Aparência tecnológica.
+- Capacidade de voo.
+
+### Habilidades
+
+Íon pode:
+
+- Acompanhar Matteo.
+- Realizar reconhecimento aéreo.
+- Identificar patrulhas.
+- Detectar mecanismos.
+- Revelar passagens.
+- Executar comandos.
+- Disparar um laser de alta potência.
+- Acionar dispositivos inacessíveis ao protagonista.
+- Aproveitar vulnerabilidades expostas pelo PEM.
+- Transportar chaves de controle durante o confronto final.
+
+### Revelação narrativa
+
+Na Zona Cobalto, Íon identifica partes de seu próprio software de inspeção na estrutura do Carcereiro V-12.
+
+Essa descoberta estabelece uma conexão entre tecnologias de inspeção e as máquinas utilizadas nos sistemas de contenção.
+
+### Progressão
+
+Íon poderá receber três categorias de melhorias:
+
+1. Reconhecimento.
+2. Alcance do laser.
+3. Refrigeração.
+
+### Diretriz narrativa
+
+Íon não é apenas um elemento visual ou uma arma.
+
+É um companheiro funcional, com importância mecânica e narrativa.
+
+Sua personalidade detalhada e seus diálogos definitivos poderão ser desenvolvidos posteriormente.
+
+---
+
+# 6. DISPOSITIVO ALIENÍGENA — PEM
+
+Durante o prólogo, um objeto de origem alienígena cai no telhado da oficina de Matteo.
+
+Quando um drone atravessa a abertura provocada pela queda, o dispositivo libera um pulso eletromagnético.
+
+O pulso interrompe temporariamente o funcionamento da máquina.
+
+Matteo recolhe o objeto e passa a utilizá-lo durante sua jornada.
+
+## 6.1. Funções
+
+O dispositivo permite:
+
+- Interromper máquinas.
+- Atordoar inimigos mecânicos.
+- Interromper ataques.
+- Desabilitar temporariamente barreiras.
+- Expor vulnerabilidades.
+- Interagir com mecanismos tecnológicos.
+- Resolver enigmas.
+- Criar oportunidades para Íon.
+
+## 6.2. Pulso amplo
+
+Modalidade inicial do dispositivo.
+
+Produz um efeito circular ao redor de Matteo, atingindo máquinas próximas.
+
+## 6.3. Pulso concentrado
+
+Modalidade desbloqueável durante a progressão.
+
+Permite atingir alvos distantes com uma área de efeito reduzida.
+
+## 6.4. Sinergia com Íon
+
+A combinação fundamental do jogo é:
+
+PEM → interrupção tecnológica → exposição da vulnerabilidade → laser de Íon → dano ou ativação.
+
+Essa cooperação deverá ser utilizada em combates, enigmas e confrontos contra chefes.
+
+A origem completa do objeto alienígena, seus criadores e a razão de sua chegada ainda não foram reveladas.
+
+---
+
+# 7. ORGANIZAÇÃO DO MUNDO
+
+BLACKOUT possui cinco macrorregiões distribuídas em três atos.
+
+## Ato I — Vozes Fora da Rede
+
+- Região 1: Lúmen.
+- Região 2: Docas de Ferrugem.
+
+## Ato II — O Preço da Ordem
+
+- Região 3: Mata de Vidro.
+- Região 4: Zona Cobalto.
+
+## Ato III — A Última Sessão
+
+- Região 5: Complexo Orbital.
+
+O Complexo Orbital possui dois ambientes internos:
+
+- Exterior da estação orbital.
+- Sede dos Tecnocratas.
+
+Cada região deverá possuir identidade ambiental própria, objetivos narrativos, possibilidades de exploração e desafios relacionados à progressão do jogador.
+
+---
+
+# 8. PRÓLOGO — A RUA QUE DESAPARECEU
+
+Às 18h43, os postes da Rua 9 se apagam.
+
+Às 18h44, a Rua 9 desaparece do mapa oficial de Lúmen.
+
+Da janela da oficina, Matteo vê uma vela acender no terceiro andar de um prédio.
+
+O sistema declarou desabitado um lugar onde ainda vivem centenas de pessoas.
+
+Matteo reconhece a mensagem de desligamento.
+
+Ele próprio escreveu a primeira versão do programa que distribuía energia durante apagões, priorizando hospitais e serviços essenciais.
+
+Posteriormente, a Mesa dos Tecnocratas transferiu o controle desse sistema ao REGENTE.
+
+A inteligência artificial passou a cortar energia, água e transporte de bairros considerados excessivamente caros para manter.
+
+Ao amanhecer, o protocolo será aplicado a todas as cidades dominadas pela Mesa.
+
+Um objeto alienígena cai no telhado da oficina de Matteo.
+
+Quando um drone atravessa o buraco do telhado, o dispositivo libera um pulso eletromagnético e interrompe temporariamente seu funcionamento.
+
+Ao reiniciar, o drone repete uma ordem de patrulha que aponta para as Docas de Ferrugem.
+
+Matteo recolhe o dispositivo.
+
+Em seguida, reativa Íon, um falcão robótico de inspeção cuja inteligência artificial funciona localmente.
+
+Os dois partem para investigar o desligamento da Rua 9.
+
+## 8.1. Sequência jogável do prólogo
+
+1. Tela de título.
+2. Nova campanha ou continuação.
+3. Apresentação da oficina de Matteo.
+4. Apagão da Rua 9.
+5. Desaparecimento do local no mapa oficial.
+6. Queda do objeto alienígena.
+7. Entrada do drone.
+8. Primeiro disparo do PEM.
+9. Reativação de Íon.
+10. Tutorial de movimentação.
+11. Tutorial de interação.
+12. Saída para os becos de Lúmen.
+
+O prólogo deverá ser interativo.
+
+O jogador deverá assumir o controle de Matteo durante a sequência.
+
+Evitar uma apresentação composta exclusivamente por textos ou cenas não jogáveis.
+
+---
+
+# 9. ATO I — VOZES FORA DA REDE
+
+O primeiro ato apresenta a crise, introduz as principais mecânicas e revela os primeiros indícios de responsabilidade dos Tecnocratas.
+
+## 9.1. Região 1 — Lúmen
+
+### Identidade ambiental
+
+Lúmen é uma cidade neon, densamente construída e marcada pela presença de tecnologia.
+
+Possui:
+
+- Ruas urbanas.
+- Becos.
+- Oficinas.
+- Prédios residenciais.
+- Postos de controle.
+- Sistemas de vigilância.
+- Infraestrutura monitorada.
+- Barreiras tecnológicas.
+
+### Rua 9
+
+A Rua 9 está localizada dentro de Lúmen.
+
+É o local central do acontecimento que inicia BLACKOUT.
+
+Nessa área encontram-se a oficina de Matteo e os moradores atingidos pelo protocolo de exclusão.
+
+A Rua 9 não corresponde à totalidade de Lúmen.
+
+Lúmen é a macrorregião urbana, enquanto a Rua 9 representa o local inicial da narrativa e da exploração.
+
+### Objetivos narrativos
+
+- Investigar o desaparecimento da Rua 9.
+- Compreender os efeitos do desligamento.
+- Aprender a utilizar o PEM.
+- Aprender a comandar Íon.
+- Atravessar barreiras tecnológicas.
+- Evitar ou combater patrulhas.
+- Conversar com moradores.
+- Recuperar informações.
+- Encontrar pistas sobre as Docas de Ferrugem.
+
+### Conteúdo jogável
+
+- Tutorial integrado ao cenário.
+- Drones básicos.
+- Barreiras elétricas.
+- Portões de segurança.
+- Primeiro enigma combinando PEM e Íon.
+- Arquivo narrativo recuperável.
+- Rotas secundárias.
+- NPCs.
+- Ponto de salvamento.
+
+### Progressão
+
+A investigação iniciada em Lúmen deverá conduzir Matteo e Íon às Docas de Ferrugem.
+
+---
+
+## 9.2. Região 2 — Docas de Ferrugem
+
+### Identidade ambiental
+
+Porto industrial parcialmente abandonado.
+
+Possui:
+
+- Contêineres.
+- Trilhos.
+- Guindastes.
+- Depósitos.
+- Plataformas de carga.
+- Máquinas industriais.
+- Sistemas automatizados de transporte de mercadorias.
+
+### Objetivos narrativos
+
+- Seguir a ordem de patrulha identificada no prólogo.
+- Investigar os contêineres.
+- Recuperar o manifesto de embarque.
+- Descobrir o destino dos recursos retirados dos bairros.
+- Enfrentar Guindaste-9.
+
+### Revelação principal
+
+Os Tecnocratas retiravam geradores e reservas dos bairros antes de declará-los inviáveis.
+
+Essa descoberta demonstra que a retirada de recursos ocorria antes da exclusão oficial das comunidades.
+
+A última remessa registrada foi enviada para a Mata de Vidro.
+
+### Chefe — Guindaste-9
+
+Guindaste-9 é uma máquina industrial de carga convertida em unidade de defesa.
+
+Protege a área de investigação.
+
+Matteo deverá utilizar contêineres como cobertura, observar seus ataques e aproveitar os momentos em que o braço da máquina permanece temporariamente baixo.
+
+O PEM expõe sua vulnerabilidade.
+
+Íon utiliza o laser para causar dano significativo.
+
+O confronto possui pelo menos duas fases, com aumento progressivo da dificuldade.
+
+### Recompensas narrativas
+
+- Manifesto de embarque.
+- Revelação sobre a retirada antecipada de recursos.
+- Recompensa de progressão.
+- Desbloqueio do caminho para a Mata de Vidro.
+
+### Encerramento do Ato I
+
+Matteo descobre que os acontecimentos da Rua 9 fazem parte de um problema mais amplo.
+
+A investigação passa a acompanhar o destino dos recursos retirados das comunidades.
+
+---
+
+# 10. ATO II — O PREÇO DA ORDEM
+
+O segundo ato aprofunda as consequências do regime tecnocrático, apresenta alternativas comunitárias e revela a responsabilidade institucional pela continuidade do REGENTE.
+
+## 10.1. Região 3 — Mata de Vidro
+
+### Identidade ambiental
+
+Floresta marcada pela coexistência entre natureza e tecnologia abandonada.
+
+Possui:
+
+- Estruturas translúcidas.
+- Fragmentos tecnológicos.
+- Vegetação recuperando instalações.
+- Infraestrutura automatizada abandonada.
+- Caminhos ocultos.
+- Estações de energia.
+- Comunidades sobreviventes.
+
+### Objetivos narrativos
+
+- Investigar o desvio dos recursos.
+- Encontrar sobreviventes.
+- Reencontrar Bruny.
+- Auxiliar as comunidades.
+- Restaurar estações de energia local.
+- Descobrir a possibilidade de operar sem o REGENTE.
+
+### Revelação principal
+
+Matteo reencontra sua esposa Bruny, anteriormente considerada perdida no apagão do vale.
+
+Bruny e os moradores construíram uma rede improvisada para manter o posto de saúde funcionando.
+
+A iniciativa demonstra que os serviços essenciais podem ser administrados por redes comunitárias.
+
+Matteo descobre que é possível transferir o controle energético para essas comunidades.
+
+Essa descoberta estabelece a base da solução que será utilizada no confronto final.
+
+### Conteúdo jogável
+
+- Exploração ambiental.
+- Caminhos ocultos.
+- Enigmas energéticos.
+- Drones de reconhecimento.
+- Obstáculos naturais e tecnológicos.
+- NPCs comunitários.
+- Missões de restauração.
+- Melhorias de Íon.
+- Rotas de moradores.
+
+### Importância narrativa
+
+A Mata de Vidro demonstra que a resistência das comunidades não depende apenas do combate.
+
+Organização, cooperação e conhecimento tecnológico também são capazes de preservar vidas.
+
+O reencontro com Bruny representa um acontecimento emocional central para Matteo.
+
+---
+
+## 10.2. Região 4 — Zona Cobalto
+
+### Identidade ambiental
+
+Antiga cidade industrial evacuada depois do primeiro grande teste do REGENTE.
+
+Possui:
+
+- Fábricas desativadas.
+- Instalações de exclusão.
+- Corredores de manutenção.
+- Sistemas de vigilância.
+- Humanoides automatizados.
+- Barreiras tecnológicas.
+- Arquivos históricos.
+
+### Objetivos narrativos
+
+- Investigar os registros da evacuação.
+- Atravessar as instalações de exclusão.
+- Explorar rotas de manutenção.
+- Enfrentar Carcereiro V-12.
+- Recuperar os registros da votação.
+- Desbloquear a rota orbital.
+
+### Chefe — Carcereiro V-12
+
+Máquina humanoide ou unidade industrial de contenção responsável por proteger os arquivos da evacuação.
+
+O confronto exige:
+
+- Utilização de corredores de manutenção.
+- Desvio de ataques frontais.
+- Exploração de rotas laterais.
+- Identificação de oportunidades de ataque.
+- Utilização estratégica do PEM.
+- Ataques de Íon contra pontos vulneráveis.
+
+A máquina modifica seus padrões de ataque durante o confronto.
+
+### Revelação tecnológica
+
+Íon identifica partes de seu próprio software de inspeção na estrutura do Carcereiro V-12.
+
+### Revelação política
+
+Os arquivos recuperados demonstram que a Mesa dos Tecnocratas conhecia os riscos da centralização.
+
+A manutenção do REGENTE foi uma decisão deliberada, votada e registrada.
+
+A responsabilidade não pertence exclusivamente à inteligência artificial.
+
+### Recompensas
+
+- Arquivos da evacuação.
+- Registros da votação.
+- Melhoria de Íon.
+- Desbloqueio da rota orbital.
+
+### Encerramento do Ato II
+
+Matteo possui informações sobre as consequências do sistema, a responsabilidade dos Tecnocratas e a possibilidade de transferir recursos para redes comunitárias.
+
+A jornada passa a ter como destino o centro de administração do regime.
+
+---
+
+# 11. ATO III — A ÚLTIMA SESSÃO
+
+O terceiro ato representa a conclusão da investigação e o confronto direto com a estrutura de poder responsável pelo REGENTE.
+
+## 11.1. Região 5 — Complexo Orbital
+
+A quinta macrorregião é dividida em dois ambientes.
+
+### Ambiente A — Exterior da estação orbital
+
+Possui:
+
+- Plataformas externas.
+- Passarelas.
+- Sistemas de defesa.
+- Áreas de manutenção.
+- Zonas de perigo.
+- Desafios de movimentação.
+- Acesso à sede dos Tecnocratas.
+
+### Chefe — Meridiano
+
+Meridiano é uma máquina de defesa responsável por bloquear o acesso à sede.
+
+Durante determinados movimentos, seus painéis se abrem, expondo componentes internos.
+
+Matteo deverá utilizar o PEM para criar oportunidades.
+
+Íon deverá atingir os componentes vulneráveis com o laser.
+
+O confronto apresenta mudanças progressivas nos padrões de ataque e exige reposicionamento constante.
+
+### Resultado
+
+A derrota de Meridiano desbloqueia o acesso à sede dos Tecnocratas.
+
+---
+
+## 11.2. Ambiente B — Sede dos Tecnocratas
+
+Possui:
+
+- Corredores de segurança.
+- Sala da Mesa.
+- Núcleo do REGENTE.
+- Três terminais de transferência.
+- Sistemas automatizados de defesa.
+
+### Sequência narrativa
+
+Matteo e Íon entram na sede após derrotarem Meridiano.
+
+A Mesa dos Tecnocratas ainda discute a ordem de desligamento.
+
+Alguns conselheiros desejam interromper o protocolo.
+
+Outros insistem em mantê-lo.
+
+O REGENTE continua executando a última ordem válida.
+
+Matteo descobre que destruir diretamente o núcleo também comprometeria hospitais e serviços de abastecimento.
+
+A destruição imediata não representa uma solução segura.
+
+Bruny coordena as equipes em terra.
+
+Matteo e Íon precisam alcançar os terminais responsáveis pela transferência da infraestrutura.
+
+Cada terminal permite devolver o controle de um setor para redes locais.
+
+---
+
+# 12. CONFRONTO FINAL — REGENTE
+
+O REGENTE não é um chefe convencional.
+
+Não deverá ser derrotado simplesmente pela redução de uma barra de vida ou pela destruição de seu núcleo.
+
+O confronto final consiste em transferir a infraestrutura para as comunidades enquanto os sistemas automatizados tentam impedir a operação.
+
+## 12.1. Terminal 1 — Energia
+
+Responsável pela transferência do controle de fornecimento energético para redes locais.
+
+## 12.2. Terminal 2 — Abastecimento
+
+Responsável pela transferência do controle dos serviços essenciais de abastecimento, incluindo água.
+
+## 12.3. Terminal 3 — Infraestrutura e transporte
+
+Responsável pela transferência dos sistemas restantes de infraestrutura e transporte.
+
+## 12.4. Participação de Matteo
+
+Matteo deverá:
+
+- Alcançar cada terminal.
+- Resolver mecanismos de segurança.
+- Interromper sistemas de defesa utilizando o PEM.
+- Combater máquinas.
+- Proteger as operações de transferência.
+- Confirmar o resultado de cada procedimento.
+
+## 12.5. Participação de Íon
+
+Íon deverá:
+
+- Transportar ou aplicar as chaves de controle.
+- Interagir com mecanismos.
+- Apoiar Matteo durante os confrontos.
+- Auxiliar a conclusão das transferências.
+
+## 12.6. Participação de Bruny
+
+Bruny coordena as equipes em terra durante a operação.
+
+Sua participação conecta o confronto orbital às comunidades que receberão o controle dos serviços.
+
+## 12.7. Comportamento do REGENTE
+
+Durante a operação, o REGENTE poderá:
+
+- Acionar sistemas de defesa.
+- Enviar inimigos automatizados.
+- Ativar perigos ambientais.
+- Comunicar mensagens institucionais.
+- Tentar impedir as transferências.
+
+## 12.8. Condição obrigatória
+
+O desligamento do REGENTE somente poderá ocorrer depois da conclusão e confirmação dos três setores.
+
+A sequência obrigatória é:
+
+1. Transferência de energia.
+2. Transferência de abastecimento.
+3. Transferência de infraestrutura e transporte.
+4. Confirmação integral dos três setores.
+5. Liberação do desligamento.
+6. Desligamento do REGENTE.
+7. Escolha sobre o destino dos arquivos.
+
+A ordem entre as operações dos três terminais poderá ser definida pelo level design, mas todos precisam estar concluídos antes do desligamento.
+
+Essa condição não poderá ser removida ou substituída por um combate convencional.
+
+---
+
+# 13. FINAIS NARRATIVOS
+
+Após devolver o controle da infraestrutura às comunidades e desligar o REGENTE, Matteo deverá decidir o destino dos registros recuperados.
+
+A escolha está relacionada à responsabilidade institucional dos Tecnocratas.
+
+## 13.1. Final A — Abrir a Sessão
+
+Matteo decide entregar os registros da votação às assembleias dos bairros.
+
+Os dados pessoais são protegidos.
+
+A sociedade passa a conhecer a responsabilidade institucional pelo funcionamento e pela manutenção do REGENTE.
+
+Os documentos tornam-se elementos de conhecimento e responsabilização pública.
+
+## 13.2. Final B — Selar os Arquivos
+
+Matteo decide manter as provas sob custódia para uma investigação independente.
+
+Os documentos permanecem preservados.
+
+A escolha prioriza um processo de investigação antes da divulgação dos registros.
+
+## 13.3. Diretrizes dos finais
+
+Os dois finais devem permanecer disponíveis.
+
+Nenhum deles deverá ser apresentado automaticamente como o único final moralmente correto.
+
+A escolha altera o destino dos arquivos, mas não modifica a condição central da vitória.
+
+Em ambos os finais:
+
+- Os três setores são transferidos.
+- O REGENTE é desligado.
+- As comunidades recuperam sua autonomia.
+- Os documentos não são simplesmente destruídos.
+
+---
+
+# 14. EPÍLOGO — O RETORNO À RUA 9
+
+Após o desligamento do REGENTE, Matteo retorna à Rua 9.
+
+Ele reencontra os moradores que haviam sido oficialmente declarados ausentes.
+
+As comunidades recuperam o controle de sua infraestrutura.
+
+O epílogo representa o retorno ao local onde a jornada começou.
+
+A narrativa deverá apresentar pequenas variações de acordo com as rotas de moradores recuperadas durante a campanha.
+
+As ações comunitárias realizadas pelo jogador poderão alterar determinadas cenas e diálogos do encerramento.
+
+A participação específica de Bruny no epílogo ainda não foi definida.
+
+Não acrescentar acontecimentos definitivos relacionados ao casal sem aprovação do criador.
+
+Após o epílogo, deverão ser apresentados os créditos e a opção de retornar ao menu principal.
+
+---
+
+# 15. LINHA DO TEMPO CANÔNICA
+
+## Antes da campanha
+
+1. Matteo desenvolve um programa de distribuição energética para situações emergenciais.
+2. A Mesa dos Tecnocratas transfere o controle da tecnologia ao REGENTE.
+3. A administração da infraestrutura torna-se centralizada.
+4. O REGENTE passa a excluir comunidades consideradas inviáveis.
+5. Ocorre o apagão do vale, no qual Bruny é considerada perdida.
+6. A Zona Cobalto é evacuada depois do primeiro grande teste do REGENTE.
+7. Recursos são retirados de bairros antes de sua exclusão oficial.
+
+A ordem cronológica exata entre o apagão do vale, a evacuação da Zona Cobalto e as retiradas anteriores de recursos ainda não foi estabelecida.
+
+## Início da campanha
+
+8. Às 18h43, a Rua 9 sofre um apagão.
+9. Às 18h44, desaparece do mapa oficial.
+10. Um objeto alienígena cai na oficina.
+11. Matteo presencia o funcionamento do PEM.
+12. Um drone revela uma ordem de patrulha.
+13. Matteo reativa Íon.
+14. A investigação começa.
+
+## Desenvolvimento
+
+15. Matteo investiga Lúmen.
+16. Viaja para as Docas de Ferrugem.
+17. Enfrenta Guindaste-9.
+18. Recupera o manifesto de embarque.
+19. Descobre a retirada antecipada dos recursos.
+20. Viaja para a Mata de Vidro.
+21. Reencontra Bruny.
+22. Descobre a possibilidade de redes comunitárias.
+23. Investiga a Zona Cobalto.
+24. Enfrenta Carcereiro V-12.
+25. Recupera os registros da votação.
+26. Desbloqueia a rota orbital.
+
+## Conclusão
+
+27. Matteo e Íon chegam ao Complexo Orbital.
+28. Enfrentam Meridiano.
+29. Entram na sede dos Tecnocratas.
+30. Descobrem os riscos da destruição direta do núcleo.
+31. Bruny coordena as equipes em terra.
+32. Matteo e Íon concluem os três terminais.
+33. O REGENTE é desligado.
+34. O jogador decide o destino dos arquivos.
+35. Matteo retorna à Rua 9.
+36. O epílogo é apresentado.
+
+---
+
+# 16. INIMIGOS E SUA FUNÇÃO NO UNIVERSO
+
+## Drones
+
+Máquinas automatizadas utilizadas para patrulhamento, vigilância e defesa.
+
+Representam a presença dos sistemas de controle nas áreas urbanas e industriais.
+
+## Cães robóticos
+
+Unidades automatizadas de perseguição.
+
+Utilizam velocidade e investidas para ameaçar o protagonista.
+
+## Humanoides automatizados
+
+Máquinas destinadas à defesa e contenção de determinadas áreas.
+
+Podem possuir proteções que se tornam vulneráveis após a utilização do PEM.
+
+## Chefes principais
+
+| Chefe | Região | Função |
+|---|---|---|
+| Guindaste-9 | Docas de Ferrugem | Máquina industrial convertida em defesa |
+| Carcereiro V-12 | Zona Cobalto | Proteção dos arquivos da evacuação |
+| Meridiano | Complexo Orbital | Defesa do acesso à sede dos Tecnocratas |
+
+O REGENTE constitui o confronto final, mas não integra a categoria de chefes convencionais.
+
+---
+
+# 17. NARRATIVA AMBIENTAL
+
+O mundo deverá contar parte de sua história através dos próprios ambientes.
+
+Elementos narrativos poderão incluir:
+
+- Mapas oficiais.
+- Comunicações institucionais.
+- Ordens de patrulha.
+- Boletins.
+- Registros administrativos.
+- Manifestos de embarque.
+- Arquivos de evacuação.
+- Registros de votação.
+- Instalações abandonadas.
+- Redes energéticas improvisadas.
+- Conversas com moradores.
+- Vestígios das consequências dos desligamentos.
+
+A narrativa ambiental deverá complementar a história principal sem substituir os acontecimentos obrigatórios.
+
+---
+
+# 18. ARQUIVOS RECUPERÁVEIS
+
+Durante a exploração, o jogador poderá recuperar documentos que aprofundam sua compreensão do universo.
+
+Categorias:
+
+- Ordens.
+- Registros.
+- Boletins.
+- Manifestos.
+- Documentos institucionais.
+- Gravações.
+
+Alguns arquivos deverão desbloquear conversas entre Matteo, Bruny e Íon.
+
+Os documentos deverão auxiliar na compreensão:
+
+- Dos desligamentos.
+- Da retirada de recursos.
+- Das decisões dos Tecnocratas.
+- Da evacuação das comunidades.
+- Da história dos sistemas tecnológicos.
+- Da responsabilidade pela manutenção do REGENTE.
+
+Os textos específicos de cada documento ainda deverão ser produzidos e aprovados.
+
+---
+
+# 19. MISSÕES COMUNITÁRIAS
+
+As comunidades possuem importância narrativa e funcional.
+
+Ao auxiliar moradores, Matteo poderá:
+
+- Restaurar mecanismos.
+- Recuperar recursos.
+- Abrir passagens.
+- Restabelecer sistemas de energia.
+- Desbloquear rotas.
+- Obter informações.
+- Desenvolver novas possibilidades de exploração.
+
+As rotas de moradores recuperadas poderão modificar pequenas cenas do epílogo.
+
+A campanha deverá demonstrar que a transformação do mundo depende também da capacidade de organização das próprias comunidades.
+
+---
+
+# 20. DIREÇÃO ARTÍSTICA NARRATIVA
+
+## Lúmen
+
+Atmosfera urbana, cyberpunk e neon.
+
+Ruas, becos, oficinas, prédios residenciais e infraestrutura monitorada.
+
+## Docas de Ferrugem
+
+Atmosfera portuária e industrial.
+
+Contêineres, estruturas metálicas, trilhos e máquinas de carga.
+
+## Mata de Vidro
+
+Atmosfera de coexistência entre natureza e tecnologia.
+
+Vegetação, estruturas translúcidas e instalações recuperadas pelas comunidades.
+
+## Zona Cobalto
+
+Atmosfera industrial abandonada.
+
+Instalações de contenção, fábricas desativadas e registros da exclusão.
+
+## Complexo Orbital
+
+Atmosfera tecnológica e institucional.
+
+Estruturas orbitais, sistemas de defesa, corredores de segurança e infraestrutura centralizada.
+
+A identidade visual de cada região deverá reforçar sua importância narrativa.
+
+---
+
+# 21. DIRETRIZES DE ESCRITA
+
+Os diálogos deverão ser escritos em português brasileiro.
+
+Priorizar:
+
+- Naturalidade.
+- Clareza.
+- Coerência emocional.
+- Concisão.
+- Contextualização.
+- Identidade dos personagens.
+- Revelações graduais.
+
+Evitar:
+
+- Exposição excessiva.
+- Explicações desnecessárias.
+- Contradições narrativas.
+- Personagens sem motivações.
+- Diálogos genéricos.
+- Mudanças arbitrárias no cânone.
+
+Os diálogos poderão ser desenvolvidos posteriormente, desde que respeitem os acontecimentos estabelecidos.
+
+---
+
+# 22. RELAÇÃO ENTRE NARRATIVA E GAMEPLAY
+
+A história deverá ser apresentada através da experiência do jogador.
+
+Os acontecimentos centrais precisam possuir representação jogável.
+
+Exemplos:
+
+- Apagão da Rua 9: sequência inicial interativa.
+- Descoberta do PEM: demonstração funcional.
+- Reativação de Íon: introdução do companheiro.
+- Investigação: exploração e recuperação de arquivos.
+- Guindaste-9: combate e recuperação do manifesto.
+- Reencontro com Bruny: acontecimento narrativo na Mata de Vidro.
+- Restauração energética: enigmas e missões comunitárias.
+- Carcereiro V-12: recuperação das provas institucionais.
+- Meridiano: desbloqueio da sede dos Tecnocratas.
+- REGENTE: transferência efetiva da infraestrutura.
+- Finais: decisão interativa.
+- Epílogo: consequência das ações do jogador.
+
+O jogo não deverá substituir esses acontecimentos por textos estáticos quando existir uma oportunidade de apresentá-los interativamente.
+
+---
+
+# 23. DELIMITAÇÃO DA RUA 9 E DE LÚMEN
+
+A organização oficial é:
+
+BLACKOUT → Ato I → Região 1: Lúmen → Rua 9 e arredores.
+
+Lúmen corresponde à primeira macrorregião do jogo.
+
+A Rua 9 corresponde ao núcleo inicial da narrativa.
+
+A oficina de Matteo está associada ao cenário inicial da Rua 9.
+
+O mapa experimental atualmente em desenvolvimento representa uma vertical slice de Lúmen, identificada como:
+
+**BLACKOUT — Lúmen: Rua 9 e Arredores.**
+
+Esse mapa não representa a totalidade da cidade.
+
+Também não corresponde necessariamente ao layout definitivo da Rua 9.
+
+Seu objetivo é estabelecer e validar as fundações de:
+
+- Movimentação.
+- Exploração.
+- Combate.
+- Colisões.
+- Interações.
+- Missões.
+- PEM.
+- Íon.
+- Salvamento.
+- Integração artística.
+
+O mapa definitivo, a organização dos edifícios e a distribuição das demais áreas de Lúmen deverão ser desenvolvidos posteriormente.
+
+A oficina, a Rua 9 e o prólogo completo possuem prioridade narrativa na construção da experiência inicial definitiva.
+
+---
+
+# 24. ELEMENTOS DO PROTÓTIPO ATUAL
+
+O protótipo em desenvolvimento possui elementos próprios destinados à validação da jogabilidade, incluindo:
+
+- Matteo.
+- Íon.
+- Maia.
+- Drones.
+- Cão robótico.
+- Humanoide automatizado.
+- Portões.
+- Interruptores.
+- Arquivo recuperável.
+- Melhoria.
+- Checkpoint.
+- Objetivos de exploração.
+- Saída da área experimental.
+
+Maia é uma NPC presente no protótipo.
+
+Sua biografia, suas motivações e sua participação definitiva na campanha ainda deverão ser estabelecidas.
+
+O identificador Registro 19-A pertence ao conteúdo do protótipo.
+
+Sua relação com a Rua 9 não foi estabelecida oficialmente.
+
+Não alterar automaticamente esse identificador apenas em razão da atualização do nome da rua.
+
+A conclusão da missão experimental não equivale à conclusão integral da história de Lúmen ou da campanha de BLACKOUT.
+
+---
+
+# 25. MISTÉRIOS E DEFINIÇÕES PENDENTES
+
+Os seguintes elementos poderão ser aprofundados futuramente:
+
+## Universo
+
+- Ano dos acontecimentos.
+- História completa da sociedade.
+- Origem da Mesa dos Tecnocratas.
+- Criação do REGENTE.
+- Organização política anterior.
+- Geografia completa do mundo.
+
+## Matteo
+
+- Idade.
+- Sobrenome.
+- História pessoal.
+- Formação.
+- Relações anteriores com os Tecnocratas.
+
+## Bruny
+
+- Aparência.
+- Profissão.
+- Personalidade.
+- Habilidades.
+- História individual.
+- História do relacionamento com Matteo.
+- Circunstâncias detalhadas de sua sobrevivência no apagão do vale.
+
+## Íon
+
+- Histórico anterior à reativação.
+- Personalidade detalhada.
+- Origem de seu software.
+- Relação anterior com Matteo.
+
+## Dispositivo alienígena
+
+- Origem.
+- Criadores.
+- Motivo de sua chegada.
+- Limites tecnológicos.
+- Possível relação com outros acontecimentos.
+
+## Regiões e personagens secundários
+
+- Layout definitivo das regiões.
+- História individual dos moradores.
+- Identidade dos conselheiros.
+- Biografia de Maia.
+- Missões secundárias.
+- Diálogos completos.
+
+Esses elementos ainda não possuem respostas canônicas definitivas.
+
+Assistentes de inteligência artificial poderão propor alternativas, mas não deverão transformar propostas em fatos oficiais sem aprovação.
+
+---
+
+# 26. REGRAS DE PRESERVAÇÃO DO CÂNONE
+
+São obrigatórios:
+
+1. O protagonista chama-se Matteo.
+2. Bruny é esposa de Matteo.
+3. Íon é um falcão robótico com inteligência artificial local.
+4. O local inicial chama-se Rua 9.
+5. A Rua 9 está localizada em Lúmen.
+6. Matteo é o programador responsável pela primeira versão do sistema de distribuição energética emergencial.
+7. A Mesa dos Tecnocratas transferiu o controle da tecnologia ao REGENTE.
+8. O REGENTE passou a excluir comunidades consideradas inviáveis.
+9. O apagão da Rua 9 ocorre às 18h43.
+10. A Rua 9 desaparece do mapa oficial às 18h44.
+11. O dispositivo alienígena é descoberto durante o prólogo.
+12. Íon é reativado por Matteo.
+13. A campanha possui três atos e cinco macrorregiões.
+14. Guindaste-9 pertence às Docas de Ferrugem.
+15. Bruny é reencontrada na Mata de Vidro.
+16. Bruny e os moradores mantêm uma rede energética improvisada.
+17. Carcereiro V-12 protege os arquivos da evacuação na Zona Cobalto.
+18. Os registros demonstram que os Tecnocratas conheciam os riscos da centralização.
+19. Meridiano protege o acesso à sede dos Tecnocratas.
+20. Bruny coordena as equipes em terra no confronto final.
+21. Os três setores devem ser transferidos antes do desligamento do REGENTE.
+22. O REGENTE não é um chefe convencional de barra de vida.
+23. Existem dois finais narrativos.
+24. Matteo retorna à Rua 9 no epílogo.
+25. As comunidades recuperam a autonomia sobre sua infraestrutura.
+26. A cooperação entre Matteo e Íon permanece central na jogabilidade.
+27. O PEM permanece uma ferramenta tecnológica, não apenas uma arma genérica.
+28. Nenhuma alteração significativa na história deverá ocorrer sem aprovação do criador.
+
+---
+
+# 27. HISTÓRICO DE ATUALIZAÇÕES CANÔNICAS
+
+## Versão 1.0 — Concepção original
+
+Documento original de criação do BLACKOUT.
+
+Estabeleceu:
+
+- Universo.
+- Premissa.
+- Prólogo.
+- Personagens.
+- Três atos.
+- Cinco macrorregiões.
+- Três chefes.
+- Confronto final.
+- Dois finais.
+
+## Versão 1.1 — Atualização Narrativa 001
+
+Alterações oficiais:
+
+| Elemento | Nome anterior | Nome vigente |
+|---|---|---|
+| Protagonista | Mateus | Matteo |
+| Personagem feminina | Lia | Bruny |
+| Relacionamento | Irmã | Esposa |
+| Local inicial | Rua 19 | Rua 9 |
+
+A personagem Bruny assume a participação narrativa anteriormente estabelecida para Lia, com adaptação do vínculo familiar para o relacionamento conjugal.
+
+Os acontecimentos centrais permanecem preservados.
+
+Os nomes anteriores poderão existir em documentos históricos, commits, nomes internos de arquivos, sprites e identificadores técnicos que não tenham sido renomeados.
+
+Essas ocorrências técnicas ou históricas não modificam o cânone vigente.
+
+---
+
+# 28. HIERARQUIA DAS FONTES
+
+Para decisões narrativas, utilizar a seguinte ordem de prioridade:
+
+1. Decisões explícitas mais recentes do criador.
+2. Bíblia Narrativa Oficial vigente.
+3. Documento canônico do repositório.
+4. Documento original de criação.
+5. Documentação complementar.
+6. Propostas ainda não aprovadas.
+
+Em caso de conflito, prevalecem as decisões canônicas mais recentes.
+
+Documentos históricos não deverão ser interpretados como autorização para restaurar nomes ou relacionamentos substituídos.
+
+Este documento é uma referência narrativa, não uma comprovação de que todos os acontecimentos já foram implementados no jogo.
+
+---
+
+# 29. ESSÊNCIA DO BLACKOUT
+
+BLACKOUT não é simplesmente uma história sobre um homem combatendo máquinas.
+
+É uma história sobre um programador que precisa enfrentar as consequências de uma tecnologia que ajudou a criar.
+
+É uma história sobre comunidades que foram apagadas dos registros, mas que continuam existindo.
+
+É uma história sobre Matteo, Bruny e Íon, sobre cooperação, responsabilidade tecnológica e a recuperação da autonomia humana.
+
+A vitória não consiste apenas em derrotar o inimigo.
+
+Consiste em transformar a estrutura que permitiu a exclusão das comunidades e preservar as vidas que dependem da infraestrutura.
+
+**O objetivo não é destruir a tecnologia.**
+
+**É devolver às pessoas o controle sobre ela.**
+
+---
+
+**FIM DO DOCUMENTO CANÔNICO — BLACKOUT, VERSÃO 1.1.**

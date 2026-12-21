@@ -1,0 +1,194 @@
+{
+  "bible": {
+    "path": "docs/BÍBLIA-NARRATIVA-OFICIAL.txt",
+    "version": "1.1",
+    "sha256": "7eea0277421438c323063f109626cf0ead16e55817e77b998da10dbdd1fec9ad"
+  },
+  "resources": [
+    {
+      "role": "telhado_intacto",
+      "path": "assets/world/definitive/tilesets/LUM-T14-X-00_telhado_intacto.png",
+      "nativeSize": [
+        64,
+        64
+      ],
+      "sha256": "c94bbb328720a8e42f5f740a7df7ead3072607076aa071c204d3b5a1828ec3e9"
+    },
+    {
+      "role": "telhado_danificado",
+      "path": "assets/world/definitive/tilesets/LUM-T14-X-01_telhado_danificado.png",
+      "nativeSize": [
+        64,
+        64
+      ],
+      "sha256": "fe2bc0fe77cf750301b4e4b70f485be080edb1dc57096e9fca34f85d537ccf85"
+    },
+    {
+      "role": "abertura",
+      "path": "assets/world/definitive/tilesets/LUM-T14-X-02_abertura_impacto.png",
+      "nativeSize": [
+        64,
+        64
+      ],
+      "sha256": "2c4469e4f28f5f7b4994b008cbc9875c7ab002ca63787b99b3b4853148444482"
+    },
+    {
+      "role": "detritos",
+      "path": "assets/world/definitive/tilesets/LUM-T14-X-03_detritos_impacto.png",
+      "nativeSize": [
+        64,
+        64
+      ],
+      "sha256": "79b6af5018e429f6e47c64dcba0e8ea98543d465e8ec7fda5a63df33d6793652"
+    },
+    {
+      "role": "vela_fonte_t13",
+      "path": "assets/world/campaign/candle.png",
+      "nativeSize": [
+        32,
+        32
+      ],
+      "sha256": "aa9a9f4a174b71038c8328a2cbb0eef2a5e9077e474a20a1ea1f6c5404740a2e"
+    },
+    {
+      "role": "ion_inativo_estatico",
+      "path": "assets/sprites/ion_hover_0.png",
+      "nativeSize": [
+        72,
+        58
+      ],
+      "sha256": "0306aa6d37407db7746e10fb38d17850b7336e85f1c819c08a2c53b682ef24c5"
+    },
+    {
+      "role": "drone",
+      "path": "assets/sprites/drone_0.png",
+      "nativeSize": [
+        80,
+        90
+      ],
+      "sha256": "8b7d6505648c626f9e86a65a5742985892bfe3edcf3c23f67abd29c9f4d1d768"
+    },
+    {
+      "role": "c01_runtime",
+      "path": "assets/world/campaign/pro-c01/atlas/lumen_alien_device_activation_pro_c01.png",
+      "nativeSize": [
+        256,
+        32
+      ],
+      "sha256": "26b74264e8e1735222256876056a84eeb3dabf82c1924cd025e1c0563e01d0da"
+    },
+    {
+      "role": "c01_runtime",
+      "path": "assets/world/campaign/pro-c01/atlas/lumen_alien_device_pro_c01.png",
+      "nativeSize": [
+        96,
+        64
+      ],
+      "sha256": "3e7e4696ce72d2ca057304d58d4f4d0ea8d9985544d5fc8ffbc0018bda31adc0"
+    },
+    {
+      "role": "c01_runtime",
+      "path": "assets/world/campaign/pro-c01/emissive/lumen_alien_device_activation_core_pro_c01.png",
+      "nativeSize": [
+        256,
+        32
+      ],
+      "sha256": "8c5b0cf195b69dfc0a516393be2766bce9591d9ff5be9e650501fe1009a067b5"
+    },
+    {
+      "role": "c01_runtime",
+      "path": "assets/world/campaign/pro-c01/emissive/lumen_alien_device_activation_indicators_pro_c01.png",
+      "nativeSize": [
+        256,
+        32
+      ],
+      "sha256": "d37a333e224aea053ac9d53b48fa873d64099246173668ac76b24b9f3526f1f3"
+    },
+    {
+      "role": "c01_runtime",
+      "path": "assets/world/campaign/pro-c01/emissive/lumen_alien_device_states_core_pro_c01.png",
+      "nativeSize": [
+        96,
+        64
+      ],
+      "sha256": "bc2ac88bed188a0ed5529784249e30ed83f56e40b8a4d70edd0c1f7f8b86fab8"
+    },
+    {
+      "role": "c01_runtime",
+      "path": "assets/world/campaign/pro-c01/emissive/lumen_alien_device_states_indicators_pro_c01.png",
+      "nativeSize": [
+        96,
+        64
+      ],
+      "sha256": "7281b9067da925d4f7465dc51c042e821c3766e3630d617ef5ae7deda823001f"
+    },
+    {
+      "role": "c01_runtime",
+      "path": "assets/world/campaign/pro-c01/emissive/pro-c01-facade-00_target_window.png",
+      "nativeSize": [
+        128,
+        256
+      ],
+      "sha256": "3bb23af9f7522ba722425b6eb2ef443a25821cdbcf29ca31b8b102509b62e7ff"
+    },
+    {
+      "role": "c01_runtime",
+      "path": "assets/world/campaign/pro-c01/emissive/pro-c01-facade-00_windows.png",
+      "nativeSize": [
+        128,
+        256
+      ],
+      "sha256": "39dab6ac3af820f57f49a5b22f375f2b64a59aa3104c0789db8fbec4fb349367"
+    },
+    {
+      "role": "c01_runtime",
+      "path": "assets/world/campaign/pro-c01/emissive/pro-c01-facade-02_candle_flame.png",
+      "nativeSize": [
+        128,
+        256
+      ],
+      "sha256": "0511e8db8319b9d54748216f706e2ccb45ca3da5de907bdd6ee568bdb383d482"
+    },
+    {
+      "role": "c01_runtime",
+      "path": "assets/world/campaign/pro-c01/sprites/lumen_candle_facade_apagao_pro_c01.png",
+      "nativeSize": [
+        128,
+        256
+      ],
+      "sha256": "47e496cf6c26b1be6d7e05069d6b1f7d8d4fe2461ab8d09dac54e25ad5e64970"
+    },
+    {
+      "role": "c01_runtime",
+      "path": "assets/world/campaign/pro-c01/sprites/lumen_candle_facade_apagao_vela_pro_c01.png",
+      "nativeSize": [
+        128,
+        256
+      ],
+      "sha256": "0c676cd9b2e948d2eb5f33f1443acf1337778b0ad56bf870c975cede24f22bfd"
+    },
+    {
+      "role": "c01_runtime",
+      "path": "assets/world/campaign/pro-c01/sprites/lumen_candle_facade_energizada_pro_c01.png",
+      "nativeSize": [
+        128,
+        256
+      ],
+      "sha256": "52c6877b97690bfab87bb3c4f7ce0e1242cb41fae8453237e85670b051a8716c"
+    }
+  ],
+  "preservedFiles": 2477,
+  "changedProtectedFiles": [],
+  "c01": {
+    "assets": 17,
+    "runtimeImages": 12,
+    "activationMs": 1320,
+    "pemAtMs": 430,
+    "essentialPlaceholders": []
+  },
+  "notes": [
+    "24 native Ion frames preserved; inactive representation is static hover_0 at reduced opacity, not a newly authored frame.",
+    "Alien device uses C01 native state and animation atlases; no T11 placeholder remains in campaign rendering.",
+    "Candle uses independent C01 128x256 elevation with three floors; district_03 and its world anchor remain unchanged."
+  ]
+}

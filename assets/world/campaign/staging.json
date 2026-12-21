@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "scope": "campaign_012_only",
+  "candle": {
+    "map": "rua9",
+    "buildingRef": "district_03",
+    "coordinateSystem": "tiled_rectangle_top_left",
+    "nativeBounds": {"x": 64, "y": 640, "width": 128, "height": 128},
+    "legacyAnchor": {"id": "vela_terceiro_andar", "x": 144, "y": 752, "localX": 80, "localY": 112},
+    "proposedAnchor": {"x": 144, "y": 752, "localX": 80, "localY": 112},
+    "floor": 3,
+    "status": "c01_integrated_pending_manual_review",
+    "reason": "Keep the valid top-left Tiled anchor. Bridge its local point (80,112) to the same right-hand window in the independent C01 cinematic elevation, rather than projecting top-down pixel coordinates directly onto a different image size.",
+    "projection": "independent_c01_cinematic_elevation",
+    "cinematic": {
+      "reference": "district_03 / LUM-BLD-02",
+      "nativeSize": [128,256],
+      "anchor": [64,255],
+      "targetWindow": [72,117,18,28],
+      "flamePoint": [81,134],
+      "states": {"powered":"PRO-C01-FACADE-00","blackout":"PRO-C01-FACADE-01","candle":"PRO-C01-FACADE-02"},
+      "worldPointRelocated": false,
+      "mapReplacement": false
+    },
+    "anchorRelocated": false,
+    "approvedMapModified": false,
+    "approvedOverlayModified": false
+  },
+  "device": {"x": 656, "y": 272, "presentation": "LUM-PRO-C01", "anchor": [16,27], "activationMs":1320,"firstPemAtMs":430},
+  "roof": {"x": 656, "y": 176, "anchor": "impacto_telhado"},
+  "ion": {"x": 752, "y": 400, "anchor": "manutencao_ion"}
+}

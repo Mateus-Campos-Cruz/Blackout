@@ -1,5 +1,17 @@
 # BLACKOUT — progresso
 
+## Implementação 012 — prólogo jogável para avaliação manual
+
+Base: 011 aprovada e versionada em `29ecea6`. Bíblia Narrativa Oficial v1.1 localizada e consultada em `docs/BÍBLIA-NARRATIVA-OFICIAL.txt`. A campanha separada está em `campaign.html`, com save `blackout_campaign_012_v1`; os protótipos e seus salvamentos permanecem independentes.
+
+Entregue a sequência interativa da oficina energizada até a saída para a Rua 9: apagão das 18h43, desaparecimento administrativo às 18h44, vela, impacto, drone, primeiro PEM, pista das Docas, coleta, reativação de Íon e comandos graduais. Controlador determinístico, checkpoints, câmera e áudio estão em módulos próprios. A 012 termina no início da investigação; a 013 não foi implementada.
+
+LUM-PRO-C01 integrado: 69 hashes conferidos, 12 PNGs nativos e 17 recursos. Dispositivo, animação de 1320 ms, emissão no frame 03/aos 430 ms, máscaras e fachada cinematográfica de três pavimentos substituem os recursos provisórios. A construção `district_03` e sua âncora física foram preservadas; apenas a correspondência de enquadramento recebeu metadados próprios. Janela visível abaixo do HUD; setas e rótulos de destino retirados conforme orientação posterior do diretor.
+
+Validação: **211 testes JavaScript, 53 Python, Chrome 012 6/6 com 13 checkpoints e entrada normal com RAF real, regressão 011 9/9, 009 8/8, oficial com 91 verificações e casos de boot/imagens, 13 round trips Tiled**. Conferidos 2477 arquivos protegidos sem alterações. Resultados separados, capturas e limites em [IMPLEMENTACAO_012.md](docs/IMPLEMENTACAO_012.md). [Roteiro](docs/ROTEIRO_012.md), [controlador](docs/CONTROLADOR_NARRATIVO.md), [cena da vela](docs/012-CENA_DA_VELA.md) e [seleção técnica](docs/012_VERSION_FILES.txt).
+
+Pronta para avaliação manual; não se presume aprovação artística pelo diretor. Sem commit/push. Alterações pessoais, recursos originais, NPCs, diálogos, droide, Robot, mapas, Collision e saves anteriores preservados.
+
 ## Implementação 011 e refinamento — aprovados e encerrados
 
 O diretor confirmou em 21/12/2026 a aprovação manual da implementação 011 e do refinamento dos diálogos individuais, incluindo a apresentação dos NPCs, animações, movimentação, funcionalidades, identidades e conversas entregues para o protótipo experimental. Autorizou o commit `Conclui implementacao 011 de NPCs e dialogos individuais` e o envio para `origin/main`. A seleção explícita reúne 104 arquivos técnicos, recursos de runtime LUM-T16, documentação, testes e evidências finais; originais artísticos, alterações pessoais e salvamentos ficam preservados. A aprovação não acrescenta biografias ou acontecimentos futuros ao cânone. A implementação 012 não foi iniciada.

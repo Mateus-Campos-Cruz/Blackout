@@ -1,7 +1,7 @@
 'use strict';
 // Run an isolated Chrome page in real time and return its completed test DOM.
 const {spawn}=require('node:child_process'),fs=require('node:fs'),path=require('node:path');
-const [chrome,profile,url,screenshots]=process.argv.slice(2);
+const [chrome,profile,url,screenshots,mode]=process.argv.slice(2);
 const child=spawn(chrome,['--headless','--no-first-run','--remote-debugging-port=0','--user-data-dir='+profile,'about:blank'],{stdio:'ignore'});
 const sleep=ms=>new Promise(r=>setTimeout(r,ms));
 (async()=>{
@@ -15,8 +15,8 @@ const sleep=ms=>new Promise(r=>setTimeout(r,ms));
  if(screenshots)await send('Emulation.setDeviceMetricsOverride',{width:1000,height:850,deviceScaleFactor:1,mobile:false});
  await send('Page.navigate',{url});
  let html='',progress='';for(let i=0;i<900;i++){
-  await sleep(50);const r=await send('Runtime.evaluate',{expression:"({text:document.querySelector('#results')?.textContent || '',html:document.documentElement.outerHTML})",returnByValue:true});
-  const v=r.result.value;if(v)progress=v.text;if(v&&(v.text.includes(' passaram; ')||v.text.includes('FATAL:'))){html=v.html;break}
+  await sleep(50);const r=await send('Runtime.evaluate',{expression:"({text:document.querySelector('#results')?.textContent || '',boot:document.querySelector('#save-state')?.textContent || '',html:document.documentElement.outerHTML})",returnByValue:true});
+  const v=r.result.value;if(v)progress=mode==='boot'?v.boot:v.text;if(v&&(mode==='boot'?['SISTEMA PRONTO','ERRO NO CARREGAMENTO'].includes(v.boot):v.text.includes(' passaram; ')||v.text.includes('FATAL:'))){html=v.html;break}
  }
  if(!html)throw Error('Página não concluiu em 45 segundos. Último resultado: '+progress);
  if(screenshots){const cases=await send('Runtime.evaluate',{expression:'window.blackoutScreenshotCases||[]',returnByValue:true});fs.mkdirSync(screenshots,{recursive:true});for(const name of cases.result.value){if(!/^[a-z0-9-]+$/.test(name))throw Error('Nome de captura inválido');const prepared=await send('Runtime.evaluate',{expression:'window.blackoutPrepareScreenshot('+JSON.stringify(name)+')',awaitPromise:true});if(prepared.exceptionDetails)throw Error(JSON.stringify(prepared.exceptionDetails));const shot=await send('Page.captureScreenshot',{format:'png',clip:{x:0,y:0,width:1000,height:850,scale:1}});fs.writeFileSync(path.join(screenshots,name+'.png'),Buffer.from(shot.data,'base64'));}}

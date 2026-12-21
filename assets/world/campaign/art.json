@@ -1,0 +1,1188 @@
+{
+  "version": 1,
+  "package": "LUM-PRO-C01",
+  "packageVersion": "1.0",
+  "manualApproval": false,
+  "assets": {
+    "PRO-C01-DEVICE-00": {
+      "id": "PRO-C01-DEVICE-00",
+      "image": "assets/world/campaign/pro-c01/atlas/lumen_alien_device_pro_c01.png",
+      "rect": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "anchor": [
+        16,
+        27
+      ],
+      "state": "inativo",
+      "category": "world_prop",
+      "masks": [
+        {
+          "kind": "core",
+          "image": "assets/world/campaign/pro-c01/emissive/lumen_alien_device_states_core_pro_c01.png",
+          "rect": [
+            0,
+            0,
+            32,
+            32
+          ],
+          "color": "#b8a0f2",
+          "pixels": 0
+        },
+        {
+          "kind": "indicators",
+          "image": "assets/world/campaign/pro-c01/emissive/lumen_alien_device_states_indicators_pro_c01.png",
+          "rect": [
+            0,
+            0,
+            32,
+            32
+          ],
+          "color": "#b8a0f2",
+          "pixels": 0
+        }
+      ],
+      "emitters": [
+        {
+          "asset": "PRO-C01-DEVICE-00",
+          "anchor_relative_xy": [
+            16,
+            15
+          ],
+          "color": "#ac88f0",
+          "radius_px": 0,
+          "intensity": 0,
+          "suggestion_only": true,
+          "blend": "additive",
+          "mask_kind": "core",
+          "power_dependency": "estado visual do dispositivo"
+        }
+      ]
+    },
+    "PRO-C01-DEVICE-01": {
+      "id": "PRO-C01-DEVICE-01",
+      "image": "assets/world/campaign/pro-c01/atlas/lumen_alien_device_pro_c01.png",
+      "rect": [
+        32,
+        0,
+        32,
+        32
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "anchor": [
+        16,
+        27
+      ],
+      "state": "recem_impactado",
+      "category": "world_prop",
+      "masks": [
+        {
+          "kind": "core",
+          "image": "assets/world/campaign/pro-c01/emissive/lumen_alien_device_states_core_pro_c01.png",
+          "rect": [
+            32,
+            0,
+            32,
+            32
+          ],
+          "color": "#b8a0f2",
+          "pixels": 11
+        },
+        {
+          "kind": "indicators",
+          "image": "assets/world/campaign/pro-c01/emissive/lumen_alien_device_states_indicators_pro_c01.png",
+          "rect": [
+            32,
+            0,
+            32,
+            32
+          ],
+          "color": "#b8a0f2",
+          "pixels": 1
+        }
+      ],
+      "emitters": [
+        {
+          "asset": "PRO-C01-DEVICE-01",
+          "anchor_relative_xy": [
+            16,
+            15
+          ],
+          "color": "#ac88f0",
+          "radius_px": 12,
+          "intensity": 0.12,
+          "suggestion_only": true,
+          "blend": "additive",
+          "mask_kind": "core",
+          "power_dependency": "estado visual do dispositivo"
+        }
+      ]
+    },
+    "PRO-C01-DEVICE-02": {
+      "id": "PRO-C01-DEVICE-02",
+      "image": "assets/world/campaign/pro-c01/atlas/lumen_alien_device_pro_c01.png",
+      "rect": [
+        64,
+        0,
+        32,
+        32
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "anchor": [
+        16,
+        27
+      ],
+      "state": "carregando",
+      "category": "world_prop",
+      "masks": [
+        {
+          "kind": "core",
+          "image": "assets/world/campaign/pro-c01/emissive/lumen_alien_device_states_core_pro_c01.png",
+          "rect": [
+            64,
+            0,
+            32,
+            32
+          ],
+          "color": "#b8a0f2",
+          "pixels": 24
+        },
+        {
+          "kind": "indicators",
+          "image": "assets/world/campaign/pro-c01/emissive/lumen_alien_device_states_indicators_pro_c01.png",
+          "rect": [
+            64,
+            0,
+            32,
+            32
+          ],
+          "color": "#b8a0f2",
+          "pixels": 4
+        }
+      ],
+      "emitters": [
+        {
+          "asset": "PRO-C01-DEVICE-02",
+          "anchor_relative_xy": [
+            16,
+            15
+          ],
+          "color": "#ac88f0",
+          "radius_px": 21,
+          "intensity": 0.28,
+          "suggestion_only": true,
+          "blend": "additive",
+          "mask_kind": "core",
+          "power_dependency": "estado visual do dispositivo"
+        }
+      ]
+    },
+    "PRO-C01-DEVICE-03": {
+      "id": "PRO-C01-DEVICE-03",
+      "image": "assets/world/campaign/pro-c01/atlas/lumen_alien_device_pro_c01.png",
+      "rect": [
+        0,
+        32,
+        32,
+        32
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "anchor": [
+        16,
+        27
+      ],
+      "state": "emissao_pem",
+      "category": "world_prop",
+      "masks": [
+        {
+          "kind": "core",
+          "image": "assets/world/campaign/pro-c01/emissive/lumen_alien_device_states_core_pro_c01.png",
+          "rect": [
+            0,
+            32,
+            32,
+            32
+          ],
+          "color": "#a4f2ff",
+          "pixels": 41
+        },
+        {
+          "kind": "indicators",
+          "image": "assets/world/campaign/pro-c01/emissive/lumen_alien_device_states_indicators_pro_c01.png",
+          "rect": [
+            0,
+            32,
+            32,
+            32
+          ],
+          "color": "#a4f2ff",
+          "pixels": 9
+        }
+      ],
+      "emitters": [
+        {
+          "asset": "PRO-C01-DEVICE-03",
+          "anchor_relative_xy": [
+            16,
+            15
+          ],
+          "color": "#a4f2ff",
+          "radius_px": 35,
+          "intensity": 0.68,
+          "suggestion_only": true,
+          "blend": "additive",
+          "mask_kind": "core",
+          "power_dependency": "estado visual do dispositivo"
+        }
+      ]
+    },
+    "PRO-C01-DEVICE-04": {
+      "id": "PRO-C01-DEVICE-04",
+      "image": "assets/world/campaign/pro-c01/atlas/lumen_alien_device_pro_c01.png",
+      "rect": [
+        32,
+        32,
+        32,
+        32
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "anchor": [
+        16,
+        27
+      ],
+      "state": "pos_pulso",
+      "category": "world_prop",
+      "masks": [
+        {
+          "kind": "core",
+          "image": "assets/world/campaign/pro-c01/emissive/lumen_alien_device_states_core_pro_c01.png",
+          "rect": [
+            32,
+            32,
+            32,
+            32
+          ],
+          "color": "#b8a0f2",
+          "pixels": 11
+        },
+        {
+          "kind": "indicators",
+          "image": "assets/world/campaign/pro-c01/emissive/lumen_alien_device_states_indicators_pro_c01.png",
+          "rect": [
+            32,
+            32,
+            32,
+            32
+          ],
+          "color": "#b8a0f2",
+          "pixels": 1
+        }
+      ],
+      "emitters": [
+        {
+          "asset": "PRO-C01-DEVICE-04",
+          "anchor_relative_xy": [
+            16,
+            15
+          ],
+          "color": "#ac88f0",
+          "radius_px": 9,
+          "intensity": 0.09,
+          "suggestion_only": true,
+          "blend": "additive",
+          "mask_kind": "core",
+          "power_dependency": "estado visual do dispositivo"
+        }
+      ]
+    },
+    "PRO-C01-DEVICE-05": {
+      "id": "PRO-C01-DEVICE-05",
+      "image": "assets/world/campaign/pro-c01/atlas/lumen_alien_device_pro_c01.png",
+      "rect": [
+        64,
+        32,
+        32,
+        32
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "anchor": [
+        16,
+        27
+      ],
+      "state": "coleta",
+      "category": "world_prop",
+      "masks": [
+        {
+          "kind": "core",
+          "image": "assets/world/campaign/pro-c01/emissive/lumen_alien_device_states_core_pro_c01.png",
+          "rect": [
+            64,
+            32,
+            32,
+            32
+          ],
+          "color": "#b8a0f2",
+          "pixels": 24
+        },
+        {
+          "kind": "indicators",
+          "image": "assets/world/campaign/pro-c01/emissive/lumen_alien_device_states_indicators_pro_c01.png",
+          "rect": [
+            64,
+            32,
+            32,
+            32
+          ],
+          "color": "#b8a0f2",
+          "pixels": 3
+        }
+      ],
+      "emitters": [
+        {
+          "asset": "PRO-C01-DEVICE-05",
+          "anchor_relative_xy": [
+            16,
+            15
+          ],
+          "color": "#ac88f0",
+          "radius_px": 12,
+          "intensity": 0.16,
+          "suggestion_only": true,
+          "blend": "additive",
+          "mask_kind": "core",
+          "power_dependency": "estado visual do dispositivo"
+        }
+      ]
+    },
+    "PRO-C01-ACT-00": {
+      "id": "PRO-C01-ACT-00",
+      "image": "assets/world/campaign/pro-c01/atlas/lumen_alien_device_activation_pro_c01.png",
+      "rect": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "anchor": [
+        16,
+        27
+      ],
+      "state": "activation_00",
+      "category": "world_prop",
+      "masks": [
+        {
+          "kind": "core",
+          "image": "assets/world/campaign/pro-c01/emissive/lumen_alien_device_activation_core_pro_c01.png",
+          "rect": [
+            0,
+            0,
+            32,
+            32
+          ],
+          "color": "#b8a0f2",
+          "pixels": 11
+        },
+        {
+          "kind": "indicators",
+          "image": "assets/world/campaign/pro-c01/emissive/lumen_alien_device_activation_indicators_pro_c01.png",
+          "rect": [
+            0,
+            0,
+            32,
+            32
+          ],
+          "color": "#b8a0f2",
+          "pixels": 1
+        }
+      ],
+      "emitters": [
+        {
+          "asset": "PRO-C01-ACT-00",
+          "anchor_relative_xy": [
+            16,
+            15
+          ],
+          "color": "#ac88f0",
+          "radius_px": 12,
+          "intensity": 0.12,
+          "suggestion_only": true,
+          "blend": "additive",
+          "mask_kind": "core",
+          "power_dependency": "estado visual do dispositivo"
+        }
+      ]
+    },
+    "PRO-C01-ACT-01": {
+      "id": "PRO-C01-ACT-01",
+      "image": "assets/world/campaign/pro-c01/atlas/lumen_alien_device_activation_pro_c01.png",
+      "rect": [
+        32,
+        0,
+        32,
+        32
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "anchor": [
+        16,
+        27
+      ],
+      "state": "activation_01",
+      "category": "world_prop",
+      "masks": [
+        {
+          "kind": "core",
+          "image": "assets/world/campaign/pro-c01/emissive/lumen_alien_device_activation_core_pro_c01.png",
+          "rect": [
+            32,
+            0,
+            32,
+            32
+          ],
+          "color": "#b8a0f2",
+          "pixels": 24
+        },
+        {
+          "kind": "indicators",
+          "image": "assets/world/campaign/pro-c01/emissive/lumen_alien_device_activation_indicators_pro_c01.png",
+          "rect": [
+            32,
+            0,
+            32,
+            32
+          ],
+          "color": "#b8a0f2",
+          "pixels": 4
+        }
+      ],
+      "emitters": [
+        {
+          "asset": "PRO-C01-ACT-01",
+          "anchor_relative_xy": [
+            16,
+            15
+          ],
+          "color": "#ac88f0",
+          "radius_px": 21,
+          "intensity": 0.28,
+          "suggestion_only": true,
+          "blend": "additive",
+          "mask_kind": "core",
+          "power_dependency": "estado visual do dispositivo"
+        }
+      ]
+    },
+    "PRO-C01-ACT-02": {
+      "id": "PRO-C01-ACT-02",
+      "image": "assets/world/campaign/pro-c01/atlas/lumen_alien_device_activation_pro_c01.png",
+      "rect": [
+        64,
+        0,
+        32,
+        32
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "anchor": [
+        16,
+        27
+      ],
+      "state": "activation_02",
+      "category": "world_prop",
+      "masks": [
+        {
+          "kind": "core",
+          "image": "assets/world/campaign/pro-c01/emissive/lumen_alien_device_activation_core_pro_c01.png",
+          "rect": [
+            64,
+            0,
+            32,
+            32
+          ],
+          "color": "#b8a0f2",
+          "pixels": 41
+        },
+        {
+          "kind": "indicators",
+          "image": "assets/world/campaign/pro-c01/emissive/lumen_alien_device_activation_indicators_pro_c01.png",
+          "rect": [
+            64,
+            0,
+            32,
+            32
+          ],
+          "color": "#b8a0f2",
+          "pixels": 7
+        }
+      ],
+      "emitters": [
+        {
+          "asset": "PRO-C01-ACT-02",
+          "anchor_relative_xy": [
+            16,
+            15
+          ],
+          "color": "#ac88f0",
+          "radius_px": 29,
+          "intensity": 0.47,
+          "suggestion_only": true,
+          "blend": "additive",
+          "mask_kind": "core",
+          "power_dependency": "estado visual do dispositivo"
+        }
+      ]
+    },
+    "PRO-C01-ACT-03": {
+      "id": "PRO-C01-ACT-03",
+      "image": "assets/world/campaign/pro-c01/atlas/lumen_alien_device_activation_pro_c01.png",
+      "rect": [
+        96,
+        0,
+        32,
+        32
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "anchor": [
+        16,
+        27
+      ],
+      "state": "activation_03",
+      "category": "world_prop",
+      "masks": [
+        {
+          "kind": "core",
+          "image": "assets/world/campaign/pro-c01/emissive/lumen_alien_device_activation_core_pro_c01.png",
+          "rect": [
+            96,
+            0,
+            32,
+            32
+          ],
+          "color": "#a4f2ff",
+          "pixels": 41
+        },
+        {
+          "kind": "indicators",
+          "image": "assets/world/campaign/pro-c01/emissive/lumen_alien_device_activation_indicators_pro_c01.png",
+          "rect": [
+            96,
+            0,
+            32,
+            32
+          ],
+          "color": "#a4f2ff",
+          "pixels": 9
+        }
+      ],
+      "emitters": [
+        {
+          "asset": "PRO-C01-ACT-03",
+          "anchor_relative_xy": [
+            16,
+            15
+          ],
+          "color": "#a4f2ff",
+          "radius_px": 35,
+          "intensity": 0.68,
+          "suggestion_only": true,
+          "blend": "additive",
+          "mask_kind": "core",
+          "power_dependency": "estado visual do dispositivo"
+        }
+      ]
+    },
+    "PRO-C01-ACT-04": {
+      "id": "PRO-C01-ACT-04",
+      "image": "assets/world/campaign/pro-c01/atlas/lumen_alien_device_activation_pro_c01.png",
+      "rect": [
+        128,
+        0,
+        32,
+        32
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "anchor": [
+        16,
+        27
+      ],
+      "state": "activation_04",
+      "category": "world_prop",
+      "masks": [
+        {
+          "kind": "core",
+          "image": "assets/world/campaign/pro-c01/emissive/lumen_alien_device_activation_core_pro_c01.png",
+          "rect": [
+            128,
+            0,
+            32,
+            32
+          ],
+          "color": "#b8a0f2",
+          "pixels": 27
+        },
+        {
+          "kind": "indicators",
+          "image": "assets/world/campaign/pro-c01/emissive/lumen_alien_device_activation_indicators_pro_c01.png",
+          "rect": [
+            128,
+            0,
+            32,
+            32
+          ],
+          "color": "#b8a0f2",
+          "pixels": 5
+        }
+      ],
+      "emitters": [
+        {
+          "asset": "PRO-C01-ACT-04",
+          "anchor_relative_xy": [
+            16,
+            15
+          ],
+          "color": "#ac88f0",
+          "radius_px": 19,
+          "intensity": 0.25,
+          "suggestion_only": true,
+          "blend": "additive",
+          "mask_kind": "core",
+          "power_dependency": "estado visual do dispositivo"
+        }
+      ]
+    },
+    "PRO-C01-ACT-05": {
+      "id": "PRO-C01-ACT-05",
+      "image": "assets/world/campaign/pro-c01/atlas/lumen_alien_device_activation_pro_c01.png",
+      "rect": [
+        160,
+        0,
+        32,
+        32
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "anchor": [
+        16,
+        27
+      ],
+      "state": "activation_05",
+      "category": "world_prop",
+      "masks": [
+        {
+          "kind": "core",
+          "image": "assets/world/campaign/pro-c01/emissive/lumen_alien_device_activation_core_pro_c01.png",
+          "rect": [
+            160,
+            0,
+            32,
+            32
+          ],
+          "color": "#b8a0f2",
+          "pixels": 24
+        },
+        {
+          "kind": "indicators",
+          "image": "assets/world/campaign/pro-c01/emissive/lumen_alien_device_activation_indicators_pro_c01.png",
+          "rect": [
+            160,
+            0,
+            32,
+            32
+          ],
+          "color": "#b8a0f2",
+          "pixels": 5
+        }
+      ],
+      "emitters": [
+        {
+          "asset": "PRO-C01-ACT-05",
+          "anchor_relative_xy": [
+            16,
+            15
+          ],
+          "color": "#ac88f0",
+          "radius_px": 19,
+          "intensity": 0.25,
+          "suggestion_only": true,
+          "blend": "additive",
+          "mask_kind": "core",
+          "power_dependency": "estado visual do dispositivo"
+        }
+      ]
+    },
+    "PRO-C01-ACT-06": {
+      "id": "PRO-C01-ACT-06",
+      "image": "assets/world/campaign/pro-c01/atlas/lumen_alien_device_activation_pro_c01.png",
+      "rect": [
+        192,
+        0,
+        32,
+        32
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "anchor": [
+        16,
+        27
+      ],
+      "state": "activation_06",
+      "category": "world_prop",
+      "masks": [
+        {
+          "kind": "core",
+          "image": "assets/world/campaign/pro-c01/emissive/lumen_alien_device_activation_core_pro_c01.png",
+          "rect": [
+            192,
+            0,
+            32,
+            32
+          ],
+          "color": "#b8a0f2",
+          "pixels": 11
+        },
+        {
+          "kind": "indicators",
+          "image": "assets/world/campaign/pro-c01/emissive/lumen_alien_device_activation_indicators_pro_c01.png",
+          "rect": [
+            192,
+            0,
+            32,
+            32
+          ],
+          "color": "#b8a0f2",
+          "pixels": 1
+        }
+      ],
+      "emitters": [
+        {
+          "asset": "PRO-C01-ACT-06",
+          "anchor_relative_xy": [
+            16,
+            15
+          ],
+          "color": "#ac88f0",
+          "radius_px": 9,
+          "intensity": 0.09,
+          "suggestion_only": true,
+          "blend": "additive",
+          "mask_kind": "core",
+          "power_dependency": "estado visual do dispositivo"
+        }
+      ]
+    },
+    "PRO-C01-ACT-07": {
+      "id": "PRO-C01-ACT-07",
+      "image": "assets/world/campaign/pro-c01/atlas/lumen_alien_device_activation_pro_c01.png",
+      "rect": [
+        224,
+        0,
+        32,
+        32
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "anchor": [
+        16,
+        27
+      ],
+      "state": "activation_07",
+      "category": "world_prop",
+      "masks": [
+        {
+          "kind": "core",
+          "image": "assets/world/campaign/pro-c01/emissive/lumen_alien_device_activation_core_pro_c01.png",
+          "rect": [
+            224,
+            0,
+            32,
+            32
+          ],
+          "color": "#b8a0f2",
+          "pixels": 24
+        },
+        {
+          "kind": "indicators",
+          "image": "assets/world/campaign/pro-c01/emissive/lumen_alien_device_activation_indicators_pro_c01.png",
+          "rect": [
+            224,
+            0,
+            32,
+            32
+          ],
+          "color": "#b8a0f2",
+          "pixels": 3
+        }
+      ],
+      "emitters": [
+        {
+          "asset": "PRO-C01-ACT-07",
+          "anchor_relative_xy": [
+            16,
+            15
+          ],
+          "color": "#ac88f0",
+          "radius_px": 12,
+          "intensity": 0.16,
+          "suggestion_only": true,
+          "blend": "additive",
+          "mask_kind": "core",
+          "power_dependency": "estado visual do dispositivo"
+        }
+      ]
+    },
+    "PRO-C01-FACADE-00": {
+      "id": "PRO-C01-FACADE-00",
+      "image": "assets/world/campaign/pro-c01/sprites/lumen_candle_facade_energizada_pro_c01.png",
+      "rect": [
+        0,
+        0,
+        128,
+        256
+      ],
+      "size": [
+        128,
+        256
+      ],
+      "anchor": [
+        64,
+        255
+      ],
+      "state": "energizada",
+      "category": "cinematic_only",
+      "window_target_xywh": [
+        72,
+        117,
+        18,
+        28
+      ],
+      "floors": [
+        {
+          "floor": 3,
+          "region_xywh": [
+            0,
+            96,
+            128,
+            64
+          ]
+        },
+        {
+          "floor": 2,
+          "region_xywh": [
+            0,
+            160,
+            128,
+            64
+          ]
+        },
+        {
+          "floor": 1,
+          "region_xywh": [
+            0,
+            224,
+            128,
+            32
+          ]
+        }
+      ],
+      "reference_building": "district_03 / LUM-BLD-02",
+      "map_replacement": false,
+      "masks": [
+        {
+          "kind": "windows",
+          "image": "assets/world/campaign/pro-c01/emissive/pro-c01-facade-00_windows.png",
+          "rect": [
+            0,
+            0,
+            128,
+            256
+          ],
+          "color": "#dcb05e",
+          "pixels": 1016
+        },
+        {
+          "kind": "target_window",
+          "image": "assets/world/campaign/pro-c01/emissive/pro-c01-facade-00_target_window.png",
+          "rect": [
+            0,
+            0,
+            128,
+            256
+          ],
+          "color": "#dcb05e",
+          "pixels": 435
+        }
+      ],
+      "emitters": [
+        {
+          "asset": "PRO-C01-FACADE-00",
+          "anchor_relative_xy": [
+            81,
+            126
+          ],
+          "color": "#dcb05e",
+          "radius_px": 19,
+          "intensity": 0.29,
+          "blend": "additive",
+          "mask_kind": "windows",
+          "suggestion_only": true,
+          "power_dependency": "rede ligada"
+        },
+        {
+          "asset": "PRO-C01-FACADE-00",
+          "anchor_relative_xy": [
+            17,
+            190
+          ],
+          "color": "#dcb05e",
+          "radius_px": 19,
+          "intensity": 0.29,
+          "blend": "additive",
+          "mask_kind": "windows",
+          "suggestion_only": true,
+          "power_dependency": "rede ligada"
+        },
+        {
+          "asset": "PRO-C01-FACADE-00",
+          "anchor_relative_xy": [
+            80,
+            238
+          ],
+          "color": "#dcb05e",
+          "radius_px": 19,
+          "intensity": 0.29,
+          "blend": "additive",
+          "mask_kind": "windows",
+          "suggestion_only": true,
+          "power_dependency": "rede ligada"
+        }
+      ]
+    },
+    "PRO-C01-FACADE-01": {
+      "id": "PRO-C01-FACADE-01",
+      "image": "assets/world/campaign/pro-c01/sprites/lumen_candle_facade_apagao_pro_c01.png",
+      "rect": [
+        0,
+        0,
+        128,
+        256
+      ],
+      "size": [
+        128,
+        256
+      ],
+      "anchor": [
+        64,
+        255
+      ],
+      "state": "apagao",
+      "category": "cinematic_only",
+      "window_target_xywh": [
+        72,
+        117,
+        18,
+        28
+      ],
+      "floors": [
+        {
+          "floor": 3,
+          "region_xywh": [
+            0,
+            96,
+            128,
+            64
+          ]
+        },
+        {
+          "floor": 2,
+          "region_xywh": [
+            0,
+            160,
+            128,
+            64
+          ]
+        },
+        {
+          "floor": 1,
+          "region_xywh": [
+            0,
+            224,
+            128,
+            32
+          ]
+        }
+      ],
+      "reference_building": "district_03 / LUM-BLD-02",
+      "map_replacement": false,
+      "masks": [],
+      "emitters": []
+    },
+    "PRO-C01-FACADE-02": {
+      "id": "PRO-C01-FACADE-02",
+      "image": "assets/world/campaign/pro-c01/sprites/lumen_candle_facade_apagao_vela_pro_c01.png",
+      "rect": [
+        0,
+        0,
+        128,
+        256
+      ],
+      "size": [
+        128,
+        256
+      ],
+      "anchor": [
+        64,
+        255
+      ],
+      "state": "apagao_vela",
+      "category": "cinematic_only",
+      "window_target_xywh": [
+        72,
+        117,
+        18,
+        28
+      ],
+      "floors": [
+        {
+          "floor": 3,
+          "region_xywh": [
+            0,
+            96,
+            128,
+            64
+          ]
+        },
+        {
+          "floor": 2,
+          "region_xywh": [
+            0,
+            160,
+            128,
+            64
+          ]
+        },
+        {
+          "floor": 1,
+          "region_xywh": [
+            0,
+            224,
+            128,
+            32
+          ]
+        }
+      ],
+      "reference_building": "district_03 / LUM-BLD-02",
+      "map_replacement": false,
+      "masks": [
+        {
+          "kind": "candle_flame",
+          "image": "assets/world/campaign/pro-c01/emissive/pro-c01-facade-02_candle_flame.png",
+          "rect": [
+            0,
+            0,
+            128,
+            256
+          ],
+          "color": "#ffd487",
+          "pixels": 24
+        }
+      ],
+      "emitters": [
+        {
+          "asset": "PRO-C01-FACADE-02",
+          "anchor_relative_xy": [
+            81,
+            134
+          ],
+          "color": "#ffd487",
+          "radius_px": 12,
+          "intensity": 0.25,
+          "blend": "additive",
+          "mask_kind": "candle_flame",
+          "suggestion_only": true,
+          "power_dependency": "sem dependência da rede elétrica"
+        }
+      ]
+    }
+  },
+  "activation": {
+    "durationMs": 1320,
+    "pemAtMs": 430,
+    "triggerFrame": 3,
+    "frames": [
+      {
+        "asset": "PRO-C01-ACT-00",
+        "ms": 170
+      },
+      {
+        "asset": "PRO-C01-ACT-01",
+        "ms": 140
+      },
+      {
+        "asset": "PRO-C01-ACT-02",
+        "ms": 120
+      },
+      {
+        "asset": "PRO-C01-ACT-03",
+        "ms": 100
+      },
+      {
+        "asset": "PRO-C01-ACT-04",
+        "ms": 120
+      },
+      {
+        "asset": "PRO-C01-ACT-05",
+        "ms": 150
+      },
+      {
+        "asset": "PRO-C01-ACT-06",
+        "ms": 220
+      },
+      {
+        "asset": "PRO-C01-ACT-07",
+        "ms": 300
+      }
+    ]
+  }
+}

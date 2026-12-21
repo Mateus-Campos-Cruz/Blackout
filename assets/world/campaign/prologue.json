@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "initial": "title",
+  "states": [
+    {"id":"title","objective":"PRÓLOGO — A RUA QUE DESAPARECEU","locked":true,"after":{"seconds":2.5,"to":"explore"}},
+    {"id":"explore","objective":"A oficina ainda está acordada","on":{"moved":"desk"}},
+    {"id":"desk","objective":"Os equipamentos respondem","on":{"inspect_workbench":"blackout"}},
+    {"id":"blackout","objective":"18h43 · A rede da Rua 9 foi interrompida","locked":true,"after":{"seconds":3,"to":"terminal"}},
+    {"id":"terminal","objective":"Alguma coisa deixou de responder","on":{"inspect_terminal":"administrative"}},
+    {"id":"administrative","objective":"18h44 · Consulte o mapa administrativo","modal":true,"on":{"confirm":"window"}},
+    {"id":"window","objective":"O mapa não conta toda a história","on":{"observe_window":"candle"}},
+    {"id":"candle","objective":"Ainda há pessoas ali","locked":true,"after":{"seconds":7,"to":"impact"}},
+    {"id":"impact","objective":"Um impacto no telhado da oficina","locked":true,"after":{"seconds":2.4,"to":"drone"}},
+    {"id":"drone","objective":"Uma máquina atravessa a abertura","locked":true,"after":{"seconds":2.2,"to":"pulse_charge"}},
+    {"id":"pulse_charge","objective":"O dispositivo acumula energia","locked":true,"after":{"seconds":0.43,"to":"pulse"}},
+    {"id":"pulse","objective":"O objeto interrompe a máquina","locked":true,"after":{"seconds":1.77,"to":"patrol"}},
+    {"id":"patrol","objective":"O drone reinicia · transmissão de patrulha","locked":true,"after":{"seconds":2.4,"to":"clue"}},
+    {"id":"clue","objective":"Uma ordem se repete entre os ruídos","on":{"inspect_drone":"device"}},
+    {"id":"device","objective":"Há algo entre os detritos","on":{"take_device":"pem"}},
+    {"id":"pem","objective":"Dispositivo de pulso · K","on":{"use_pem":"station"}},
+    {"id":"station","objective":"Íon aguarda na plataforma","on":{"activate_ion":"reactivation"}},
+    {"id":"reactivation","objective":"Íon · inteligência artificial local reativada","locked":true,"after":{"seconds":2.5,"to":"combat"}},
+    {"id":"combat","objective":"Combate · J / esquiva · SHIFT","on":{"use_attack":"laser"}},
+    {"id":"laser","objective":"Íon: comando de laser · L","on":{"use_laser":"save"}},
+    {"id":"save","objective":"O progresso pode ser guardado · P","on":{"save_checkpoint":"exit"}},
+    {"id":"exit","objective":"A Rua 9 espera","on":{"leave_workshop":"street"}},
+    {"id":"street","objective":"Investigue a ausência da Rua 9 · converse com os moradores"}
+  ],
+  "lines": {
+    "workbench":"MATTEO · Programação e manutenção. Os equipamentos estão respondendo.",
+    "recognition":["MATTEO · Reconheço essa mensagem de desligamento.","Escrevi a primeira versão para distribuir energia durante apagões, priorizando hospitais e serviços essenciais.","A Rua 9 continua aqui. O sistema deixou de reconhecer o lugar."],
+    "candle":"MATTEO · Uma vela. Ainda há gente naquele prédio.",
+    "patrol":"DRONE · Ordem de patrulha: Docas de Ferrugem.",
+    "pickup":"MATTEO · Foi este objeto que interrompeu a máquina.",
+    "ion":"ÍON · Sistema local reativado.",
+    "street":"PRÓLOGO CONCLUÍDO · Matteo e Íon iniciam a investigação da Rua 9."
+  }
+}

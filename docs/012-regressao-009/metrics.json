@@ -1,0 +1,137 @@
+{
+  "loads": 1,
+  "transitions": 34,
+  "cancelled": 0,
+  "lastLoadMs": 218.80000000447035,
+  "lastTransitionMs": 0.5,
+  "active": "residencia_demo",
+  "cached": [
+    "rua9",
+    "residencia_demo"
+  ],
+  "pending": 0,
+  "images": 22,
+  "busy": false,
+  "cityPowered": false,
+  "states": {
+    "rua9": {
+      "entities": {
+        "archive": {
+          "collected": false
+        },
+        "cell": {
+          "collected": false
+        },
+        "enemy_0": {
+          "dead": false
+        },
+        "enemy_1": {
+          "dead": false
+        },
+        "enemy_2": {
+          "dead": false
+        },
+        "enemy_3": {
+          "dead": false
+        },
+        "enemy_4": {
+          "dead": false
+        },
+        "enemy_5": {
+          "dead": false
+        },
+        "gate": {
+          "open": false
+        },
+        "switch": {
+          "on": false
+        }
+      },
+      "checkpoint": {
+        "x": 336,
+        "y": 400
+      }
+    },
+    "residencia_demo": {
+      "entities": {
+        "door_00": {
+          "open": true
+        },
+        "door_01": {
+          "open": true
+        },
+        "door_02": {
+          "open": true
+        },
+        "door_03": {
+          "open": true
+        },
+        "door_04": {
+          "open": true
+        },
+        "door_05": {
+          "open": true
+        },
+        "luz_residencial": {
+          "on": true
+        },
+        "caixa_visitante": {
+          "collected": false
+        }
+      },
+      "checkpoint": {
+        "x": 336,
+        "y": 432
+      }
+    }
+  },
+  "measurements": {
+    "heapSamples": [
+      10799647,
+      10937395,
+      11091751,
+      9639799,
+      9783055,
+      9916823
+    ],
+    "cacheSamples": [
+      {
+        "images": 22,
+        "contexts": 2,
+        "activationMs": 0.8000000044703484,
+        "loadMs": 218.80000000447035
+      },
+      {
+        "images": 22,
+        "contexts": 2,
+        "activationMs": 0.6999999955296516,
+        "loadMs": 218.80000000447035
+      },
+      {
+        "images": 22,
+        "contexts": 2,
+        "activationMs": 0.6999999955296516,
+        "loadMs": 218.80000000447035
+      },
+      {
+        "images": 22,
+        "contexts": 2,
+        "activationMs": 0.6999999955296516,
+        "loadMs": 218.80000000447035
+      },
+      {
+        "images": 22,
+        "contexts": 2,
+        "activationMs": 0.5,
+        "loadMs": 218.80000000447035
+      },
+      {
+        "images": 22,
+        "contexts": 2,
+        "activationMs": 0.5,
+        "loadMs": 218.80000000447035
+      }
+    ]
+  },
+  "animationLoops": 1
+}

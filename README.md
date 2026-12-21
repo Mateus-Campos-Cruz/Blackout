@@ -22,6 +22,10 @@ Uma aventura de ação em pixel art sobre memória, controle e as pessoas que um
 
 ## Prólogo: A Rua que Desapareceu
 
+O prólogo interativo da **012** está em **[campanha narrativa](http://127.0.0.1:8000/campaign.html)**. Começa na oficina, possui **Nova campanha / Continuar** e salvamento independente. WASD/setas movem, E interage e Esc pausa; as habilidades são introduzidas durante a história. Luz e som da sequência podem ser configurados no cabeçalho. Use **Ctrl+F5** após atualizar os arquivos.
+
+O [protótipo aprovado da 011](http://127.0.0.1:8000/definitive.html) continua disponível com seus saves próprios. [Relatório e capturas da 012](docs/IMPLEMENTACAO_012.md). A entrega termina quando Matteo e Íon deixam a oficina; não inclui a investigação completa da 013.
+
 ### 18h43 · Rua 9
 
 Os postes se apagam. Um minuto depois, a Rua 9 desaparece do mapa oficial. Mas o bairro não está vazio — e o apagão não parece ter sido um acidente.

@@ -7,7 +7,7 @@ async function create(b,pack,options={}){
  const narrative=options.narrative?await root.BlackoutNarrative.create({game:b.game,host:document.querySelector('#screen'),clearInput:b.clearInput,toast:b.toast,save:()=>{try{save();}catch(e){b.toast(e.message);}}},io,catalog):null;
  if(rua){const links=adapter.objects(await io.json(catalog.maps.get('rua9').connections),catalog.maps.get('rua9'),catalog);rua.entities=links;rua.arrivals=adapter.arrivals(links,catalog.maps.get('rua9'),rua.map.collision);}
  let states=Object.create(null),busy=false,fade=0,stage='',elapsed=0,ready=false,error=null,work=null,cooldown=0,restoring=false;
- const defaults=new Map();
+ const defaults=new Map();let extension=null;
  function remember(c){defaults.set(c.id||'rua9',c.map.entities.map(e=>({id:e.id,open:e.open,on:e.on,collected:e.collected})));}
  if(rua){remember(rua);if(narrative){await narrative.prepare(rua,catalog.maps.get('rua9'));narrative.activate(rua);}}
  function snapshot(){const g=b.game(),c=manager.active;if(restoring||!c||!g)return;const entities=Object.create(null);if(legacyEntry&&c.id==='rua9'){
@@ -37,7 +37,7 @@ async function create(b,pack,options={}){
  b.game().cityPowered=false;
  function refreshPower(){for(const e of b.context().map.entities||[])if(e.controlsPower){e.on=!!b.game().cityPowered;e.state=e.on?'on':'off';}const button=document.querySelector('#world-power');if(button){button.textContent=b.game().cityPowered?'ENERGIA LIGADA':'APAGÃO';button.setAttribute('aria-pressed',String(!!b.game().cityPowered));}}
  function setPower(value,persist=true){if(typeof value!=='boolean')throw Error('Estado de energia inválido');if(busy&&persist)return;b.game().cityPowered=value;manager.active.map.lighting?.reset?.();refreshPower();if(persist&&b.game().playing)save();}
- function stored(){snapshot();const g=b.game(),p=g.player;return {version:2,activeMap:manager.active.id,player:{x:p.x,y:p.y,hp:p.hp,maxhp:p.maxhp,dir:p.dir,mode:p.mode},ion:{x:g.ion.x,y:g.ion.y},global:{phase:g.phase,upgrades:g.upgrades,archive:g.archive,complete:g.complete,cityPowered:!!g.cityPowered},maps:states,...(narrative?{narrative:narrative.snapshot()}:{}),stamp:Date.now()};}
+ function stored(){snapshot();const g=b.game(),p=g.player;return {version:2,activeMap:manager.active.id,player:{x:p.x,y:p.y,hp:p.hp,maxhp:p.maxhp,dir:p.dir,mode:p.mode},ion:{x:g.ion.x,y:g.ion.y},global:{phase:g.phase,upgrades:g.upgrades,archive:g.archive,complete:g.complete,cityPowered:!!g.cityPowered},maps:states,...(extension?.snapshot()||{}),...(narrative?{narrative:narrative.snapshot()}:{}),stamp:Date.now()};}
  function save(){if(busy)throw Error('Aguarde a transição para salvar');saveApi.write(localStorage,stored(),catalog);}
  async function start(fresh){if(busy)return;const previousStates=states,previousNarrative=narrative?.snapshot();busy=true;restoring=true;b.clearInput();try{
   const record=fresh?null:saveApi.read(localStorage,catalog);narrative?.restore(record?.save?.narrative);let target=catalog.initial,c;
@@ -64,7 +64,7 @@ async function create(b,pack,options={}){
   if(e.type==='toggle'){if(e.controlsPower){setPower(!g.cityPowered);e.on=g.cityPowered;}else e.on=!e.on;e.state=e.on?'on':'off';b.toast(e.controlsPower?(g.cityPowered?'Energia restabelecida para avaliação':'Apagão ativado para avaliação'):e.on?'Equipamento ligado':'Equipamento desligado');}
   if(e.type==='collectible'){e.collected=true;if(e.reward==='pulse_upgrade'){g.upgrades=1;b.toast('Célula de pulso recuperada: melhoria do PEM');}else b.toast('Caixa pessoal examinada — estado local preservado');}save();return true;
  }
- return {start,save,interact,tick,setPower,animate(dt){manager.active.droid?.update(dt,b.game().player);narrative?.update(dt);},npcs:narrative,saveKey:saveApi.KEY,get powered(){return !!b.game().cityPowered;},hint(){if(busy)return 'TRANSIÇÃO DE CENÁRIO';const p=b.game().player,droid=manager.active.droid;if(droid&&Math.hypot(droid.entity.x-p.x,droid.entity.y-p.y)<72)return 'E · DROIDE: CONSULTAR / LIGAR';const e=manager.active.entities.find(e=>e.type==='portal'&&e.enabled&&Math.hypot(e.x-p.x,e.y-p.y)<58);return e?'E · '+catalog.maps.get(e.targetMap).name:narrative?.hint()||'';},get busy(){return busy;},get fade(){return fade;},manager,catalog,diagnostics(){return {...manager.diagnostics(),images:io.imageCount,busy,cityPowered:!!b.game().cityPowered,states,npcs:narrative?.diagnostics()};}};
+ return {attachExtension(value){if(extension)throw Error('Session extension already attached');extension=value;},start,save,interact,tick,setPower,animate(dt){manager.active.droid?.update(dt,b.game().player);narrative?.update(dt);},npcs:narrative,saveKey:saveApi.KEY,get powered(){return !!b.game().cityPowered;},hint(){if(busy)return 'TRANSIÇÃO DE CENÁRIO';const p=b.game().player,droid=manager.active.droid;if(droid&&Math.hypot(droid.entity.x-p.x,droid.entity.y-p.y)<72)return 'E · DROIDE: CONSULTAR / LIGAR';const e=manager.active.entities.find(e=>e.type==='portal'&&e.enabled&&Math.hypot(e.x-p.x,e.y-p.y)<58);return e?'E · '+catalog.maps.get(e.targetMap).name:narrative?.hint()||'';},get busy(){return busy;},get fade(){return fade;},manager,catalog,diagnostics(){return {...manager.diagnostics(),images:io.imageCount,busy,cityPowered:!!b.game().cityPowered,states,npcs:narrative?.diagnostics()};}};
 }
 root.BlackoutWorldSession={create};
 })(globalThis);

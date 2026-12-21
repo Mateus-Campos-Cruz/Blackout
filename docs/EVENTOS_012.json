@@ -1,0 +1,154 @@
+{
+  "version": 1,
+  "kind": "event_registry_not_execution",
+  "source": "assets/world/campaign/prologue.json",
+  "transitions": [
+    {
+      "state": "title",
+      "event": "timeout",
+      "target": "explore",
+      "kind": "active_game_time",
+      "seconds": 2.5
+    },
+    {
+      "state": "explore",
+      "event": "moved",
+      "target": "desk",
+      "kind": "interaction_or_position"
+    },
+    {
+      "state": "desk",
+      "event": "inspect_workbench",
+      "target": "blackout",
+      "kind": "interaction_or_position"
+    },
+    {
+      "state": "blackout",
+      "event": "timeout",
+      "target": "terminal",
+      "kind": "active_game_time",
+      "seconds": 3
+    },
+    {
+      "state": "terminal",
+      "event": "inspect_terminal",
+      "target": "administrative",
+      "kind": "interaction_or_position"
+    },
+    {
+      "state": "administrative",
+      "event": "confirm",
+      "target": "window",
+      "kind": "interaction_or_position"
+    },
+    {
+      "state": "window",
+      "event": "observe_window",
+      "target": "candle",
+      "kind": "interaction_or_position"
+    },
+    {
+      "state": "candle",
+      "event": "timeout",
+      "target": "impact",
+      "kind": "active_game_time",
+      "seconds": 7
+    },
+    {
+      "state": "impact",
+      "event": "timeout",
+      "target": "drone",
+      "kind": "active_game_time",
+      "seconds": 2.4
+    },
+    {
+      "state": "drone",
+      "event": "timeout",
+      "target": "pulse_charge",
+      "kind": "active_game_time",
+      "seconds": 2.2
+    },
+    {
+      "state": "pulse_charge",
+      "event": "timeout",
+      "target": "pulse",
+      "kind": "active_game_time",
+      "seconds": 0.43
+    },
+    {
+      "state": "pulse",
+      "event": "timeout",
+      "target": "patrol",
+      "kind": "active_game_time",
+      "seconds": 1.77
+    },
+    {
+      "state": "patrol",
+      "event": "timeout",
+      "target": "clue",
+      "kind": "active_game_time",
+      "seconds": 2.4
+    },
+    {
+      "state": "clue",
+      "event": "inspect_drone",
+      "target": "device",
+      "kind": "interaction_or_position"
+    },
+    {
+      "state": "device",
+      "event": "take_device",
+      "target": "pem",
+      "kind": "interaction_or_position"
+    },
+    {
+      "state": "pem",
+      "event": "use_pem",
+      "target": "station",
+      "kind": "interaction_or_position"
+    },
+    {
+      "state": "station",
+      "event": "activate_ion",
+      "target": "reactivation",
+      "kind": "interaction_or_position"
+    },
+    {
+      "state": "reactivation",
+      "event": "timeout",
+      "target": "combat",
+      "kind": "active_game_time",
+      "seconds": 2.5
+    },
+    {
+      "state": "combat",
+      "event": "use_attack",
+      "target": "laser",
+      "kind": "interaction_or_position"
+    },
+    {
+      "state": "laser",
+      "event": "use_laser",
+      "target": "save",
+      "kind": "interaction_or_position"
+    },
+    {
+      "state": "save",
+      "event": "save_checkpoint",
+      "target": "exit",
+      "kind": "interaction_or_position"
+    },
+    {
+      "state": "exit",
+      "event": "leave_workshop",
+      "target": "street",
+      "kind": "interaction_or_position"
+    }
+  ],
+  "firstPulse": {
+    "state": "pulse",
+    "assetFrame": "PRO-C01-ACT-03",
+    "activationOffsetMs": 430,
+    "playerAbilityCalled": false
+  }
+}

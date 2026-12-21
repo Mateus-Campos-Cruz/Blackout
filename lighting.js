@@ -255,7 +255,7 @@ function create({map,graphics,assets,pack,width=960,height=576,document=root.doc
   function setOwner(e){owner=e||null}
   function dynamics(){
     const ion=game.ion,empAge=game.time-game.player.empAt,emp=empAge>=0?Math.max(0,1-empAge/.48):0;
-    source('ion',ion.x,ion.y-5,'#56dfe9',ion.laserUntil>game.time?155:112,.78,'LUM-T12-A-00');
+    if(ion.active!==false)source('ion',ion.x,ion.y-5,'#56dfe9',ion.laserUntil>game.time?155:112,.78,'LUM-T12-A-00');
     if(emp>0)source('emp',game.player.x,game.player.y,'#63e6f4',100+50*(1-emp),emp*.85,'LUM-T12-A-02');
     if(ion.laserUntil>game.time&&ion.laserTo){
       const a=ion.laserFrom||ion,b=ion.laserTo;
