@@ -1,0 +1,2 @@
+# Preserve DOC-T01 checksums on Windows and Unix.
+art/lumen/DOC-T01/** -text

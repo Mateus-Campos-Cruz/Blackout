@@ -26,6 +26,9 @@ A campanha mais recente está em **[campaign.html](campaign.html)**. Na implemen
 
 Consulte [Implementação 013](docs/IMPLEMENTACAO_013.md) e [progressão e salvamentos](docs/013_PROGRESSAO_E_SALVAMENTOS.md). A entrada experimental [definitive.html](definitive.html) e os saves anteriores continuam separados.
 
+
+A implementacao **014** acrescenta as **Docas de Ferrugem** apos a conclusao de Lumen. Explore armazens, patios, trilhos, cais e registros logisticos; as pistas ficam no caderno **PISTAS | I**. A regiao salva e permite retorno a Rua 9. O manifesto e Guindaste-9 permanecem para o momento canonico posterior. Veja [IMPLEMENTACAO_014.md](docs/IMPLEMENTACAO_014.md), a [planta](docs/014_PLANTA_PRELIMINAR.md) e as [capturas do Canvas](docs/014-capturas/014-docks-entry.png).
+
 ## Prólogo: A Rua que Desapareceu
 
 O prólogo interativo 012 continua como início da campanha, seguido agora pela investigação 013. Começa na oficina, possui **Nova campanha / Continuar** e salvamento independente. WASD/setas movem, E interage e Esc pausa; as habilidades são introduzidas durante a história. Luz e som podem ser configurados no cabeçalho. Use **Ctrl+F5** após atualizar os arquivos.

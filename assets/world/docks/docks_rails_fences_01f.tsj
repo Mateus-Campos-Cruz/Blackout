@@ -1,0 +1,14 @@
+{
+  "type": "tileset",
+  "version": "1.10",
+  "name": "docks_rails_fences_01f",
+  "tilewidth": 32,
+  "tileheight": 32,
+  "tilecount": 28,
+  "columns": 7,
+  "margin": 0,
+  "spacing": 0,
+  "image": "docks_rails_fences_01f.png",
+  "imagewidth": 224,
+  "imageheight": 128
+}

@@ -1,0 +1,14 @@
+{
+  "type": "tileset",
+  "version": "1.10",
+  "name": "docks_port_fixtures_01x",
+  "tilewidth": 32,
+  "tileheight": 32,
+  "tilecount": 6,
+  "columns": 6,
+  "margin": 0,
+  "spacing": 0,
+  "image": "docks_port_fixtures_01x.png",
+  "imagewidth": 192,
+  "imageheight": 32
+}

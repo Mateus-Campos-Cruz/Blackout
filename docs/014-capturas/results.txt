@@ -1,0 +1,7 @@
+PASS native building export and anchor diagnosis
+PASS campaign starts in powered workshop with gradual abilities and separate save
+PASS 1844 administrative map, candle, impact, drone and first automatic pulse
+PASS device pickup, real PEM, station, attack and laser tutorials, save and exit
+PASS street NPC identities, Robot, gated investigation, record and persistent journal
+PASS duplicate progression rejected, old saves preserved and prototype still available
+6 passaram; 0 falharam.

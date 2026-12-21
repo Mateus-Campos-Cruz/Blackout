@@ -1,0 +1,2642 @@
+{
+  "schema_version": 1,
+  "advisory_only": true,
+  "units": "local pixels; registry dimensions",
+  "hints": [
+    {
+      "id": "DOC-T01-A-00",
+      "suggested_rects_xywh": [],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-A-01",
+      "suggested_rects_xywh": [],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-A-02",
+      "suggested_rects_xywh": [],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-A-03",
+      "suggested_rects_xywh": [],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-A-04",
+      "suggested_rects_xywh": [],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-A-05",
+      "suggested_rects_xywh": [],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-A-06",
+      "suggested_rects_xywh": [],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-A-07",
+      "suggested_rects_xywh": [],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-A-08",
+      "suggested_rects_xywh": [],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-A-09",
+      "suggested_rects_xywh": [],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-A-10",
+      "suggested_rects_xywh": [],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-A-11",
+      "suggested_rects_xywh": [],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-A-12",
+      "suggested_rects_xywh": [],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-A-13",
+      "suggested_rects_xywh": [],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-A-14",
+      "suggested_rects_xywh": [],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-A-15",
+      "suggested_rects_xywh": [],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-B-00",
+      "suggested_rects_xywh": [
+        [
+          0,
+          0,
+          16,
+          16
+        ],
+        [
+          16,
+          0,
+          16,
+          16
+        ],
+        [
+          0,
+          16,
+          16,
+          16
+        ],
+        [
+          16,
+          16,
+          16,
+          16
+        ]
+      ],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-B-01",
+      "suggested_rects_xywh": [
+        [
+          0,
+          0,
+          16,
+          16
+        ],
+        [
+          16,
+          0,
+          16,
+          16
+        ],
+        [
+          0,
+          16,
+          16,
+          16
+        ],
+        [
+          16,
+          16,
+          16,
+          16
+        ]
+      ],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-B-02",
+      "suggested_rects_xywh": [
+        [
+          0,
+          0,
+          16,
+          16
+        ],
+        [
+          16,
+          0,
+          16,
+          16
+        ],
+        [
+          0,
+          16,
+          16,
+          16
+        ],
+        [
+          16,
+          16,
+          16,
+          16
+        ]
+      ],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-B-03",
+      "suggested_rects_xywh": [
+        [
+          0,
+          0,
+          16,
+          16
+        ],
+        [
+          16,
+          0,
+          16,
+          16
+        ],
+        [
+          0,
+          16,
+          16,
+          16
+        ],
+        [
+          16,
+          16,
+          16,
+          16
+        ]
+      ],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-B-04",
+      "suggested_rects_xywh": [
+        [
+          0,
+          16,
+          16,
+          16
+        ],
+        [
+          16,
+          16,
+          16,
+          16
+        ]
+      ],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-B-05",
+      "suggested_rects_xywh": [
+        [
+          0,
+          0,
+          16,
+          16
+        ],
+        [
+          0,
+          16,
+          16,
+          16
+        ]
+      ],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-B-06",
+      "suggested_rects_xywh": [
+        [
+          0,
+          0,
+          16,
+          16
+        ],
+        [
+          16,
+          0,
+          16,
+          16
+        ]
+      ],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-B-07",
+      "suggested_rects_xywh": [
+        [
+          16,
+          0,
+          16,
+          16
+        ],
+        [
+          16,
+          16,
+          16,
+          16
+        ]
+      ],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-B-08",
+      "suggested_rects_xywh": [
+        [
+          16,
+          0,
+          16,
+          16
+        ],
+        [
+          0,
+          16,
+          16,
+          16
+        ],
+        [
+          16,
+          16,
+          16,
+          16
+        ]
+      ],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-B-09",
+      "suggested_rects_xywh": [
+        [
+          0,
+          0,
+          16,
+          16
+        ],
+        [
+          0,
+          16,
+          16,
+          16
+        ],
+        [
+          16,
+          16,
+          16,
+          16
+        ]
+      ],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-B-10",
+      "suggested_rects_xywh": [
+        [
+          0,
+          0,
+          16,
+          16
+        ],
+        [
+          16,
+          0,
+          16,
+          16
+        ],
+        [
+          0,
+          16,
+          16,
+          16
+        ]
+      ],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-B-11",
+      "suggested_rects_xywh": [
+        [
+          0,
+          0,
+          16,
+          16
+        ],
+        [
+          16,
+          0,
+          16,
+          16
+        ],
+        [
+          16,
+          16,
+          16,
+          16
+        ]
+      ],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-B-12",
+      "suggested_rects_xywh": [
+        [
+          0,
+          0,
+          16,
+          16
+        ]
+      ],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-B-13",
+      "suggested_rects_xywh": [
+        [
+          16,
+          0,
+          16,
+          16
+        ]
+      ],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-B-14",
+      "suggested_rects_xywh": [
+        [
+          16,
+          16,
+          16,
+          16
+        ]
+      ],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-B-15",
+      "suggested_rects_xywh": [
+        [
+          0,
+          16,
+          16,
+          16
+        ]
+      ],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-B-16",
+      "suggested_rects_xywh": [
+        [
+          0,
+          16,
+          16,
+          16
+        ],
+        [
+          16,
+          16,
+          16,
+          16
+        ]
+      ],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-B-17",
+      "suggested_rects_xywh": [
+        [
+          0,
+          0,
+          16,
+          16
+        ],
+        [
+          0,
+          16,
+          16,
+          16
+        ]
+      ],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-B-18",
+      "suggested_rects_xywh": [
+        [
+          0,
+          0,
+          16,
+          16
+        ],
+        [
+          16,
+          0,
+          16,
+          16
+        ]
+      ],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-B-19",
+      "suggested_rects_xywh": [
+        [
+          16,
+          0,
+          16,
+          16
+        ],
+        [
+          16,
+          16,
+          16,
+          16
+        ]
+      ],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-B-20",
+      "suggested_rects_xywh": [
+        [
+          0,
+          16,
+          16,
+          16
+        ],
+        [
+          16,
+          16,
+          16,
+          16
+        ]
+      ],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-B-21",
+      "suggested_rects_xywh": [
+        [
+          0,
+          0,
+          16,
+          16
+        ],
+        [
+          16,
+          0,
+          16,
+          16
+        ]
+      ],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-B-22",
+      "suggested_rects_xywh": [
+        [
+          0,
+          16,
+          16,
+          16
+        ],
+        [
+          16,
+          16,
+          16,
+          16
+        ]
+      ],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-B-23",
+      "suggested_rects_xywh": [
+        [
+          0,
+          0,
+          16,
+          16
+        ],
+        [
+          16,
+          0,
+          16,
+          16
+        ]
+      ],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-C-00",
+      "suggested_rects_xywh": [],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-C-01",
+      "suggested_rects_xywh": [],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-C-02",
+      "suggested_rects_xywh": [],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-C-03",
+      "suggested_rects_xywh": [],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-C-04",
+      "suggested_rects_xywh": [],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-C-05",
+      "suggested_rects_xywh": [],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-C-06",
+      "suggested_rects_xywh": [],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-C-07",
+      "suggested_rects_xywh": [],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-C-08",
+      "suggested_rects_xywh": [],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-C-09",
+      "suggested_rects_xywh": [],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-C-10",
+      "suggested_rects_xywh": [],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-C-11",
+      "suggested_rects_xywh": [],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-C-12",
+      "suggested_rects_xywh": [],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-C-13",
+      "suggested_rects_xywh": [],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-C-14",
+      "suggested_rects_xywh": [],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-C-15",
+      "suggested_rects_xywh": [],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-C-16",
+      "suggested_rects_xywh": [],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-C-17",
+      "suggested_rects_xywh": [],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-C-18",
+      "suggested_rects_xywh": [],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-C-19",
+      "suggested_rects_xywh": [],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-C-20",
+      "suggested_rects_xywh": [],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-C-21",
+      "suggested_rects_xywh": [],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-C-22",
+      "suggested_rects_xywh": [],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-C-23",
+      "suggested_rects_xywh": [],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-C-24",
+      "suggested_rects_xywh": [],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-C-25",
+      "suggested_rects_xywh": [],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-C-26",
+      "suggested_rects_xywh": [],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-C-27",
+      "suggested_rects_xywh": [],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-C-28",
+      "suggested_rects_xywh": [],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-C-29",
+      "suggested_rects_xywh": [],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-C-30",
+      "suggested_rects_xywh": [],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-C-31",
+      "suggested_rects_xywh": [],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-C-32",
+      "suggested_rects_xywh": [],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-C-33",
+      "suggested_rects_xywh": [],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-C-34",
+      "suggested_rects_xywh": [],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-C-35",
+      "suggested_rects_xywh": [],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-C-36",
+      "suggested_rects_xywh": [],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-C-37",
+      "suggested_rects_xywh": [],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-C-38",
+      "suggested_rects_xywh": [],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-C-39",
+      "suggested_rects_xywh": [],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-C-40",
+      "suggested_rects_xywh": [],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-C-41",
+      "suggested_rects_xywh": [],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-C-42",
+      "suggested_rects_xywh": [],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-C-43",
+      "suggested_rects_xywh": [],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-C-44",
+      "suggested_rects_xywh": [],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-C-45",
+      "suggested_rects_xywh": [],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-C-46",
+      "suggested_rects_xywh": [],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-C-47",
+      "suggested_rects_xywh": [],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-C_DOOR-00",
+      "suggested_rects_xywh": [],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-C_DOOR-01",
+      "suggested_rects_xywh": [],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-C_DOOR-02",
+      "suggested_rects_xywh": [],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-C_DOOR-03",
+      "suggested_rects_xywh": [],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-C_DOOR-04",
+      "suggested_rects_xywh": [],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-C_DOOR-05",
+      "suggested_rects_xywh": [],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-C_DOOR-06",
+      "suggested_rects_xywh": [],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-C_DOOR-07",
+      "suggested_rects_xywh": [],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-C_DOOR-08",
+      "suggested_rects_xywh": [],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-C_DOOR-09",
+      "suggested_rects_xywh": [],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-C_DOOR-10",
+      "suggested_rects_xywh": [],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-C_DOOR-11",
+      "suggested_rects_xywh": [],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-C_DOOR-12",
+      "suggested_rects_xywh": [],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-C_DOOR-13",
+      "suggested_rects_xywh": [],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-C_DOOR-14",
+      "suggested_rects_xywh": [],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-C_DOOR-15",
+      "suggested_rects_xywh": [],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-C-COMP-00-0",
+      "suggested_rects_xywh": [
+        [
+          1,
+          28,
+          94,
+          32
+        ]
+      ],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-C-COMP-00-1",
+      "suggested_rects_xywh": [
+        [
+          1,
+          28,
+          94,
+          32
+        ]
+      ],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-C-COMP-01-0",
+      "suggested_rects_xywh": [
+        [
+          1,
+          28,
+          94,
+          32
+        ]
+      ],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-C-COMP-01-1",
+      "suggested_rects_xywh": [
+        [
+          1,
+          28,
+          94,
+          32
+        ]
+      ],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-C-COMP-02-0",
+      "suggested_rects_xywh": [
+        [
+          1,
+          28,
+          94,
+          32
+        ]
+      ],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-C-COMP-02-1",
+      "suggested_rects_xywh": [
+        [
+          1,
+          28,
+          94,
+          32
+        ]
+      ],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-C-COMP-03-0",
+      "suggested_rects_xywh": [
+        [
+          1,
+          28,
+          94,
+          32
+        ]
+      ],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-C-COMP-03-1",
+      "suggested_rects_xywh": [
+        [
+          1,
+          28,
+          94,
+          32
+        ]
+      ],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-C-COMP-04-0",
+      "suggested_rects_xywh": [
+        [
+          1,
+          28,
+          94,
+          32
+        ]
+      ],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-C-COMP-04-1",
+      "suggested_rects_xywh": [
+        [
+          1,
+          28,
+          94,
+          32
+        ]
+      ],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-C-COMP-05-0",
+      "suggested_rects_xywh": [
+        [
+          1,
+          28,
+          94,
+          32
+        ]
+      ],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-C-COMP-05-1",
+      "suggested_rects_xywh": [
+        [
+          1,
+          28,
+          94,
+          32
+        ]
+      ],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-C-COMP-06-0",
+      "suggested_rects_xywh": [
+        [
+          1,
+          28,
+          94,
+          32
+        ]
+      ],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-C-COMP-06-1",
+      "suggested_rects_xywh": [
+        [
+          1,
+          28,
+          94,
+          32
+        ]
+      ],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-C-COMP-07-0",
+      "suggested_rects_xywh": [
+        [
+          1,
+          28,
+          94,
+          32
+        ]
+      ],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-C-COMP-07-1",
+      "suggested_rects_xywh": [
+        [
+          1,
+          28,
+          94,
+          32
+        ]
+      ],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-C-STACK-00",
+      "suggested_rects_xywh": [
+        [
+          1,
+          60,
+          94,
+          32
+        ]
+      ],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-C-STACK-01",
+      "suggested_rects_xywh": [
+        [
+          1,
+          60,
+          94,
+          32
+        ]
+      ],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-C-STACK-02",
+      "suggested_rects_xywh": [
+        [
+          1,
+          60,
+          94,
+          32
+        ]
+      ],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-C-STACK-03",
+      "suggested_rects_xywh": [
+        [
+          1,
+          60,
+          94,
+          32
+        ]
+      ],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-C-LENGTH-00",
+      "suggested_rects_xywh": [
+        [
+          1,
+          28,
+          62,
+          32
+        ]
+      ],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-C-LENGTH-01",
+      "suggested_rects_xywh": [
+        [
+          1,
+          28,
+          158,
+          32
+        ]
+      ],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-C-LENGTH-02",
+      "suggested_rects_xywh": [
+        [
+          1,
+          28,
+          158,
+          32
+        ]
+      ],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-C-LENGTH-03",
+      "suggested_rects_xywh": [
+        [
+          1,
+          28,
+          62,
+          32
+        ]
+      ],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-D-00",
+      "suggested_rects_xywh": [],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-D-01",
+      "suggested_rects_xywh": [],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-D-02",
+      "suggested_rects_xywh": [],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-D-03",
+      "suggested_rects_xywh": [],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-D-04",
+      "suggested_rects_xywh": [],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-D-05",
+      "suggested_rects_xywh": [],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-D-06",
+      "suggested_rects_xywh": [],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-D-07",
+      "suggested_rects_xywh": [],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-D-08",
+      "suggested_rects_xywh": [],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-D-09",
+      "suggested_rects_xywh": [],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-D-10",
+      "suggested_rects_xywh": [],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-D-11",
+      "suggested_rects_xywh": [],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-D-12",
+      "suggested_rects_xywh": [],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-D-13",
+      "suggested_rects_xywh": [],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-D-14",
+      "suggested_rects_xywh": [],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-D-15",
+      "suggested_rects_xywh": [],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-D-16",
+      "suggested_rects_xywh": [],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-D-17",
+      "suggested_rects_xywh": [],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-D-18",
+      "suggested_rects_xywh": [],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-D-19",
+      "suggested_rects_xywh": [],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-D-20",
+      "suggested_rects_xywh": [],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-D-21",
+      "suggested_rects_xywh": [],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-D-22",
+      "suggested_rects_xywh": [],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-D-23",
+      "suggested_rects_xywh": [],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-D-24",
+      "suggested_rects_xywh": [],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-D-25",
+      "suggested_rects_xywh": [],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-D-26",
+      "suggested_rects_xywh": [],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-D-27",
+      "suggested_rects_xywh": [],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-D-28",
+      "suggested_rects_xywh": [],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-D-29",
+      "suggested_rects_xywh": [],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-D-30",
+      "suggested_rects_xywh": [],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-D-31",
+      "suggested_rects_xywh": [],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-D-32",
+      "suggested_rects_xywh": [],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-D-33",
+      "suggested_rects_xywh": [],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-D-34",
+      "suggested_rects_xywh": [],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-D-35",
+      "suggested_rects_xywh": [],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-D-36",
+      "suggested_rects_xywh": [],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-D-37",
+      "suggested_rects_xywh": [],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-D-38",
+      "suggested_rects_xywh": [],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-D-39",
+      "suggested_rects_xywh": [],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-D-40",
+      "suggested_rects_xywh": [],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-D-41",
+      "suggested_rects_xywh": [],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-D-42",
+      "suggested_rects_xywh": [],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-D-43",
+      "suggested_rects_xywh": [],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-D-44",
+      "suggested_rects_xywh": [],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-D-45",
+      "suggested_rects_xywh": [],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-D-46",
+      "suggested_rects_xywh": [],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-D-47",
+      "suggested_rects_xywh": [],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-D-48",
+      "suggested_rects_xywh": [],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-D-49",
+      "suggested_rects_xywh": [],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-D-50",
+      "suggested_rects_xywh": [],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-D-51",
+      "suggested_rects_xywh": [],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-D-BLD-00",
+      "suggested_rects_xywh": [
+        [
+          2,
+          2,
+          220,
+          156
+        ]
+      ],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-D-BLD-01",
+      "suggested_rects_xywh": [
+        [
+          2,
+          2,
+          188,
+          124
+        ]
+      ],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-D-BLD-02",
+      "suggested_rects_xywh": [
+        [
+          2,
+          2,
+          156,
+          124
+        ]
+      ],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-D-BLD-03",
+      "suggested_rects_xywh": [
+        [
+          2,
+          2,
+          156,
+          124
+        ]
+      ],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-D-BLD-04",
+      "suggested_rects_xywh": [
+        [
+          2,
+          2,
+          92,
+          92
+        ]
+      ],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-D-BLD-05",
+      "suggested_rects_xywh": [
+        [
+          2,
+          2,
+          188,
+          124
+        ]
+      ],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-E-00",
+      "suggested_rects_xywh": [
+        [
+          9,
+          27,
+          46,
+          30
+        ]
+      ],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-E-01",
+      "suggested_rects_xywh": [
+        [
+          9,
+          27,
+          46,
+          30
+        ]
+      ],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-E-02",
+      "suggested_rects_xywh": [
+        [
+          9,
+          27,
+          46,
+          30
+        ]
+      ],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-E-03",
+      "suggested_rects_xywh": [
+        [
+          9,
+          27,
+          46,
+          30
+        ]
+      ],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-E-04",
+      "suggested_rects_xywh": [
+        [
+          12,
+          19,
+          40,
+          36
+        ]
+      ],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-E-05",
+      "suggested_rects_xywh": [
+        [
+          9,
+          27,
+          46,
+          30
+        ]
+      ],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-E-06",
+      "suggested_rects_xywh": [
+        [
+          9,
+          27,
+          46,
+          30
+        ]
+      ],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-E-07",
+      "suggested_rects_xywh": [
+        [
+          9,
+          27,
+          46,
+          30
+        ]
+      ],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-E-08",
+      "suggested_rects_xywh": [
+        [
+          9,
+          27,
+          46,
+          30
+        ]
+      ],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-E-09",
+      "suggested_rects_xywh": [
+        [
+          9,
+          27,
+          46,
+          30
+        ]
+      ],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-E-10",
+      "suggested_rects_xywh": [
+        [
+          9,
+          27,
+          46,
+          30
+        ]
+      ],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-E-11",
+      "suggested_rects_xywh": [
+        [
+          9,
+          27,
+          46,
+          30
+        ]
+      ],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-E-12",
+      "suggested_rects_xywh": [
+        [
+          9,
+          27,
+          46,
+          30
+        ]
+      ],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-E-13",
+      "suggested_rects_xywh": [
+        [
+          9,
+          27,
+          46,
+          30
+        ]
+      ],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-E-14",
+      "suggested_rects_xywh": [
+        [
+          9,
+          27,
+          46,
+          30
+        ]
+      ],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-E-15",
+      "suggested_rects_xywh": [
+        [
+          9,
+          27,
+          46,
+          30
+        ]
+      ],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-F-00",
+      "suggested_rects_xywh": [],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-F-01",
+      "suggested_rects_xywh": [],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-F-02",
+      "suggested_rects_xywh": [],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-F-03",
+      "suggested_rects_xywh": [],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-F-04",
+      "suggested_rects_xywh": [],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-F-05",
+      "suggested_rects_xywh": [],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-F-06",
+      "suggested_rects_xywh": [],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-F-07",
+      "suggested_rects_xywh": [],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-F-08",
+      "suggested_rects_xywh": [],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-F-09",
+      "suggested_rects_xywh": [],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-F-10",
+      "suggested_rects_xywh": [],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-F-11",
+      "suggested_rects_xywh": [
+        [
+          16,
+          12,
+          16,
+          7
+        ],
+        [
+          0,
+          12,
+          17,
+          7
+        ]
+      ],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-F-12",
+      "suggested_rects_xywh": [
+        [
+          13,
+          0,
+          7,
+          17
+        ],
+        [
+          13,
+          16,
+          7,
+          16
+        ]
+      ],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-F-13",
+      "suggested_rects_xywh": [
+        [
+          13,
+          0,
+          7,
+          17
+        ],
+        [
+          16,
+          12,
+          16,
+          7
+        ]
+      ],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-F-14",
+      "suggested_rects_xywh": [
+        [
+          16,
+          12,
+          16,
+          7
+        ],
+        [
+          13,
+          16,
+          7,
+          16
+        ]
+      ],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-F-15",
+      "suggested_rects_xywh": [
+        [
+          13,
+          16,
+          7,
+          16
+        ],
+        [
+          0,
+          12,
+          17,
+          7
+        ]
+      ],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-F-16",
+      "suggested_rects_xywh": [
+        [
+          13,
+          0,
+          7,
+          17
+        ],
+        [
+          0,
+          12,
+          17,
+          7
+        ]
+      ],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-F-17",
+      "suggested_rects_xywh": [
+        [
+          13,
+          0,
+          7,
+          17
+        ],
+        [
+          16,
+          12,
+          16,
+          7
+        ],
+        [
+          13,
+          16,
+          7,
+          16
+        ],
+        [
+          0,
+          12,
+          17,
+          7
+        ]
+      ],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-F-18",
+      "suggested_rects_xywh": [
+        [
+          3,
+          12,
+          26,
+          8
+        ]
+      ],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-F-19",
+      "suggested_rects_xywh": [
+        [
+          2,
+          12,
+          4,
+          8
+        ],
+        [
+          27,
+          12,
+          4,
+          8
+        ]
+      ],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-F-20",
+      "suggested_rects_xywh": [
+        [
+          3,
+          12,
+          26,
+          8
+        ]
+      ],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-F-21",
+      "suggested_rects_xywh": [
+        [
+          3,
+          12,
+          26,
+          8
+        ]
+      ],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-F-22",
+      "suggested_rects_xywh": [
+        [
+          13,
+          0,
+          7,
+          32
+        ]
+      ],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-F-23",
+      "suggested_rects_xywh": [
+        [
+          3,
+          12,
+          26,
+          8
+        ]
+      ],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-F-24",
+      "suggested_rects_xywh": [
+        [
+          3,
+          12,
+          26,
+          8
+        ]
+      ],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-F-25",
+      "suggested_rects_xywh": [
+        [
+          13,
+          0,
+          7,
+          32
+        ]
+      ],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-F-26",
+      "suggested_rects_xywh": [
+        [
+          3,
+          12,
+          26,
+          8
+        ]
+      ],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-F-27",
+      "suggested_rects_xywh": [
+        [
+          3,
+          12,
+          26,
+          8
+        ]
+      ],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-G-00",
+      "suggested_rects_xywh": [
+        [
+          15,
+          111,
+          59,
+          41
+        ]
+      ],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-G-01",
+      "suggested_rects_xywh": [
+        [
+          15,
+          104,
+          34,
+          19
+        ]
+      ],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-G-02",
+      "suggested_rects_xywh": [
+        [
+          12,
+          95,
+          25,
+          26
+        ],
+        [
+          126,
+          95,
+          25,
+          26
+        ]
+      ],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-G-03",
+      "suggested_rects_xywh": [
+        [
+          0,
+          12,
+          192,
+          10
+        ],
+        [
+          0,
+          74,
+          192,
+          10
+        ]
+      ],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-G-04",
+      "suggested_rects_xywh": [
+        [
+          5,
+          20,
+          278,
+          88
+        ]
+      ],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-G-05",
+      "suggested_rects_xywh": [
+        [
+          4,
+          14,
+          121,
+          67
+        ]
+      ],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-G-06",
+      "suggested_rects_xywh": [
+        [
+          15,
+          89,
+          98,
+          31
+        ]
+      ],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-G-07",
+      "suggested_rects_xywh": [
+        [
+          37,
+          105,
+          58,
+          48
+        ]
+      ],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-H-00",
+      "suggested_rects_xywh": [
+        [
+          6,
+          15,
+          20,
+          12
+        ]
+      ],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-H-01",
+      "suggested_rects_xywh": [
+        [
+          6,
+          15,
+          20,
+          12
+        ]
+      ],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-H-02",
+      "suggested_rects_xywh": [],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-H-03",
+      "suggested_rects_xywh": [],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-H-04",
+      "suggested_rects_xywh": [],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-H-05",
+      "suggested_rects_xywh": [],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-H-06",
+      "suggested_rects_xywh": [
+        [
+          6,
+          15,
+          20,
+          12
+        ]
+      ],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-H-07",
+      "suggested_rects_xywh": [
+        [
+          6,
+          15,
+          20,
+          12
+        ]
+      ],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-H-08",
+      "suggested_rects_xywh": [],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-H-09",
+      "suggested_rects_xywh": [],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-H-10",
+      "suggested_rects_xywh": [],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-H-11",
+      "suggested_rects_xywh": [],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-H-12",
+      "suggested_rects_xywh": [],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-H-13",
+      "suggested_rects_xywh": [],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-H-14",
+      "suggested_rects_xywh": [],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-H-15",
+      "suggested_rects_xywh": [
+        [
+          6,
+          15,
+          20,
+          12
+        ]
+      ],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-H-16",
+      "suggested_rects_xywh": [],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-H-17",
+      "suggested_rects_xywh": [
+        [
+          6,
+          15,
+          20,
+          12
+        ]
+      ],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-H-18",
+      "suggested_rects_xywh": [],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-H-19",
+      "suggested_rects_xywh": [
+        [
+          6,
+          15,
+          20,
+          12
+        ]
+      ],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-H-20",
+      "suggested_rects_xywh": [],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-H-21",
+      "suggested_rects_xywh": [],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-H-22",
+      "suggested_rects_xywh": [
+        [
+          6,
+          15,
+          20,
+          12
+        ]
+      ],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-H-23",
+      "suggested_rects_xywh": [],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-X-00",
+      "suggested_rects_xywh": [
+        [
+          7,
+          19,
+          18,
+          9
+        ]
+      ],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-X-01",
+      "suggested_rects_xywh": [
+        [
+          8,
+          18,
+          17,
+          11
+        ]
+      ],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-X-02",
+      "suggested_rects_xywh": [
+        [
+          3,
+          12,
+          27,
+          12
+        ]
+      ],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-X-03",
+      "suggested_rects_xywh": [
+        [
+          11,
+          3,
+          10,
+          27
+        ]
+      ],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-X-04",
+      "suggested_rects_xywh": [
+        [
+          7,
+          16,
+          19,
+          13
+        ]
+      ],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    },
+    {
+      "id": "DOC-T01-X-05",
+      "suggested_rects_xywh": [
+        [
+          4,
+          19,
+          24,
+          11
+        ]
+      ],
+      "advisory_only": true,
+      "note": "Não gera colisão; validar no mapa. Água/cobertura/obstáculos dependem do mapa."
+    }
+  ]
+}

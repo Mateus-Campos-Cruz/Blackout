@@ -1,0 +1,14 @@
+{
+  "type": "tileset",
+  "version": "1.10",
+  "name": "docks_water_edges_01b",
+  "tilewidth": 32,
+  "tileheight": 32,
+  "tilecount": 24,
+  "columns": 6,
+  "margin": 0,
+  "spacing": 0,
+  "image": "docks_water_edges_01b.png",
+  "imagewidth": 192,
+  "imageheight": 128
+}

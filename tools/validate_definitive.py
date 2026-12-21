@@ -35,14 +35,15 @@ def validate():
         # Every graphical reference must resolve to an existing external native atlas.
         spans=[]
         for ref in refs:
-            source=(WORLD/d['file']).parent/ref['source'];assert source.resolve()==(WORLD/ref['source']).resolve(),'Tiled/runtime path mismatch'
+            source=(WORLD/d['file']).parent/ref['source'];runtime=(WORLD/d.get('tilesetBase',''))/ref['source'];assert source.resolve()==(WORLD/runtime).resolve(),'Tiled/runtime path mismatch'
             ts=read(source);assert ts['margin']==ts['spacing']==0
-            assert (WORLD/ref['source']).parent.joinpath(ts['image']).is_file()
+            assert source.parent.joinpath(ts['image']).is_file()
             spans.append((ref['firstgid'],ref['firstgid']+ts['tilecount']))
         for l in m['layers']:
             if l['type']=='tilelayer':assert len(l['data'])==w*h
             for gid in l.get('data',[]):assert gid==0 or any(lo<=gid<hi for lo,hi in spans)
         report.append(dict(id=identity,width=w,height=h,free=sum(v==0 for v in data),blocked=sum(v!=0 for v in data),reachable=sum(data[y*w+x]==0 for x,y in seen),reachableGateClosed=len(closed),objects=len(entities),connections=len(links) if d.get('connections') else 0))
+    if 'docas_ferrugem' in descriptors and 'rua9' in graph:graph['rua9'].add('docas_ferrugem') # runtime portal installed by campaign-session after Lumen completion
     reached={catalog['initial']};queue=list(reached)
     for k in queue:
         for target in graph[k]:

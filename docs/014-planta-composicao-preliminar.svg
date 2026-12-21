@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="660" viewBox="0 0 960 660">
+ <defs><pattern id="grid" width="13" height="13" patternUnits="userSpaceOnUse"><path d="M13 0H0V13" fill="none" stroke="#36445a" stroke-width=".6"/></pattern></defs>
+ <rect width="960" height="660" fill="#0b1220"/><text x="40" y="38" fill="#f2d7aa" font-family="monospace" font-size="20" font-weight="bold">BLACKOUT / DOCAS DE FERRUGEM — PLANTA 014</text>
+ <text x="40" y="62" fill="#9fb3c6" font-family="monospace" font-size="12">64 × 44 células · 32 px · norte ↑ · esquema geográfico do mapa Tiled integrado</text>
+ <g transform="translate(40 88)"><rect width="832" height="572" fill="#273140" stroke="#91a4b8"/><rect width="832" height="572" fill="url(#grid)"/>
+  <!-- warehouses, three native-depth sprites -->
+  <rect x="52" y="52" width="91" height="65" rx="4" fill="#59483f" stroke="#d3a268"/><text x="60" y="82" fill="#f4d7ae" font-family="monospace" font-size="11">ARMAZÉM</text>
+  <rect x="299" y="52" width="78" height="52" rx="4" fill="#445266" stroke="#94b8c6"/><text x="307" y="82" fill="#dae8ed" font-family="monospace" font-size="10">DEPÓSITO</text>
+  <rect x="546" y="52" width="65" height="52" rx="4" fill="#50585e" stroke="#c1b89d"/><text x="551" y="82" fill="#edf0e7" font-family="monospace" font-size="9">OPERAÇÕES</text>
+  <!-- cargo and loop routes -->
+  <g fill="#326174" stroke="#76adbd"><rect x="65" y="169" width="39" height="39"/><rect x="156" y="169" width="39" height="39"/><rect x="65" y="247" width="39" height="39"/><rect x="156" y="247" width="39" height="39"/></g>
+  <g fill="#725142" stroke="#d29768"><rect x="325" y="208" width="39" height="39"/><rect x="429" y="208" width="39" height="39"/><rect x="325" y="286" width="39" height="39"/><rect x="429" y="286" width="39" height="39"/></g>
+  <g fill="#5e5860" stroke="#b2a8b4"><rect x="624" y="182" width="39" height="39"/><rect x="702" y="182" width="39" height="39"/><rect x="624" y="260" width="39" height="39"/><rect x="702" y="260" width="39" height="39"/></g>
+  <path d="M100 365 H760 M299 156 V391 M559 156 V391" fill="none" stroke="#d5a34c" stroke-width="4" stroke-dasharray="8 5"/>
+  <text x="318" y="378" fill="#f2c96f" font-family="monospace" font-size="10">TRILHOS / TRANSFERÊNCIA</text>
+  <rect x="585" y="104" width="143" height="117" fill="#151b24" fill-opacity=".74" stroke="#ef9976" stroke-width="2" stroke-dasharray="7 4"/><text x="594" y="125" fill="#ffc4a2" font-family="monospace" font-size="10">ACESSO RESTRITO</text><text x="594" y="140" fill="#c9d2dc" font-family="monospace" font-size="9">sem chefe nesta etapa</text>
+  <rect x="585" y="299" width="78" height="39" fill="#283b49" stroke="#73c4cf"/><text x="591" y="323" fill="#c1eff0" font-family="monospace" font-size="9">TERMINAL</text>
+  <!-- quay and water -->
+  <rect x="65" y="416" width="130" height="65" fill="#52606c" stroke="#a2b0b8"/><rect x="325" y="416" width="130" height="65" fill="#52606c" stroke="#a2b0b8"/><rect x="624" y="416" width="143" height="65" fill="#52606c" stroke="#a2b0b8"/>
+  <path d="M0 494H832V572H0Z" fill="#092b43" stroke="#2d95ae"/><path d="M0 520H832M0 547H832" stroke="#14718a" opacity=".55"/>
+  <path d="M0 390H52V416M195 390V416M312 390V416M455 390V416M611 390V416M767 390H832" fill="none" stroke="#cc9d58" stroke-width="5"/>
+  <circle cx="85" cy="390" r="8" fill="#f0cd72"/><text x="44" y="355" fill="#f5dfa8" font-family="monospace" font-size="10">ENTRADA LÚMEN</text>
+  <circle cx="137" cy="390" r="7" fill="#83dfd4"/><text x="95" y="378" fill="#b8eee1" font-family="monospace" font-size="9">CHECKPOINT</text>
+  <path d="M100 390 C120 330 230 340 260 300 S500 350 580 318" fill="none" stroke="#e9d49b" stroke-width="2" stroke-dasharray="5 6"/>
+  <path d="M105 390 C160 440 240 390 280 350 S490 402 580 318" fill="none" stroke="#86b9d2" stroke-width="2" stroke-dasharray="5 6"/>
+ </g>
+ <g transform="translate(40 640)" font-family="monospace" font-size="11"><rect width="12" height="12" fill="#326174"/><text x="18" y="10" fill="#dce4ed">Contêiner / cobertura</text><rect x="210" width="12" height="12" fill="#59483f"/><text x="228" y="10" fill="#dce4ed">Armazém nativo</text><path d="M420 6H452" stroke="#d5a34c" stroke-width="4"/><text x="462" y="10" fill="#dce4ed">Trilho / linha de transferência</text></g>
+</svg>

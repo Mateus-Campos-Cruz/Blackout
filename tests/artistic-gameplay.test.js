@@ -69,3 +69,8 @@ test('spawn e checkpoint configuráveis preservam Íon como companheiro',async()
  memory.clear();const {api:a}=await runtime(true,'',m=>{const objects=m.layers.find(l=>l.name==='Entities').objects;const spawn=objects.find(o=>o.name==='spawn');spawn.x=12.5*32;spawn.y=12.5*32;const checkpoint=objects.find(o=>o.name==='checkpoint');checkpoint.x=13.5*32;checkpoint.y=12.5*32});
  const g=fresh(a);assert.equal(g.player.x,12.5*32);assert.equal(g.ion.x,g.player.x+24);assert.equal(g.ion.y,g.player.y-40);assert.equal(g.checkpoint.x,13.5*32);
 });
+test('Íon acompanha Matteo orbitando para o lado correspondente à direção',async()=>{
+ memory.clear();const {api:a}=await runtime(true),g=fresh(a),p=g.player;
+ const anchors={right:[38,-44],down:[44,38],left:[-38,44],up:[-44,-38]};
+ for(const [dir,[ox,oy]] of Object.entries(anchors)){p.dir=dir;for(let i=0;i<32;i++)a.step(1/30);assert(Math.abs(g.ion.x-(p.x+ox))<1,dir+' x');assert(Math.abs(g.ion.y-(p.y+oy))<6,dir+' y, including hover bob');}
+});

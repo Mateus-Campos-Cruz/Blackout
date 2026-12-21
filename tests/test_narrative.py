@@ -19,6 +19,7 @@ class Narrative(unittest.TestCase):
     def test_overlays_are_separate_point_entities_and_do_not_add_collision(self):
         actors=[]
         for d in read(WORLD/'maps_010.json')['maps']:
+            if not d.get('npcs'):continue
             overlay=read(WORLD/d['npcs']);self.assertEqual((overlay['width'],overlay['height']),(d['width'],d['height']));self.assertEqual(len(overlay['layers']),1);self.assertEqual(overlay['layers'][0]['name'],'Entities');self.assertEqual(overlay['tilesets'],[])
             for n in overlay['layers'][0]['objects']:self.assertTrue(n['point']);self.assertEqual(n['type'],'npc');self.assertNotIn('gid',n);actors.append((d['id'],n['name']))
         self.assertEqual(len(actors),8);self.assertEqual(len(set(actors)),8);self.assertFalse(any(m=='oficina_matteo' for m,n in actors))

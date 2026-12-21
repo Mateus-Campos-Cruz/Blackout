@@ -1,0 +1,1058 @@
+{
+  "schema_version": 1,
+  "mask_format": "RGBA white neutral, alpha coverage only; pixels deliberately colored in base; no light halo baked",
+  "masks": [
+    {
+      "asset": "DOC-T01-C-40",
+      "mask": "emissive/doc-t01-c-40_f6bc56.png",
+      "source": "tiles/c/doc-t01-c-40_refrigerado_frente_centro.png",
+      "size": [
+        32,
+        32
+      ],
+      "color": "#f6bc56",
+      "pixels": 6,
+      "bbox_xyxy": [
+        18,
+        17,
+        21,
+        19
+      ],
+      "blend": "additive"
+    },
+    {
+      "asset": "DOC-T01-C-46",
+      "mask": "emissive/doc-t01-c-46_5ccbd1.png",
+      "source": "tiles/c/doc-t01-c-46_tecnologico_frente_centro.png",
+      "size": [
+        32,
+        32
+      ],
+      "color": "#5ccbd1",
+      "pixels": 6,
+      "bbox_xyxy": [
+        18,
+        17,
+        21,
+        19
+      ],
+      "blend": "additive"
+    },
+    {
+      "asset": "DOC-T01-C-COMP-06-0",
+      "mask": "emissive/doc-t01-c-comp-06-0_f6bc56.png",
+      "source": "sprites/c/doc-t01-c-comp-06-0_refrigerado_fechado.png",
+      "size": [
+        96,
+        64
+      ],
+      "color": "#f6bc56",
+      "pixels": 6,
+      "bbox_xyxy": [
+        50,
+        49,
+        53,
+        51
+      ],
+      "blend": "additive"
+    },
+    {
+      "asset": "DOC-T01-C-COMP-06-1",
+      "mask": "emissive/doc-t01-c-comp-06-1_f6bc56.png",
+      "source": "sprites/c/doc-t01-c-comp-06-1_refrigerado_aberto.png",
+      "size": [
+        96,
+        64
+      ],
+      "color": "#f6bc56",
+      "pixels": 6,
+      "bbox_xyxy": [
+        50,
+        49,
+        53,
+        51
+      ],
+      "blend": "additive"
+    },
+    {
+      "asset": "DOC-T01-C-COMP-07-0",
+      "mask": "emissive/doc-t01-c-comp-07-0_5ccbd1.png",
+      "source": "sprites/c/doc-t01-c-comp-07-0_tecnologico_fechado.png",
+      "size": [
+        96,
+        64
+      ],
+      "color": "#5ccbd1",
+      "pixels": 6,
+      "bbox_xyxy": [
+        50,
+        49,
+        53,
+        51
+      ],
+      "blend": "additive"
+    },
+    {
+      "asset": "DOC-T01-C-COMP-07-1",
+      "mask": "emissive/doc-t01-c-comp-07-1_5ccbd1.png",
+      "source": "sprites/c/doc-t01-c-comp-07-1_tecnologico_aberto.png",
+      "size": [
+        96,
+        64
+      ],
+      "color": "#5ccbd1",
+      "pixels": 6,
+      "bbox_xyxy": [
+        50,
+        49,
+        53,
+        51
+      ],
+      "blend": "additive"
+    },
+    {
+      "asset": "DOC-T01-C-STACK-03",
+      "mask": "emissive/doc-t01-c-stack-03_f6bc56.png",
+      "source": "sprites/c/doc-t01-c-stack-03_cinza_empilhado.png",
+      "size": [
+        96,
+        96
+      ],
+      "color": "#f6bc56",
+      "pixels": 6,
+      "bbox_xyxy": [
+        50,
+        49,
+        53,
+        51
+      ],
+      "blend": "additive"
+    },
+    {
+      "asset": "DOC-T01-D-42",
+      "mask": "emissive/doc-t01-d-42_f6bc56.png",
+      "source": "tiles/d/doc-t01-d-42_janela_ambar.png",
+      "size": [
+        32,
+        32
+      ],
+      "color": "#f6bc56",
+      "pixels": 36,
+      "bbox_xyxy": [
+        8,
+        11,
+        24,
+        14
+      ],
+      "blend": "additive"
+    },
+    {
+      "asset": "DOC-T01-D-48",
+      "mask": "emissive/doc-t01-d-48_f6bc56.png",
+      "source": "tiles/d/doc-t01-d-48_placa_luminosa.png",
+      "size": [
+        32,
+        32
+      ],
+      "color": "#f6bc56",
+      "pixels": 60,
+      "bbox_xyxy": [
+        6,
+        13,
+        26,
+        16
+      ],
+      "blend": "additive"
+    },
+    {
+      "asset": "DOC-T01-D-49",
+      "mask": "emissive/doc-t01-d-49_5ccbd1.png",
+      "source": "tiles/d/doc-t01-d-49_painel_controle.png",
+      "size": [
+        32,
+        32
+      ],
+      "color": "#5ccbd1",
+      "pixels": 112,
+      "bbox_xyxy": [
+        9,
+        9,
+        23,
+        17
+      ],
+      "blend": "additive"
+    },
+    {
+      "asset": "DOC-T01-D-49",
+      "mask": "emissive/doc-t01-d-49_ce5550.png",
+      "source": "tiles/d/doc-t01-d-49_painel_controle.png",
+      "size": [
+        32,
+        32
+      ],
+      "color": "#ce5550",
+      "pixels": 9,
+      "bbox_xyxy": [
+        9,
+        19,
+        12,
+        22
+      ],
+      "blend": "additive"
+    },
+    {
+      "asset": "DOC-T01-D-BLD-01",
+      "mask": "emissive/doc-t01-d-bld-01_5ccbd1.png",
+      "source": "sprites/d/doc-t01-d-bld-01_deposito_logistico.png",
+      "size": [
+        192,
+        128
+      ],
+      "color": "#5ccbd1",
+      "pixels": 112,
+      "bbox_xyxy": [
+        169,
+        105,
+        183,
+        113
+      ],
+      "blend": "additive"
+    },
+    {
+      "asset": "DOC-T01-D-BLD-01",
+      "mask": "emissive/doc-t01-d-bld-01_ce5550.png",
+      "source": "sprites/d/doc-t01-d-bld-01_deposito_logistico.png",
+      "size": [
+        192,
+        128
+      ],
+      "color": "#ce5550",
+      "pixels": 9,
+      "bbox_xyxy": [
+        169,
+        115,
+        172,
+        118
+      ],
+      "blend": "additive"
+    },
+    {
+      "asset": "DOC-T01-D-BLD-02",
+      "mask": "emissive/doc-t01-d-bld-02_f6bc56.png",
+      "source": "sprites/d/doc-t01-d-bld-02_escritorio_operacoes.png",
+      "size": [
+        160,
+        128
+      ],
+      "color": "#f6bc56",
+      "pixels": 96,
+      "bbox_xyxy": [
+        40,
+        107,
+        154,
+        112
+      ],
+      "blend": "additive"
+    },
+    {
+      "asset": "DOC-T01-D-BLD-04",
+      "mask": "emissive/doc-t01-d-bld-04_f6bc56.png",
+      "source": "sprites/d/doc-t01-d-bld-04_cabine_controle.png",
+      "size": [
+        96,
+        96
+      ],
+      "color": "#f6bc56",
+      "pixels": 36,
+      "bbox_xyxy": [
+        8,
+        75,
+        24,
+        78
+      ],
+      "blend": "additive"
+    },
+    {
+      "asset": "DOC-T01-D-BLD-04",
+      "mask": "emissive/doc-t01-d-bld-04_5ccbd1.png",
+      "source": "sprites/d/doc-t01-d-bld-04_cabine_controle.png",
+      "size": [
+        96,
+        96
+      ],
+      "color": "#5ccbd1",
+      "pixels": 112,
+      "bbox_xyxy": [
+        73,
+        73,
+        87,
+        81
+      ],
+      "blend": "additive"
+    },
+    {
+      "asset": "DOC-T01-D-BLD-04",
+      "mask": "emissive/doc-t01-d-bld-04_ce5550.png",
+      "source": "sprites/d/doc-t01-d-bld-04_cabine_controle.png",
+      "size": [
+        96,
+        96
+      ],
+      "color": "#ce5550",
+      "pixels": 9,
+      "bbox_xyxy": [
+        73,
+        83,
+        76,
+        86
+      ],
+      "blend": "additive"
+    },
+    {
+      "asset": "DOC-T01-E-00",
+      "mask": "emissive/doc-t01-e-00_f6bc56.png",
+      "source": "sprites/e/doc-t01-e-00_gerador.png",
+      "size": [
+        64,
+        64
+      ],
+      "color": "#f6bc56",
+      "pixels": 16,
+      "bbox_xyxy": [
+        45,
+        23,
+        49,
+        27
+      ],
+      "blend": "additive"
+    },
+    {
+      "asset": "DOC-T01-E-00",
+      "mask": "emissive/doc-t01-e-00_5ccbd1.png",
+      "source": "sprites/e/doc-t01-e-00_gerador.png",
+      "size": [
+        64,
+        64
+      ],
+      "color": "#5ccbd1",
+      "pixels": 16,
+      "bbox_xyxy": [
+        45,
+        31,
+        49,
+        35
+      ],
+      "blend": "additive"
+    },
+    {
+      "asset": "DOC-T01-E-01",
+      "mask": "emissive/doc-t01-e-01_f6bc56.png",
+      "source": "sprites/e/doc-t01-e-01_transformador.png",
+      "size": [
+        64,
+        64
+      ],
+      "color": "#f6bc56",
+      "pixels": 18,
+      "bbox_xyxy": [
+        43,
+        46,
+        49,
+        49
+      ],
+      "blend": "additive"
+    },
+    {
+      "asset": "DOC-T01-E-02",
+      "mask": "emissive/doc-t01-e-02_f6bc56.png",
+      "source": "sprites/e/doc-t01-e-02_quadro_eletrico.png",
+      "size": [
+        64,
+        64
+      ],
+      "color": "#f6bc56",
+      "pixels": 30,
+      "bbox_xyxy": [
+        21,
+        20,
+        37,
+        23
+      ],
+      "blend": "additive"
+    },
+    {
+      "asset": "DOC-T01-E-02",
+      "mask": "emissive/doc-t01-e-02_ce5550.png",
+      "source": "sprites/e/doc-t01-e-02_quadro_eletrico.png",
+      "size": [
+        64,
+        64
+      ],
+      "color": "#ce5550",
+      "pixels": 15,
+      "bbox_xyxy": [
+        42,
+        22,
+        45,
+        27
+      ],
+      "blend": "additive"
+    },
+    {
+      "asset": "DOC-T01-E-03",
+      "mask": "emissive/doc-t01-e-03_f6bc56.png",
+      "source": "sprites/e/doc-t01-e-03_compressor.png",
+      "size": [
+        64,
+        64
+      ],
+      "color": "#f6bc56",
+      "pixels": 16,
+      "bbox_xyxy": [
+        46,
+        29,
+        50,
+        33
+      ],
+      "blend": "additive"
+    },
+    {
+      "asset": "DOC-T01-E-04",
+      "mask": "emissive/doc-t01-e-04_ce5550.png",
+      "source": "sprites/e/doc-t01-e-04_empilhadeira.png",
+      "size": [
+        64,
+        64
+      ],
+      "color": "#ce5550",
+      "pixels": 18,
+      "bbox_xyxy": [
+        29,
+        47,
+        35,
+        50
+      ],
+      "blend": "additive"
+    },
+    {
+      "asset": "DOC-T01-E-06",
+      "mask": "emissive/doc-t01-e-06_5ccbd1.png",
+      "source": "sprites/e/doc-t01-e-06_bomba_industrial.png",
+      "size": [
+        64,
+        64
+      ],
+      "color": "#5ccbd1",
+      "pixels": 16,
+      "bbox_xyxy": [
+        37,
+        45,
+        41,
+        49
+      ],
+      "blend": "additive"
+    },
+    {
+      "asset": "DOC-T01-E-07",
+      "mask": "emissive/doc-t01-e-07_f6bc56.png",
+      "source": "sprites/e/doc-t01-e-07_guincho.png",
+      "size": [
+        64,
+        64
+      ],
+      "color": "#f6bc56",
+      "pixels": 15,
+      "bbox_xyxy": [
+        46,
+        48,
+        51,
+        51
+      ],
+      "blend": "additive"
+    },
+    {
+      "asset": "DOC-T01-E-09",
+      "mask": "emissive/doc-t01-e-09_f6bc56.png",
+      "source": "sprites/e/doc-t01-e-09_estacao_carregamento.png",
+      "size": [
+        64,
+        64
+      ],
+      "color": "#f6bc56",
+      "pixels": 25,
+      "bbox_xyxy": [
+        28,
+        38,
+        33,
+        43
+      ],
+      "blend": "additive"
+    },
+    {
+      "asset": "DOC-T01-E-09",
+      "mask": "emissive/doc-t01-e-09_5ccbd1.png",
+      "source": "sprites/e/doc-t01-e-09_estacao_carregamento.png",
+      "size": [
+        64,
+        64
+      ],
+      "color": "#5ccbd1",
+      "pixels": 76,
+      "bbox_xyxy": [
+        17,
+        20,
+        46,
+        40
+      ],
+      "blend": "additive"
+    },
+    {
+      "asset": "DOC-T01-E-10",
+      "mask": "emissive/doc-t01-e-10_f6bc56.png",
+      "source": "sprites/e/doc-t01-e-10_terminal_logistico.png",
+      "size": [
+        64,
+        64
+      ],
+      "color": "#f6bc56",
+      "pixels": 20,
+      "bbox_xyxy": [
+        45,
+        40,
+        49,
+        45
+      ],
+      "blend": "additive"
+    },
+    {
+      "asset": "DOC-T01-E-10",
+      "mask": "emissive/doc-t01-e-10_5ccbd1.png",
+      "source": "sprites/e/doc-t01-e-10_terminal_logistico.png",
+      "size": [
+        64,
+        64
+      ],
+      "color": "#5ccbd1",
+      "pixels": 36,
+      "bbox_xyxy": [
+        19,
+        19,
+        33,
+        28
+      ],
+      "blend": "additive"
+    },
+    {
+      "asset": "DOC-T01-E-11",
+      "mask": "emissive/doc-t01-e-11_ce5550.png",
+      "source": "sprites/e/doc-t01-e-11_tanque_industrial.png",
+      "size": [
+        64,
+        64
+      ],
+      "color": "#ce5550",
+      "pixels": 20,
+      "bbox_xyxy": [
+        39,
+        37,
+        44,
+        41
+      ],
+      "blend": "additive"
+    },
+    {
+      "asset": "DOC-T01-E-13",
+      "mask": "emissive/doc-t01-e-13_f6bc56.png",
+      "source": "sprites/e/doc-t01-e-13_caixa_distribuicao.png",
+      "size": [
+        64,
+        64
+      ],
+      "color": "#f6bc56",
+      "pixels": 36,
+      "bbox_xyxy": [
+        21,
+        26,
+        44,
+        30
+      ],
+      "blend": "additive"
+    },
+    {
+      "asset": "DOC-T01-E-14",
+      "mask": "emissive/doc-t01-e-14_ce5550.png",
+      "source": "sprites/e/doc-t01-e-14_maquina_danificada.png",
+      "size": [
+        64,
+        64
+      ],
+      "color": "#ce5550",
+      "pixels": 2,
+      "bbox_xyxy": [
+        39,
+        31,
+        43,
+        35
+      ],
+      "blend": "additive"
+    },
+    {
+      "asset": "DOC-T01-E-15",
+      "mask": "emissive/doc-t01-e-15_f6bc56.png",
+      "source": "sprites/e/doc-t01-e-15_estacao_inspecao.png",
+      "size": [
+        64,
+        64
+      ],
+      "color": "#f6bc56",
+      "pixels": 40,
+      "bbox_xyxy": [
+        39,
+        33,
+        49,
+        37
+      ],
+      "blend": "additive"
+    },
+    {
+      "asset": "DOC-T01-E-15",
+      "mask": "emissive/doc-t01-e-15_5ccbd1.png",
+      "source": "sprites/e/doc-t01-e-15_estacao_inspecao.png",
+      "size": [
+        64,
+        64
+      ],
+      "color": "#5ccbd1",
+      "pixels": 82,
+      "bbox_xyxy": [
+        15,
+        23,
+        48,
+        32
+      ],
+      "blend": "additive"
+    },
+    {
+      "asset": "DOC-T01-F-27",
+      "mask": "emissive/doc-t01-f-27_ce5550.png",
+      "source": "tiles/f/doc-t01-f-27_sinalizador.png",
+      "size": [
+        32,
+        32
+      ],
+      "color": "#ce5550",
+      "pixels": 16,
+      "bbox_xyxy": [
+        14,
+        5,
+        18,
+        9
+      ],
+      "blend": "additive"
+    },
+    {
+      "asset": "DOC-T01-G-00",
+      "mask": "emissive/doc-t01-g-00_f6bc56.png",
+      "source": "sprites/g/doc-t01-g-00_guindaste_portuario_convencional.png",
+      "size": [
+        192,
+        160
+      ],
+      "color": "#f6bc56",
+      "pixels": 23,
+      "bbox_xyxy": [
+        50,
+        62,
+        56,
+        66
+      ],
+      "blend": "additive"
+    },
+    {
+      "asset": "DOC-T01-G-00",
+      "mask": "emissive/doc-t01-g-00_ce5550.png",
+      "source": "sprites/g/doc-t01-g-00_guindaste_portuario_convencional.png",
+      "size": [
+        192,
+        160
+      ],
+      "color": "#ce5550",
+      "pixels": 18,
+      "bbox_xyxy": [
+        28,
+        52,
+        34,
+        55
+      ],
+      "blend": "additive"
+    },
+    {
+      "asset": "DOC-T01-G-01",
+      "mask": "emissive/doc-t01-g-01_f6bc56.png",
+      "source": "sprites/g/doc-t01-g-01_torre_iluminacao.png",
+      "size": [
+        64,
+        128
+      ],
+      "color": "#f6bc56",
+      "pixels": 156,
+      "bbox_xyxy": [
+        10,
+        12,
+        54,
+        18
+      ],
+      "blend": "additive"
+    },
+    {
+      "asset": "DOC-T01-G-01",
+      "mask": "emissive/doc-t01-g-01_ce5550.png",
+      "source": "sprites/g/doc-t01-g-01_torre_iluminacao.png",
+      "size": [
+        64,
+        128
+      ],
+      "color": "#ce5550",
+      "pixels": 24,
+      "bbox_xyxy": [
+        30,
+        5,
+        34,
+        11
+      ],
+      "blend": "additive"
+    },
+    {
+      "asset": "DOC-T01-G-02",
+      "mask": "emissive/doc-t01-g-02_f6bc56.png",
+      "source": "sprites/g/doc-t01-g-02_estrutura_carregamento.png",
+      "size": [
+        160,
+        128
+      ],
+      "color": "#f6bc56",
+      "pixels": 16,
+      "bbox_xyxy": [
+        118,
+        66,
+        122,
+        70
+      ],
+      "blend": "additive"
+    },
+    {
+      "asset": "DOC-T01-G-02",
+      "mask": "emissive/doc-t01-g-02_5ccbd1.png",
+      "source": "sprites/g/doc-t01-g-02_estrutura_carregamento.png",
+      "size": [
+        160,
+        128
+      ],
+      "color": "#5ccbd1",
+      "pixels": 8,
+      "bbox_xyxy": [
+        114,
+        54,
+        122,
+        55
+      ],
+      "blend": "additive"
+    },
+    {
+      "asset": "DOC-T01-G-04",
+      "mask": "emissive/doc-t01-g-04_f6bc56.png",
+      "source": "sprites/g/doc-t01-g-04_embarcacao_carga_atracada.png",
+      "size": [
+        288,
+        128
+      ],
+      "color": "#f6bc56",
+      "pixels": 16,
+      "bbox_xyxy": [
+        246,
+        84,
+        250,
+        88
+      ],
+      "blend": "additive"
+    },
+    {
+      "asset": "DOC-T01-G-04",
+      "mask": "emissive/doc-t01-g-04_5ccbd1.png",
+      "source": "sprites/g/doc-t01-g-04_embarcacao_carga_atracada.png",
+      "size": [
+        288,
+        128
+      ],
+      "color": "#5ccbd1",
+      "pixels": 10,
+      "bbox_xyxy": [
+        214,
+        42,
+        224,
+        43
+      ],
+      "blend": "additive"
+    },
+    {
+      "asset": "DOC-T01-G-05",
+      "mask": "emissive/doc-t01-g-05_5ccbd1.png",
+      "source": "sprites/g/doc-t01-g-05_embarcacao_manutencao.png",
+      "size": [
+        128,
+        96
+      ],
+      "color": "#5ccbd1",
+      "pixels": 12,
+      "bbox_xyxy": [
+        28,
+        33,
+        40,
+        34
+      ],
+      "blend": "additive"
+    },
+    {
+      "asset": "DOC-T01-G-05",
+      "mask": "emissive/doc-t01-g-05_ce5550.png",
+      "source": "sprites/g/doc-t01-g-05_embarcacao_manutencao.png",
+      "size": [
+        128,
+        96
+      ],
+      "color": "#ce5550",
+      "pixels": 35,
+      "bbox_xyxy": [
+        105,
+        46,
+        112,
+        51
+      ],
+      "blend": "additive"
+    },
+    {
+      "asset": "DOC-T01-G-06",
+      "mask": "emissive/doc-t01-g-06_5ccbd1.png",
+      "source": "sprites/g/doc-t01-g-06_tanque_armazenamento.png",
+      "size": [
+        128,
+        128
+      ],
+      "color": "#5ccbd1",
+      "pixels": 20,
+      "bbox_xyxy": [
+        14,
+        93,
+        19,
+        97
+      ],
+      "blend": "additive"
+    },
+    {
+      "asset": "DOC-T01-G-07",
+      "mask": "emissive/doc-t01-g-07_5ccbd1.png",
+      "source": "sprites/g/doc-t01-g-07_torre_controle_portuario.png",
+      "size": [
+        128,
+        160
+      ],
+      "color": "#5ccbd1",
+      "pixels": 28,
+      "bbox_xyxy": [
+        96,
+        63,
+        103,
+        67
+      ],
+      "blend": "additive"
+    },
+    {
+      "asset": "DOC-T01-G-07",
+      "mask": "emissive/doc-t01-g-07_ce5550.png",
+      "source": "sprites/g/doc-t01-g-07_torre_controle_portuario.png",
+      "size": [
+        128,
+        160
+      ],
+      "color": "#ce5550",
+      "pixels": 35,
+      "bbox_xyxy": [
+        75,
+        4,
+        82,
+        9
+      ],
+      "blend": "additive"
+    },
+    {
+      "asset": "DOC-T01-H-10",
+      "mask": "emissive/doc-t01-h-10_5ccbd1.png",
+      "source": "sprites/h/doc-t01-h-10_placa_identificacao.png",
+      "size": [
+        32,
+        32
+      ],
+      "color": "#5ccbd1",
+      "pixels": 32,
+      "bbox_xyxy": [
+        8,
+        11,
+        16,
+        15
+      ],
+      "blend": "additive"
+    },
+    {
+      "asset": "DOC-T01-H-23",
+      "mask": "emissive/doc-t01-h-23_f6bc56.png",
+      "source": "sprites/h/doc-t01-h-23_luminaria_emergencia.png",
+      "size": [
+        32,
+        32
+      ],
+      "color": "#f6bc56",
+      "pixels": 18,
+      "bbox_xyxy": [
+        13,
+        19,
+        19,
+        22
+      ],
+      "blend": "additive"
+    },
+    {
+      "asset": "DOC-T01-H-23",
+      "mask": "emissive/doc-t01-h-23_ce5550.png",
+      "source": "sprites/h/doc-t01-h-23_luminaria_emergencia.png",
+      "size": [
+        32,
+        32
+      ],
+      "color": "#ce5550",
+      "pixels": 66,
+      "bbox_xyxy": [
+        11,
+        12,
+        22,
+        18
+      ],
+      "blend": "additive"
+    },
+    {
+      "asset": "DOC-T01-X-01",
+      "mask": "emissive/doc-t01-x-01_f6bc56.png",
+      "source": "sprites/x/doc-t01-x-01_poste_sinalizacao_ambar.png",
+      "size": [
+        32,
+        32
+      ],
+      "color": "#f6bc56",
+      "pixels": 15,
+      "bbox_xyxy": [
+        14,
+        8,
+        19,
+        11
+      ],
+      "blend": "additive"
+    },
+    {
+      "asset": "DOC-T01-X-04",
+      "mask": "emissive/doc-t01-x-04_f6bc56.png",
+      "source": "sprites/x/doc-t01-x-04_barril_faixa_ambar.png",
+      "size": [
+        32,
+        32
+      ],
+      "color": "#f6bc56",
+      "pixels": 1,
+      "bbox_xyxy": [
+        14,
+        13,
+        15,
+        14
+      ],
+      "blend": "additive"
+    },
+    {
+      "asset": "DOC-T01-X-05",
+      "mask": "emissive/doc-t01-x-05_f6bc56.png",
+      "source": "sprites/x/doc-t01-x-05_armario_energia_ambar.png",
+      "size": [
+        32,
+        32
+      ],
+      "color": "#f6bc56",
+      "pixels": 36,
+      "bbox_xyxy": [
+        10,
+        10,
+        22,
+        13
+      ],
+      "blend": "additive"
+    }
+  ],
+  "reused_light_mask": {
+    "source": "LUM-T12/tiles/A/lumen_t12_a_00_circular_suave.png",
+    "destination": "emissive/reused/lumen_t12_a_00_circular_suave.png",
+    "sha256": "1b43cf2316f6be747e2a87e225b20d5cf424e6b92319b95ccf894ffd550b2f22",
+    "license": "recurso anterior BLACKOUT; máscara de luz radial"
+  },
+  "union_atlases": [
+    {
+      "file": "emissive/docks_containers_01c_union.png",
+      "base_atlas": "atlas/docks_containers_01c.png",
+      "dimensions": [
+        192,
+        256
+      ],
+      "note": "união de máscaras; usar união OU individuais, não ambas"
+    },
+    {
+      "file": "emissive/docks_buildings_01d_union.png",
+      "base_atlas": "atlas/docks_buildings_01d.png",
+      "dimensions": [
+        256,
+        224
+      ],
+      "note": "união de máscaras; usar união OU individuais, não ambas"
+    },
+    {
+      "file": "emissive/docks_infrastructure_01e_union.png",
+      "base_atlas": "atlas/docks_infrastructure_01e.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "note": "união de máscaras; usar união OU individuais, não ambas"
+    },
+    {
+      "file": "emissive/docks_rails_fences_01f_union.png",
+      "base_atlas": "atlas/docks_rails_fences_01f.png",
+      "dimensions": [
+        224,
+        128
+      ],
+      "note": "união de máscaras; usar união OU individuais, não ambas"
+    },
+    {
+      "file": "emissive/docks_storytelling_01h_union.png",
+      "base_atlas": "atlas/docks_storytelling_01h.png",
+      "dimensions": [
+        192,
+        128
+      ],
+      "note": "união de máscaras; usar união OU individuais, não ambas"
+    },
+    {
+      "file": "emissive/docks_port_fixtures_01x_union.png",
+      "base_atlas": "atlas/docks_port_fixtures_01x.png",
+      "dimensions": [
+        192,
+        32
+      ],
+      "note": "união de máscaras; usar união OU individuais, não ambas"
+    }
+  ]
+}

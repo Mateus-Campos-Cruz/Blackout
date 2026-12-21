@@ -1,0 +1,14 @@
+{
+  "type": "tileset",
+  "version": "1.10",
+  "name": "docks_container_doors_01c",
+  "tilewidth": 32,
+  "tileheight": 32,
+  "tilecount": 16,
+  "columns": 8,
+  "margin": 0,
+  "spacing": 0,
+  "image": "docks_container_doors_01c.png",
+  "imagewidth": 256,
+  "imageheight": 64
+}

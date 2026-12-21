@@ -1,0 +1,91 @@
+{
+  "package": "DOC-T01",
+  "version": "1.1",
+  "checks": [
+    {
+      "check": "Integridade de imagens",
+      "result": "PASS",
+      "detail": "426 PNGs verificados com verify() e load(), todos RGBA."
+    },
+    {
+      "check": "Dimensões, atlas e recortes",
+      "result": "PASS",
+      "detail": "230 células comparadas pixel a pixel com 9 atlas e matrizes nativas. A/B/E dimensões exatas. 268 IDs únicos; células não usadas transparentes."
+    },
+    {
+      "check": "Transparência e escala nativa",
+      "result": "PASS",
+      "detail": "Terreno/água sólidos (alfa 255 por intenção); sprites/props/máquinas com alfa real 0/255; dimensões múltiplas de 32. Módulos de teto/parede podem ser sólidos."
+    },
+    {
+      "check": "Terrenos repetíveis",
+      "result": "PASS",
+      "detail": "16 pisos testados em 2×2 (recortes idênticos); faixa amarela contínua e perigo com periodicidade de 8px. Juntas e mudança de material intencionais."
+    },
+    {
+      "check": "Cantos, bordas e rampas",
+      "result": "PASS",
+      "detail": "320 encaixes com assinatura de material compatível; 104 pares mistos com perfil de friso idêntico. 4 retas, 4 externos, 4 internos, 4 metal, 2 danificados, 2 rampas. Diagonais alternadas requerem decomposição em cantos."
+    },
+    {
+      "check": "Animação aquática",
+      "result": "PASS",
+      "detail": "4 frames únicos 32×32 (atlas 128×32); 840 ms, ciclo contínuo. Primeiro frame idêntico à água profunda; bordas RGBA iguais nos 4 frames; GIF validado."
+    },
+    {
+      "check": "Contêineres modulares",
+      "result": "PASS",
+      "detail": "64 pares de junção RGBA idêntica; 24 composições reconstituídas pixel a pixel: 16 portas abertas/fechadas, 4 pilhas, 4 exemplos de 2/5 células."
+    },
+    {
+      "check": "Arquitetura modular",
+      "result": "PASS",
+      "detail": "6 construções recompostas pixel a pixel com 52 módulos; 36 pares verticais de teto com cobertura alfa contínua."
+    },
+    {
+      "check": "Junções rail",
+      "result": "PASS",
+      "detail": "98 pares de extremidades iguais pixel a pixel."
+    },
+    {
+      "check": "Junções fence",
+      "result": "PASS",
+      "detail": "32 pares de extremidades iguais pixel a pixel."
+    },
+    {
+      "check": "Âncoras e ocupações",
+      "result": "PASS",
+      "detail": "268 âncoras e 268 ocupações verificadas por limites. Sugestões físicas, guindaste com apoio da base marcado e ponte como deck de solo."
+    },
+    {
+      "check": "Emissividade",
+      "result": "PASS",
+      "detail": "55 máscaras independentes de cor, 6 atlas de união, 39 variantes desligadas com diferença restrita aos pixels de máscara, 55 emissores sugeridos. Alinhamento exato."
+    },
+    {
+      "check": "Compatibilidade e reuso",
+      "result": "PASS",
+      "detail": "9 referências conferidas por SHA; 12 frames T12 vapor/ondulação + 1 máscara de luz copiados byte a byte. Matteo 64×80 (visível 40×62); Íon 72×58 (visível 61×38), prancha comparativa."
+    },
+    {
+      "check": "Demonstrações",
+      "result": "PASS",
+      "detail": "6 cenas obrigatórias + 1 estudo compacto, ampliações nearest ×2 comparadas pixel a pixel; 4298 colocações referenciam recursos realmente entregues. Panorama é proposta, não mapa."
+    },
+    {
+      "check": "Compatibilidade v1.0 → v1.1",
+      "result": "PASS",
+      "detail": "262 IDs, dimensões e índices locais preservados; 6 novas peças X. G-00 mudou sua âncora e ocupação para a base do novo guindaste. Personagens usados apenas em composição de referência; pixels originais preservados."
+    },
+    {
+      "check": "JSONs e status",
+      "result": "PASS",
+      "detail": "6 JSONs válidos (inclui animações), IDs/recortes/emissores/proveniência cruzados; approved/ vazia; sem GIDs globais ou colisões definitivas."
+    }
+  ],
+  "pending": [
+    "Aprovação estética definitiva",
+    "Integração no Canvas/Tiled, ordenação em execução e colisões",
+    "Mapa canônico da implementação 014"
+  ]
+}

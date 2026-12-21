@@ -1,0 +1,721 @@
+{
+  "schema_version": 1,
+  "suggestions_only": true,
+  "emitters": [
+    {
+      "asset": "DOC-T01-C-40",
+      "mask": "emissive/doc-t01-c-40_f6bc56.png",
+      "position_xy": [
+        19.0,
+        17.5
+      ],
+      "color": "#f6bc56",
+      "radius_px": 32,
+      "intensity": 0.33,
+      "suggestion_only": true,
+      "power_dependency": "rede/estado do objeto; motor decide"
+    },
+    {
+      "asset": "DOC-T01-C-46",
+      "mask": "emissive/doc-t01-c-46_5ccbd1.png",
+      "position_xy": [
+        19.0,
+        17.5
+      ],
+      "color": "#5ccbd1",
+      "radius_px": 32,
+      "intensity": 0.24,
+      "suggestion_only": true,
+      "power_dependency": "rede/estado do objeto; motor decide"
+    },
+    {
+      "asset": "DOC-T01-C-COMP-06-0",
+      "mask": "emissive/doc-t01-c-comp-06-0_f6bc56.png",
+      "position_xy": [
+        51.0,
+        49.5
+      ],
+      "color": "#f6bc56",
+      "radius_px": 48,
+      "intensity": 0.33,
+      "suggestion_only": true,
+      "power_dependency": "rede/estado do objeto; motor decide"
+    },
+    {
+      "asset": "DOC-T01-C-COMP-06-1",
+      "mask": "emissive/doc-t01-c-comp-06-1_f6bc56.png",
+      "position_xy": [
+        51.0,
+        49.5
+      ],
+      "color": "#f6bc56",
+      "radius_px": 48,
+      "intensity": 0.33,
+      "suggestion_only": true,
+      "power_dependency": "rede/estado do objeto; motor decide"
+    },
+    {
+      "asset": "DOC-T01-C-COMP-07-0",
+      "mask": "emissive/doc-t01-c-comp-07-0_5ccbd1.png",
+      "position_xy": [
+        51.0,
+        49.5
+      ],
+      "color": "#5ccbd1",
+      "radius_px": 48,
+      "intensity": 0.24,
+      "suggestion_only": true,
+      "power_dependency": "rede/estado do objeto; motor decide"
+    },
+    {
+      "asset": "DOC-T01-C-COMP-07-1",
+      "mask": "emissive/doc-t01-c-comp-07-1_5ccbd1.png",
+      "position_xy": [
+        51.0,
+        49.5
+      ],
+      "color": "#5ccbd1",
+      "radius_px": 48,
+      "intensity": 0.24,
+      "suggestion_only": true,
+      "power_dependency": "rede/estado do objeto; motor decide"
+    },
+    {
+      "asset": "DOC-T01-C-STACK-03",
+      "mask": "emissive/doc-t01-c-stack-03_f6bc56.png",
+      "position_xy": [
+        51.0,
+        49.5
+      ],
+      "color": "#f6bc56",
+      "radius_px": 48,
+      "intensity": 0.33,
+      "suggestion_only": true,
+      "power_dependency": "rede/estado do objeto; motor decide"
+    },
+    {
+      "asset": "DOC-T01-D-42",
+      "mask": "emissive/doc-t01-d-42_f6bc56.png",
+      "position_xy": [
+        15.5,
+        12.0
+      ],
+      "color": "#f6bc56",
+      "radius_px": 32,
+      "intensity": 0.33,
+      "suggestion_only": true,
+      "power_dependency": "rede/estado do objeto; motor decide"
+    },
+    {
+      "asset": "DOC-T01-D-48",
+      "mask": "emissive/doc-t01-d-48_f6bc56.png",
+      "position_xy": [
+        15.5,
+        14.0
+      ],
+      "color": "#f6bc56",
+      "radius_px": 32,
+      "intensity": 0.33,
+      "suggestion_only": true,
+      "power_dependency": "rede/estado do objeto; motor decide"
+    },
+    {
+      "asset": "DOC-T01-D-49",
+      "mask": "emissive/doc-t01-d-49_5ccbd1.png",
+      "position_xy": [
+        15.5,
+        12.5
+      ],
+      "color": "#5ccbd1",
+      "radius_px": 32,
+      "intensity": 0.24,
+      "suggestion_only": true,
+      "power_dependency": "rede/estado do objeto; motor decide"
+    },
+    {
+      "asset": "DOC-T01-D-49",
+      "mask": "emissive/doc-t01-d-49_ce5550.png",
+      "position_xy": [
+        10.0,
+        20.0
+      ],
+      "color": "#ce5550",
+      "radius_px": 32,
+      "intensity": 0.19,
+      "suggestion_only": true,
+      "power_dependency": "rede/estado do objeto; motor decide"
+    },
+    {
+      "asset": "DOC-T01-D-BLD-01",
+      "mask": "emissive/doc-t01-d-bld-01_5ccbd1.png",
+      "position_xy": [
+        175.5,
+        108.5
+      ],
+      "color": "#5ccbd1",
+      "radius_px": 48,
+      "intensity": 0.24,
+      "suggestion_only": true,
+      "power_dependency": "rede/estado do objeto; motor decide"
+    },
+    {
+      "asset": "DOC-T01-D-BLD-01",
+      "mask": "emissive/doc-t01-d-bld-01_ce5550.png",
+      "position_xy": [
+        170.0,
+        116.0
+      ],
+      "color": "#ce5550",
+      "radius_px": 48,
+      "intensity": 0.19,
+      "suggestion_only": true,
+      "power_dependency": "rede/estado do objeto; motor decide"
+    },
+    {
+      "asset": "DOC-T01-D-BLD-02",
+      "mask": "emissive/doc-t01-d-bld-02_f6bc56.png",
+      "position_xy": [
+        107.5,
+        109.25
+      ],
+      "color": "#f6bc56",
+      "radius_px": 48,
+      "intensity": 0.33,
+      "suggestion_only": true,
+      "power_dependency": "rede/estado do objeto; motor decide"
+    },
+    {
+      "asset": "DOC-T01-D-BLD-04",
+      "mask": "emissive/doc-t01-d-bld-04_f6bc56.png",
+      "position_xy": [
+        15.5,
+        76.0
+      ],
+      "color": "#f6bc56",
+      "radius_px": 48,
+      "intensity": 0.33,
+      "suggestion_only": true,
+      "power_dependency": "rede/estado do objeto; motor decide"
+    },
+    {
+      "asset": "DOC-T01-D-BLD-04",
+      "mask": "emissive/doc-t01-d-bld-04_5ccbd1.png",
+      "position_xy": [
+        79.5,
+        76.5
+      ],
+      "color": "#5ccbd1",
+      "radius_px": 48,
+      "intensity": 0.24,
+      "suggestion_only": true,
+      "power_dependency": "rede/estado do objeto; motor decide"
+    },
+    {
+      "asset": "DOC-T01-D-BLD-04",
+      "mask": "emissive/doc-t01-d-bld-04_ce5550.png",
+      "position_xy": [
+        74.0,
+        84.0
+      ],
+      "color": "#ce5550",
+      "radius_px": 48,
+      "intensity": 0.19,
+      "suggestion_only": true,
+      "power_dependency": "rede/estado do objeto; motor decide"
+    },
+    {
+      "asset": "DOC-T01-E-00",
+      "mask": "emissive/doc-t01-e-00_f6bc56.png",
+      "position_xy": [
+        46.5,
+        24.5
+      ],
+      "color": "#f6bc56",
+      "radius_px": 32,
+      "intensity": 0.33,
+      "suggestion_only": true,
+      "power_dependency": "rede/estado do objeto; motor decide"
+    },
+    {
+      "asset": "DOC-T01-E-00",
+      "mask": "emissive/doc-t01-e-00_5ccbd1.png",
+      "position_xy": [
+        46.5,
+        32.5
+      ],
+      "color": "#5ccbd1",
+      "radius_px": 32,
+      "intensity": 0.24,
+      "suggestion_only": true,
+      "power_dependency": "rede/estado do objeto; motor decide"
+    },
+    {
+      "asset": "DOC-T01-E-01",
+      "mask": "emissive/doc-t01-e-01_f6bc56.png",
+      "position_xy": [
+        45.5,
+        47.0
+      ],
+      "color": "#f6bc56",
+      "radius_px": 32,
+      "intensity": 0.33,
+      "suggestion_only": true,
+      "power_dependency": "rede/estado do objeto; motor decide"
+    },
+    {
+      "asset": "DOC-T01-E-02",
+      "mask": "emissive/doc-t01-e-02_f6bc56.png",
+      "position_xy": [
+        28.5,
+        21.0
+      ],
+      "color": "#f6bc56",
+      "radius_px": 32,
+      "intensity": 0.33,
+      "suggestion_only": true,
+      "power_dependency": "rede/estado do objeto; motor decide"
+    },
+    {
+      "asset": "DOC-T01-E-02",
+      "mask": "emissive/doc-t01-e-02_ce5550.png",
+      "position_xy": [
+        43.0,
+        24.0
+      ],
+      "color": "#ce5550",
+      "radius_px": 32,
+      "intensity": 0.19,
+      "suggestion_only": true,
+      "power_dependency": "rede/estado do objeto; motor decide"
+    },
+    {
+      "asset": "DOC-T01-E-03",
+      "mask": "emissive/doc-t01-e-03_f6bc56.png",
+      "position_xy": [
+        47.5,
+        30.5
+      ],
+      "color": "#f6bc56",
+      "radius_px": 32,
+      "intensity": 0.33,
+      "suggestion_only": true,
+      "power_dependency": "rede/estado do objeto; motor decide"
+    },
+    {
+      "asset": "DOC-T01-E-04",
+      "mask": "emissive/doc-t01-e-04_ce5550.png",
+      "position_xy": [
+        31.5,
+        48.0
+      ],
+      "color": "#ce5550",
+      "radius_px": 32,
+      "intensity": 0.19,
+      "suggestion_only": true,
+      "power_dependency": "rede/estado do objeto; motor decide"
+    },
+    {
+      "asset": "DOC-T01-E-06",
+      "mask": "emissive/doc-t01-e-06_5ccbd1.png",
+      "position_xy": [
+        38.5,
+        46.5
+      ],
+      "color": "#5ccbd1",
+      "radius_px": 32,
+      "intensity": 0.24,
+      "suggestion_only": true,
+      "power_dependency": "rede/estado do objeto; motor decide"
+    },
+    {
+      "asset": "DOC-T01-E-07",
+      "mask": "emissive/doc-t01-e-07_f6bc56.png",
+      "position_xy": [
+        48.0,
+        49.0
+      ],
+      "color": "#f6bc56",
+      "radius_px": 32,
+      "intensity": 0.33,
+      "suggestion_only": true,
+      "power_dependency": "rede/estado do objeto; motor decide"
+    },
+    {
+      "asset": "DOC-T01-E-09",
+      "mask": "emissive/doc-t01-e-09_f6bc56.png",
+      "position_xy": [
+        30.0,
+        40.0
+      ],
+      "color": "#f6bc56",
+      "radius_px": 32,
+      "intensity": 0.33,
+      "suggestion_only": true,
+      "power_dependency": "rede/estado do objeto; motor decide"
+    },
+    {
+      "asset": "DOC-T01-E-09",
+      "mask": "emissive/doc-t01-e-09_5ccbd1.png",
+      "position_xy": [
+        28.97,
+        33.63
+      ],
+      "color": "#5ccbd1",
+      "radius_px": 32,
+      "intensity": 0.24,
+      "suggestion_only": true,
+      "power_dependency": "rede/estado do objeto; motor decide"
+    },
+    {
+      "asset": "DOC-T01-E-10",
+      "mask": "emissive/doc-t01-e-10_f6bc56.png",
+      "position_xy": [
+        46.5,
+        42.0
+      ],
+      "color": "#f6bc56",
+      "radius_px": 32,
+      "intensity": 0.33,
+      "suggestion_only": true,
+      "power_dependency": "rede/estado do objeto; motor decide"
+    },
+    {
+      "asset": "DOC-T01-E-10",
+      "mask": "emissive/doc-t01-e-10_5ccbd1.png",
+      "position_xy": [
+        24.61,
+        22.56
+      ],
+      "color": "#5ccbd1",
+      "radius_px": 32,
+      "intensity": 0.24,
+      "suggestion_only": true,
+      "power_dependency": "rede/estado do objeto; motor decide"
+    },
+    {
+      "asset": "DOC-T01-E-11",
+      "mask": "emissive/doc-t01-e-11_ce5550.png",
+      "position_xy": [
+        41.0,
+        38.5
+      ],
+      "color": "#ce5550",
+      "radius_px": 32,
+      "intensity": 0.19,
+      "suggestion_only": true,
+      "power_dependency": "rede/estado do objeto; motor decide"
+    },
+    {
+      "asset": "DOC-T01-E-13",
+      "mask": "emissive/doc-t01-e-13_f6bc56.png",
+      "position_xy": [
+        32.0,
+        27.5
+      ],
+      "color": "#f6bc56",
+      "radius_px": 32,
+      "intensity": 0.33,
+      "suggestion_only": true,
+      "power_dependency": "rede/estado do objeto; motor decide"
+    },
+    {
+      "asset": "DOC-T01-E-14",
+      "mask": "emissive/doc-t01-e-14_ce5550.png",
+      "position_xy": [
+        40.5,
+        32.5
+      ],
+      "color": "#ce5550",
+      "radius_px": 32,
+      "intensity": 0.19,
+      "suggestion_only": true,
+      "power_dependency": "rede/estado do objeto; motor decide"
+    },
+    {
+      "asset": "DOC-T01-E-15",
+      "mask": "emissive/doc-t01-e-15_f6bc56.png",
+      "position_xy": [
+        43.5,
+        34.5
+      ],
+      "color": "#f6bc56",
+      "radius_px": 32,
+      "intensity": 0.33,
+      "suggestion_only": true,
+      "power_dependency": "rede/estado do objeto; motor decide"
+    },
+    {
+      "asset": "DOC-T01-E-15",
+      "mask": "emissive/doc-t01-e-15_5ccbd1.png",
+      "position_xy": [
+        34.77,
+        26.49
+      ],
+      "color": "#5ccbd1",
+      "radius_px": 32,
+      "intensity": 0.24,
+      "suggestion_only": true,
+      "power_dependency": "rede/estado do objeto; motor decide"
+    },
+    {
+      "asset": "DOC-T01-F-27",
+      "mask": "emissive/doc-t01-f-27_ce5550.png",
+      "position_xy": [
+        15.5,
+        6.5
+      ],
+      "color": "#ce5550",
+      "radius_px": 32,
+      "intensity": 0.19,
+      "suggestion_only": true,
+      "power_dependency": "rede/estado do objeto; motor decide"
+    },
+    {
+      "asset": "DOC-T01-G-00",
+      "mask": "emissive/doc-t01-g-00_f6bc56.png",
+      "position_xy": [
+        52.39,
+        63.43
+      ],
+      "color": "#f6bc56",
+      "radius_px": 48,
+      "intensity": 0.33,
+      "suggestion_only": true,
+      "power_dependency": "rede/estado do objeto; motor decide"
+    },
+    {
+      "asset": "DOC-T01-G-00",
+      "mask": "emissive/doc-t01-g-00_ce5550.png",
+      "position_xy": [
+        30.5,
+        53.0
+      ],
+      "color": "#ce5550",
+      "radius_px": 48,
+      "intensity": 0.19,
+      "suggestion_only": true,
+      "power_dependency": "rede/estado do objeto; motor decide"
+    },
+    {
+      "asset": "DOC-T01-G-01",
+      "mask": "emissive/doc-t01-g-01_f6bc56.png",
+      "position_xy": [
+        31.5,
+        14.5
+      ],
+      "color": "#f6bc56",
+      "radius_px": 32,
+      "intensity": 0.33,
+      "suggestion_only": true,
+      "power_dependency": "rede/estado do objeto; motor decide"
+    },
+    {
+      "asset": "DOC-T01-G-01",
+      "mask": "emissive/doc-t01-g-01_ce5550.png",
+      "position_xy": [
+        31.5,
+        7.5
+      ],
+      "color": "#ce5550",
+      "radius_px": 32,
+      "intensity": 0.19,
+      "suggestion_only": true,
+      "power_dependency": "rede/estado do objeto; motor decide"
+    },
+    {
+      "asset": "DOC-T01-G-02",
+      "mask": "emissive/doc-t01-g-02_f6bc56.png",
+      "position_xy": [
+        119.5,
+        67.5
+      ],
+      "color": "#f6bc56",
+      "radius_px": 48,
+      "intensity": 0.33,
+      "suggestion_only": true,
+      "power_dependency": "rede/estado do objeto; motor decide"
+    },
+    {
+      "asset": "DOC-T01-G-02",
+      "mask": "emissive/doc-t01-g-02_5ccbd1.png",
+      "position_xy": [
+        117.5,
+        54.0
+      ],
+      "color": "#5ccbd1",
+      "radius_px": 48,
+      "intensity": 0.24,
+      "suggestion_only": true,
+      "power_dependency": "rede/estado do objeto; motor decide"
+    },
+    {
+      "asset": "DOC-T01-G-04",
+      "mask": "emissive/doc-t01-g-04_f6bc56.png",
+      "position_xy": [
+        247.5,
+        85.5
+      ],
+      "color": "#f6bc56",
+      "radius_px": 48,
+      "intensity": 0.33,
+      "suggestion_only": true,
+      "power_dependency": "rede/estado do objeto; motor decide"
+    },
+    {
+      "asset": "DOC-T01-G-04",
+      "mask": "emissive/doc-t01-g-04_5ccbd1.png",
+      "position_xy": [
+        218.5,
+        42.0
+      ],
+      "color": "#5ccbd1",
+      "radius_px": 48,
+      "intensity": 0.24,
+      "suggestion_only": true,
+      "power_dependency": "rede/estado do objeto; motor decide"
+    },
+    {
+      "asset": "DOC-T01-G-05",
+      "mask": "emissive/doc-t01-g-05_5ccbd1.png",
+      "position_xy": [
+        33.5,
+        33.0
+      ],
+      "color": "#5ccbd1",
+      "radius_px": 48,
+      "intensity": 0.24,
+      "suggestion_only": true,
+      "power_dependency": "rede/estado do objeto; motor decide"
+    },
+    {
+      "asset": "DOC-T01-G-05",
+      "mask": "emissive/doc-t01-g-05_ce5550.png",
+      "position_xy": [
+        108.0,
+        48.0
+      ],
+      "color": "#ce5550",
+      "radius_px": 48,
+      "intensity": 0.19,
+      "suggestion_only": true,
+      "power_dependency": "rede/estado do objeto; motor decide"
+    },
+    {
+      "asset": "DOC-T01-G-06",
+      "mask": "emissive/doc-t01-g-06_5ccbd1.png",
+      "position_xy": [
+        16.0,
+        94.5
+      ],
+      "color": "#5ccbd1",
+      "radius_px": 48,
+      "intensity": 0.24,
+      "suggestion_only": true,
+      "power_dependency": "rede/estado do objeto; motor decide"
+    },
+    {
+      "asset": "DOC-T01-G-07",
+      "mask": "emissive/doc-t01-g-07_5ccbd1.png",
+      "position_xy": [
+        99.0,
+        64.5
+      ],
+      "color": "#5ccbd1",
+      "radius_px": 48,
+      "intensity": 0.24,
+      "suggestion_only": true,
+      "power_dependency": "rede/estado do objeto; motor decide"
+    },
+    {
+      "asset": "DOC-T01-G-07",
+      "mask": "emissive/doc-t01-g-07_ce5550.png",
+      "position_xy": [
+        78.0,
+        6.0
+      ],
+      "color": "#ce5550",
+      "radius_px": 48,
+      "intensity": 0.19,
+      "suggestion_only": true,
+      "power_dependency": "rede/estado do objeto; motor decide"
+    },
+    {
+      "asset": "DOC-T01-H-10",
+      "mask": "emissive/doc-t01-h-10_5ccbd1.png",
+      "position_xy": [
+        11.5,
+        12.5
+      ],
+      "color": "#5ccbd1",
+      "radius_px": 32,
+      "intensity": 0.24,
+      "suggestion_only": true,
+      "power_dependency": "rede/estado do objeto; motor decide"
+    },
+    {
+      "asset": "DOC-T01-H-23",
+      "mask": "emissive/doc-t01-h-23_f6bc56.png",
+      "position_xy": [
+        15.5,
+        20.0
+      ],
+      "color": "#f6bc56",
+      "radius_px": 32,
+      "intensity": 0.33,
+      "suggestion_only": true,
+      "power_dependency": "rede/estado do objeto; motor decide"
+    },
+    {
+      "asset": "DOC-T01-H-23",
+      "mask": "emissive/doc-t01-h-23_ce5550.png",
+      "position_xy": [
+        16.0,
+        14.5
+      ],
+      "color": "#ce5550",
+      "radius_px": 32,
+      "intensity": 0.19,
+      "suggestion_only": true,
+      "power_dependency": "rede/estado do objeto; motor decide"
+    },
+    {
+      "asset": "DOC-T01-X-01",
+      "mask": "emissive/doc-t01-x-01_f6bc56.png",
+      "position_xy": [
+        16.0,
+        9.0
+      ],
+      "color": "#f6bc56",
+      "radius_px": 32,
+      "intensity": 0.33,
+      "suggestion_only": true,
+      "power_dependency": "rede/estado do objeto; motor decide"
+    },
+    {
+      "asset": "DOC-T01-X-04",
+      "mask": "emissive/doc-t01-x-04_f6bc56.png",
+      "position_xy": [
+        14.0,
+        13.0
+      ],
+      "color": "#f6bc56",
+      "radius_px": 32,
+      "intensity": 0.33,
+      "suggestion_only": true,
+      "power_dependency": "rede/estado do objeto; motor decide"
+    },
+    {
+      "asset": "DOC-T01-X-05",
+      "mask": "emissive/doc-t01-x-05_f6bc56.png",
+      "position_xy": [
+        15.5,
+        11.0
+      ],
+      "color": "#f6bc56",
+      "radius_px": 32,
+      "intensity": 0.33,
+      "suggestion_only": true,
+      "power_dependency": "rede/estado do objeto; motor decide"
+    }
+  ]
+}

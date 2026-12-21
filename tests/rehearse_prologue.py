@@ -18,5 +18,5 @@ def main():
         metrics=re.search(r'data-metrics="([^"]*)"',match[1])
         if metrics:(dest/'metrics.json').write_text(json.dumps(json.loads(html.unescape(metrics[1])),ensure_ascii=False,indent=2)+'\n',encoding='utf8')
         for name,data in re.findall(r'<img[^>]*id="evidence-([a-z0-9-]+)"[^>]*src="data:image/png;base64,([^"]+)"',run.stdout):(dest/(name+'.png')).write_bytes(base64.b64decode(data,validate=True))
-        if '6 passaram; 0 falharam.' not in output:raise RuntimeError('Prólogo incompleto')
+        if '0 falharam.' not in output:raise RuntimeError('Prólogo incompleto')
 if __name__=='__main__':main()

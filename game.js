@@ -87,8 +87,9 @@ function pause(){if(!game||!game.playing||isSpeaking())return;game.paused=!game.
 function step(dt){worldSession?.tick(dt);if(worldSession?.busy||campaign?.locked)return;if(!game||!game.playing||game.paused||isSpeaking())return;let g=game,p=g.player;g.time+=dt;g.flash=Math.max(0,g.flash-dt);if(g.complete&&!DEFINITIVE)return;worldSession?.animate(dt);
 let dx=0,dy=0;if(pressed.has('KeyA')||pressed.has('ArrowLeft'))dx--;if(pressed.has('KeyD')||pressed.has('ArrowRight'))dx++;if(pressed.has('KeyW')||pressed.has('ArrowUp'))dy--;if(pressed.has('KeyS')||pressed.has('ArrowDown'))dy++;dx+=joy.x;dy+=joy.y;
 let norm=Math.hypot(dx,dy);if(norm>0){dx/=norm;dy/=norm;p.dir=Math.abs(dx)>Math.abs(dy)?(dx>0?'right':'left'):(dy>0?'down':'up');p.walkTimer+=dt*8;moveObj(p,dx,dy,dt,g.time<p.dodgeUntil?440:166);if(Math.random()<.025)particle(p.x,p.y+9,'#6e7186',1,20);}else p.walkTimer=0;
-// Companion eases into a hovering follow position, without passing obstacles affecting player collision.
-let desired={x:p.x+38,y:p.y-44+Math.sin(g.time*3)*5},z=Math.min(1,dt*5);if(!campaign||campaign.ionActive){g.ion.x+=(desired.x-g.ion.x)*z;g.ion.y+=(desired.y-g.ion.y)*z;}
+// Íon orbits Matteo's shoulder according to his facing, with the same eased hover follow.
+const ionOffset={right:[38,-44],down:[44,38],left:[-38,44],up:[-44,-38]}[p.dir]||[38,-44];
+let desired={x:p.x+ionOffset[0],y:p.y+ionOffset[1]+Math.sin(g.time*3)*5},z=Math.min(1,dt*5);if(!campaign||campaign.ionActive){g.ion.x+=(desired.x-g.ion.x)*z;g.ion.y+=(desired.y-g.ion.y)*z;}
 // The 010 evaluation remains explorable after the demonstration; its campaign stays complete.
 if(g.complete)return;
 for(let e of g.enemies){if(e.dead||e.narrative)continue;let distance=dist(e,p),vx=0,vy=0;if(e.stun>g.time){}else if(distance<250){let angle=Math.atan2(p.y-e.y,p.x-e.x);if(distance>(e.type==='drone'?120:45)){vx=Math.cos(angle);vy=Math.sin(angle)}if(g.time>e.attackAt&&(e.type==='drone'?distance<210:distance<54)){e.attackAt=g.time+(e.type==='drone'?2.4:1.1);e.actionUntil=g.time+.2;if(e.type==='drone'){let len=Math.max(1,distance);g.bullets.push({x:e.x,y:e.y,vx:(p.x-e.x)/len*195,vy:(p.y-e.y)/len*195,t:2.1});particle(e.x,e.y,'#fc568e',4,40);}else if(p.invuln<g.time){p.hp--;p.invuln=g.time+.85;shake=.14;particle(p.x,p.y,'#f96d93',10,75);beep(95,.13)}}}else{let a=g.time*.9+e.phase;vx=Math.cos(a)*.55;vy=Math.sin(a)*.55;}let oldX=e.x,oldY=e.y;if(e.stun<g.time)moveObj(e,vx,vy,dt,e.type==='dog'?80:52,10,9);if(e.type==='drone')e.pose=dronePose(e.x-oldX,e.y-oldY);if(Math.abs(vx)>.05)e.facing=vx<0?-1:1;e.moving=Math.hypot(vx,vy)>.05;e.frame=(e.frame+dt*5)%4;}
@@ -159,6 +160,8 @@ const ART_MAP_COLORS=Object.freeze({
 });
 function mapColor(index,expanded){
   const tile=index===null?null:graphics.catalog[index];
+  if(tile?.id==='docks_terrain_01a'){const colors=[['#77747a','#88858b'],['#625f67','#77747c'],['#6b6670','#807b85'],['#554a4a','#685c5b'],['#494e5b','#5b606d'],['#454953','#575b65'],['#626873','#747b86'],['#515760','#666c75'],['#73716d','#898780'],['#66666c','#7b7b81'],['#554f4e','#6c6260'],['#5d5a58','#716d6b'],['#928047','#a79659'],['#8a594a','#a36a58'],['#5b6267','#727a80'],['#5b5557','#71696c']];return colors[tile.localId]?.[expanded?1:0]||'#62666c';}
+  if(tile?.id==='docks_water_edges_01b')return tile.localId<=3?(expanded?'#14526d':'#0b3a54'):(expanded?'#526978':'#425662');
   if(tile?.id==='lumen_interior_floors_13a')return ['#87726a','#776c7b','#90868c','#6c7b85'][tile.localId%4];
   const id=tile&&tile.id==='lumen'?tile.localId:-1;
   const category=tile&&Object.hasOwn(ART_SEMANTICS,tile.id)?ART_SEMANTICS[tile.id][tile.localId]:null;
@@ -185,6 +188,7 @@ function drawGraphicLayer(layer,x0,x1,y0,y1){
         ctx.drawImage(bed.image,bed.sx,bed.sy,T,T,x*T,y*T,T,T);
         tile=graphics.catalog[map.urbanRefs.get('lumen_industrial_fences_09b:1')];
       }
+      const water=map.animations?.doc_water_01;if(water&&tile.id==='docks_water_edges_01b'&&tile.localId===0&&!map.lighting?.settings.reducedMotion){const frame=Math.floor(game.time*1000/water.frameMs)%water.frames;ctx.drawImage(water.image,frame*32,0,32,32,x*T,y*T,T,T);continue;}
       ctx.drawImage(tile.image,tile.sx,tile.sy,tile.tw,tile.th,x*T,y*T,T,T);
     }
   }finally{ctx.restore();}

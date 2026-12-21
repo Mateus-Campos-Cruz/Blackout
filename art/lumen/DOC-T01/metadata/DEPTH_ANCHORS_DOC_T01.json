@@ -1,0 +1,4027 @@
+{
+  "schema_version": 1,
+  "units": "pixels",
+  "origin": "top-left",
+  "anchors": [
+    {
+      "id": "DOC-T01-A-00",
+      "anchor_xy": [
+        0,
+        0
+      ],
+      "category": "terrain",
+      "visual_bbox_xyxy": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "depth_rule": "ground layer"
+    },
+    {
+      "id": "DOC-T01-A-01",
+      "anchor_xy": [
+        0,
+        0
+      ],
+      "category": "terrain",
+      "visual_bbox_xyxy": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "depth_rule": "ground layer"
+    },
+    {
+      "id": "DOC-T01-A-02",
+      "anchor_xy": [
+        0,
+        0
+      ],
+      "category": "terrain",
+      "visual_bbox_xyxy": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "depth_rule": "ground layer"
+    },
+    {
+      "id": "DOC-T01-A-03",
+      "anchor_xy": [
+        0,
+        0
+      ],
+      "category": "terrain",
+      "visual_bbox_xyxy": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "depth_rule": "ground layer"
+    },
+    {
+      "id": "DOC-T01-A-04",
+      "anchor_xy": [
+        0,
+        0
+      ],
+      "category": "terrain",
+      "visual_bbox_xyxy": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "depth_rule": "ground layer"
+    },
+    {
+      "id": "DOC-T01-A-05",
+      "anchor_xy": [
+        0,
+        0
+      ],
+      "category": "terrain",
+      "visual_bbox_xyxy": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "depth_rule": "ground layer"
+    },
+    {
+      "id": "DOC-T01-A-06",
+      "anchor_xy": [
+        0,
+        0
+      ],
+      "category": "terrain",
+      "visual_bbox_xyxy": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "depth_rule": "ground layer"
+    },
+    {
+      "id": "DOC-T01-A-07",
+      "anchor_xy": [
+        0,
+        0
+      ],
+      "category": "terrain",
+      "visual_bbox_xyxy": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "depth_rule": "ground layer"
+    },
+    {
+      "id": "DOC-T01-A-08",
+      "anchor_xy": [
+        0,
+        0
+      ],
+      "category": "terrain",
+      "visual_bbox_xyxy": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "depth_rule": "ground layer"
+    },
+    {
+      "id": "DOC-T01-A-09",
+      "anchor_xy": [
+        0,
+        0
+      ],
+      "category": "terrain",
+      "visual_bbox_xyxy": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "depth_rule": "ground layer"
+    },
+    {
+      "id": "DOC-T01-A-10",
+      "anchor_xy": [
+        0,
+        0
+      ],
+      "category": "terrain",
+      "visual_bbox_xyxy": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "depth_rule": "ground layer"
+    },
+    {
+      "id": "DOC-T01-A-11",
+      "anchor_xy": [
+        0,
+        0
+      ],
+      "category": "terrain",
+      "visual_bbox_xyxy": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "depth_rule": "ground layer"
+    },
+    {
+      "id": "DOC-T01-A-12",
+      "anchor_xy": [
+        0,
+        0
+      ],
+      "category": "terrain",
+      "visual_bbox_xyxy": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "depth_rule": "ground layer"
+    },
+    {
+      "id": "DOC-T01-A-13",
+      "anchor_xy": [
+        0,
+        0
+      ],
+      "category": "terrain",
+      "visual_bbox_xyxy": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "depth_rule": "ground layer"
+    },
+    {
+      "id": "DOC-T01-A-14",
+      "anchor_xy": [
+        0,
+        0
+      ],
+      "category": "terrain",
+      "visual_bbox_xyxy": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "depth_rule": "ground layer"
+    },
+    {
+      "id": "DOC-T01-A-15",
+      "anchor_xy": [
+        0,
+        0
+      ],
+      "category": "terrain",
+      "visual_bbox_xyxy": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "depth_rule": "ground layer"
+    },
+    {
+      "id": "DOC-T01-B-00",
+      "anchor_xy": [
+        0,
+        0
+      ],
+      "category": "edge",
+      "visual_bbox_xyxy": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "depth_rule": "ground layer"
+    },
+    {
+      "id": "DOC-T01-B-01",
+      "anchor_xy": [
+        0,
+        0
+      ],
+      "category": "edge",
+      "visual_bbox_xyxy": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "depth_rule": "ground layer"
+    },
+    {
+      "id": "DOC-T01-B-02",
+      "anchor_xy": [
+        0,
+        0
+      ],
+      "category": "edge",
+      "visual_bbox_xyxy": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "depth_rule": "ground layer"
+    },
+    {
+      "id": "DOC-T01-B-03",
+      "anchor_xy": [
+        0,
+        0
+      ],
+      "category": "edge",
+      "visual_bbox_xyxy": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "depth_rule": "ground layer"
+    },
+    {
+      "id": "DOC-T01-B-04",
+      "anchor_xy": [
+        0,
+        0
+      ],
+      "category": "edge",
+      "visual_bbox_xyxy": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "depth_rule": "ground layer"
+    },
+    {
+      "id": "DOC-T01-B-05",
+      "anchor_xy": [
+        0,
+        0
+      ],
+      "category": "edge",
+      "visual_bbox_xyxy": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "depth_rule": "ground layer"
+    },
+    {
+      "id": "DOC-T01-B-06",
+      "anchor_xy": [
+        0,
+        0
+      ],
+      "category": "edge",
+      "visual_bbox_xyxy": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "depth_rule": "ground layer"
+    },
+    {
+      "id": "DOC-T01-B-07",
+      "anchor_xy": [
+        0,
+        0
+      ],
+      "category": "edge",
+      "visual_bbox_xyxy": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "depth_rule": "ground layer"
+    },
+    {
+      "id": "DOC-T01-B-08",
+      "anchor_xy": [
+        0,
+        0
+      ],
+      "category": "edge",
+      "visual_bbox_xyxy": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "depth_rule": "ground layer"
+    },
+    {
+      "id": "DOC-T01-B-09",
+      "anchor_xy": [
+        0,
+        0
+      ],
+      "category": "edge",
+      "visual_bbox_xyxy": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "depth_rule": "ground layer"
+    },
+    {
+      "id": "DOC-T01-B-10",
+      "anchor_xy": [
+        0,
+        0
+      ],
+      "category": "edge",
+      "visual_bbox_xyxy": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "depth_rule": "ground layer"
+    },
+    {
+      "id": "DOC-T01-B-11",
+      "anchor_xy": [
+        0,
+        0
+      ],
+      "category": "edge",
+      "visual_bbox_xyxy": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "depth_rule": "ground layer"
+    },
+    {
+      "id": "DOC-T01-B-12",
+      "anchor_xy": [
+        0,
+        0
+      ],
+      "category": "edge",
+      "visual_bbox_xyxy": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "depth_rule": "ground layer"
+    },
+    {
+      "id": "DOC-T01-B-13",
+      "anchor_xy": [
+        0,
+        0
+      ],
+      "category": "edge",
+      "visual_bbox_xyxy": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "depth_rule": "ground layer"
+    },
+    {
+      "id": "DOC-T01-B-14",
+      "anchor_xy": [
+        0,
+        0
+      ],
+      "category": "edge",
+      "visual_bbox_xyxy": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "depth_rule": "ground layer"
+    },
+    {
+      "id": "DOC-T01-B-15",
+      "anchor_xy": [
+        0,
+        0
+      ],
+      "category": "edge",
+      "visual_bbox_xyxy": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "depth_rule": "ground layer"
+    },
+    {
+      "id": "DOC-T01-B-16",
+      "anchor_xy": [
+        0,
+        0
+      ],
+      "category": "edge",
+      "visual_bbox_xyxy": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "depth_rule": "ground layer"
+    },
+    {
+      "id": "DOC-T01-B-17",
+      "anchor_xy": [
+        0,
+        0
+      ],
+      "category": "edge",
+      "visual_bbox_xyxy": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "depth_rule": "ground layer"
+    },
+    {
+      "id": "DOC-T01-B-18",
+      "anchor_xy": [
+        0,
+        0
+      ],
+      "category": "edge",
+      "visual_bbox_xyxy": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "depth_rule": "ground layer"
+    },
+    {
+      "id": "DOC-T01-B-19",
+      "anchor_xy": [
+        0,
+        0
+      ],
+      "category": "edge",
+      "visual_bbox_xyxy": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "depth_rule": "ground layer"
+    },
+    {
+      "id": "DOC-T01-B-20",
+      "anchor_xy": [
+        0,
+        0
+      ],
+      "category": "edge",
+      "visual_bbox_xyxy": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "depth_rule": "ground layer"
+    },
+    {
+      "id": "DOC-T01-B-21",
+      "anchor_xy": [
+        0,
+        0
+      ],
+      "category": "edge",
+      "visual_bbox_xyxy": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "depth_rule": "ground layer"
+    },
+    {
+      "id": "DOC-T01-B-22",
+      "anchor_xy": [
+        0,
+        0
+      ],
+      "category": "edge",
+      "visual_bbox_xyxy": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "depth_rule": "ground layer"
+    },
+    {
+      "id": "DOC-T01-B-23",
+      "anchor_xy": [
+        0,
+        0
+      ],
+      "category": "edge",
+      "visual_bbox_xyxy": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "depth_rule": "ground layer"
+    },
+    {
+      "id": "DOC-T01-C-00",
+      "anchor_xy": [
+        0,
+        0
+      ],
+      "category": "module",
+      "visual_bbox_xyxy": [
+        1,
+        2,
+        32,
+        32
+      ],
+      "depth_rule": "ground layer"
+    },
+    {
+      "id": "DOC-T01-C-01",
+      "anchor_xy": [
+        0,
+        0
+      ],
+      "category": "module",
+      "visual_bbox_xyxy": [
+        0,
+        2,
+        32,
+        32
+      ],
+      "depth_rule": "ground layer"
+    },
+    {
+      "id": "DOC-T01-C-02",
+      "anchor_xy": [
+        0,
+        0
+      ],
+      "category": "module",
+      "visual_bbox_xyxy": [
+        0,
+        2,
+        31,
+        32
+      ],
+      "depth_rule": "ground layer"
+    },
+    {
+      "id": "DOC-T01-C-03",
+      "anchor_xy": [
+        0,
+        0
+      ],
+      "category": "module",
+      "visual_bbox_xyxy": [
+        1,
+        0,
+        32,
+        29
+      ],
+      "depth_rule": "ground layer"
+    },
+    {
+      "id": "DOC-T01-C-04",
+      "anchor_xy": [
+        0,
+        0
+      ],
+      "category": "module",
+      "visual_bbox_xyxy": [
+        0,
+        0,
+        32,
+        29
+      ],
+      "depth_rule": "ground layer"
+    },
+    {
+      "id": "DOC-T01-C-05",
+      "anchor_xy": [
+        0,
+        0
+      ],
+      "category": "module",
+      "visual_bbox_xyxy": [
+        0,
+        0,
+        31,
+        29
+      ],
+      "depth_rule": "ground layer"
+    },
+    {
+      "id": "DOC-T01-C-06",
+      "anchor_xy": [
+        0,
+        0
+      ],
+      "category": "module",
+      "visual_bbox_xyxy": [
+        1,
+        2,
+        32,
+        32
+      ],
+      "depth_rule": "ground layer"
+    },
+    {
+      "id": "DOC-T01-C-07",
+      "anchor_xy": [
+        0,
+        0
+      ],
+      "category": "module",
+      "visual_bbox_xyxy": [
+        0,
+        2,
+        32,
+        32
+      ],
+      "depth_rule": "ground layer"
+    },
+    {
+      "id": "DOC-T01-C-08",
+      "anchor_xy": [
+        0,
+        0
+      ],
+      "category": "module",
+      "visual_bbox_xyxy": [
+        0,
+        2,
+        31,
+        32
+      ],
+      "depth_rule": "ground layer"
+    },
+    {
+      "id": "DOC-T01-C-09",
+      "anchor_xy": [
+        0,
+        0
+      ],
+      "category": "module",
+      "visual_bbox_xyxy": [
+        1,
+        0,
+        32,
+        29
+      ],
+      "depth_rule": "ground layer"
+    },
+    {
+      "id": "DOC-T01-C-10",
+      "anchor_xy": [
+        0,
+        0
+      ],
+      "category": "module",
+      "visual_bbox_xyxy": [
+        0,
+        0,
+        32,
+        29
+      ],
+      "depth_rule": "ground layer"
+    },
+    {
+      "id": "DOC-T01-C-11",
+      "anchor_xy": [
+        0,
+        0
+      ],
+      "category": "module",
+      "visual_bbox_xyxy": [
+        0,
+        0,
+        31,
+        29
+      ],
+      "depth_rule": "ground layer"
+    },
+    {
+      "id": "DOC-T01-C-12",
+      "anchor_xy": [
+        0,
+        0
+      ],
+      "category": "module",
+      "visual_bbox_xyxy": [
+        1,
+        2,
+        32,
+        32
+      ],
+      "depth_rule": "ground layer"
+    },
+    {
+      "id": "DOC-T01-C-13",
+      "anchor_xy": [
+        0,
+        0
+      ],
+      "category": "module",
+      "visual_bbox_xyxy": [
+        0,
+        2,
+        32,
+        32
+      ],
+      "depth_rule": "ground layer"
+    },
+    {
+      "id": "DOC-T01-C-14",
+      "anchor_xy": [
+        0,
+        0
+      ],
+      "category": "module",
+      "visual_bbox_xyxy": [
+        0,
+        2,
+        31,
+        32
+      ],
+      "depth_rule": "ground layer"
+    },
+    {
+      "id": "DOC-T01-C-15",
+      "anchor_xy": [
+        0,
+        0
+      ],
+      "category": "module",
+      "visual_bbox_xyxy": [
+        1,
+        0,
+        32,
+        29
+      ],
+      "depth_rule": "ground layer"
+    },
+    {
+      "id": "DOC-T01-C-16",
+      "anchor_xy": [
+        0,
+        0
+      ],
+      "category": "module",
+      "visual_bbox_xyxy": [
+        0,
+        0,
+        32,
+        29
+      ],
+      "depth_rule": "ground layer"
+    },
+    {
+      "id": "DOC-T01-C-17",
+      "anchor_xy": [
+        0,
+        0
+      ],
+      "category": "module",
+      "visual_bbox_xyxy": [
+        0,
+        0,
+        31,
+        29
+      ],
+      "depth_rule": "ground layer"
+    },
+    {
+      "id": "DOC-T01-C-18",
+      "anchor_xy": [
+        0,
+        0
+      ],
+      "category": "module",
+      "visual_bbox_xyxy": [
+        1,
+        2,
+        32,
+        32
+      ],
+      "depth_rule": "ground layer"
+    },
+    {
+      "id": "DOC-T01-C-19",
+      "anchor_xy": [
+        0,
+        0
+      ],
+      "category": "module",
+      "visual_bbox_xyxy": [
+        0,
+        2,
+        32,
+        32
+      ],
+      "depth_rule": "ground layer"
+    },
+    {
+      "id": "DOC-T01-C-20",
+      "anchor_xy": [
+        0,
+        0
+      ],
+      "category": "module",
+      "visual_bbox_xyxy": [
+        0,
+        2,
+        31,
+        32
+      ],
+      "depth_rule": "ground layer"
+    },
+    {
+      "id": "DOC-T01-C-21",
+      "anchor_xy": [
+        0,
+        0
+      ],
+      "category": "module",
+      "visual_bbox_xyxy": [
+        1,
+        0,
+        32,
+        29
+      ],
+      "depth_rule": "ground layer"
+    },
+    {
+      "id": "DOC-T01-C-22",
+      "anchor_xy": [
+        0,
+        0
+      ],
+      "category": "module",
+      "visual_bbox_xyxy": [
+        0,
+        0,
+        32,
+        29
+      ],
+      "depth_rule": "ground layer"
+    },
+    {
+      "id": "DOC-T01-C-23",
+      "anchor_xy": [
+        0,
+        0
+      ],
+      "category": "module",
+      "visual_bbox_xyxy": [
+        0,
+        0,
+        31,
+        29
+      ],
+      "depth_rule": "ground layer"
+    },
+    {
+      "id": "DOC-T01-C-24",
+      "anchor_xy": [
+        0,
+        0
+      ],
+      "category": "module",
+      "visual_bbox_xyxy": [
+        1,
+        2,
+        32,
+        32
+      ],
+      "depth_rule": "ground layer"
+    },
+    {
+      "id": "DOC-T01-C-25",
+      "anchor_xy": [
+        0,
+        0
+      ],
+      "category": "module",
+      "visual_bbox_xyxy": [
+        0,
+        2,
+        32,
+        32
+      ],
+      "depth_rule": "ground layer"
+    },
+    {
+      "id": "DOC-T01-C-26",
+      "anchor_xy": [
+        0,
+        0
+      ],
+      "category": "module",
+      "visual_bbox_xyxy": [
+        0,
+        2,
+        31,
+        32
+      ],
+      "depth_rule": "ground layer"
+    },
+    {
+      "id": "DOC-T01-C-27",
+      "anchor_xy": [
+        0,
+        0
+      ],
+      "category": "module",
+      "visual_bbox_xyxy": [
+        1,
+        0,
+        32,
+        29
+      ],
+      "depth_rule": "ground layer"
+    },
+    {
+      "id": "DOC-T01-C-28",
+      "anchor_xy": [
+        0,
+        0
+      ],
+      "category": "module",
+      "visual_bbox_xyxy": [
+        0,
+        0,
+        32,
+        29
+      ],
+      "depth_rule": "ground layer"
+    },
+    {
+      "id": "DOC-T01-C-29",
+      "anchor_xy": [
+        0,
+        0
+      ],
+      "category": "module",
+      "visual_bbox_xyxy": [
+        0,
+        0,
+        31,
+        29
+      ],
+      "depth_rule": "ground layer"
+    },
+    {
+      "id": "DOC-T01-C-30",
+      "anchor_xy": [
+        0,
+        0
+      ],
+      "category": "module",
+      "visual_bbox_xyxy": [
+        1,
+        2,
+        32,
+        32
+      ],
+      "depth_rule": "ground layer"
+    },
+    {
+      "id": "DOC-T01-C-31",
+      "anchor_xy": [
+        0,
+        0
+      ],
+      "category": "module",
+      "visual_bbox_xyxy": [
+        0,
+        2,
+        32,
+        32
+      ],
+      "depth_rule": "ground layer"
+    },
+    {
+      "id": "DOC-T01-C-32",
+      "anchor_xy": [
+        0,
+        0
+      ],
+      "category": "module",
+      "visual_bbox_xyxy": [
+        0,
+        2,
+        31,
+        32
+      ],
+      "depth_rule": "ground layer"
+    },
+    {
+      "id": "DOC-T01-C-33",
+      "anchor_xy": [
+        0,
+        0
+      ],
+      "category": "module",
+      "visual_bbox_xyxy": [
+        1,
+        0,
+        32,
+        29
+      ],
+      "depth_rule": "ground layer"
+    },
+    {
+      "id": "DOC-T01-C-34",
+      "anchor_xy": [
+        0,
+        0
+      ],
+      "category": "module",
+      "visual_bbox_xyxy": [
+        0,
+        0,
+        32,
+        29
+      ],
+      "depth_rule": "ground layer"
+    },
+    {
+      "id": "DOC-T01-C-35",
+      "anchor_xy": [
+        0,
+        0
+      ],
+      "category": "module",
+      "visual_bbox_xyxy": [
+        0,
+        0,
+        31,
+        29
+      ],
+      "depth_rule": "ground layer"
+    },
+    {
+      "id": "DOC-T01-C-36",
+      "anchor_xy": [
+        0,
+        0
+      ],
+      "category": "module",
+      "visual_bbox_xyxy": [
+        1,
+        2,
+        32,
+        32
+      ],
+      "depth_rule": "ground layer"
+    },
+    {
+      "id": "DOC-T01-C-37",
+      "anchor_xy": [
+        0,
+        0
+      ],
+      "category": "module",
+      "visual_bbox_xyxy": [
+        0,
+        2,
+        32,
+        32
+      ],
+      "depth_rule": "ground layer"
+    },
+    {
+      "id": "DOC-T01-C-38",
+      "anchor_xy": [
+        0,
+        0
+      ],
+      "category": "module",
+      "visual_bbox_xyxy": [
+        0,
+        2,
+        31,
+        32
+      ],
+      "depth_rule": "ground layer"
+    },
+    {
+      "id": "DOC-T01-C-39",
+      "anchor_xy": [
+        0,
+        0
+      ],
+      "category": "module",
+      "visual_bbox_xyxy": [
+        1,
+        0,
+        32,
+        29
+      ],
+      "depth_rule": "ground layer"
+    },
+    {
+      "id": "DOC-T01-C-40",
+      "anchor_xy": [
+        0,
+        0
+      ],
+      "category": "module",
+      "visual_bbox_xyxy": [
+        0,
+        0,
+        32,
+        29
+      ],
+      "depth_rule": "ground layer"
+    },
+    {
+      "id": "DOC-T01-C-41",
+      "anchor_xy": [
+        0,
+        0
+      ],
+      "category": "module",
+      "visual_bbox_xyxy": [
+        0,
+        0,
+        31,
+        29
+      ],
+      "depth_rule": "ground layer"
+    },
+    {
+      "id": "DOC-T01-C-42",
+      "anchor_xy": [
+        0,
+        0
+      ],
+      "category": "module",
+      "visual_bbox_xyxy": [
+        1,
+        2,
+        32,
+        32
+      ],
+      "depth_rule": "ground layer"
+    },
+    {
+      "id": "DOC-T01-C-43",
+      "anchor_xy": [
+        0,
+        0
+      ],
+      "category": "module",
+      "visual_bbox_xyxy": [
+        0,
+        2,
+        32,
+        32
+      ],
+      "depth_rule": "ground layer"
+    },
+    {
+      "id": "DOC-T01-C-44",
+      "anchor_xy": [
+        0,
+        0
+      ],
+      "category": "module",
+      "visual_bbox_xyxy": [
+        0,
+        2,
+        31,
+        32
+      ],
+      "depth_rule": "ground layer"
+    },
+    {
+      "id": "DOC-T01-C-45",
+      "anchor_xy": [
+        0,
+        0
+      ],
+      "category": "module",
+      "visual_bbox_xyxy": [
+        1,
+        0,
+        32,
+        29
+      ],
+      "depth_rule": "ground layer"
+    },
+    {
+      "id": "DOC-T01-C-46",
+      "anchor_xy": [
+        0,
+        0
+      ],
+      "category": "module",
+      "visual_bbox_xyxy": [
+        0,
+        0,
+        32,
+        29
+      ],
+      "depth_rule": "ground layer"
+    },
+    {
+      "id": "DOC-T01-C-47",
+      "anchor_xy": [
+        0,
+        0
+      ],
+      "category": "module",
+      "visual_bbox_xyxy": [
+        0,
+        0,
+        31,
+        29
+      ],
+      "depth_rule": "ground layer"
+    },
+    {
+      "id": "DOC-T01-C_DOOR-00",
+      "anchor_xy": [
+        0,
+        0
+      ],
+      "category": "module",
+      "visual_bbox_xyxy": [
+        4,
+        2,
+        29,
+        25
+      ],
+      "depth_rule": "ground layer"
+    },
+    {
+      "id": "DOC-T01-C_DOOR-01",
+      "anchor_xy": [
+        0,
+        0
+      ],
+      "category": "module",
+      "visual_bbox_xyxy": [
+        4,
+        2,
+        29,
+        25
+      ],
+      "depth_rule": "ground layer"
+    },
+    {
+      "id": "DOC-T01-C_DOOR-02",
+      "anchor_xy": [
+        0,
+        0
+      ],
+      "category": "module",
+      "visual_bbox_xyxy": [
+        4,
+        2,
+        29,
+        25
+      ],
+      "depth_rule": "ground layer"
+    },
+    {
+      "id": "DOC-T01-C_DOOR-03",
+      "anchor_xy": [
+        0,
+        0
+      ],
+      "category": "module",
+      "visual_bbox_xyxy": [
+        4,
+        2,
+        29,
+        25
+      ],
+      "depth_rule": "ground layer"
+    },
+    {
+      "id": "DOC-T01-C_DOOR-04",
+      "anchor_xy": [
+        0,
+        0
+      ],
+      "category": "module",
+      "visual_bbox_xyxy": [
+        4,
+        2,
+        29,
+        25
+      ],
+      "depth_rule": "ground layer"
+    },
+    {
+      "id": "DOC-T01-C_DOOR-05",
+      "anchor_xy": [
+        0,
+        0
+      ],
+      "category": "module",
+      "visual_bbox_xyxy": [
+        4,
+        2,
+        29,
+        25
+      ],
+      "depth_rule": "ground layer"
+    },
+    {
+      "id": "DOC-T01-C_DOOR-06",
+      "anchor_xy": [
+        0,
+        0
+      ],
+      "category": "module",
+      "visual_bbox_xyxy": [
+        4,
+        2,
+        29,
+        25
+      ],
+      "depth_rule": "ground layer"
+    },
+    {
+      "id": "DOC-T01-C_DOOR-07",
+      "anchor_xy": [
+        0,
+        0
+      ],
+      "category": "module",
+      "visual_bbox_xyxy": [
+        4,
+        2,
+        29,
+        25
+      ],
+      "depth_rule": "ground layer"
+    },
+    {
+      "id": "DOC-T01-C_DOOR-08",
+      "anchor_xy": [
+        0,
+        0
+      ],
+      "category": "module",
+      "visual_bbox_xyxy": [
+        4,
+        2,
+        29,
+        25
+      ],
+      "depth_rule": "ground layer"
+    },
+    {
+      "id": "DOC-T01-C_DOOR-09",
+      "anchor_xy": [
+        0,
+        0
+      ],
+      "category": "module",
+      "visual_bbox_xyxy": [
+        4,
+        2,
+        29,
+        25
+      ],
+      "depth_rule": "ground layer"
+    },
+    {
+      "id": "DOC-T01-C_DOOR-10",
+      "anchor_xy": [
+        0,
+        0
+      ],
+      "category": "module",
+      "visual_bbox_xyxy": [
+        4,
+        2,
+        29,
+        25
+      ],
+      "depth_rule": "ground layer"
+    },
+    {
+      "id": "DOC-T01-C_DOOR-11",
+      "anchor_xy": [
+        0,
+        0
+      ],
+      "category": "module",
+      "visual_bbox_xyxy": [
+        4,
+        2,
+        29,
+        25
+      ],
+      "depth_rule": "ground layer"
+    },
+    {
+      "id": "DOC-T01-C_DOOR-12",
+      "anchor_xy": [
+        0,
+        0
+      ],
+      "category": "module",
+      "visual_bbox_xyxy": [
+        4,
+        2,
+        29,
+        25
+      ],
+      "depth_rule": "ground layer"
+    },
+    {
+      "id": "DOC-T01-C_DOOR-13",
+      "anchor_xy": [
+        0,
+        0
+      ],
+      "category": "module",
+      "visual_bbox_xyxy": [
+        4,
+        2,
+        29,
+        25
+      ],
+      "depth_rule": "ground layer"
+    },
+    {
+      "id": "DOC-T01-C_DOOR-14",
+      "anchor_xy": [
+        0,
+        0
+      ],
+      "category": "module",
+      "visual_bbox_xyxy": [
+        4,
+        2,
+        29,
+        25
+      ],
+      "depth_rule": "ground layer"
+    },
+    {
+      "id": "DOC-T01-C_DOOR-15",
+      "anchor_xy": [
+        0,
+        0
+      ],
+      "category": "module",
+      "visual_bbox_xyxy": [
+        4,
+        2,
+        29,
+        25
+      ],
+      "depth_rule": "ground layer"
+    },
+    {
+      "id": "DOC-T01-C-COMP-00-0",
+      "anchor_xy": [
+        48,
+        59
+      ],
+      "category": "container",
+      "visual_bbox_xyxy": [
+        1,
+        2,
+        95,
+        61
+      ],
+      "depth_rule": "sort by world y of anchor; compose modules before sorting"
+    },
+    {
+      "id": "DOC-T01-C-COMP-00-1",
+      "anchor_xy": [
+        48,
+        59
+      ],
+      "category": "container",
+      "visual_bbox_xyxy": [
+        1,
+        2,
+        95,
+        61
+      ],
+      "depth_rule": "sort by world y of anchor; compose modules before sorting"
+    },
+    {
+      "id": "DOC-T01-C-COMP-01-0",
+      "anchor_xy": [
+        48,
+        59
+      ],
+      "category": "container",
+      "visual_bbox_xyxy": [
+        1,
+        2,
+        95,
+        61
+      ],
+      "depth_rule": "sort by world y of anchor; compose modules before sorting"
+    },
+    {
+      "id": "DOC-T01-C-COMP-01-1",
+      "anchor_xy": [
+        48,
+        59
+      ],
+      "category": "container",
+      "visual_bbox_xyxy": [
+        1,
+        2,
+        95,
+        61
+      ],
+      "depth_rule": "sort by world y of anchor; compose modules before sorting"
+    },
+    {
+      "id": "DOC-T01-C-COMP-02-0",
+      "anchor_xy": [
+        48,
+        59
+      ],
+      "category": "container",
+      "visual_bbox_xyxy": [
+        1,
+        2,
+        95,
+        61
+      ],
+      "depth_rule": "sort by world y of anchor; compose modules before sorting"
+    },
+    {
+      "id": "DOC-T01-C-COMP-02-1",
+      "anchor_xy": [
+        48,
+        59
+      ],
+      "category": "container",
+      "visual_bbox_xyxy": [
+        1,
+        2,
+        95,
+        61
+      ],
+      "depth_rule": "sort by world y of anchor; compose modules before sorting"
+    },
+    {
+      "id": "DOC-T01-C-COMP-03-0",
+      "anchor_xy": [
+        48,
+        59
+      ],
+      "category": "container",
+      "visual_bbox_xyxy": [
+        1,
+        2,
+        95,
+        61
+      ],
+      "depth_rule": "sort by world y of anchor; compose modules before sorting"
+    },
+    {
+      "id": "DOC-T01-C-COMP-03-1",
+      "anchor_xy": [
+        48,
+        59
+      ],
+      "category": "container",
+      "visual_bbox_xyxy": [
+        1,
+        2,
+        95,
+        61
+      ],
+      "depth_rule": "sort by world y of anchor; compose modules before sorting"
+    },
+    {
+      "id": "DOC-T01-C-COMP-04-0",
+      "anchor_xy": [
+        48,
+        59
+      ],
+      "category": "container",
+      "visual_bbox_xyxy": [
+        1,
+        2,
+        95,
+        61
+      ],
+      "depth_rule": "sort by world y of anchor; compose modules before sorting"
+    },
+    {
+      "id": "DOC-T01-C-COMP-04-1",
+      "anchor_xy": [
+        48,
+        59
+      ],
+      "category": "container",
+      "visual_bbox_xyxy": [
+        1,
+        2,
+        95,
+        61
+      ],
+      "depth_rule": "sort by world y of anchor; compose modules before sorting"
+    },
+    {
+      "id": "DOC-T01-C-COMP-05-0",
+      "anchor_xy": [
+        48,
+        59
+      ],
+      "category": "container",
+      "visual_bbox_xyxy": [
+        1,
+        2,
+        95,
+        61
+      ],
+      "depth_rule": "sort by world y of anchor; compose modules before sorting"
+    },
+    {
+      "id": "DOC-T01-C-COMP-05-1",
+      "anchor_xy": [
+        48,
+        59
+      ],
+      "category": "container",
+      "visual_bbox_xyxy": [
+        1,
+        2,
+        95,
+        61
+      ],
+      "depth_rule": "sort by world y of anchor; compose modules before sorting"
+    },
+    {
+      "id": "DOC-T01-C-COMP-06-0",
+      "anchor_xy": [
+        48,
+        59
+      ],
+      "category": "container",
+      "visual_bbox_xyxy": [
+        1,
+        2,
+        95,
+        61
+      ],
+      "depth_rule": "sort by world y of anchor; compose modules before sorting"
+    },
+    {
+      "id": "DOC-T01-C-COMP-06-1",
+      "anchor_xy": [
+        48,
+        59
+      ],
+      "category": "container",
+      "visual_bbox_xyxy": [
+        1,
+        2,
+        95,
+        61
+      ],
+      "depth_rule": "sort by world y of anchor; compose modules before sorting"
+    },
+    {
+      "id": "DOC-T01-C-COMP-07-0",
+      "anchor_xy": [
+        48,
+        59
+      ],
+      "category": "container",
+      "visual_bbox_xyxy": [
+        1,
+        2,
+        95,
+        61
+      ],
+      "depth_rule": "sort by world y of anchor; compose modules before sorting"
+    },
+    {
+      "id": "DOC-T01-C-COMP-07-1",
+      "anchor_xy": [
+        48,
+        59
+      ],
+      "category": "container",
+      "visual_bbox_xyxy": [
+        1,
+        2,
+        95,
+        61
+      ],
+      "depth_rule": "sort by world y of anchor; compose modules before sorting"
+    },
+    {
+      "id": "DOC-T01-C-STACK-00",
+      "anchor_xy": [
+        48,
+        91
+      ],
+      "category": "container",
+      "visual_bbox_xyxy": [
+        1,
+        2,
+        95,
+        93
+      ],
+      "depth_rule": "sort by world y of anchor; compose modules before sorting"
+    },
+    {
+      "id": "DOC-T01-C-STACK-01",
+      "anchor_xy": [
+        48,
+        91
+      ],
+      "category": "container",
+      "visual_bbox_xyxy": [
+        1,
+        2,
+        95,
+        93
+      ],
+      "depth_rule": "sort by world y of anchor; compose modules before sorting"
+    },
+    {
+      "id": "DOC-T01-C-STACK-02",
+      "anchor_xy": [
+        48,
+        91
+      ],
+      "category": "container",
+      "visual_bbox_xyxy": [
+        1,
+        2,
+        95,
+        93
+      ],
+      "depth_rule": "sort by world y of anchor; compose modules before sorting"
+    },
+    {
+      "id": "DOC-T01-C-STACK-03",
+      "anchor_xy": [
+        48,
+        91
+      ],
+      "category": "container",
+      "visual_bbox_xyxy": [
+        1,
+        2,
+        95,
+        93
+      ],
+      "depth_rule": "sort by world y of anchor; compose modules before sorting"
+    },
+    {
+      "id": "DOC-T01-C-LENGTH-00",
+      "anchor_xy": [
+        32,
+        59
+      ],
+      "category": "container",
+      "visual_bbox_xyxy": [
+        1,
+        2,
+        63,
+        61
+      ],
+      "depth_rule": "sort by world y of anchor; compose modules before sorting"
+    },
+    {
+      "id": "DOC-T01-C-LENGTH-01",
+      "anchor_xy": [
+        80,
+        59
+      ],
+      "category": "container",
+      "visual_bbox_xyxy": [
+        1,
+        2,
+        159,
+        61
+      ],
+      "depth_rule": "sort by world y of anchor; compose modules before sorting"
+    },
+    {
+      "id": "DOC-T01-C-LENGTH-02",
+      "anchor_xy": [
+        80,
+        59
+      ],
+      "category": "container",
+      "visual_bbox_xyxy": [
+        1,
+        2,
+        159,
+        61
+      ],
+      "depth_rule": "sort by world y of anchor; compose modules before sorting"
+    },
+    {
+      "id": "DOC-T01-C-LENGTH-03",
+      "anchor_xy": [
+        32,
+        59
+      ],
+      "category": "container",
+      "visual_bbox_xyxy": [
+        1,
+        2,
+        63,
+        61
+      ],
+      "depth_rule": "sort by world y of anchor; compose modules before sorting"
+    },
+    {
+      "id": "DOC-T01-D-00",
+      "anchor_xy": [
+        0,
+        0
+      ],
+      "category": "module",
+      "visual_bbox_xyxy": [
+        1,
+        1,
+        32,
+        32
+      ],
+      "depth_rule": "ground layer"
+    },
+    {
+      "id": "DOC-T01-D-01",
+      "anchor_xy": [
+        0,
+        0
+      ],
+      "category": "module",
+      "visual_bbox_xyxy": [
+        0,
+        1,
+        32,
+        32
+      ],
+      "depth_rule": "ground layer"
+    },
+    {
+      "id": "DOC-T01-D-02",
+      "anchor_xy": [
+        0,
+        0
+      ],
+      "category": "module",
+      "visual_bbox_xyxy": [
+        0,
+        1,
+        32,
+        32
+      ],
+      "depth_rule": "ground layer"
+    },
+    {
+      "id": "DOC-T01-D-03",
+      "anchor_xy": [
+        0,
+        0
+      ],
+      "category": "module",
+      "visual_bbox_xyxy": [
+        1,
+        0,
+        32,
+        32
+      ],
+      "depth_rule": "ground layer"
+    },
+    {
+      "id": "DOC-T01-D-04",
+      "anchor_xy": [
+        0,
+        0
+      ],
+      "category": "module",
+      "visual_bbox_xyxy": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "depth_rule": "ground layer"
+    },
+    {
+      "id": "DOC-T01-D-05",
+      "anchor_xy": [
+        0,
+        0
+      ],
+      "category": "module",
+      "visual_bbox_xyxy": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "depth_rule": "ground layer"
+    },
+    {
+      "id": "DOC-T01-D-06",
+      "anchor_xy": [
+        0,
+        0
+      ],
+      "category": "module",
+      "visual_bbox_xyxy": [
+        1,
+        0,
+        32,
+        32
+      ],
+      "depth_rule": "ground layer"
+    },
+    {
+      "id": "DOC-T01-D-07",
+      "anchor_xy": [
+        0,
+        0
+      ],
+      "category": "module",
+      "visual_bbox_xyxy": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "depth_rule": "ground layer"
+    },
+    {
+      "id": "DOC-T01-D-08",
+      "anchor_xy": [
+        0,
+        0
+      ],
+      "category": "module",
+      "visual_bbox_xyxy": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "depth_rule": "ground layer"
+    },
+    {
+      "id": "DOC-T01-D-09",
+      "anchor_xy": [
+        0,
+        0
+      ],
+      "category": "module",
+      "visual_bbox_xyxy": [
+        1,
+        0,
+        32,
+        32
+      ],
+      "depth_rule": "ground layer"
+    },
+    {
+      "id": "DOC-T01-D-10",
+      "anchor_xy": [
+        0,
+        0
+      ],
+      "category": "module",
+      "visual_bbox_xyxy": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "depth_rule": "ground layer"
+    },
+    {
+      "id": "DOC-T01-D-11",
+      "anchor_xy": [
+        0,
+        0
+      ],
+      "category": "module",
+      "visual_bbox_xyxy": [
+        0,
+        0,
+        31,
+        32
+      ],
+      "depth_rule": "ground layer"
+    },
+    {
+      "id": "DOC-T01-D-12",
+      "anchor_xy": [
+        0,
+        0
+      ],
+      "category": "module",
+      "visual_bbox_xyxy": [
+        1,
+        1,
+        32,
+        32
+      ],
+      "depth_rule": "ground layer"
+    },
+    {
+      "id": "DOC-T01-D-13",
+      "anchor_xy": [
+        0,
+        0
+      ],
+      "category": "module",
+      "visual_bbox_xyxy": [
+        0,
+        1,
+        32,
+        32
+      ],
+      "depth_rule": "ground layer"
+    },
+    {
+      "id": "DOC-T01-D-14",
+      "anchor_xy": [
+        0,
+        0
+      ],
+      "category": "module",
+      "visual_bbox_xyxy": [
+        0,
+        1,
+        32,
+        32
+      ],
+      "depth_rule": "ground layer"
+    },
+    {
+      "id": "DOC-T01-D-15",
+      "anchor_xy": [
+        0,
+        0
+      ],
+      "category": "module",
+      "visual_bbox_xyxy": [
+        1,
+        0,
+        32,
+        32
+      ],
+      "depth_rule": "ground layer"
+    },
+    {
+      "id": "DOC-T01-D-16",
+      "anchor_xy": [
+        0,
+        0
+      ],
+      "category": "module",
+      "visual_bbox_xyxy": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "depth_rule": "ground layer"
+    },
+    {
+      "id": "DOC-T01-D-17",
+      "anchor_xy": [
+        0,
+        0
+      ],
+      "category": "module",
+      "visual_bbox_xyxy": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "depth_rule": "ground layer"
+    },
+    {
+      "id": "DOC-T01-D-18",
+      "anchor_xy": [
+        0,
+        0
+      ],
+      "category": "module",
+      "visual_bbox_xyxy": [
+        1,
+        0,
+        32,
+        32
+      ],
+      "depth_rule": "ground layer"
+    },
+    {
+      "id": "DOC-T01-D-19",
+      "anchor_xy": [
+        0,
+        0
+      ],
+      "category": "module",
+      "visual_bbox_xyxy": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "depth_rule": "ground layer"
+    },
+    {
+      "id": "DOC-T01-D-20",
+      "anchor_xy": [
+        0,
+        0
+      ],
+      "category": "module",
+      "visual_bbox_xyxy": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "depth_rule": "ground layer"
+    },
+    {
+      "id": "DOC-T01-D-21",
+      "anchor_xy": [
+        0,
+        0
+      ],
+      "category": "module",
+      "visual_bbox_xyxy": [
+        1,
+        0,
+        32,
+        32
+      ],
+      "depth_rule": "ground layer"
+    },
+    {
+      "id": "DOC-T01-D-22",
+      "anchor_xy": [
+        0,
+        0
+      ],
+      "category": "module",
+      "visual_bbox_xyxy": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "depth_rule": "ground layer"
+    },
+    {
+      "id": "DOC-T01-D-23",
+      "anchor_xy": [
+        0,
+        0
+      ],
+      "category": "module",
+      "visual_bbox_xyxy": [
+        0,
+        0,
+        31,
+        32
+      ],
+      "depth_rule": "ground layer"
+    },
+    {
+      "id": "DOC-T01-D-24",
+      "anchor_xy": [
+        0,
+        0
+      ],
+      "category": "module",
+      "visual_bbox_xyxy": [
+        1,
+        1,
+        32,
+        32
+      ],
+      "depth_rule": "ground layer"
+    },
+    {
+      "id": "DOC-T01-D-25",
+      "anchor_xy": [
+        0,
+        0
+      ],
+      "category": "module",
+      "visual_bbox_xyxy": [
+        0,
+        1,
+        32,
+        32
+      ],
+      "depth_rule": "ground layer"
+    },
+    {
+      "id": "DOC-T01-D-26",
+      "anchor_xy": [
+        0,
+        0
+      ],
+      "category": "module",
+      "visual_bbox_xyxy": [
+        0,
+        1,
+        32,
+        32
+      ],
+      "depth_rule": "ground layer"
+    },
+    {
+      "id": "DOC-T01-D-27",
+      "anchor_xy": [
+        0,
+        0
+      ],
+      "category": "module",
+      "visual_bbox_xyxy": [
+        1,
+        0,
+        32,
+        32
+      ],
+      "depth_rule": "ground layer"
+    },
+    {
+      "id": "DOC-T01-D-28",
+      "anchor_xy": [
+        0,
+        0
+      ],
+      "category": "module",
+      "visual_bbox_xyxy": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "depth_rule": "ground layer"
+    },
+    {
+      "id": "DOC-T01-D-29",
+      "anchor_xy": [
+        0,
+        0
+      ],
+      "category": "module",
+      "visual_bbox_xyxy": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "depth_rule": "ground layer"
+    },
+    {
+      "id": "DOC-T01-D-30",
+      "anchor_xy": [
+        0,
+        0
+      ],
+      "category": "module",
+      "visual_bbox_xyxy": [
+        1,
+        0,
+        32,
+        32
+      ],
+      "depth_rule": "ground layer"
+    },
+    {
+      "id": "DOC-T01-D-31",
+      "anchor_xy": [
+        0,
+        0
+      ],
+      "category": "module",
+      "visual_bbox_xyxy": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "depth_rule": "ground layer"
+    },
+    {
+      "id": "DOC-T01-D-32",
+      "anchor_xy": [
+        0,
+        0
+      ],
+      "category": "module",
+      "visual_bbox_xyxy": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "depth_rule": "ground layer"
+    },
+    {
+      "id": "DOC-T01-D-33",
+      "anchor_xy": [
+        0,
+        0
+      ],
+      "category": "module",
+      "visual_bbox_xyxy": [
+        1,
+        0,
+        32,
+        32
+      ],
+      "depth_rule": "ground layer"
+    },
+    {
+      "id": "DOC-T01-D-34",
+      "anchor_xy": [
+        0,
+        0
+      ],
+      "category": "module",
+      "visual_bbox_xyxy": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "depth_rule": "ground layer"
+    },
+    {
+      "id": "DOC-T01-D-35",
+      "anchor_xy": [
+        0,
+        0
+      ],
+      "category": "module",
+      "visual_bbox_xyxy": [
+        0,
+        0,
+        31,
+        32
+      ],
+      "depth_rule": "ground layer"
+    },
+    {
+      "id": "DOC-T01-D-36",
+      "anchor_xy": [
+        0,
+        0
+      ],
+      "category": "module",
+      "visual_bbox_xyxy": [
+        3,
+        3,
+        32,
+        30
+      ],
+      "depth_rule": "ground layer"
+    },
+    {
+      "id": "DOC-T01-D-37",
+      "anchor_xy": [
+        0,
+        0
+      ],
+      "category": "module",
+      "visual_bbox_xyxy": [
+        0,
+        3,
+        29,
+        30
+      ],
+      "depth_rule": "ground layer"
+    },
+    {
+      "id": "DOC-T01-D-38",
+      "anchor_xy": [
+        0,
+        0
+      ],
+      "category": "module",
+      "visual_bbox_xyxy": [
+        3,
+        3,
+        32,
+        30
+      ],
+      "depth_rule": "ground layer"
+    },
+    {
+      "id": "DOC-T01-D-39",
+      "anchor_xy": [
+        0,
+        0
+      ],
+      "category": "module",
+      "visual_bbox_xyxy": [
+        0,
+        3,
+        29,
+        30
+      ],
+      "depth_rule": "ground layer"
+    },
+    {
+      "id": "DOC-T01-D-40",
+      "anchor_xy": [
+        0,
+        0
+      ],
+      "category": "module",
+      "visual_bbox_xyxy": [
+        7,
+        3,
+        25,
+        31
+      ],
+      "depth_rule": "ground layer"
+    },
+    {
+      "id": "DOC-T01-D-41",
+      "anchor_xy": [
+        0,
+        0
+      ],
+      "category": "module",
+      "visual_bbox_xyxy": [
+        3,
+        6,
+        29,
+        23
+      ],
+      "depth_rule": "ground layer"
+    },
+    {
+      "id": "DOC-T01-D-42",
+      "anchor_xy": [
+        0,
+        0
+      ],
+      "category": "module",
+      "visual_bbox_xyxy": [
+        3,
+        6,
+        29,
+        23
+      ],
+      "depth_rule": "ground layer"
+    },
+    {
+      "id": "DOC-T01-D-43",
+      "anchor_xy": [
+        0,
+        0
+      ],
+      "category": "module",
+      "visual_bbox_xyxy": [
+        3,
+        7,
+        29,
+        20
+      ],
+      "depth_rule": "ground layer"
+    },
+    {
+      "id": "DOC-T01-D-44",
+      "anchor_xy": [
+        0,
+        0
+      ],
+      "category": "module",
+      "visual_bbox_xyxy": [
+        3,
+        0,
+        28,
+        32
+      ],
+      "depth_rule": "ground layer"
+    },
+    {
+      "id": "DOC-T01-D-45",
+      "anchor_xy": [
+        0,
+        0
+      ],
+      "category": "module",
+      "visual_bbox_xyxy": [
+        2,
+        7,
+        30,
+        25
+      ],
+      "depth_rule": "ground layer"
+    },
+    {
+      "id": "DOC-T01-D-46",
+      "anchor_xy": [
+        0,
+        0
+      ],
+      "category": "module",
+      "visual_bbox_xyxy": [
+        5,
+        5,
+        27,
+        26
+      ],
+      "depth_rule": "ground layer"
+    },
+    {
+      "id": "DOC-T01-D-47",
+      "anchor_xy": [
+        0,
+        0
+      ],
+      "category": "module",
+      "visual_bbox_xyxy": [
+        5,
+        5,
+        27,
+        25
+      ],
+      "depth_rule": "ground layer"
+    },
+    {
+      "id": "DOC-T01-D-48",
+      "anchor_xy": [
+        0,
+        0
+      ],
+      "category": "module",
+      "visual_bbox_xyxy": [
+        2,
+        10,
+        30,
+        20
+      ],
+      "depth_rule": "ground layer"
+    },
+    {
+      "id": "DOC-T01-D-49",
+      "anchor_xy": [
+        0,
+        0
+      ],
+      "category": "module",
+      "visual_bbox_xyxy": [
+        5,
+        5,
+        27,
+        26
+      ],
+      "depth_rule": "ground layer"
+    },
+    {
+      "id": "DOC-T01-D-50",
+      "anchor_xy": [
+        0,
+        0
+      ],
+      "category": "module",
+      "visual_bbox_xyxy": [
+        0,
+        14,
+        32,
+        20
+      ],
+      "depth_rule": "ground layer"
+    },
+    {
+      "id": "DOC-T01-D-51",
+      "anchor_xy": [
+        0,
+        0
+      ],
+      "category": "module",
+      "visual_bbox_xyxy": [
+        2,
+        7,
+        30,
+        21
+      ],
+      "depth_rule": "ground layer"
+    },
+    {
+      "id": "DOC-T01-D-BLD-00",
+      "anchor_xy": [
+        112,
+        159
+      ],
+      "category": "building",
+      "visual_bbox_xyxy": [
+        1,
+        1,
+        224,
+        160
+      ],
+      "depth_rule": "sort by world y of anchor; compose modules before sorting"
+    },
+    {
+      "id": "DOC-T01-D-BLD-01",
+      "anchor_xy": [
+        96,
+        127
+      ],
+      "category": "building",
+      "visual_bbox_xyxy": [
+        1,
+        1,
+        192,
+        128
+      ],
+      "depth_rule": "sort by world y of anchor; compose modules before sorting"
+    },
+    {
+      "id": "DOC-T01-D-BLD-02",
+      "anchor_xy": [
+        80,
+        127
+      ],
+      "category": "building",
+      "visual_bbox_xyxy": [
+        1,
+        1,
+        160,
+        128
+      ],
+      "depth_rule": "sort by world y of anchor; compose modules before sorting"
+    },
+    {
+      "id": "DOC-T01-D-BLD-03",
+      "anchor_xy": [
+        80,
+        127
+      ],
+      "category": "building",
+      "visual_bbox_xyxy": [
+        1,
+        1,
+        160,
+        128
+      ],
+      "depth_rule": "sort by world y of anchor; compose modules before sorting"
+    },
+    {
+      "id": "DOC-T01-D-BLD-04",
+      "anchor_xy": [
+        48,
+        95
+      ],
+      "category": "building",
+      "visual_bbox_xyxy": [
+        1,
+        1,
+        96,
+        96
+      ],
+      "depth_rule": "sort by world y of anchor; compose modules before sorting"
+    },
+    {
+      "id": "DOC-T01-D-BLD-05",
+      "anchor_xy": [
+        96,
+        127
+      ],
+      "category": "building",
+      "visual_bbox_xyxy": [
+        1,
+        1,
+        192,
+        128
+      ],
+      "depth_rule": "sort by world y of anchor; compose modules before sorting"
+    },
+    {
+      "id": "DOC-T01-E-00",
+      "anchor_xy": [
+        32,
+        63
+      ],
+      "category": "equipment",
+      "visual_bbox_xyxy": [
+        7,
+        7,
+        56,
+        59
+      ],
+      "depth_rule": "sort by world y of anchor; compose modules before sorting"
+    },
+    {
+      "id": "DOC-T01-E-01",
+      "anchor_xy": [
+        32,
+        63
+      ],
+      "category": "equipment",
+      "visual_bbox_xyxy": [
+        8,
+        5,
+        56,
+        59
+      ],
+      "depth_rule": "sort by world y of anchor; compose modules before sorting"
+    },
+    {
+      "id": "DOC-T01-E-02",
+      "anchor_xy": [
+        32,
+        63
+      ],
+      "category": "equipment",
+      "visual_bbox_xyxy": [
+        12,
+        8,
+        52,
+        59
+      ],
+      "depth_rule": "sort by world y of anchor; compose modules before sorting"
+    },
+    {
+      "id": "DOC-T01-E-03",
+      "anchor_xy": [
+        32,
+        63
+      ],
+      "category": "equipment",
+      "visual_bbox_xyxy": [
+        8,
+        10,
+        56,
+        59
+      ],
+      "depth_rule": "sort by world y of anchor; compose modules before sorting"
+    },
+    {
+      "id": "DOC-T01-E-04",
+      "anchor_xy": [
+        32,
+        63
+      ],
+      "category": "equipment",
+      "visual_bbox_xyxy": [
+        9,
+        5,
+        55,
+        56
+      ],
+      "depth_rule": "sort by world y of anchor; compose modules before sorting"
+    },
+    {
+      "id": "DOC-T01-E-05",
+      "anchor_xy": [
+        32,
+        63
+      ],
+      "category": "equipment",
+      "visual_bbox_xyxy": [
+        8,
+        5,
+        59,
+        50
+      ],
+      "depth_rule": "sort by world y of anchor; compose modules before sorting"
+    },
+    {
+      "id": "DOC-T01-E-06",
+      "anchor_xy": [
+        32,
+        63
+      ],
+      "category": "equipment",
+      "visual_bbox_xyxy": [
+        3,
+        14,
+        61,
+        59
+      ],
+      "depth_rule": "sort by world y of anchor; compose modules before sorting"
+    },
+    {
+      "id": "DOC-T01-E-07",
+      "anchor_xy": [
+        32,
+        63
+      ],
+      "category": "equipment",
+      "visual_bbox_xyxy": [
+        8,
+        6,
+        56,
+        59
+      ],
+      "depth_rule": "sort by world y of anchor; compose modules before sorting"
+    },
+    {
+      "id": "DOC-T01-E-08",
+      "anchor_xy": [
+        32,
+        63
+      ],
+      "category": "equipment",
+      "visual_bbox_xyxy": [
+        5,
+        13,
+        59,
+        53
+      ],
+      "depth_rule": "sort by world y of anchor; compose modules before sorting"
+    },
+    {
+      "id": "DOC-T01-E-09",
+      "anchor_xy": [
+        32,
+        63
+      ],
+      "category": "equipment",
+      "visual_bbox_xyxy": [
+        8,
+        9,
+        61,
+        59
+      ],
+      "depth_rule": "sort by world y of anchor; compose modules before sorting"
+    },
+    {
+      "id": "DOC-T01-E-10",
+      "anchor_xy": [
+        32,
+        63
+      ],
+      "category": "equipment",
+      "visual_bbox_xyxy": [
+        11,
+        9,
+        53,
+        59
+      ],
+      "depth_rule": "sort by world y of anchor; compose modules before sorting"
+    },
+    {
+      "id": "DOC-T01-E-11",
+      "anchor_xy": [
+        32,
+        63
+      ],
+      "category": "equipment",
+      "visual_bbox_xyxy": [
+        8,
+        2,
+        56,
+        59
+      ],
+      "depth_rule": "sort by world y of anchor; compose modules before sorting"
+    },
+    {
+      "id": "DOC-T01-E-12",
+      "anchor_xy": [
+        32,
+        63
+      ],
+      "category": "equipment",
+      "visual_bbox_xyxy": [
+        9,
+        12,
+        61,
+        58
+      ],
+      "depth_rule": "sort by world y of anchor; compose modules before sorting"
+    },
+    {
+      "id": "DOC-T01-E-13",
+      "anchor_xy": [
+        32,
+        63
+      ],
+      "category": "equipment",
+      "visual_bbox_xyxy": [
+        10,
+        16,
+        54,
+        59
+      ],
+      "depth_rule": "sort by world y of anchor; compose modules before sorting"
+    },
+    {
+      "id": "DOC-T01-E-14",
+      "anchor_xy": [
+        32,
+        63
+      ],
+      "category": "equipment",
+      "visual_bbox_xyxy": [
+        7,
+        17,
+        61,
+        59
+      ],
+      "depth_rule": "sort by world y of anchor; compose modules before sorting"
+    },
+    {
+      "id": "DOC-T01-E-15",
+      "anchor_xy": [
+        32,
+        63
+      ],
+      "category": "equipment",
+      "visual_bbox_xyxy": [
+        8,
+        6,
+        58,
+        59
+      ],
+      "depth_rule": "sort by world y of anchor; compose modules before sorting"
+    },
+    {
+      "id": "DOC-T01-F-00",
+      "anchor_xy": [
+        0,
+        0
+      ],
+      "category": "rail",
+      "visual_bbox_xyxy": [
+        0,
+        7,
+        32,
+        25
+      ],
+      "depth_rule": "ground layer"
+    },
+    {
+      "id": "DOC-T01-F-01",
+      "anchor_xy": [
+        0,
+        0
+      ],
+      "category": "rail",
+      "visual_bbox_xyxy": [
+        7,
+        0,
+        25,
+        32
+      ],
+      "depth_rule": "ground layer"
+    },
+    {
+      "id": "DOC-T01-F-02",
+      "anchor_xy": [
+        0,
+        0
+      ],
+      "category": "rail",
+      "visual_bbox_xyxy": [
+        7,
+        0,
+        32,
+        25
+      ],
+      "depth_rule": "ground layer"
+    },
+    {
+      "id": "DOC-T01-F-03",
+      "anchor_xy": [
+        0,
+        0
+      ],
+      "category": "rail",
+      "visual_bbox_xyxy": [
+        7,
+        7,
+        32,
+        32
+      ],
+      "depth_rule": "ground layer"
+    },
+    {
+      "id": "DOC-T01-F-04",
+      "anchor_xy": [
+        0,
+        0
+      ],
+      "category": "rail",
+      "visual_bbox_xyxy": [
+        0,
+        7,
+        25,
+        32
+      ],
+      "depth_rule": "ground layer"
+    },
+    {
+      "id": "DOC-T01-F-05",
+      "anchor_xy": [
+        0,
+        0
+      ],
+      "category": "rail",
+      "visual_bbox_xyxy": [
+        0,
+        0,
+        25,
+        25
+      ],
+      "depth_rule": "ground layer"
+    },
+    {
+      "id": "DOC-T01-F-06",
+      "anchor_xy": [
+        0,
+        0
+      ],
+      "category": "rail",
+      "visual_bbox_xyxy": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "depth_rule": "ground layer"
+    },
+    {
+      "id": "DOC-T01-F-07",
+      "anchor_xy": [
+        0,
+        0
+      ],
+      "category": "rail",
+      "visual_bbox_xyxy": [
+        0,
+        0,
+        32,
+        25
+      ],
+      "depth_rule": "ground layer"
+    },
+    {
+      "id": "DOC-T01-F-08",
+      "anchor_xy": [
+        0,
+        0
+      ],
+      "category": "rail",
+      "visual_bbox_xyxy": [
+        7,
+        0,
+        32,
+        32
+      ],
+      "depth_rule": "ground layer"
+    },
+    {
+      "id": "DOC-T01-F-09",
+      "anchor_xy": [
+        0,
+        0
+      ],
+      "category": "rail",
+      "visual_bbox_xyxy": [
+        0,
+        7,
+        32,
+        32
+      ],
+      "depth_rule": "ground layer"
+    },
+    {
+      "id": "DOC-T01-F-10",
+      "anchor_xy": [
+        0,
+        0
+      ],
+      "category": "rail",
+      "visual_bbox_xyxy": [
+        0,
+        0,
+        25,
+        32
+      ],
+      "depth_rule": "ground layer"
+    },
+    {
+      "id": "DOC-T01-F-11",
+      "anchor_xy": [
+        16,
+        20
+      ],
+      "category": "fence",
+      "visual_bbox_xyxy": [
+        0,
+        11,
+        32,
+        22
+      ],
+      "depth_rule": "sort by world y of anchor; compose runs for sorting"
+    },
+    {
+      "id": "DOC-T01-F-12",
+      "anchor_xy": [
+        16,
+        20
+      ],
+      "category": "fence",
+      "visual_bbox_xyxy": [
+        13,
+        0,
+        20,
+        32
+      ],
+      "depth_rule": "sort by world y of anchor; compose runs for sorting"
+    },
+    {
+      "id": "DOC-T01-F-13",
+      "anchor_xy": [
+        16,
+        20
+      ],
+      "category": "fence",
+      "visual_bbox_xyxy": [
+        13,
+        0,
+        32,
+        22
+      ],
+      "depth_rule": "sort by world y of anchor; compose runs for sorting"
+    },
+    {
+      "id": "DOC-T01-F-14",
+      "anchor_xy": [
+        16,
+        20
+      ],
+      "category": "fence",
+      "visual_bbox_xyxy": [
+        13,
+        11,
+        32,
+        32
+      ],
+      "depth_rule": "sort by world y of anchor; compose runs for sorting"
+    },
+    {
+      "id": "DOC-T01-F-15",
+      "anchor_xy": [
+        16,
+        20
+      ],
+      "category": "fence",
+      "visual_bbox_xyxy": [
+        0,
+        11,
+        20,
+        32
+      ],
+      "depth_rule": "sort by world y of anchor; compose runs for sorting"
+    },
+    {
+      "id": "DOC-T01-F-16",
+      "anchor_xy": [
+        16,
+        20
+      ],
+      "category": "fence",
+      "visual_bbox_xyxy": [
+        0,
+        0,
+        20,
+        22
+      ],
+      "depth_rule": "sort by world y of anchor; compose runs for sorting"
+    },
+    {
+      "id": "DOC-T01-F-17",
+      "anchor_xy": [
+        16,
+        20
+      ],
+      "category": "fence",
+      "visual_bbox_xyxy": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "depth_rule": "sort by world y of anchor; compose runs for sorting"
+    },
+    {
+      "id": "DOC-T01-F-18",
+      "anchor_xy": [
+        16,
+        20
+      ],
+      "category": "fence",
+      "visual_bbox_xyxy": [
+        2,
+        6,
+        31,
+        25
+      ],
+      "depth_rule": "sort by world y of anchor; compose runs for sorting"
+    },
+    {
+      "id": "DOC-T01-F-19",
+      "anchor_xy": [
+        16,
+        20
+      ],
+      "category": "fence",
+      "visual_bbox_xyxy": [
+        2,
+        6,
+        31,
+        25
+      ],
+      "depth_rule": "sort by world y of anchor; compose runs for sorting"
+    },
+    {
+      "id": "DOC-T01-F-20",
+      "anchor_xy": [
+        16,
+        20
+      ],
+      "category": "fence",
+      "visual_bbox_xyxy": [
+        2,
+        11,
+        30,
+        21
+      ],
+      "depth_rule": "sort by world y of anchor; compose runs for sorting"
+    },
+    {
+      "id": "DOC-T01-F-21",
+      "anchor_xy": [
+        16,
+        20
+      ],
+      "category": "fence",
+      "visual_bbox_xyxy": [
+        0,
+        11,
+        32,
+        22
+      ],
+      "depth_rule": "sort by world y of anchor; compose runs for sorting"
+    },
+    {
+      "id": "DOC-T01-F-22",
+      "anchor_xy": [
+        16,
+        20
+      ],
+      "category": "fence",
+      "visual_bbox_xyxy": [
+        13,
+        0,
+        20,
+        32
+      ],
+      "depth_rule": "sort by world y of anchor; compose runs for sorting"
+    },
+    {
+      "id": "DOC-T01-F-23",
+      "anchor_xy": [
+        16,
+        20
+      ],
+      "category": "fence",
+      "visual_bbox_xyxy": [
+        1,
+        1,
+        31,
+        31
+      ],
+      "depth_rule": "sort by world y of anchor; compose runs for sorting"
+    },
+    {
+      "id": "DOC-T01-F-24",
+      "anchor_xy": [
+        16,
+        20
+      ],
+      "category": "fence",
+      "visual_bbox_xyxy": [
+        0,
+        13,
+        32,
+        19
+      ],
+      "depth_rule": "sort by world y of anchor; compose runs for sorting"
+    },
+    {
+      "id": "DOC-T01-F-25",
+      "anchor_xy": [
+        16,
+        20
+      ],
+      "category": "fence",
+      "visual_bbox_xyxy": [
+        13,
+        0,
+        19,
+        32
+      ],
+      "depth_rule": "sort by world y of anchor; compose runs for sorting"
+    },
+    {
+      "id": "DOC-T01-F-26",
+      "anchor_xy": [
+        16,
+        20
+      ],
+      "category": "fence",
+      "visual_bbox_xyxy": [
+        0,
+        12,
+        32,
+        26
+      ],
+      "depth_rule": "sort by world y of anchor; compose runs for sorting"
+    },
+    {
+      "id": "DOC-T01-F-27",
+      "anchor_xy": [
+        16,
+        20
+      ],
+      "category": "fence",
+      "visual_bbox_xyxy": [
+        6,
+        5,
+        26,
+        25
+      ],
+      "depth_rule": "sort by world y of anchor; compose runs for sorting"
+    },
+    {
+      "id": "DOC-T01-G-00",
+      "anchor_xy": [
+        45,
+        150
+      ],
+      "category": "large_structure",
+      "visual_bbox_xyxy": [
+        9,
+        8,
+        185,
+        152
+      ],
+      "depth_rule": "sort by world y of anchor; compose modules before sorting"
+    },
+    {
+      "id": "DOC-T01-G-01",
+      "anchor_xy": [
+        32,
+        122
+      ],
+      "category": "large_structure",
+      "visual_bbox_xyxy": [
+        7,
+        5,
+        57,
+        123
+      ],
+      "depth_rule": "sort by world y of anchor; compose modules before sorting"
+    },
+    {
+      "id": "DOC-T01-G-02",
+      "anchor_xy": [
+        80,
+        120
+      ],
+      "category": "large_structure",
+      "visual_bbox_xyxy": [
+        12,
+        16,
+        151,
+        121
+      ],
+      "depth_rule": "sort by world y of anchor; compose modules before sorting"
+    },
+    {
+      "id": "DOC-T01-G-03",
+      "anchor_xy": [
+        96,
+        76
+      ],
+      "category": "large_structure",
+      "visual_bbox_xyxy": [
+        0,
+        12,
+        192,
+        81
+      ],
+      "depth_rule": "ground overlay deck; optional corrimaos F separadamente para oclusao"
+    },
+    {
+      "id": "DOC-T01-G-04",
+      "anchor_xy": [
+        144,
+        107
+      ],
+      "category": "large_structure",
+      "visual_bbox_xyxy": [
+        4,
+        20,
+        285,
+        108
+      ],
+      "depth_rule": "sort by world y of anchor; compose modules before sorting"
+    },
+    {
+      "id": "DOC-T01-G-05",
+      "anchor_xy": [
+        64,
+        80
+      ],
+      "category": "large_structure",
+      "visual_bbox_xyxy": [
+        4,
+        14,
+        126,
+        81
+      ],
+      "depth_rule": "sort by world y of anchor; compose modules before sorting"
+    },
+    {
+      "id": "DOC-T01-G-06",
+      "anchor_xy": [
+        64,
+        120
+      ],
+      "category": "large_structure",
+      "visual_bbox_xyxy": [
+        8,
+        4,
+        112,
+        121
+      ],
+      "depth_rule": "sort by world y of anchor; compose modules before sorting"
+    },
+    {
+      "id": "DOC-T01-G-07",
+      "anchor_xy": [
+        64,
+        152
+      ],
+      "category": "large_structure",
+      "visual_bbox_xyxy": [
+        14,
+        4,
+        118,
+        153
+      ],
+      "depth_rule": "sort by world y of anchor; compose modules before sorting"
+    },
+    {
+      "id": "DOC-T01-H-00",
+      "anchor_xy": [
+        16,
+        31
+      ],
+      "category": "prop",
+      "visual_bbox_xyxy": [
+        5,
+        8,
+        27,
+        27
+      ],
+      "depth_rule": "sort by world y of anchor; compose modules before sorting"
+    },
+    {
+      "id": "DOC-T01-H-01",
+      "anchor_xy": [
+        16,
+        31
+      ],
+      "category": "prop",
+      "visual_bbox_xyxy": [
+        4,
+        9,
+        28,
+        26
+      ],
+      "depth_rule": "sort by world y of anchor; compose modules before sorting"
+    },
+    {
+      "id": "DOC-T01-H-02",
+      "anchor_xy": [
+        16,
+        31
+      ],
+      "category": "prop",
+      "visual_bbox_xyxy": [
+        4,
+        8,
+        28,
+        27
+      ],
+      "depth_rule": "sort by world y of anchor; compose modules before sorting"
+    },
+    {
+      "id": "DOC-T01-H-03",
+      "anchor_xy": [
+        16,
+        31
+      ],
+      "category": "prop",
+      "visual_bbox_xyxy": [
+        3,
+        14,
+        30,
+        25
+      ],
+      "depth_rule": "sort by world y of anchor; compose modules before sorting"
+    },
+    {
+      "id": "DOC-T01-H-04",
+      "anchor_xy": [
+        16,
+        31
+      ],
+      "category": "prop",
+      "visual_bbox_xyxy": [
+        4,
+        8,
+        30,
+        29
+      ],
+      "depth_rule": "sort by world y of anchor; compose modules before sorting"
+    },
+    {
+      "id": "DOC-T01-H-05",
+      "anchor_xy": [
+        16,
+        31
+      ],
+      "category": "prop",
+      "visual_bbox_xyxy": [
+        4,
+        8,
+        30,
+        29
+      ],
+      "depth_rule": "sort by world y of anchor; compose modules before sorting"
+    },
+    {
+      "id": "DOC-T01-H-06",
+      "anchor_xy": [
+        16,
+        31
+      ],
+      "category": "prop",
+      "visual_bbox_xyxy": [
+        8,
+        5,
+        24,
+        27
+      ],
+      "depth_rule": "sort by world y of anchor; compose modules before sorting"
+    },
+    {
+      "id": "DOC-T01-H-07",
+      "anchor_xy": [
+        16,
+        31
+      ],
+      "category": "prop",
+      "visual_bbox_xyxy": [
+        8,
+        5,
+        24,
+        27
+      ],
+      "depth_rule": "sort by world y of anchor; compose modules before sorting"
+    },
+    {
+      "id": "DOC-T01-H-08",
+      "anchor_xy": [
+        16,
+        31
+      ],
+      "category": "prop",
+      "visual_bbox_xyxy": [
+        5,
+        7,
+        25,
+        26
+      ],
+      "depth_rule": "sort by world y of anchor; compose modules before sorting"
+    },
+    {
+      "id": "DOC-T01-H-09",
+      "anchor_xy": [
+        16,
+        31
+      ],
+      "category": "prop",
+      "visual_bbox_xyxy": [
+        2,
+        5,
+        28,
+        27
+      ],
+      "depth_rule": "sort by world y of anchor; compose modules before sorting"
+    },
+    {
+      "id": "DOC-T01-H-10",
+      "anchor_xy": [
+        16,
+        31
+      ],
+      "category": "prop",
+      "visual_bbox_xyxy": [
+        4,
+        7,
+        28,
+        25
+      ],
+      "depth_rule": "sort by world y of anchor; compose modules before sorting"
+    },
+    {
+      "id": "DOC-T01-H-11",
+      "anchor_xy": [
+        16,
+        31
+      ],
+      "category": "prop",
+      "visual_bbox_xyxy": [
+        4,
+        7,
+        28,
+        25
+      ],
+      "depth_rule": "sort by world y of anchor; compose modules before sorting"
+    },
+    {
+      "id": "DOC-T01-H-12",
+      "anchor_xy": [
+        16,
+        31
+      ],
+      "category": "prop",
+      "visual_bbox_xyxy": [
+        3,
+        7,
+        29,
+        26
+      ],
+      "depth_rule": "sort by world y of anchor; compose modules before sorting"
+    },
+    {
+      "id": "DOC-T01-H-13",
+      "anchor_xy": [
+        16,
+        31
+      ],
+      "category": "prop",
+      "visual_bbox_xyxy": [
+        6,
+        10,
+        30,
+        26
+      ],
+      "depth_rule": "sort by world y of anchor; compose modules before sorting"
+    },
+    {
+      "id": "DOC-T01-H-14",
+      "anchor_xy": [
+        16,
+        31
+      ],
+      "category": "prop",
+      "visual_bbox_xyxy": [
+        5,
+        5,
+        26,
+        29
+      ],
+      "depth_rule": "sort by world y of anchor; compose modules before sorting"
+    },
+    {
+      "id": "DOC-T01-H-15",
+      "anchor_xy": [
+        16,
+        31
+      ],
+      "category": "prop",
+      "visual_bbox_xyxy": [
+        5,
+        7,
+        28,
+        26
+      ],
+      "depth_rule": "sort by world y of anchor; compose modules before sorting"
+    },
+    {
+      "id": "DOC-T01-H-16",
+      "anchor_xy": [
+        16,
+        31
+      ],
+      "category": "prop",
+      "visual_bbox_xyxy": [
+        7,
+        8,
+        25,
+        24
+      ],
+      "depth_rule": "sort by world y of anchor; compose modules before sorting"
+    },
+    {
+      "id": "DOC-T01-H-17",
+      "anchor_xy": [
+        16,
+        31
+      ],
+      "category": "prop",
+      "visual_bbox_xyxy": [
+        5,
+        7,
+        27,
+        28
+      ],
+      "depth_rule": "sort by world y of anchor; compose modules before sorting"
+    },
+    {
+      "id": "DOC-T01-H-18",
+      "anchor_xy": [
+        16,
+        31
+      ],
+      "category": "prop",
+      "visual_bbox_xyxy": [
+        4,
+        4,
+        28,
+        28
+      ],
+      "depth_rule": "sort by world y of anchor; compose modules before sorting"
+    },
+    {
+      "id": "DOC-T01-H-19",
+      "anchor_xy": [
+        16,
+        31
+      ],
+      "category": "prop",
+      "visual_bbox_xyxy": [
+        3,
+        8,
+        29,
+        27
+      ],
+      "depth_rule": "sort by world y of anchor; compose modules before sorting"
+    },
+    {
+      "id": "DOC-T01-H-20",
+      "anchor_xy": [
+        16,
+        31
+      ],
+      "category": "prop",
+      "visual_bbox_xyxy": [
+        4,
+        6,
+        28,
+        28
+      ],
+      "depth_rule": "sort by world y of anchor; compose modules before sorting"
+    },
+    {
+      "id": "DOC-T01-H-21",
+      "anchor_xy": [
+        16,
+        31
+      ],
+      "category": "prop",
+      "visual_bbox_xyxy": [
+        6,
+        5,
+        26,
+        29
+      ],
+      "depth_rule": "sort by world y of anchor; compose modules before sorting"
+    },
+    {
+      "id": "DOC-T01-H-22",
+      "anchor_xy": [
+        16,
+        31
+      ],
+      "category": "prop",
+      "visual_bbox_xyxy": [
+        6,
+        3,
+        28,
+        29
+      ],
+      "depth_rule": "sort by world y of anchor; compose modules before sorting"
+    },
+    {
+      "id": "DOC-T01-H-23",
+      "anchor_xy": [
+        16,
+        31
+      ],
+      "category": "prop",
+      "visual_bbox_xyxy": [
+        7,
+        8,
+        26,
+        26
+      ],
+      "depth_rule": "sort by world y of anchor; compose modules before sorting"
+    },
+    {
+      "id": "DOC-T01-X-00",
+      "anchor_xy": [
+        16,
+        31
+      ],
+      "category": "prop",
+      "visual_bbox_xyxy": [
+        5,
+        5,
+        27,
+        29
+      ],
+      "depth_rule": "sort by world y of anchor; compose modules before sorting"
+    },
+    {
+      "id": "DOC-T01-X-01",
+      "anchor_xy": [
+        16,
+        31
+      ],
+      "category": "prop",
+      "visual_bbox_xyxy": [
+        8,
+        7,
+        25,
+        30
+      ],
+      "depth_rule": "sort by world y of anchor; compose modules before sorting"
+    },
+    {
+      "id": "DOC-T01-X-02",
+      "anchor_xy": [
+        16,
+        31
+      ],
+      "category": "prop",
+      "visual_bbox_xyxy": [
+        3,
+        7,
+        30,
+        28
+      ],
+      "depth_rule": "sort by world y of anchor; compose modules before sorting"
+    },
+    {
+      "id": "DOC-T01-X-03",
+      "anchor_xy": [
+        16,
+        31
+      ],
+      "category": "prop",
+      "visual_bbox_xyxy": [
+        11,
+        3,
+        21,
+        30
+      ],
+      "depth_rule": "sort by world y of anchor; compose modules before sorting"
+    },
+    {
+      "id": "DOC-T01-X-04",
+      "anchor_xy": [
+        16,
+        31
+      ],
+      "category": "prop",
+      "visual_bbox_xyxy": [
+        7,
+        4,
+        26,
+        28
+      ],
+      "depth_rule": "sort by world y of anchor; compose modules before sorting"
+    },
+    {
+      "id": "DOC-T01-X-05",
+      "anchor_xy": [
+        16,
+        31
+      ],
+      "category": "prop",
+      "visual_bbox_xyxy": [
+        4,
+        4,
+        28,
+        30
+      ],
+      "depth_rule": "sort by world y of anchor; compose modules before sorting"
+    }
+  ]
+}

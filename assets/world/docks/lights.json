@@ -1,0 +1,30 @@
+{
+  "rules": [
+    {
+      "source": "docks_containers_01c",
+      "rect": [
+        128,
+        192,
+        32,
+        32
+      ],
+      "crop": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "mask": "emissive_reefer.png",
+      "points": [
+        [
+          19.0,
+          17.5
+        ]
+      ],
+      "color": "#f6bc56",
+      "radius": 32,
+      "intensity": 0.33,
+      "power": "grid"
+    }
+  ]
+}

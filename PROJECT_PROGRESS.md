@@ -1,5 +1,11 @@
 # BLACKOUT — progresso
 
+## Implementação 014 ? Ato I: Docas de Ferrugem
+
+A região portuária DOC-T01 está integrada em `campaign.html` e pronta para avaliação manual. O pacote original de arte está preservado e seus 439 hashes passaram. O mapa independente 64 ? 44 usa nove atlas, três armazéns com âncoras nativas, água animada, máscara emissiva, pátios de contêineres, trilhos, cais e Collision. O exterior oficial de Lúmen não foi editado; portais de ida e volta usam o gerenciador existente.
+
+Chrome real: 6 grupos passaram, cobrindo 012/013, acesso, pistas, save/continue, retorno e protótipo legado. A regressão completa passou com 219 testes JavaScript e 53 testes Python. Íon acompanha suavemente Matteo em quatro posições ligadas à direção; teste específico e suíte completa passaram. Dois ciclos Tiled passaram sem diferença de GIDs ou entidades; o pacote DOC-T01 passou nos 439 hashes. Resultados, capturas, planta e limites estão em [IMPLEMENTACAO_014.md](docs/IMPLEMENTACAO_014.md). O manifesto não foi exposto porque a Bíblia o situa depois de Guindaste-9, que está fora do escopo 014. A avaliação estética final cabe ao diretor. Sem commit/push; 015 não iniciada.
+
 ## Implementação 013 — Ato I: investigação em Lúmen
 
 Pronta para avaliação manual, sem commit/push e sem iniciar a 014. A campanha retoma `campaign.html` no checkpoint `street` e amplia de forma aditiva `blackout_campaign_012_v1`. Progressão global, áreas, conversas e pistas ficam em módulo e dados próprios; a tela **PISTAS · I** permite rever descobertas. A campanha migra saves 012 antes e depois de Robot, reconhece barreira/arquivo/conclusão e não reproduz cenas do prólogo.
