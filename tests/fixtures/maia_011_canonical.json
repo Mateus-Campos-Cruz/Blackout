@@ -1,0 +1,48 @@
+{
+  "maia_initial": {
+    "id": "maia_initial",
+    "preliminary": false,
+    "start": [
+      {
+        "node": "line_0"
+      }
+    ],
+    "nodes": [
+      {
+        "id": "line_0",
+        "speaker": "MAIA",
+        "text": "A Rua 9 continua habitada. Mas o mapa da cidade diz que aqui não mora ninguém.",
+        "next": "line_1"
+      },
+      {
+        "id": "line_1",
+        "speaker": "MATTEO",
+        "text": "O protocolo foi alterado depois que a Mesa entregou o controle ao REGENTE.",
+        "next": "line_2"
+      },
+      {
+        "id": "line_2",
+        "speaker": "MAIA",
+        "text": "O computador ao lado da barreira pede uma variável. Consulte o pequeno droide na oficina.",
+        "next": null
+      }
+    ]
+  },
+  "maia_repeat": {
+    "id": "maia_repeat",
+    "preliminary": false,
+    "start": [
+      {
+        "node": "line_0"
+      }
+    ],
+    "nodes": [
+      {
+        "id": "line_0",
+        "speaker": "MAIA",
+        "text": "O droide da oficina conhece a variável. Use o computador ao lado da barreira.",
+        "next": null
+      }
+    ]
+  }
+}

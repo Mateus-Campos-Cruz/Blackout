@@ -1,6 +1,30 @@
 # BLACKOUT — progresso
 
-## Implementação 010 — revisão da Rua 9, pronta para avaliação manual
+## Implementação 011 e refinamento — aprovados e encerrados
+
+O diretor confirmou em 21/12/2026 a aprovação manual da implementação 011 e do refinamento dos diálogos individuais, incluindo a apresentação dos NPCs, animações, movimentação, funcionalidades, identidades e conversas entregues para o protótipo experimental. Autorizou o commit `Conclui implementacao 011 de NPCs e dialogos individuais` e o envio para `origin/main`. A seleção explícita reúne 104 arquivos técnicos, recursos de runtime LUM-T16, documentação, testes e evidências finais; originais artísticos, alterações pessoais e salvamentos ficam preservados. A aprovação não acrescenta biografias ou acontecimentos futuros ao cânone. A implementação 012 não foi iniciada.
+
+Após a aprovação manual da aparência, animações, movimentação e funcionalidades da 011, foram corrigidas as conversas repetidas. Cada ID existente possui perfil próprio e diálogo exclusivo: Davi, Lia, Seu Artur, Celina, Ivo, Bento e Nara são as identidades aprovadas para o protótipo; Maia preserva as duas conversas canônicas e a missão inicial. O conteúdo continua delimitado ao protótipo experimental, sem criar biografias canônicas definitivas.
+
+Há primeiro contato, retorno, apagão, energia restabelecida e progresso da investigação para os oito personagens, com perguntas e respostas individuais e revisita de assuntos. Contextos ainda não consultados têm prioridade sobre retornos genéricos. A memória opcional `seen` guarda contato e falas consultadas; escolhas por assunto e conclusões usam a persistência existente, aceitando saves anteriores. Maia recebe escolhas posteriores à conversa inicial pelo mesmo sistema da 011. Nenhuma nova missão, biografia definitiva ou solução para Robot foi introduzida.
+
+Validação direcionada final: **13 testes JavaScript e Chrome real 6/6**, incluindo salvar/continuar, interiores, Robot, combate e uma conversa na página normal com RAF/teclado reais. **413 arquivos protegidos sem alterações**, incluindo mapas, colisões, arte, overlays e os runtimes do jogo/droide/terminal. Os contextos de Registro/progresso foram exercitados com fixtures, sem alegar nova campanha completa. Suítes gerais e round trips não repetidos para o refinamento narrativo.
+
+[Relatório](docs/IMPLEMENTACAO_011.md), [perfis e todas as falas](docs/IDENTIDADES_E_DIALOGOS_011.md), [evidências](docs/011-identidades/results.txt), [integridade](docs/011-identidades/preservation.json) e [seleção técnica](docs/011_VERSION_FILES.txt). Aprovação manual registrada; os resultados anteriores foram consolidados sem repetir testes no encerramento. Commit e push autorizados nesta tarefa; 012 não iniciada.
+
+## Implementação 011 — entrega inicial, histórico anterior ao refinamento
+
+Base aprovada expressamente pelo diretor: `d8a4148`, posterior à 010 inicial e contendo o enigma Robot e as faixas inferiores. Nenhuma restauração para `b5838a4`. Rua 9, interiores, 2.816 células físicas, 23 edifícios, seis inimigos, portais, energia e droide preservados; originais artísticos e alterações pessoais mantidos.
+
+Oito identidades NPC, incluindo Maia com aparência e conteúdo existentes, mais sete personagens LUM-T16: moradores, pessoa idosa, integrante da comunidade, comerciante, técnico e trabalhador. Configuração em seis overlays Tiled separados, com identidades independentes de aparência. Sete sheets e sete retratos nativos; 313 hashes do pacote conferidos. Animações idle/walk/talk usam recortes, âncoras e tempos reais. Nenhum humano novo na oficina ou na residência experimental.
+
+Sistemas reutilizáveis de navegação humana, diálogos condicionais, escolhas e eventos controlados; novo conteúdo marcado preliminar. Pausa narrativa fora do combate; início bloqueado perto de ameaças, sem conceder invulnerabilidade. Save v2 mantém a chave e aceita um campo narrativo opcional por mapa/ID; continuados saves anteriores sem esse campo. Interfaces exclusivas preservam o menu do droide, o computador Robot e L para apagar sem laser.
+
+Passaram 200 testes JavaScript, 53 Python, nove verificações integradas Chrome, oito verificações da 009 e a regressão oficial com 91 verificações e campanha. Treze round trips Tiled aprovados, com validação dos seis cenários e overlays. Preservados 99 hashes aprovados e todos os TMJs de cenário. Desempenho desktop preliminar: atualização média de NPCs 0,0762 ms; medianas de render 4,995 ms sem/4,805 ms com novos NPCs, diferença dentro do ruído, sem evidência de ganho nem homologação mobile.
+
+[Relatório consolidado](docs/IMPLEMENTACAO_011.md), [contrato e exemplos](docs/NPCS_E_DIALOGOS.md), [capturas](docs/011-final/011-morador-dialogo.png) e [seleção técnica](docs/011_VERSION_FILES.txt). Pronta para avaliação humana; aprovação estética da 011 não presumida. Sem commit/push e sem iniciar a 012.
+
+## Implementação 010 — aprovada como base da 011
 
 O diretor aprovou os interiores e rejeitou o exterior redesenhado. A revisão em `definitive.html` recupera a planta e a composição aprovadas da 009 (commit `6aa3ff5`): 23 edifícios em escala nativa, sinalização, vegetação, infraestrutura, 101 entidades e seis inimigos. As 2.816 células físicas permanecem intactas (1.709 livres / 1.107 bloqueadas). Após pedido específico, as faixas de pedestre foram corrigidas nas aproximações dos cruzamentos: 14 tiles removidos e 14 reposicionados/orientados, exclusivamente em Details de uma cópia separada `rua9_review_010.tmj`. `artistic.html` e a entrada oficial permanecem preservadas.
 
@@ -8,7 +32,7 @@ Os cinco interiores aprovados e seus recursos permanecem intactos: 99 hashes con
 
 Validação final: 187 testes JavaScript e 50 Python; seis mapas operacionais; sete round trips Tiled com reimportação; Chrome da revisão 7/7, campanha completa e visitas/saves nos cinco interiores. Regressões anteriores nesta revisão: 009 8/8, artística/008 9/9 e oficial 91 verificações, boot, imagens e campanha. Comparações reais do Canvas usam o runtime congelado da 009 em quatro regiões e dois estados de energia: zero diferenças fora das células de pintura autorizadas. Antes dessa correção, a área comparada era integralmente idêntica.
 
-A vela do terceiro andar permanece uma âncora futura inativa no edifício residencial existente; a leitura explícita dos pavimentos e o enquadramento dependem de tratamento artístico autorizado. Mantidas as ressalvas do portão, oclusão e desempenho/mobile. Prólogo e novos NPCs não implementados. A integração aguarda aprovação estética manual.
+A vela do terceiro andar permanece uma âncora futura inativa no edifício residencial existente; a leitura explícita dos pavimentos e o enquadramento dependem de tratamento artístico autorizado. Mantidas as ressalvas do portão, oclusão e desempenho/mobile. Prólogo e novos NPCs não implementados. O diretor confirmou a base atual d8a4148 como aprovada para a 011.
 
 Correção após relato de imagem fixa no CONTINUAR: intervalo de quadro nunca negativo, eliminando erro no laser de Íon que encerrava a animação. A 010 permite exploração após concluir a demonstração, preservando o estado concluído e os saves. Testados no Chrome o botão CONTINUAR e movimento real em saves em andamento e concluídos; 6/6 e 181 testes JS aprovados.
 

@@ -60,6 +60,7 @@ assert all(a==b for a,b in zip(exterior['layers'][0]['data'],terrain))
 write(WORLD/'rua9_review_010.tmj',review)
 write(OUT/'crosswalks.json',dict(reference='lumen_artistic.tmj',map='rua9_review_010.tmj',removed=removed,paint=paint,collisionChanged=False))
 street={**original['maps'][0],'file':'rua9_review_010.tmj','connections':'rua9_connections_010.tmj','exploration':True,'arrivals':[o['name'] for o in objects if o['type']=='arrival']}
+if descriptors['rua9'].get('npcs'):street['npcs']=descriptors['rua9']['npcs']
 catalog['initial']='rua9';catalog['maps']=[street]+[descriptors[k] for k in ('oficina_matteo','mercado','eletronica','deposito','residencia_demo')]
 write(WORLD/'maps_010.json',catalog)
 write(OUT/'level-plan.json',dict(schema=2,entry='definitive.html',saveKey='blackout_rua9_010_revision_v1',reference='lumen_artistic.tmj / approved 009',exteriorModified='crosswalk paint only, director requested',collisionModified=False,

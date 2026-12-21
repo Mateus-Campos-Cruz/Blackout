@@ -1,0 +1,322 @@
+{
+  "type": "map",
+  "version": "1.10",
+  "tiledversion": "1.12.2",
+  "orientation": "orthogonal",
+  "renderorder": "right-down",
+  "width": 64,
+  "height": 44,
+  "tilewidth": 32,
+  "tileheight": 32,
+  "infinite": false,
+  "nextlayerid": 2,
+  "nextobjectid": 6,
+  "tilesets": [],
+  "layers": [
+    {
+      "id": 1,
+      "name": "Entities",
+      "type": "objectgroup",
+      "visible": true,
+      "opacity": 1,
+      "draworder": "topdown",
+      "objects": [
+        {
+          "id": 1,
+          "name": "npc",
+          "type": "npc",
+          "point": true,
+          "x": 592.0,
+          "y": 432.0,
+          "width": 0,
+          "height": 0,
+          "rotation": 0,
+          "visible": true,
+          "properties": [
+            {
+              "name": "label",
+              "type": "string",
+              "value": "Maia"
+            },
+            {
+              "name": "appearanceId",
+              "type": "string",
+              "value": "legacy_maia"
+            },
+            {
+              "name": "behaviorId",
+              "type": "string",
+              "value": "stationary"
+            },
+            {
+              "name": "dialogueId",
+              "type": "string",
+              "value": "maia_initial"
+            },
+            {
+              "name": "direction",
+              "type": "string",
+              "value": "down"
+            },
+            {
+              "name": "enabled",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "area",
+              "type": "string",
+              "value": "{\"x\": 544, \"y\": 384, \"w\": 96, \"h\": 96}"
+            },
+            {
+              "name": "route",
+              "type": "string",
+              "value": "[]"
+            },
+            {
+              "name": "speed",
+              "type": "int",
+              "value": 32
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "name": "resident_rua9_01",
+          "type": "npc",
+          "point": true,
+          "x": 400.0,
+          "y": 336.0,
+          "width": 0,
+          "height": 0,
+          "rotation": 0,
+          "visible": true,
+          "properties": [
+            {
+              "name": "label",
+              "type": "string",
+              "value": "Morador"
+            },
+            {
+              "name": "appearanceId",
+              "type": "string",
+              "value": "resident_a"
+            },
+            {
+              "name": "behaviorId",
+              "type": "string",
+              "value": "patrol"
+            },
+            {
+              "name": "dialogueId",
+              "type": "string",
+              "value": "resident_initial"
+            },
+            {
+              "name": "direction",
+              "type": "string",
+              "value": "down"
+            },
+            {
+              "name": "enabled",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "area",
+              "type": "string",
+              "value": "{\"x\": 320, \"y\": 288, \"w\": 192, \"h\": 160}"
+            },
+            {
+              "name": "route",
+              "type": "string",
+              "value": "[{\"x\": 400.0, \"y\": 336.0}, {\"x\": 464.0, \"y\": 336.0}, {\"x\": 464.0, \"y\": 432.0}, {\"x\": 400.0, \"y\": 432.0}]"
+            },
+            {
+              "name": "speed",
+              "type": "int",
+              "value": 32
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "name": "neighbor_rua9_01",
+          "type": "npc",
+          "point": true,
+          "x": 880.0,
+          "y": 400.0,
+          "width": 0,
+          "height": 0,
+          "rotation": 0,
+          "visible": true,
+          "properties": [
+            {
+              "name": "label",
+              "type": "string",
+              "value": "Moradora"
+            },
+            {
+              "name": "appearanceId",
+              "type": "string",
+              "value": "resident_b"
+            },
+            {
+              "name": "behaviorId",
+              "type": "string",
+              "value": "wander"
+            },
+            {
+              "name": "dialogueId",
+              "type": "string",
+              "value": "neighbor_initial"
+            },
+            {
+              "name": "direction",
+              "type": "string",
+              "value": "down"
+            },
+            {
+              "name": "enabled",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "area",
+              "type": "string",
+              "value": "{\"x\": 800, \"y\": 352, \"w\": 160, \"h\": 128}"
+            },
+            {
+              "name": "route",
+              "type": "string",
+              "value": "[]"
+            },
+            {
+              "name": "speed",
+              "type": "int",
+              "value": 32
+            }
+          ]
+        },
+        {
+          "id": 4,
+          "name": "elder_rua9_01",
+          "type": "npc",
+          "point": true,
+          "x": 496.0,
+          "y": 336.0,
+          "width": 0,
+          "height": 0,
+          "rotation": 0,
+          "visible": true,
+          "properties": [
+            {
+              "name": "label",
+              "type": "string",
+              "value": "Morador idoso"
+            },
+            {
+              "name": "appearanceId",
+              "type": "string",
+              "value": "elder"
+            },
+            {
+              "name": "behaviorId",
+              "type": "string",
+              "value": "stationary"
+            },
+            {
+              "name": "dialogueId",
+              "type": "string",
+              "value": "elder_initial"
+            },
+            {
+              "name": "direction",
+              "type": "string",
+              "value": "down"
+            },
+            {
+              "name": "enabled",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "area",
+              "type": "string",
+              "value": "{\"x\": 448, \"y\": 288, \"w\": 96, \"h\": 96}"
+            },
+            {
+              "name": "route",
+              "type": "string",
+              "value": "[]"
+            },
+            {
+              "name": "speed",
+              "type": "int",
+              "value": 32
+            }
+          ]
+        },
+        {
+          "id": 5,
+          "name": "community_rua9_01",
+          "type": "npc",
+          "point": true,
+          "x": 272.0,
+          "y": 1008.0,
+          "width": 0,
+          "height": 0,
+          "rotation": 0,
+          "visible": true,
+          "properties": [
+            {
+              "name": "label",
+              "type": "string",
+              "value": "Integrante da comunidade"
+            },
+            {
+              "name": "appearanceId",
+              "type": "string",
+              "value": "community_resident"
+            },
+            {
+              "name": "behaviorId",
+              "type": "string",
+              "value": "community_resident"
+            },
+            {
+              "name": "dialogueId",
+              "type": "string",
+              "value": "community_initial"
+            },
+            {
+              "name": "direction",
+              "type": "string",
+              "value": "down"
+            },
+            {
+              "name": "enabled",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "area",
+              "type": "string",
+              "value": "{\"x\": 160, \"y\": 960, \"w\": 288, \"h\": 64}"
+            },
+            {
+              "name": "route",
+              "type": "string",
+              "value": "[]"
+            },
+            {
+              "name": "speed",
+              "type": "int",
+              "value": 32
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

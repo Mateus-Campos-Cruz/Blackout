@@ -1,0 +1,7 @@
+PASS Maia canonica preservada, primeira missao e droide/computador Robot
+PASS vozes individuais, respostas especificas, primeiro contato e retorno na Rua 9
+PASS contextos depois do contato: apagao, energia, barreira e Registro 19-A sem antecipacao
+PASS salvar e continuar preservam contato, assuntos, escolhas e conclusao
+PASS comerciante, tecnico e trabalhador mantem conversa e identidade por mapa
+PASS saves anteriores sem memoria, bloqueio em combate e entrada real sem erros
+6 passaram; 0 falharam.

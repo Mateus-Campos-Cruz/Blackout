@@ -21,7 +21,7 @@ def main():
     with tempfile.TemporaryDirectory(prefix='blackout-009-tiled-') as temp:
         dest=Path(temp)/'world';shutil.copytree(ROOT/'assets/world',dest)
         descriptors=json.loads((ROOT/'assets/world/maps_010.json').read_text('utf8'))['maps'] if '--definitive' in sys.argv else []
-        names=[d['file'][:-4] for d in descriptors]+[d['connections'][:-4] for d in descriptors if d.get('connections')] if descriptors else ['residence_demo','rua9_connections']
+        names=[d['file'][:-4] for d in descriptors]+[d['connections'][:-4] for d in descriptors if d.get('connections')]+[d['npcs'][:-4] for d in descriptors if d.get('npcs')] if descriptors else ['residence_demo','rua9_connections']
         for name in names:
             before=json.loads((dest/(name+'.tmj')).read_text('utf8'))
             for args in (['--export-map','tmx',str(dest/(name+'.tmj')),str(dest/(name+'.tmx'))],['--export-map','json',str(dest/(name+'.tmx')),str(dest/(name+'-roundtrip.tmj'))]):

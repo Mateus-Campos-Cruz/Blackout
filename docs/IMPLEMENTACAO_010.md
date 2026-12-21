@@ -1,6 +1,6 @@
 # Implementação 010 — revisão da identidade da Rua 9
 
-Estado: revisão técnica concluída, pronta para avaliação manual da integração. O diretor aprovou artisticamente os interiores da 010 e rejeitou o redesenho integral do exterior. Esta revisão combina o exterior aprovado da 009 com esses interiores. A aprovação estética do conjunto permanece pendente. Versionamento autorizado pelo diretor em 20/12/2026; 011 e 012 não iniciadas.
+Estado: revisão técnica concluída, pronta para avaliação manual da integração. O diretor aprovou artisticamente os interiores da 010 e rejeitou o redesenho integral do exterior. Esta revisão combina o exterior aprovado da 009 com esses interiores. O diretor confirmou a aprovação estética da base atual em d8a4148 para iniciar a 011, incluindo o enigma Robot e as faixas inferiores. 010 versionada em b5838a4 e atualizada em d8a4148; a 011 evolui esta base aprovada. A 012 não foi iniciada.
 
 ## Base e preservação
 

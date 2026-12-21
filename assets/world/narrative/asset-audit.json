@@ -1,0 +1,22 @@
+{
+  "package": "LUM-T16",
+  "verifiedFiles": 313,
+  "runtimeCharacters": 7,
+  "maia": "Existing appearance retained; NPC-01 not copied",
+  "runtimeHashes": {
+    "spritesheets/lumen_npc_02_resident_a.png": "82bdc2b7d33f45ff4c971782c1d335db4e348bb352eac8258213c66800c4d624",
+    "spritesheets/lumen_npc_03_resident_b.png": "2b31b02de411368e778eb09f8c9d4363b34ad211fb0c3a6e520fb709bb25ca80",
+    "spritesheets/lumen_npc_04_elder.png": "eccf57792ddcb6f59805aa28b91a96ec206e2d165a2ca77c974fabecf327153f",
+    "spritesheets/lumen_npc_05_merchant.png": "40ca136530bb1b622eb67dcac97427619182d5c1c9de77ad1e1119b4b21ffb93",
+    "spritesheets/lumen_npc_06_technician.png": "4775a89aef3baafa084dff077ebb61148eebd6d4929c1fb5cd0c7016ac48d941",
+    "spritesheets/lumen_npc_07_industrial_worker.png": "45d3667e842f1dc9a17b09f200f19a32411943254d9ce1395f69383ab8ed5113",
+    "spritesheets/lumen_npc_08_community_resident.png": "afe0f04c9913cbd5ad8b1d42fc0a354fc9138444640e827b21fb7befa7518c65",
+    "portraits/lumen_npc_02_resident_a_portrait.png": "3671f3bb2ab59cb6d2ae62792f1710f9547c1e52f0dcbcb4133e60f9f01e5ecd",
+    "portraits/lumen_npc_03_resident_b_portrait.png": "7fbacbc91eb0bbbd88b84d6f69d467aa9dbf21cf98924fb85ba072c0527dfbba",
+    "portraits/lumen_npc_04_elder_portrait.png": "7ff0a0787c676328e55e341d8e57823e0f023c075071672fa0615d2cb4a91be9",
+    "portraits/lumen_npc_05_merchant_portrait.png": "95113ad2ec6d2abd0aec72ad333fb88c45ed4c81dcaae5194883e01ba9cd8f18",
+    "portraits/lumen_npc_06_technician_portrait.png": "14a8066dec6248eb2ff033b7933d34a8125a22b4d71e1093968b7b498ed9bbfe",
+    "portraits/lumen_npc_07_industrial_worker_portrait.png": "eff85ccea22d454ea0cf90c914fd396f27b044d53144a7f42a6e48c499edd732",
+    "portraits/lumen_npc_08_community_resident_portrait.png": "d52251f0800329c39774c8749afbfb0aec076f4630fa8d2ba0afe5912180c53f"
+  }
+}

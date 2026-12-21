@@ -1,0 +1,1189 @@
+{
+  "comparisons": [],
+  "loads": [
+    {
+      "loads": 1,
+      "transitions": 2,
+      "cancelled": 0,
+      "lastLoadMs": 298,
+      "lastTransitionMs": 0.7999999970197678,
+      "active": "oficina_matteo",
+      "cached": [
+        "rua9",
+        "oficina_matteo"
+      ],
+      "pending": 0,
+      "images": 62,
+      "busy": false,
+      "cityPowered": false,
+      "states": {
+        "rua9": {
+          "entities": {
+            "archive": {
+              "collected": true
+            },
+            "cell": {
+              "collected": false
+            },
+            "enemy_0": {
+              "dead": true
+            },
+            "enemy_1": {
+              "dead": false
+            },
+            "enemy_2": {
+              "dead": false
+            },
+            "enemy_3": {
+              "dead": false
+            },
+            "enemy_4": {
+              "dead": false
+            },
+            "enemy_5": {
+              "dead": false
+            },
+            "gate": {
+              "open": true
+            },
+            "switch": {
+              "on": true
+            }
+          },
+          "checkpoint": {
+            "x": 336,
+            "y": 400
+          }
+        },
+        "oficina_matteo": {
+          "entities": {
+            "porta_externa": {
+              "open": true
+            },
+            "droide_desativado": {
+              "on": false,
+              "x": 96,
+              "y": 664,
+              "soundElapsed": 0
+            }
+          },
+          "checkpoint": {
+            "x": 464,
+            "y": 656
+          }
+        }
+      },
+      "npcs": {
+        "activeMap": "oficina_matteo",
+        "actors": 0,
+        "plans": 0,
+        "samples": 1,
+        "lastMs": 0.10000000149011612,
+        "meanMs": 0.10000000149011612,
+        "events": [
+          {
+            "type": "conversation_completed",
+            "mapId": "rua9",
+            "npcId": "npc",
+            "dialogueId": "maia_initial"
+          },
+          {
+            "type": "choice_selected",
+            "mapId": "rua9",
+            "npcId": "npc",
+            "dialogueId": "maia_context",
+            "nodeId": "question",
+            "choiceId": "access"
+          }
+        ],
+        "loadedImages": 14,
+        "enabled": true
+      }
+    },
+    {
+      "loads": 2,
+      "transitions": 6,
+      "cancelled": 0,
+      "lastLoadMs": 83.5,
+      "lastTransitionMs": 0.6000000014901161,
+      "active": "mercado",
+      "cached": [
+        "rua9",
+        "mercado"
+      ],
+      "pending": 0,
+      "images": 68,
+      "busy": false,
+      "cityPowered": true,
+      "states": {
+        "rua9": {
+          "entities": {
+            "archive": {
+              "collected": true
+            },
+            "cell": {
+              "collected": false
+            },
+            "enemy_0": {
+              "dead": true
+            },
+            "enemy_1": {
+              "dead": false
+            },
+            "enemy_2": {
+              "dead": false
+            },
+            "enemy_3": {
+              "dead": false
+            },
+            "enemy_4": {
+              "dead": false
+            },
+            "enemy_5": {
+              "dead": false
+            },
+            "gate": {
+              "open": true
+            },
+            "switch": {
+              "on": true
+            }
+          },
+          "checkpoint": {
+            "x": 336,
+            "y": 400
+          }
+        },
+        "oficina_matteo": {
+          "entities": {
+            "porta_externa": {
+              "open": true
+            },
+            "droide_desativado": {
+              "on": false,
+              "x": 96,
+              "y": 664,
+              "soundElapsed": 0
+            }
+          },
+          "checkpoint": {
+            "x": 464,
+            "y": 656
+          }
+        },
+        "mercado": {
+          "entities": {
+            "porta_externa": {
+              "open": true
+            }
+          },
+          "checkpoint": {
+            "x": 272,
+            "y": 400
+          }
+        }
+      },
+      "npcs": {
+        "activeMap": "mercado",
+        "actors": 1,
+        "plans": 0,
+        "samples": 1,
+        "lastMs": 0.09999999776482582,
+        "meanMs": 0.09999999776482582,
+        "events": [
+          {
+            "type": "conversation_completed",
+            "mapId": "rua9",
+            "npcId": "npc",
+            "dialogueId": "maia_initial"
+          },
+          {
+            "type": "choice_selected",
+            "mapId": "rua9",
+            "npcId": "npc",
+            "dialogueId": "maia_context",
+            "nodeId": "question",
+            "choiceId": "access"
+          },
+          {
+            "type": "choice_selected",
+            "mapId": "rua9",
+            "npcId": "resident_rua9_01",
+            "dialogueId": "resident_initial",
+            "nodeId": "question",
+            "choiceId": "services"
+          },
+          {
+            "type": "choice_selected",
+            "mapId": "rua9",
+            "npcId": "resident_rua9_01",
+            "dialogueId": "resident_initial",
+            "nodeId": "followup",
+            "choiceId": "more"
+          },
+          {
+            "type": "choice_selected",
+            "mapId": "rua9",
+            "npcId": "resident_rua9_01",
+            "dialogueId": "resident_initial",
+            "nodeId": "question",
+            "choiceId": "energy"
+          },
+          {
+            "type": "choice_selected",
+            "mapId": "rua9",
+            "npcId": "neighbor_rua9_01",
+            "dialogueId": "neighbor_initial",
+            "nodeId": "question",
+            "choiceId": "services"
+          },
+          {
+            "type": "choice_selected",
+            "mapId": "rua9",
+            "npcId": "neighbor_rua9_01",
+            "dialogueId": "neighbor_initial",
+            "nodeId": "followup",
+            "choiceId": "more"
+          },
+          {
+            "type": "choice_selected",
+            "mapId": "rua9",
+            "npcId": "neighbor_rua9_01",
+            "dialogueId": "neighbor_initial",
+            "nodeId": "question",
+            "choiceId": "energy"
+          },
+          {
+            "type": "choice_selected",
+            "mapId": "rua9",
+            "npcId": "elder_rua9_01",
+            "dialogueId": "elder_initial",
+            "nodeId": "question",
+            "choiceId": "services"
+          },
+          {
+            "type": "choice_selected",
+            "mapId": "rua9",
+            "npcId": "elder_rua9_01",
+            "dialogueId": "elder_initial",
+            "nodeId": "followup",
+            "choiceId": "more"
+          },
+          {
+            "type": "choice_selected",
+            "mapId": "rua9",
+            "npcId": "elder_rua9_01",
+            "dialogueId": "elder_initial",
+            "nodeId": "question",
+            "choiceId": "energy"
+          },
+          {
+            "type": "choice_selected",
+            "mapId": "rua9",
+            "npcId": "community_rua9_01",
+            "dialogueId": "community_initial",
+            "nodeId": "question",
+            "choiceId": "services"
+          },
+          {
+            "type": "choice_selected",
+            "mapId": "rua9",
+            "npcId": "community_rua9_01",
+            "dialogueId": "community_initial",
+            "nodeId": "followup",
+            "choiceId": "more"
+          },
+          {
+            "type": "choice_selected",
+            "mapId": "rua9",
+            "npcId": "community_rua9_01",
+            "dialogueId": "community_initial",
+            "nodeId": "question",
+            "choiceId": "energy"
+          },
+          {
+            "type": "choice_selected",
+            "mapId": "rua9",
+            "npcId": "elder_rua9_01",
+            "dialogueId": "elder_initial",
+            "nodeId": "question",
+            "choiceId": "services"
+          },
+          {
+            "type": "choice_selected",
+            "mapId": "rua9",
+            "npcId": "elder_rua9_01",
+            "dialogueId": "elder_initial",
+            "nodeId": "followup",
+            "choiceId": "more"
+          },
+          {
+            "type": "choice_selected",
+            "mapId": "rua9",
+            "npcId": "elder_rua9_01",
+            "dialogueId": "elder_initial",
+            "nodeId": "question",
+            "choiceId": "energy"
+          },
+          {
+            "type": "choice_selected",
+            "mapId": "rua9",
+            "npcId": "elder_rua9_01",
+            "dialogueId": "elder_initial",
+            "nodeId": "followup",
+            "choiceId": "leave"
+          },
+          {
+            "type": "conversation_completed",
+            "mapId": "rua9",
+            "npcId": "elder_rua9_01",
+            "dialogueId": "elder_initial"
+          }
+        ],
+        "loadedImages": 14,
+        "enabled": true
+      }
+    },
+    {
+      "loads": 3,
+      "transitions": 10,
+      "cancelled": 0,
+      "lastLoadMs": 113.5,
+      "lastTransitionMs": 0.6000000014901161,
+      "active": "eletronica",
+      "cached": [
+        "rua9",
+        "eletronica"
+      ],
+      "pending": 0,
+      "images": 70,
+      "busy": false,
+      "cityPowered": true,
+      "states": {
+        "rua9": {
+          "entities": {
+            "archive": {
+              "collected": true
+            },
+            "cell": {
+              "collected": false
+            },
+            "enemy_0": {
+              "dead": true
+            },
+            "enemy_1": {
+              "dead": false
+            },
+            "enemy_2": {
+              "dead": false
+            },
+            "enemy_3": {
+              "dead": false
+            },
+            "enemy_4": {
+              "dead": false
+            },
+            "enemy_5": {
+              "dead": false
+            },
+            "gate": {
+              "open": true
+            },
+            "switch": {
+              "on": true
+            }
+          },
+          "checkpoint": {
+            "x": 336,
+            "y": 400
+          }
+        },
+        "oficina_matteo": {
+          "entities": {
+            "porta_externa": {
+              "open": true
+            },
+            "droide_desativado": {
+              "on": false,
+              "x": 96,
+              "y": 664,
+              "soundElapsed": 0
+            }
+          },
+          "checkpoint": {
+            "x": 464,
+            "y": 656
+          }
+        },
+        "mercado": {
+          "entities": {
+            "porta_externa": {
+              "open": true
+            }
+          },
+          "checkpoint": {
+            "x": 272,
+            "y": 400
+          }
+        },
+        "eletronica": {
+          "entities": {
+            "porta_externa": {
+              "open": true
+            }
+          },
+          "checkpoint": {
+            "x": 272,
+            "y": 400
+          }
+        }
+      },
+      "npcs": {
+        "activeMap": "eletronica",
+        "actors": 1,
+        "plans": 0,
+        "samples": 1,
+        "lastMs": 0,
+        "meanMs": 0,
+        "events": [
+          {
+            "type": "conversation_completed",
+            "mapId": "rua9",
+            "npcId": "npc",
+            "dialogueId": "maia_initial"
+          },
+          {
+            "type": "choice_selected",
+            "mapId": "rua9",
+            "npcId": "npc",
+            "dialogueId": "maia_context",
+            "nodeId": "question",
+            "choiceId": "access"
+          },
+          {
+            "type": "choice_selected",
+            "mapId": "rua9",
+            "npcId": "resident_rua9_01",
+            "dialogueId": "resident_initial",
+            "nodeId": "question",
+            "choiceId": "services"
+          },
+          {
+            "type": "choice_selected",
+            "mapId": "rua9",
+            "npcId": "resident_rua9_01",
+            "dialogueId": "resident_initial",
+            "nodeId": "followup",
+            "choiceId": "more"
+          },
+          {
+            "type": "choice_selected",
+            "mapId": "rua9",
+            "npcId": "resident_rua9_01",
+            "dialogueId": "resident_initial",
+            "nodeId": "question",
+            "choiceId": "energy"
+          },
+          {
+            "type": "choice_selected",
+            "mapId": "rua9",
+            "npcId": "neighbor_rua9_01",
+            "dialogueId": "neighbor_initial",
+            "nodeId": "question",
+            "choiceId": "services"
+          },
+          {
+            "type": "choice_selected",
+            "mapId": "rua9",
+            "npcId": "neighbor_rua9_01",
+            "dialogueId": "neighbor_initial",
+            "nodeId": "followup",
+            "choiceId": "more"
+          },
+          {
+            "type": "choice_selected",
+            "mapId": "rua9",
+            "npcId": "neighbor_rua9_01",
+            "dialogueId": "neighbor_initial",
+            "nodeId": "question",
+            "choiceId": "energy"
+          },
+          {
+            "type": "choice_selected",
+            "mapId": "rua9",
+            "npcId": "elder_rua9_01",
+            "dialogueId": "elder_initial",
+            "nodeId": "question",
+            "choiceId": "services"
+          },
+          {
+            "type": "choice_selected",
+            "mapId": "rua9",
+            "npcId": "elder_rua9_01",
+            "dialogueId": "elder_initial",
+            "nodeId": "followup",
+            "choiceId": "more"
+          },
+          {
+            "type": "choice_selected",
+            "mapId": "rua9",
+            "npcId": "elder_rua9_01",
+            "dialogueId": "elder_initial",
+            "nodeId": "question",
+            "choiceId": "energy"
+          },
+          {
+            "type": "choice_selected",
+            "mapId": "rua9",
+            "npcId": "community_rua9_01",
+            "dialogueId": "community_initial",
+            "nodeId": "question",
+            "choiceId": "services"
+          },
+          {
+            "type": "choice_selected",
+            "mapId": "rua9",
+            "npcId": "community_rua9_01",
+            "dialogueId": "community_initial",
+            "nodeId": "followup",
+            "choiceId": "more"
+          },
+          {
+            "type": "choice_selected",
+            "mapId": "rua9",
+            "npcId": "community_rua9_01",
+            "dialogueId": "community_initial",
+            "nodeId": "question",
+            "choiceId": "energy"
+          },
+          {
+            "type": "choice_selected",
+            "mapId": "rua9",
+            "npcId": "elder_rua9_01",
+            "dialogueId": "elder_initial",
+            "nodeId": "question",
+            "choiceId": "services"
+          },
+          {
+            "type": "choice_selected",
+            "mapId": "rua9",
+            "npcId": "elder_rua9_01",
+            "dialogueId": "elder_initial",
+            "nodeId": "followup",
+            "choiceId": "more"
+          },
+          {
+            "type": "choice_selected",
+            "mapId": "rua9",
+            "npcId": "elder_rua9_01",
+            "dialogueId": "elder_initial",
+            "nodeId": "question",
+            "choiceId": "energy"
+          },
+          {
+            "type": "choice_selected",
+            "mapId": "rua9",
+            "npcId": "elder_rua9_01",
+            "dialogueId": "elder_initial",
+            "nodeId": "followup",
+            "choiceId": "leave"
+          },
+          {
+            "type": "conversation_completed",
+            "mapId": "rua9",
+            "npcId": "elder_rua9_01",
+            "dialogueId": "elder_initial"
+          },
+          {
+            "type": "choice_selected",
+            "mapId": "mercado",
+            "npcId": "merchant_rua9_01",
+            "dialogueId": "merchant_initial",
+            "nodeId": "question",
+            "choiceId": "services"
+          }
+        ],
+        "loadedImages": 14,
+        "enabled": true
+      }
+    },
+    {
+      "loads": 4,
+      "transitions": 14,
+      "cancelled": 0,
+      "lastLoadMs": 172.79999999701977,
+      "lastTransitionMs": 0.5,
+      "active": "deposito",
+      "cached": [
+        "rua9",
+        "deposito"
+      ],
+      "pending": 0,
+      "images": 75,
+      "busy": false,
+      "cityPowered": true,
+      "states": {
+        "rua9": {
+          "entities": {
+            "archive": {
+              "collected": true
+            },
+            "cell": {
+              "collected": false
+            },
+            "enemy_0": {
+              "dead": true
+            },
+            "enemy_1": {
+              "dead": false
+            },
+            "enemy_2": {
+              "dead": true
+            },
+            "enemy_3": {
+              "dead": false
+            },
+            "enemy_4": {
+              "dead": false
+            },
+            "enemy_5": {
+              "dead": false
+            },
+            "gate": {
+              "open": true
+            },
+            "switch": {
+              "on": true
+            }
+          },
+          "checkpoint": {
+            "x": 336,
+            "y": 400
+          }
+        },
+        "oficina_matteo": {
+          "entities": {
+            "porta_externa": {
+              "open": true
+            },
+            "droide_desativado": {
+              "on": false,
+              "x": 96,
+              "y": 664,
+              "soundElapsed": 0
+            }
+          },
+          "checkpoint": {
+            "x": 464,
+            "y": 656
+          }
+        },
+        "mercado": {
+          "entities": {
+            "porta_externa": {
+              "open": true
+            }
+          },
+          "checkpoint": {
+            "x": 272,
+            "y": 400
+          }
+        },
+        "eletronica": {
+          "entities": {
+            "porta_externa": {
+              "open": true
+            }
+          },
+          "checkpoint": {
+            "x": 272,
+            "y": 400
+          }
+        },
+        "deposito": {
+          "entities": {
+            "porta_externa": {
+              "open": true
+            },
+            "painel_deposito": {
+              "on": true
+            }
+          },
+          "checkpoint": {
+            "x": 336,
+            "y": 464
+          }
+        }
+      },
+      "npcs": {
+        "activeMap": "deposito",
+        "actors": 1,
+        "plans": 1,
+        "samples": 1,
+        "lastMs": 0.20000000298023224,
+        "meanMs": 0.20000000298023224,
+        "events": [
+          {
+            "type": "conversation_completed",
+            "mapId": "rua9",
+            "npcId": "npc",
+            "dialogueId": "maia_initial"
+          },
+          {
+            "type": "choice_selected",
+            "mapId": "rua9",
+            "npcId": "npc",
+            "dialogueId": "maia_context",
+            "nodeId": "question",
+            "choiceId": "access"
+          },
+          {
+            "type": "choice_selected",
+            "mapId": "rua9",
+            "npcId": "resident_rua9_01",
+            "dialogueId": "resident_initial",
+            "nodeId": "question",
+            "choiceId": "services"
+          },
+          {
+            "type": "choice_selected",
+            "mapId": "rua9",
+            "npcId": "resident_rua9_01",
+            "dialogueId": "resident_initial",
+            "nodeId": "followup",
+            "choiceId": "more"
+          },
+          {
+            "type": "choice_selected",
+            "mapId": "rua9",
+            "npcId": "resident_rua9_01",
+            "dialogueId": "resident_initial",
+            "nodeId": "question",
+            "choiceId": "energy"
+          },
+          {
+            "type": "choice_selected",
+            "mapId": "rua9",
+            "npcId": "neighbor_rua9_01",
+            "dialogueId": "neighbor_initial",
+            "nodeId": "question",
+            "choiceId": "services"
+          },
+          {
+            "type": "choice_selected",
+            "mapId": "rua9",
+            "npcId": "neighbor_rua9_01",
+            "dialogueId": "neighbor_initial",
+            "nodeId": "followup",
+            "choiceId": "more"
+          },
+          {
+            "type": "choice_selected",
+            "mapId": "rua9",
+            "npcId": "neighbor_rua9_01",
+            "dialogueId": "neighbor_initial",
+            "nodeId": "question",
+            "choiceId": "energy"
+          },
+          {
+            "type": "choice_selected",
+            "mapId": "rua9",
+            "npcId": "elder_rua9_01",
+            "dialogueId": "elder_initial",
+            "nodeId": "question",
+            "choiceId": "services"
+          },
+          {
+            "type": "choice_selected",
+            "mapId": "rua9",
+            "npcId": "elder_rua9_01",
+            "dialogueId": "elder_initial",
+            "nodeId": "followup",
+            "choiceId": "more"
+          },
+          {
+            "type": "choice_selected",
+            "mapId": "rua9",
+            "npcId": "elder_rua9_01",
+            "dialogueId": "elder_initial",
+            "nodeId": "question",
+            "choiceId": "energy"
+          },
+          {
+            "type": "choice_selected",
+            "mapId": "rua9",
+            "npcId": "community_rua9_01",
+            "dialogueId": "community_initial",
+            "nodeId": "question",
+            "choiceId": "services"
+          },
+          {
+            "type": "choice_selected",
+            "mapId": "rua9",
+            "npcId": "community_rua9_01",
+            "dialogueId": "community_initial",
+            "nodeId": "followup",
+            "choiceId": "more"
+          },
+          {
+            "type": "choice_selected",
+            "mapId": "rua9",
+            "npcId": "community_rua9_01",
+            "dialogueId": "community_initial",
+            "nodeId": "question",
+            "choiceId": "energy"
+          },
+          {
+            "type": "choice_selected",
+            "mapId": "rua9",
+            "npcId": "elder_rua9_01",
+            "dialogueId": "elder_initial",
+            "nodeId": "question",
+            "choiceId": "services"
+          },
+          {
+            "type": "choice_selected",
+            "mapId": "rua9",
+            "npcId": "elder_rua9_01",
+            "dialogueId": "elder_initial",
+            "nodeId": "followup",
+            "choiceId": "more"
+          },
+          {
+            "type": "choice_selected",
+            "mapId": "rua9",
+            "npcId": "elder_rua9_01",
+            "dialogueId": "elder_initial",
+            "nodeId": "question",
+            "choiceId": "energy"
+          },
+          {
+            "type": "choice_selected",
+            "mapId": "rua9",
+            "npcId": "elder_rua9_01",
+            "dialogueId": "elder_initial",
+            "nodeId": "followup",
+            "choiceId": "leave"
+          },
+          {
+            "type": "conversation_completed",
+            "mapId": "rua9",
+            "npcId": "elder_rua9_01",
+            "dialogueId": "elder_initial"
+          },
+          {
+            "type": "choice_selected",
+            "mapId": "mercado",
+            "npcId": "merchant_rua9_01",
+            "dialogueId": "merchant_initial",
+            "nodeId": "question",
+            "choiceId": "services"
+          },
+          {
+            "type": "choice_selected",
+            "mapId": "eletronica",
+            "npcId": "technician_rua9_01",
+            "dialogueId": "technician_initial",
+            "nodeId": "question",
+            "choiceId": "services"
+          }
+        ],
+        "loadedImages": 14,
+        "enabled": true
+      }
+    }
+  ],
+  "crosswalks": {
+    "reference": "lumen_artistic.tmj",
+    "map": "rua9_review_010.tmj",
+    "removed": [
+      [
+        18,
+        15
+      ],
+      [
+        19,
+        15
+      ],
+      [
+        20,
+        15
+      ],
+      [
+        21,
+        15
+      ],
+      [
+        41,
+        15
+      ],
+      [
+        42,
+        15
+      ],
+      [
+        43,
+        15
+      ],
+      [
+        18,
+        18
+      ],
+      [
+        19,
+        18
+      ],
+      [
+        20,
+        18
+      ],
+      [
+        21,
+        18
+      ],
+      [
+        41,
+        18
+      ],
+      [
+        42,
+        18
+      ],
+      [
+        43,
+        18
+      ],
+      [
+        18,
+        31
+      ],
+      [
+        22,
+        31
+      ],
+      [
+        18,
+        32
+      ],
+      [
+        22,
+        32
+      ],
+      [
+        18,
+        33
+      ],
+      [
+        22,
+        33
+      ],
+      [
+        18,
+        34
+      ],
+      [
+        22,
+        34
+      ]
+    ],
+    "paint": [
+      {
+        "x": 19,
+        "y": 13,
+        "orientation": "east_west",
+        "gid": 29
+      },
+      {
+        "x": 20,
+        "y": 13,
+        "orientation": "east_west",
+        "gid": 29
+      },
+      {
+        "x": 19,
+        "y": 20,
+        "orientation": "east_west",
+        "gid": 29
+      },
+      {
+        "x": 20,
+        "y": 20,
+        "orientation": "east_west",
+        "gid": 29
+      },
+      {
+        "x": 42,
+        "y": 13,
+        "orientation": "east_west",
+        "gid": 29
+      },
+      {
+        "x": 42,
+        "y": 20,
+        "orientation": "east_west",
+        "gid": 29
+      },
+      {
+        "x": 16,
+        "y": 16,
+        "orientation": "north_south",
+        "gid": 54
+      },
+      {
+        "x": 16,
+        "y": 17,
+        "orientation": "north_south",
+        "gid": 55
+      },
+      {
+        "x": 23,
+        "y": 16,
+        "orientation": "north_south",
+        "gid": 54
+      },
+      {
+        "x": 23,
+        "y": 17,
+        "orientation": "north_south",
+        "gid": 55
+      },
+      {
+        "x": 39,
+        "y": 16,
+        "orientation": "north_south",
+        "gid": 54
+      },
+      {
+        "x": 39,
+        "y": 17,
+        "orientation": "north_south",
+        "gid": 55
+      },
+      {
+        "x": 45,
+        "y": 16,
+        "orientation": "north_south",
+        "gid": 54
+      },
+      {
+        "x": 45,
+        "y": 17,
+        "orientation": "north_south",
+        "gid": 55
+      },
+      {
+        "x": 19,
+        "y": 29,
+        "orientation": "east_west",
+        "gid": 29
+      },
+      {
+        "x": 20,
+        "y": 29,
+        "orientation": "east_west",
+        "gid": 29
+      },
+      {
+        "x": 19,
+        "y": 35,
+        "orientation": "east_west",
+        "gid": 29
+      },
+      {
+        "x": 20,
+        "y": 35,
+        "orientation": "east_west",
+        "gid": 29
+      },
+      {
+        "x": 16,
+        "y": 32,
+        "orientation": "north_south",
+        "gid": 54
+      },
+      {
+        "x": 16,
+        "y": 33,
+        "orientation": "north_south",
+        "gid": 55
+      },
+      {
+        "x": 23,
+        "y": 32,
+        "orientation": "north_south",
+        "gid": 54
+      },
+      {
+        "x": 23,
+        "y": 33,
+        "orientation": "north_south",
+        "gid": 55
+      }
+    ],
+    "collisionChanged": false
+  },
+  "robot": true,
+  "voices": [
+    {
+      "id": "resident_rua9_01",
+      "name": "Davi",
+      "intro": "Davi. Moro por aqui e tenho mais perguntas do que respostas. Uma rua habitada não devia sumir de um mapa.",
+      "answer": "Porque nós estamos aqui. Se a informação diz o contrário, alguém precisa conferir como ela foi produzida. Isso não me diz quem errou.",
+      "second": "Reparo nos postes e nos acessos, daqui da calçada. Não tenho leitura da rede; seria fácil chamar uma suspeita de diagnóstico."
+    },
+    {
+      "id": "neighbor_rua9_01",
+      "name": "Lia",
+      "intro": "Sou Lia. Você está conseguindo se orientar? Com tanta preocupação, às vezes a gente esquece de perguntar como o outro está.",
+      "answer": "Perguntar se precisam de companhia para um trecho escuro já ajuda. Antes de decidir por alguém, eu prefiro ouvir do que essa pessoa precisa.",
+      "second": "Deslocamentos ficam difíceis e a preocupação cresce quando não se consegue ver a entrada de quem mora perto. Não posso falar por todas as casas."
+    },
+    {
+      "id": "elder_rua9_01",
+      "name": "Seu Artur",
+      "intro": "Pode me chamar de Artur. Estou vendo essa rua no escuro e pensando em quanta coisa deixamos depender de uma máquina.",
+      "answer": "Mudam os hábitos, muda o que parece indispensável. Não tenho uma data ou uma grande história para te dar; penso em como vivemos agora.",
+      "second": "Depender de algo que não conseguimos verificar. Consigo reconhecer esta passagem, mas já não basta conhecer o chão para entender o que move a rua."
+    },
+    {
+      "id": "community_rua9_01",
+      "name": "Nara",
+      "intro": "Nara. Estou tentando pensar com os moradores no que podemos fazer juntos. Esperar sem conversar não organiza ajuda.",
+      "answer": "Ainda precisamos conferir isso com cada morador. Não vou anunciar comida, peças ou abrigo sem saber se existem e se podem ser compartilhados.",
+      "second": "Começando por perguntas simples: quem precisa de companhia, quem pode escutar, quem consegue ajudar? Sem decidir pelas pessoas."
+    }
+  ],
+  "contexts": {
+    "fixture": true,
+    "energy": true,
+    "gate": true,
+    "archive": true
+  },
+  "persistence": true,
+  "interiors": [
+    {
+      "map": "mercado",
+      "id": "merchant_rua9_01",
+      "text": "Quero manter o atendimento, respeitando o que eu conseguir verificar com segurança. Não adianta vender um produto sem saber se está em boas condições."
+    },
+    {
+      "map": "eletronica",
+      "id": "technician_rua9_01",
+      "text": "Posso orientar uma inspeção: alimentação, conexões e resposta do aparelho, nessa ordem. Não estou oferecendo uma peça ou um reparo concluído sem examinar o equipamento."
+    },
+    {
+      "map": "deposito",
+      "id": "worker_rua9_01",
+      "text": "Não mexer no que não conhece. Manter a passagem livre. Conferir antes de ligar. Parece pouco, mas evita muito problema."
+    }
+  ],
+  "normalEntry": {
+    "realRAF": true,
+    "keyboard": true,
+    "persisted": true,
+    "errors": []
+  },
+  "compatibility": true,
+  "steps": 1836,
+  "errors": []
+}

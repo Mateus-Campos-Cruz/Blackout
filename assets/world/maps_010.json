@@ -23,7 +23,8 @@
       "dependencies": [
         "lighting"
       ],
-      "exploration": true
+      "exploration": true,
+      "npcs": "rua9_npcs_011.tmj"
     },
     {
       "id": "oficina_matteo",
@@ -187,7 +188,8 @@
         "ambient": "#787888",
         "opacity": 0.55,
         "intensity": 1.35
-      }
+      },
+      "npcs": "oficina_matteo_npcs_011.tmj"
     },
     {
       "id": "mercado",
@@ -306,7 +308,8 @@
         "ambient": "#787888",
         "opacity": 0.55,
         "intensity": 1.35
-      }
+      },
+      "npcs": "mercado_npcs_011.tmj"
     },
     {
       "id": "eletronica",
@@ -425,7 +428,8 @@
         "ambient": "#787888",
         "opacity": 0.55,
         "intensity": 1.35
-      }
+      },
+      "npcs": "eletronica_npcs_011.tmj"
     },
     {
       "id": "deposito",
@@ -559,7 +563,8 @@
         "ambient": "#787888",
         "opacity": 0.55,
         "intensity": 1.35
-      }
+      },
+      "npcs": "deposito_npcs_011.tmj"
     },
     {
       "id": "residencia_demo",
@@ -691,7 +696,8 @@
       },
       "resources": "interiors/resources.json",
       "lights": "interiors/lights.json",
-      "exploration": true
+      "exploration": true,
+      "npcs": "residencia_demo_npcs_011.tmj"
     }
   ]
 }

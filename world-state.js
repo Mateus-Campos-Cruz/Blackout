@@ -2,6 +2,11 @@
 (function(root,factory){const api=factory();if(typeof module==='object'&&module.exports)module.exports=api;else root.BlackoutWorldState=api;})(globalThis,()=>{
 'use strict';
 const KEY='blackout_world_v2',LEGACY='blackout_lumen_artistic_v1',safe=s=>typeof s==='string'&&/^[a-z][a-z0-9_]{0,63}$/.test(s),finite=Number.isFinite;
+function narrative(s,catalog){if(s===undefined)return;if(!s||s.version!==1||!s.maps||Array.isArray(s.maps)||Object.keys(s.maps).length>32||Object.keys(s).some(k=>!['version','maps'].includes(k)))throw Error('Persistência narrativa inválida');
+ for(const [mapId,actors] of Object.entries(s.maps)){const d=catalog.maps.get(mapId);if(!d||!actors||Array.isArray(actors)||Object.keys(actors).length>64)throw Error('Mapa narrativo inválido');for(const [id,n] of Object.entries(actors)){
+  if(!safe(id)||!n||n.seen!==undefined&&(!Array.isArray(n.seen)||n.seen.length>256||new Set(n.seen).size!==n.seen.length||n.seen.some(k=>typeof k!=='string'||!/^[a-z][a-z0-9_]{0,128}$/.test(k)))||Object.keys(n).some(k=>!['x','y','direction','enabled','completed','choices','seen'].includes(k))||![n.x,n.y].every(finite)||n.x<0||n.y<0||n.x>=d.width*32||n.y>=d.height*32||!['up','down','left','right'].includes(n.direction)||typeof n.enabled!=='boolean'||!Array.isArray(n.completed)||n.completed.length>128||new Set(n.completed).size!==n.completed.length||n.completed.some(x=>!safe(x))||!n.choices||Array.isArray(n.choices)||Object.keys(n.choices).length>256||Object.entries(n.choices).some(([k,v])=>!/^[a-z][a-z0-9_]{0,128}$/.test(k)||!safe(v)))throw Error('Estado narrativo de NPC inválido');
+ }}
+}
 function validate(s,catalog){
  if(s?.global?.cityPowered!==undefined&&typeof s.global.cityPowered!=='boolean')throw Error('Estado de energia inválido');
  if(!s||s.version!==2||!catalog.maps.has(s.activeMap)||!s.player||!finite(s.player.x)||!finite(s.player.y)||!finite(s.player.hp)||s.player.hp<1||s.player.hp>32||!finite(s.player.maxhp)||s.player.maxhp<s.player.hp||!['up','down','left','right'].includes(s.player.dir)||![0,1].includes(s.player.mode)||!s.ion||![s.ion.x,s.ion.y].every(finite))throw Error('Salvamento v2 incompatível');
@@ -11,7 +16,7 @@ function validate(s,catalog){
   if(!safe(id)||!e||Object.keys(e).some(k=>!['open','on','collected','dead',...numeric].includes(k))||Object.entries(e).some(([k,v])=>numeric.includes(k)?!finite(v):typeof v!=='boolean'))throw Error('Estado de entidade inválido');
   if(robot&&((e.x!==undefined||e.y!==undefined)&&(!finite(e.x)||!finite(e.y)||e.x<0||e.y<0||e.x>=catalog.maps.get(key).width*32||e.y>=catalog.maps.get(key).height*32)||e.soundElapsed!==undefined&&(e.soundElapsed<0||e.soundElapsed>=30)))throw Error('Estado do droide inválido');
  }if(state.checkpoint&&(!finite(state.checkpoint.x)||!finite(state.checkpoint.y)))throw Error('Checkpoint inválido');}
- return s;
+ narrative(s.narrative,catalog);return s;
 }
 function read(storage,catalog){const raw=storage.getItem(KEY);if(raw!==null)return {save:validate(JSON.parse(raw),catalog),migrated:false};const legacy=storage.getItem(LEGACY);if(legacy===null)return null;const s=JSON.parse(legacy),p=s.player;if(s.version!==1||!p||![p.x,p.y,p.hp,p.maxhp].every(finite)||p.hp<1||p.hp>32||p.maxhp<p.hp||p.maxhp>32||!Number.isInteger(s.phase)||s.phase<0||s.phase>4||!Array.isArray(s.dead)||s.dead.some(id=>!Number.isInteger(id)||id<0||id>5)||['gateOpen','archive','complete'].some(k=>s[k]!==undefined&&typeof s[k]!=='boolean')||![0,1].includes(s.upgrades??0)||!['up','down','left','right'].includes(p.dir??'down')||![0,1].includes(p.mode??0))throw Error('Salvamento anterior inválido');return {legacy:{player:{x:p.x,y:p.y,hp:p.hp,maxhp:p.maxhp,dir:p.dir??'down',mode:p.mode??0},phase:s.phase,dead:s.dead,gateOpen:!!s.gateOpen,archive:!!s.archive,complete:!!s.complete,upgrades:s.upgrades??0},migrated:true};}
 function write(storage,s,catalog){validate(s,catalog);const encoded=JSON.stringify(s);storage.setItem(KEY,encoded);if(storage.getItem(KEY)!==encoded)throw Error('Salvamento não confirmado');}

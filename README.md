@@ -129,6 +129,12 @@ A oficina mantém os interiores aprovados, LUM-T14-H, humanoides desligados e pl
 
 Na revisão 010, a barreira agora usa um primeiro exercício de programação: consulte a variável no droide da oficina e acesse com E o computador à esquerda da barreira. Na telinha abaixo do minimapa, ↑/↓ escolhem as letras, E confirma e L apaga. O nome correto é `Robot`. A consulta e o controle de ligar/desligar aparecem no menu do droide. [Funcionamento e relatório técnico](docs/PROGRAMACAO_BARREIRA.md).
 
+## Moradores e conversas — 011
+
+Em **[definitive.html](http://localhost:8000/definitive.html)**, use **E** perto dos moradores, do comerciante no mercado, do técnico na loja e do trabalhador no depósito. **↑/↓** escolhem respostas, **E/Enter** confirmam e **Esc** encerra. Falas variam com a energia e as interações anteriores; escolhas e posições ficam no save. Conversas não começam em situação de combate.
+
+Maia mantém sua aparência e suas falas. O droide da oficina, seu menu e o input `Robot` continuam funcionando, com **L** para apagar. As interfaces não recebem comandos simultaneamente. A 011 e os diálogos individuais foram aprovados manualmente pelo diretor para o protótipo experimental. [Relatório e evidências](docs/IMPLEMENTACAO_011.md), [contrato Tiled e diálogos](docs/NPCS_E_DIALOGOS.md), [personagens e conversas completas](docs/IDENTIDADES_E_DIALOGOS_011.md).
+
 ## Residência experimental e múltiplos mapas — 009
 
 Em `artistic.html`, a entrada residencial na rua ao norte do início (célula 24,9; pixels 784,304) permite entrar com **E**, explorar sala, quarto, cozinha e banheiro e retornar pela porta inferior. Use **P** para salvar dentro da residência e **CONTINUAR** para retomar nesse cenário. O aviso de interação aparece próximo à entrada. Os gráficos são os atlas nativos LUM-T13, com portas, profundidade e iluminação própria.

@@ -5,7 +5,7 @@ from rehearse_promotion import ROOT,CHROME,serve
 def main():
     dest=Path(sys.argv[1]);dest.mkdir(parents=True,exist_ok=True)
     with tempfile.TemporaryDirectory(prefix='blackout-010-review-') as profile,serve(ROOT) as server:
-        for name in ('artistic.html','definitive.html','workshop-droid.js','programming-terminal.js','programming-terminal.css','world-maps.js','world-manager.js','world-state.js','world-session.js','tests/review-010-browser.html','tests/review-010-browser.js'):server.files['/'+name]=ROOT/name
+        for name in ('artistic.html','definitive.html','workshop-droid.js','programming-terminal.js','programming-terminal.css','dialogue-system.js','npc-system.js','narrative-session.js','narrative.css','world-maps.js','world-manager.js','world-state.js','world-session.js','tests/review-010-browser.html','tests/review-010-browser.js'):server.files['/'+name]=ROOT/name
         server.requests=set();server.overrides={};server.fail_once=set();server.delayed=set()
         # The visual reference uses the approved commit's runtime, not the modified renderer.
         for name in ('collision.js','tiled-entities.js','map-adapter.js','tileset-images.js','lighting.js','world-maps.js','world-manager.js','world-state.js','world-session.js','game.js'):

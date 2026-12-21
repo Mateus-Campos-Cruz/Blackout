@@ -1,0 +1,82 @@
+{
+  "reference": "d8a4148939c8c80947b701a08f4b045799e39e2a",
+  "protected": {
+    "index.html": {
+      "approved": "30f7730dfaa02bff6b7c12922c52dbe5f651b62a",
+      "current": "30f7730dfaa02bff6b7c12922c52dbe5f651b62a",
+      "unchanged": true
+    },
+    "artistic.html": {
+      "approved": "d8077219a6f58c4476002f7a7bd7669150f67c7c",
+      "current": "d8077219a6f58c4476002f7a7bd7669150f67c7c",
+      "unchanged": true
+    },
+    "assets/world/lumen.tmj": {
+      "approved": "c239838948ab61b72563469cf57462ad290bdab1",
+      "current": "c239838948ab61b72563469cf57462ad290bdab1",
+      "unchanged": true
+    },
+    "assets/world/lumen_artistic.tmj": {
+      "approved": "05f286fd5b34e1ffff06beea8110e579bf44baec",
+      "current": "05f286fd5b34e1ffff06beea8110e579bf44baec",
+      "unchanged": true
+    },
+    "assets/world/rua9_review_010.tmj": {
+      "approved": "3d7a785b033ce94f9f11422978d0df6d98caa87c",
+      "current": "3d7a785b033ce94f9f11422978d0df6d98caa87c",
+      "unchanged": true
+    },
+    "assets/world/oficina_matteo_010.tmj": {
+      "approved": "d9c3401a3e9c4254e51404674be3112094f7f60b",
+      "current": "d9c3401a3e9c4254e51404674be3112094f7f60b",
+      "unchanged": true
+    },
+    "assets/world/mercado_010.tmj": {
+      "approved": "d90b11a1f8e06637ff25676916bcd896beda256d",
+      "current": "d90b11a1f8e06637ff25676916bcd896beda256d",
+      "unchanged": true
+    },
+    "assets/world/eletronica_010.tmj": {
+      "approved": "6c6503448512119f2e186da3d528a5200527fedd",
+      "current": "6c6503448512119f2e186da3d528a5200527fedd",
+      "unchanged": true
+    },
+    "assets/world/deposito_010.tmj": {
+      "approved": "f0bbec7bcf989ad0d11514290742d6196e790d71",
+      "current": "f0bbec7bcf989ad0d11514290742d6196e790d71",
+      "unchanged": true
+    },
+    "assets/world/residence_demo.tmj": {
+      "approved": "fd11f43257b17225ff2b333ea1fe5d627e09e1a1",
+      "current": "fd11f43257b17225ff2b333ea1fe5d627e09e1a1",
+      "unchanged": true
+    },
+    "assets/world/lumen_map.json": {
+      "approved": "4546ecffe4ada19dd7a6a2e80c55ffda83ea766d",
+      "current": "4546ecffe4ada19dd7a6a2e80c55ffda83ea766d",
+      "unchanged": true
+    },
+    "assets/world/maps.json": {
+      "approved": "186a4005553b9d124411d898f00285959993b557",
+      "current": "186a4005553b9d124411d898f00285959993b557",
+      "unchanged": true
+    },
+    "assets/world/rua9_connections.tmj": {
+      "approved": "16f96adf344c48a223307fd1a6565ba37f9d01aa",
+      "current": "16f96adf344c48a223307fd1a6565ba37f9d01aa",
+      "unchanged": true
+    },
+    "tests/fixtures/lumen_terrain.tmj": {
+      "approved": "d8b43fefa12456247b239678d9d53326c5001ae3",
+      "current": "d8b43fefa12456247b239678d9d53326c5001ae3",
+      "unchanged": true
+    }
+  },
+  "approvedInteriorHashes": 99,
+  "collision": {
+    "cells": 2816,
+    "free": 1709,
+    "blocked": 1107
+  },
+  "npcRuntimeImages": 14
+}

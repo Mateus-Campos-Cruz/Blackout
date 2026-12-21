@@ -1,0 +1,86 @@
+{
+  "type": "map",
+  "version": "1.10",
+  "tiledversion": "1.12.2",
+  "orientation": "orthogonal",
+  "renderorder": "right-down",
+  "width": 22,
+  "height": 16,
+  "tilewidth": 32,
+  "tileheight": 32,
+  "infinite": false,
+  "nextlayerid": 2,
+  "nextobjectid": 2,
+  "tilesets": [],
+  "layers": [
+    {
+      "id": 1,
+      "name": "Entities",
+      "type": "objectgroup",
+      "visible": true,
+      "opacity": 1,
+      "draworder": "topdown",
+      "objects": [
+        {
+          "id": 1,
+          "name": "worker_rua9_01",
+          "type": "npc",
+          "point": true,
+          "x": 304.0,
+          "y": 208.0,
+          "width": 0,
+          "height": 0,
+          "rotation": 0,
+          "visible": true,
+          "properties": [
+            {
+              "name": "label",
+              "type": "string",
+              "value": "Trabalhador industrial"
+            },
+            {
+              "name": "appearanceId",
+              "type": "string",
+              "value": "industrial_worker"
+            },
+            {
+              "name": "behaviorId",
+              "type": "string",
+              "value": "patrol"
+            },
+            {
+              "name": "dialogueId",
+              "type": "string",
+              "value": "worker_initial"
+            },
+            {
+              "name": "direction",
+              "type": "string",
+              "value": "down"
+            },
+            {
+              "name": "enabled",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "area",
+              "type": "string",
+              "value": "{\"x\": 224, \"y\": 160, \"w\": 192, \"h\": 96}"
+            },
+            {
+              "name": "route",
+              "type": "string",
+              "value": "[{\"x\": 304.0, \"y\": 208.0}, {\"x\": 400.0, \"y\": 208.0}, {\"x\": 400.0, \"y\": 240.0}, {\"x\": 304.0, \"y\": 240.0}]"
+            },
+            {
+              "name": "speed",
+              "type": "int",
+              "value": 32
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

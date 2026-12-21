@@ -1,0 +1,1856 @@
+{
+  "version": 1,
+  "identities": {
+    "resident_rua9_01": {
+      "id": "resident_rua9_01",
+      "dialogue": "resident_initial",
+      "name": "Davi",
+      "map": "rua9",
+      "appearance": "resident_a",
+      "occupation": "Morador; acompanha a infraestrutura da rua",
+      "personality": "Desconfiado e questionador",
+      "style": "Perguntas curtas; separa observação de suspeita",
+      "concerns": "Vigilância, manutenção e ausência de explicações",
+      "knowledge": "Iluminação e passagem visíveis na Rua 9; sem acesso ao controle central"
+    },
+    "neighbor_rua9_01": {
+      "id": "neighbor_rua9_01",
+      "dialogue": "neighbor_initial",
+      "name": "Lia",
+      "map": "rua9",
+      "appearance": "resident_b",
+      "occupation": "Moradora; atenta aos vizinhos",
+      "personality": "Empática e preocupada",
+      "style": "Acolhedora, concreta e voltada às pessoas",
+      "concerns": "Famílias isoladas e deslocamentos no escuro",
+      "knowledge": "Entradas e vizinhança próxima; desconhece causas técnicas"
+    },
+    "elder_rua9_01": {
+      "id": "elder_rua9_01",
+      "dialogue": "elder_initial",
+      "name": "Seu Artur",
+      "map": "rua9",
+      "appearance": "elder",
+      "occupation": "Morador idoso",
+      "personality": "Experiente e reflexivo",
+      "style": "Calmo; compara hábitos sem apresentar lembranças como prova",
+      "concerns": "Autonomia e dependência tecnológica",
+      "knowledge": "Vivência cotidiana no bairro; sem conhecimento secreto do passado"
+    },
+    "community_rua9_01": {
+      "id": "community_rua9_01",
+      "dialogue": "community_initial",
+      "name": "Nara",
+      "map": "rua9",
+      "appearance": "community_resident",
+      "occupation": "Integrante da comunidade",
+      "personality": "Cooperativa e determinada",
+      "style": "Convida à ação coletiva sem prometer recursos inexistentes",
+      "concerns": "Ajuda mútua e organização local",
+      "knowledge": "Necessidades locais a consultar; sem inventário confirmado ou autoridade oficial"
+    },
+    "merchant_rua9_01": {
+      "id": "merchant_rua9_01",
+      "dialogue": "merchant_initial",
+      "name": "Celina",
+      "map": "mercado",
+      "appearance": "merchant",
+      "occupation": "Comerciante do mercado",
+      "personality": "Prática e preocupada com o negócio",
+      "style": "Fala de estoque, conservação e atendimento",
+      "concerns": "Mercadorias e abastecimento",
+      "knowledge": "Balcão e produtos do mercado; não conhece a causa da falha na rede"
+    },
+    "technician_rua9_01": {
+      "id": "technician_rua9_01",
+      "dialogue": "technician_initial",
+      "name": "Ivo",
+      "map": "eletronica",
+      "appearance": "technician",
+      "occupation": "Técnico de eletrônica",
+      "personality": "Analítico e curioso",
+      "style": "Distingue hipótese, medição e diagnóstico",
+      "concerns": "Manutenção e limites dos sistemas automatizados",
+      "knowledge": "Procedimentos de bancada; sem telemetria da rede ou solução nova para Robot"
+    },
+    "worker_rua9_01": {
+      "id": "worker_rua9_01",
+      "dialogue": "worker_initial",
+      "name": "Bento",
+      "map": "deposito",
+      "appearance": "industrial_worker",
+      "occupation": "Trabalhador do depósito industrial",
+      "personality": "Direto e objetivo",
+      "style": "Frases práticas; prioriza segurança no trabalho",
+      "concerns": "Equipamentos, energia e interrupção das atividades",
+      "knowledge": "Área do depósito; sem ordens ou causas inventadas"
+    },
+    "npc": {
+      "id": "npc",
+      "dialogue": "maia_context",
+      "name": "Maia",
+      "map": "rua9",
+      "appearance": "legacy_maia",
+      "occupation": "Moradora e interlocutora da investigação; sem nova biografia",
+      "personality": "Atenta e preocupada com a comunidade",
+      "style": "Observadora; liga a investigação aos moradores",
+      "concerns": "Rua 9 ausente do mapa e segurança da comunidade",
+      "knowledge": "Falas canônicas existentes; não conhece automaticamente o conteúdo do registro"
+    }
+  },
+  "dialogues": {
+    "maia_initial": {
+      "id": "maia_initial",
+      "preliminary": false,
+      "start": [
+        {
+          "node": "line_0"
+        }
+      ],
+      "nodes": [
+        {
+          "id": "line_0",
+          "speaker": "MAIA",
+          "text": "A Rua 9 continua habitada. Mas o mapa da cidade diz que aqui não mora ninguém.",
+          "next": "line_1"
+        },
+        {
+          "id": "line_1",
+          "speaker": "MATTEO",
+          "text": "O protocolo foi alterado depois que a Mesa entregou o controle ao REGENTE.",
+          "next": "line_2"
+        },
+        {
+          "id": "line_2",
+          "speaker": "MAIA",
+          "text": "O computador ao lado da barreira pede uma variável. Consulte o pequeno droide na oficina.",
+          "next": null
+        }
+      ]
+    },
+    "maia_repeat": {
+      "id": "maia_repeat",
+      "preliminary": false,
+      "start": [
+        {
+          "node": "line_0"
+        }
+      ],
+      "nodes": [
+        {
+          "id": "line_0",
+          "speaker": "MAIA",
+          "text": "O droide da oficina conhece a variável. Use o computador ao lado da barreira.",
+          "next": null
+        }
+      ]
+    },
+    "resident_initial": {
+      "id": "resident_initial",
+      "preliminary": true,
+      "start": [
+        {
+          "when": {
+            "unseen": "resident_initial_intro"
+          },
+          "node": "intro"
+        },
+        {
+          "when": {
+            "archive": true,
+            "unseen": "resident_initial_archive"
+          },
+          "node": "archive"
+        },
+        {
+          "when": {
+            "gateOpen": true,
+            "archive": false,
+            "unseen": "resident_initial_gate"
+          },
+          "node": "gate"
+        },
+        {
+          "when": {
+            "cityPowered": true,
+            "unseen": "resident_initial_on"
+          },
+          "node": "on"
+        },
+        {
+          "when": {
+            "cityPowered": false,
+            "unseen": "resident_initial_off"
+          },
+          "node": "off"
+        },
+        {
+          "when": {
+            "archive": true
+          },
+          "node": "archive"
+        },
+        {
+          "when": {
+            "gateOpen": true,
+            "archive": false
+          },
+          "node": "gate"
+        },
+        {
+          "when": {
+            "cityPowered": true
+          },
+          "node": "return_on"
+        },
+        {
+          "node": "return_off"
+        }
+      ],
+      "nodes": [
+        {
+          "id": "intro",
+          "text": "Davi. Moro por aqui e tenho mais perguntas do que respostas. Uma rua habitada não devia sumir de um mapa.",
+          "next": "question"
+        },
+        {
+          "id": "repeat",
+          "text": "Matteo, voltou para conferir alguma coisa? Eu continuo sem aceitar explicação pela metade.",
+          "next": "question"
+        },
+        {
+          "id": "off",
+          "text": "Postes apagados, moradores aqui fora. Quem acompanha essa infraestrutura quando o sistema deixa de responder?",
+          "next": "question"
+        },
+        {
+          "id": "on",
+          "text": "Os postes responderam. Ótimo. Agora eu queria saber por que pararam; luz acesa não é relatório de manutenção.",
+          "next": "question"
+        },
+        {
+          "id": "return_off",
+          "text": "Matteo, voltou para conferir alguma coisa? Eu continuo sem aceitar explicação pela metade. Postes apagados, moradores aqui fora. Quem acompanha essa infraestrutura quando o sistema deixa de responder?",
+          "next": "question"
+        },
+        {
+          "id": "return_on",
+          "text": "Matteo, voltou para conferir alguma coisa? Eu continuo sem aceitar explicação pela metade. Os postes responderam. Ótimo. Agora eu queria saber por que pararam; luz acesa não é relatório de manutenção.",
+          "next": "question"
+        },
+        {
+          "id": "gate",
+          "text": "A passagem leste está aberta agora. Abrir uma barreira resolve o acesso; não explica por que a rua deixou de constar no mapa.",
+          "next": "question"
+        },
+        {
+          "id": "archive",
+          "text": "Se você recuperou um registro, confira a origem antes de aceitar a conclusão. Eu não li esse documento e não vou fingir que sei o que contém.",
+          "next": "question"
+        },
+        {
+          "id": "investigation",
+          "text": "Você está tentando entender o que aconteceu com a Rua 9? Compare o que o sistema diz com o que existe aqui. Eu só posso responder pelo que vejo.",
+          "next": "question"
+        },
+        {
+          "id": "question",
+          "text": "Quer perguntar sobre a rua ou sobre o que ainda falta explicar?",
+          "choices": [
+            {
+              "id": "energy",
+              "text": "O que você observa na infraestrutura?",
+              "next": "energy"
+            },
+            {
+              "id": "services",
+              "text": "Por que você desconfia do sistema?",
+              "next": "services"
+            },
+            {
+              "id": "access",
+              "text": "O que sabe sobre a passagem leste?",
+              "next": "access"
+            },
+            {
+              "id": "blackout",
+              "text": "Retomar sua preocupação com o apagão.",
+              "next": "off",
+              "when": {
+                "cityPowered": false
+              }
+            },
+            {
+              "id": "restored",
+              "text": "Como você avalia a volta da energia?",
+              "next": "on",
+              "when": {
+                "cityPowered": true
+              }
+            },
+            {
+              "id": "investigation",
+              "text": "Posso te perguntar sobre a investigação?",
+              "next": "investigation",
+              "when": {
+                "phaseMax": 1
+              }
+            },
+            {
+              "id": "gate_progress",
+              "text": "Quero conversar sobre o acesso liberado.",
+              "next": "gate",
+              "when": {
+                "gateOpen": true,
+                "archive": false
+              }
+            },
+            {
+              "id": "archive",
+              "text": "Recuperei o Registro 19-A. Podemos conversar?",
+              "next": "archive",
+              "when": {
+                "archive": true
+              }
+            },
+            {
+              "id": "leave",
+              "text": "Até mais, Davi.",
+              "next": "end"
+            }
+          ]
+        },
+        {
+          "id": "energy",
+          "text": "Reparo nos postes e nos acessos, daqui da calçada. Não tenho leitura da rede; seria fácil chamar uma suspeita de diagnóstico.",
+          "next": "followup"
+        },
+        {
+          "id": "services",
+          "text": "Porque nós estamos aqui. Se a informação diz o contrário, alguém precisa conferir como ela foi produzida. Isso não me diz quem errou.",
+          "next": "followup"
+        },
+        {
+          "id": "access",
+          "text": "Vejo a barreira daqui, mas não opero o controle. Não vou te indicar um comando que nunca testei.",
+          "next": "followup"
+        },
+        {
+          "id": "end",
+          "text": "Vou continuar observando por aqui. Se surgir uma explicação, eu também quero ouvi-la.",
+          "next": null
+        },
+        {
+          "id": "followup",
+          "text": "Quer retomar outro assunto?",
+          "choices": [
+            {
+              "id": "more",
+              "text": "Quero fazer outra pergunta.",
+              "next": "question"
+            },
+            {
+              "id": "leave",
+              "text": "Por enquanto é só. Até mais.",
+              "next": "end"
+            }
+          ]
+        }
+      ]
+    },
+    "neighbor_initial": {
+      "id": "neighbor_initial",
+      "preliminary": true,
+      "start": [
+        {
+          "when": {
+            "unseen": "neighbor_initial_intro"
+          },
+          "node": "intro"
+        },
+        {
+          "when": {
+            "archive": true,
+            "unseen": "neighbor_initial_archive"
+          },
+          "node": "archive"
+        },
+        {
+          "when": {
+            "gateOpen": true,
+            "archive": false,
+            "unseen": "neighbor_initial_gate"
+          },
+          "node": "gate"
+        },
+        {
+          "when": {
+            "cityPowered": true,
+            "unseen": "neighbor_initial_on"
+          },
+          "node": "on"
+        },
+        {
+          "when": {
+            "cityPowered": false,
+            "unseen": "neighbor_initial_off"
+          },
+          "node": "off"
+        },
+        {
+          "when": {
+            "archive": true
+          },
+          "node": "archive"
+        },
+        {
+          "when": {
+            "gateOpen": true,
+            "archive": false
+          },
+          "node": "gate"
+        },
+        {
+          "when": {
+            "cityPowered": true
+          },
+          "node": "return_on"
+        },
+        {
+          "node": "return_off"
+        }
+      ],
+      "nodes": [
+        {
+          "id": "intro",
+          "text": "Sou Lia. Você está conseguindo se orientar? Com tanta preocupação, às vezes a gente esquece de perguntar como o outro está.",
+          "next": "question"
+        },
+        {
+          "id": "repeat",
+          "text": "Oi de novo, Matteo. Pode falar; estou prestando atenção.",
+          "next": "question"
+        },
+        {
+          "id": "off",
+          "text": "No escuro, até ir à porta do vizinho exige cuidado. Minha preocupação é com quem precisa fazer esse caminho sozinho.",
+          "next": "question"
+        },
+        {
+          "id": "on",
+          "text": "Já consigo distinguir melhor as entradas. É um alívio, mas quero conferir se os vizinhos também estão bem.",
+          "next": "question"
+        },
+        {
+          "id": "return_off",
+          "text": "Oi de novo, Matteo. Pode falar; estou prestando atenção. No escuro, até ir à porta do vizinho exige cuidado. Minha preocupação é com quem precisa fazer esse caminho sozinho.",
+          "next": "question"
+        },
+        {
+          "id": "return_on",
+          "text": "Oi de novo, Matteo. Pode falar; estou prestando atenção. Já consigo distinguir melhor as entradas. É um alívio, mas quero conferir se os vizinhos também estão bem.",
+          "next": "question"
+        },
+        {
+          "id": "gate",
+          "text": "A passagem aberta pode facilitar o caminho. Antes de chamar alguém, eu ainda conferiria se o trajeto está seguro.",
+          "next": "question"
+        },
+        {
+          "id": "archive",
+          "text": "Você encontrou um registro sobre a rua? Se quiser me contar o que ele confirma, eu escuto. Só não quero transformar uma suposição em notícia para as famílias.",
+          "next": "question"
+        },
+        {
+          "id": "investigation",
+          "text": "Enquanto você procura respostas, lembra de olhar para quem continua vivendo aqui. Não tenho pistas técnicas; posso falar das dificuldades da vizinhança.",
+          "next": "question"
+        },
+        {
+          "id": "question",
+          "text": "Como posso ajudar a pensar nos vizinhos?",
+          "choices": [
+            {
+              "id": "energy",
+              "text": "Como o apagão afeta as famílias?",
+              "next": "energy"
+            },
+            {
+              "id": "services",
+              "text": "O que podemos fazer pelos vizinhos?",
+              "next": "services"
+            },
+            {
+              "id": "access",
+              "text": "Como conversar sem espalhar boatos?",
+              "next": "access"
+            },
+            {
+              "id": "blackout",
+              "text": "Retomar sua preocupação com o apagão.",
+              "next": "off",
+              "when": {
+                "cityPowered": false
+              }
+            },
+            {
+              "id": "restored",
+              "text": "Como você avalia a volta da energia?",
+              "next": "on",
+              "when": {
+                "cityPowered": true
+              }
+            },
+            {
+              "id": "investigation",
+              "text": "Posso te perguntar sobre a investigação?",
+              "next": "investigation",
+              "when": {
+                "phaseMax": 1
+              }
+            },
+            {
+              "id": "gate_progress",
+              "text": "Quero conversar sobre o acesso liberado.",
+              "next": "gate",
+              "when": {
+                "gateOpen": true,
+                "archive": false
+              }
+            },
+            {
+              "id": "archive",
+              "text": "Recuperei o Registro 19-A. Podemos conversar?",
+              "next": "archive",
+              "when": {
+                "archive": true
+              }
+            },
+            {
+              "id": "leave",
+              "text": "Até mais, Lia.",
+              "next": "end"
+            }
+          ]
+        },
+        {
+          "id": "energy",
+          "text": "Deslocamentos ficam difíceis e a preocupação cresce quando não se consegue ver a entrada de quem mora perto. Não posso falar por todas as casas.",
+          "next": "followup"
+        },
+        {
+          "id": "services",
+          "text": "Perguntar se precisam de companhia para um trecho escuro já ajuda. Antes de decidir por alguém, eu prefiro ouvir do que essa pessoa precisa.",
+          "next": "followup"
+        },
+        {
+          "id": "access",
+          "text": "Diga o que você viu e o que ainda está tentando descobrir. Uma certeza inventada assusta tanto quanto o silêncio.",
+          "next": "followup"
+        },
+        {
+          "id": "end",
+          "text": "Vai com cuidado, Matteo. Ainda precisamos uns dos outros por aqui.",
+          "next": null
+        },
+        {
+          "id": "followup",
+          "text": "Quer retomar outro assunto?",
+          "choices": [
+            {
+              "id": "more",
+              "text": "Quero fazer outra pergunta.",
+              "next": "question"
+            },
+            {
+              "id": "leave",
+              "text": "Por enquanto é só. Até mais.",
+              "next": "end"
+            }
+          ]
+        }
+      ]
+    },
+    "elder_initial": {
+      "id": "elder_initial",
+      "preliminary": true,
+      "start": [
+        {
+          "when": {
+            "unseen": "elder_initial_intro"
+          },
+          "node": "intro"
+        },
+        {
+          "when": {
+            "archive": true,
+            "unseen": "elder_initial_archive"
+          },
+          "node": "archive"
+        },
+        {
+          "when": {
+            "gateOpen": true,
+            "archive": false,
+            "unseen": "elder_initial_gate"
+          },
+          "node": "gate"
+        },
+        {
+          "when": {
+            "cityPowered": true,
+            "unseen": "elder_initial_on"
+          },
+          "node": "on"
+        },
+        {
+          "when": {
+            "cityPowered": false,
+            "unseen": "elder_initial_off"
+          },
+          "node": "off"
+        },
+        {
+          "when": {
+            "archive": true
+          },
+          "node": "archive"
+        },
+        {
+          "when": {
+            "gateOpen": true,
+            "archive": false
+          },
+          "node": "gate"
+        },
+        {
+          "when": {
+            "cityPowered": true
+          },
+          "node": "return_on"
+        },
+        {
+          "node": "return_off"
+        }
+      ],
+      "nodes": [
+        {
+          "id": "intro",
+          "text": "Pode me chamar de Artur. Estou vendo essa rua no escuro e pensando em quanta coisa deixamos depender de uma máquina.",
+          "next": "question"
+        },
+        {
+          "id": "repeat",
+          "text": "Matteo, ainda há tempo para uma conversa? Às vezes voltar a uma pergunta ajuda mais do que correr para outra.",
+          "next": "question"
+        },
+        {
+          "id": "off",
+          "text": "Quando uma luz se apaga, percebemos o que já não sabemos fazer sem ela. Por isso fico onde reconheço o chão.",
+          "next": "question"
+        },
+        {
+          "id": "on",
+          "text": "A claridade voltou. Espero que a vontade de conversar não desapareça junto com a urgência.",
+          "next": "question"
+        },
+        {
+          "id": "return_off",
+          "text": "Matteo, ainda há tempo para uma conversa? Às vezes voltar a uma pergunta ajuda mais do que correr para outra. Quando uma luz se apaga, percebemos o que já não sabemos fazer sem ela. Por isso fico onde reconheço o chão.",
+          "next": "question"
+        },
+        {
+          "id": "return_on",
+          "text": "Matteo, ainda há tempo para uma conversa? Às vezes voltar a uma pergunta ajuda mais do que correr para outra. A claridade voltou. Espero que a vontade de conversar não desapareça junto com a urgência.",
+          "next": "question"
+        },
+        {
+          "id": "gate",
+          "text": "Agora se pode passar por ali. Eu ainda vou devagar: uma passagem aberta não tira todos os cuidados do caminho.",
+          "next": "question"
+        },
+        {
+          "id": "archive",
+          "text": "Um registro pode guardar algo que a memória perde. Mas eu precisaria lê-lo para dizer qualquer coisa sobre ele; idade não me dá todas as respostas.",
+          "next": "question"
+        },
+        {
+          "id": "investigation",
+          "text": "Um bairro não é apenas o desenho que fazem dele. Olhe as pessoas também. Isso é conselho de morador, não uma explicação para o desaparecimento no mapa.",
+          "next": "question"
+        },
+        {
+          "id": "question",
+          "text": "O que você gostaria de conversar comigo?",
+          "choices": [
+            {
+              "id": "energy",
+              "text": "O que mais incomoda no apagão?",
+              "next": "energy"
+            },
+            {
+              "id": "services",
+              "text": "O bairro mudou na sua opinião?",
+              "next": "services"
+            },
+            {
+              "id": "access",
+              "text": "Como manter alguma autonomia?",
+              "next": "access"
+            },
+            {
+              "id": "blackout",
+              "text": "Retomar sua preocupação com o apagão.",
+              "next": "off",
+              "when": {
+                "cityPowered": false
+              }
+            },
+            {
+              "id": "restored",
+              "text": "Como você avalia a volta da energia?",
+              "next": "on",
+              "when": {
+                "cityPowered": true
+              }
+            },
+            {
+              "id": "investigation",
+              "text": "Posso te perguntar sobre a investigação?",
+              "next": "investigation",
+              "when": {
+                "phaseMax": 1
+              }
+            },
+            {
+              "id": "gate_progress",
+              "text": "Quero conversar sobre o acesso liberado.",
+              "next": "gate",
+              "when": {
+                "gateOpen": true,
+                "archive": false
+              }
+            },
+            {
+              "id": "archive",
+              "text": "Recuperei o Registro 19-A. Podemos conversar?",
+              "next": "archive",
+              "when": {
+                "archive": true
+              }
+            },
+            {
+              "id": "leave",
+              "text": "Até mais, Seu Artur.",
+              "next": "end"
+            }
+          ]
+        },
+        {
+          "id": "energy",
+          "text": "Depender de algo que não conseguimos verificar. Consigo reconhecer esta passagem, mas já não basta conhecer o chão para entender o que move a rua.",
+          "next": "followup"
+        },
+        {
+          "id": "services",
+          "text": "Mudam os hábitos, muda o que parece indispensável. Não tenho uma data ou uma grande história para te dar; penso em como vivemos agora.",
+          "next": "followup"
+        },
+        {
+          "id": "access",
+          "text": "Guardar caminhos na memória e conhecer os vizinhos ajuda. Máquina nenhuma precisa ser inimiga para que a gente aprenda a não depender só dela.",
+          "next": "followup"
+        },
+        {
+          "id": "end",
+          "text": "Siga no seu passo. E não deixe de escutar quem encontra pelo caminho.",
+          "next": null
+        },
+        {
+          "id": "followup",
+          "text": "Quer retomar outro assunto?",
+          "choices": [
+            {
+              "id": "more",
+              "text": "Quero fazer outra pergunta.",
+              "next": "question"
+            },
+            {
+              "id": "leave",
+              "text": "Por enquanto é só. Até mais.",
+              "next": "end"
+            }
+          ]
+        }
+      ]
+    },
+    "community_initial": {
+      "id": "community_initial",
+      "preliminary": true,
+      "start": [
+        {
+          "when": {
+            "unseen": "community_initial_intro"
+          },
+          "node": "intro"
+        },
+        {
+          "when": {
+            "archive": true,
+            "unseen": "community_initial_archive"
+          },
+          "node": "archive"
+        },
+        {
+          "when": {
+            "gateOpen": true,
+            "archive": false,
+            "unseen": "community_initial_gate"
+          },
+          "node": "gate"
+        },
+        {
+          "when": {
+            "cityPowered": true,
+            "unseen": "community_initial_on"
+          },
+          "node": "on"
+        },
+        {
+          "when": {
+            "cityPowered": false,
+            "unseen": "community_initial_off"
+          },
+          "node": "off"
+        },
+        {
+          "when": {
+            "archive": true
+          },
+          "node": "archive"
+        },
+        {
+          "when": {
+            "gateOpen": true,
+            "archive": false
+          },
+          "node": "gate"
+        },
+        {
+          "when": {
+            "cityPowered": true
+          },
+          "node": "return_on"
+        },
+        {
+          "node": "return_off"
+        }
+      ],
+      "nodes": [
+        {
+          "id": "intro",
+          "text": "Nara. Estou tentando pensar com os moradores no que podemos fazer juntos. Esperar sem conversar não organiza ajuda.",
+          "next": "question"
+        },
+        {
+          "id": "repeat",
+          "text": "Matteo, bom te ver de novo. Vamos separar o que já sabemos do que ainda precisa ser perguntado.",
+          "next": "question"
+        },
+        {
+          "id": "off",
+          "text": "Sem luz, reunir as pessoas exige mais cuidado. Quero começar ouvindo o que cada uma precisa, sem prometer o que não temos.",
+          "next": "question"
+        },
+        {
+          "id": "on",
+          "text": "Com iluminação, fica mais fácil nos encontrarmos. Ainda precisamos combinar quem pode ajudar e de que maneira.",
+          "next": "question"
+        },
+        {
+          "id": "return_off",
+          "text": "Matteo, bom te ver de novo. Vamos separar o que já sabemos do que ainda precisa ser perguntado. Sem luz, reunir as pessoas exige mais cuidado. Quero começar ouvindo o que cada uma precisa, sem prometer o que não temos.",
+          "next": "question"
+        },
+        {
+          "id": "return_on",
+          "text": "Matteo, bom te ver de novo. Vamos separar o que já sabemos do que ainda precisa ser perguntado. Com iluminação, fica mais fácil nos encontrarmos. Ainda precisamos combinar quem pode ajudar e de que maneira.",
+          "next": "question"
+        },
+        {
+          "id": "gate",
+          "text": "Com o acesso aberto, podemos avaliar outro caminho. Primeiro é preciso conferir as condições; ninguém deve ser mandado para lá às cegas.",
+          "next": "question"
+        },
+        {
+          "id": "archive",
+          "text": "Se há um registro recuperado, vamos ouvir o que você conseguiu confirmar nele. Organização precisa de informação confiável, não de versões correndo pela rua.",
+          "next": "question"
+        },
+        {
+          "id": "investigation",
+          "text": "A investigação é importante. Enquanto ela anda, podemos nos organizar aqui. Eu não tenho acesso aos registros da cidade.",
+          "next": "question"
+        },
+        {
+          "id": "question",
+          "text": "Vamos falar de ajuda, recursos ou organização?",
+          "choices": [
+            {
+              "id": "energy",
+              "text": "Como podemos organizar ajuda?",
+              "next": "energy"
+            },
+            {
+              "id": "services",
+              "text": "Que recursos estão disponíveis?",
+              "next": "services"
+            },
+            {
+              "id": "access",
+              "text": "Como evitar desencontro entre moradores?",
+              "next": "access"
+            },
+            {
+              "id": "blackout",
+              "text": "Retomar sua preocupação com o apagão.",
+              "next": "off",
+              "when": {
+                "cityPowered": false
+              }
+            },
+            {
+              "id": "restored",
+              "text": "Como você avalia a volta da energia?",
+              "next": "on",
+              "when": {
+                "cityPowered": true
+              }
+            },
+            {
+              "id": "investigation",
+              "text": "Posso te perguntar sobre a investigação?",
+              "next": "investigation",
+              "when": {
+                "phaseMax": 1
+              }
+            },
+            {
+              "id": "gate_progress",
+              "text": "Quero conversar sobre o acesso liberado.",
+              "next": "gate",
+              "when": {
+                "gateOpen": true,
+                "archive": false
+              }
+            },
+            {
+              "id": "archive",
+              "text": "Recuperei o Registro 19-A. Podemos conversar?",
+              "next": "archive",
+              "when": {
+                "archive": true
+              }
+            },
+            {
+              "id": "leave",
+              "text": "Até mais, Nara.",
+              "next": "end"
+            }
+          ]
+        },
+        {
+          "id": "energy",
+          "text": "Começando por perguntas simples: quem precisa de companhia, quem pode escutar, quem consegue ajudar? Sem decidir pelas pessoas.",
+          "next": "followup"
+        },
+        {
+          "id": "services",
+          "text": "Ainda precisamos conferir isso com cada morador. Não vou anunciar comida, peças ou abrigo sem saber se existem e se podem ser compartilhados.",
+          "next": "followup"
+        },
+        {
+          "id": "access",
+          "text": "Combinar um ponto reconhecível e confirmar a mensagem com quem a recebeu. Um plano que ninguém entendeu não serve de apoio.",
+          "next": "followup"
+        },
+        {
+          "id": "end",
+          "text": "Se voltar com informação confirmada, a gente conversa. Por aqui, seguimos nos organizando.",
+          "next": null
+        },
+        {
+          "id": "followup",
+          "text": "Quer retomar outro assunto?",
+          "choices": [
+            {
+              "id": "more",
+              "text": "Quero fazer outra pergunta.",
+              "next": "question"
+            },
+            {
+              "id": "leave",
+              "text": "Por enquanto é só. Até mais.",
+              "next": "end"
+            }
+          ]
+        }
+      ]
+    },
+    "merchant_initial": {
+      "id": "merchant_initial",
+      "preliminary": true,
+      "start": [
+        {
+          "when": {
+            "unseen": "merchant_initial_intro"
+          },
+          "node": "intro"
+        },
+        {
+          "when": {
+            "archive": true,
+            "unseen": "merchant_initial_archive"
+          },
+          "node": "archive"
+        },
+        {
+          "when": {
+            "gateOpen": true,
+            "archive": false,
+            "unseen": "merchant_initial_gate"
+          },
+          "node": "gate"
+        },
+        {
+          "when": {
+            "cityPowered": true,
+            "unseen": "merchant_initial_on"
+          },
+          "node": "on"
+        },
+        {
+          "when": {
+            "cityPowered": false,
+            "unseen": "merchant_initial_off"
+          },
+          "node": "off"
+        },
+        {
+          "when": {
+            "archive": true
+          },
+          "node": "archive"
+        },
+        {
+          "when": {
+            "gateOpen": true,
+            "archive": false
+          },
+          "node": "gate"
+        },
+        {
+          "when": {
+            "cityPowered": true
+          },
+          "node": "return_on"
+        },
+        {
+          "node": "return_off"
+        }
+      ],
+      "nodes": [
+        {
+          "id": "intro",
+          "text": "Celina, do mercado. Pode perguntar, mas não vou prometer mercadoria ou entrega sem conferir primeiro.",
+          "next": "question"
+        },
+        {
+          "id": "repeat",
+          "text": "Voltou, Matteo? Diga do que precisa saber; prefiro acertar a informação antes de passar adiante.",
+          "next": "question"
+        },
+        {
+          "id": "off",
+          "text": "Sem energia, conservar mercadoria vira uma preocupação. Preciso conferir o que pode ficar no balcão e o que exige cuidado.",
+          "next": "question"
+        },
+        {
+          "id": "on",
+          "text": "A energia voltou. Antes de considerar tudo resolvido, tenho de conferir as condições dos produtos.",
+          "next": "question"
+        },
+        {
+          "id": "return_off",
+          "text": "Voltou, Matteo? Diga do que precisa saber; prefiro acertar a informação antes de passar adiante. Sem energia, conservar mercadoria vira uma preocupação. Preciso conferir o que pode ficar no balcão e o que exige cuidado.",
+          "next": "question"
+        },
+        {
+          "id": "return_on",
+          "text": "Voltou, Matteo? Diga do que precisa saber; prefiro acertar a informação antes de passar adiante. A energia voltou. Antes de considerar tudo resolvido, tenho de conferir as condições dos produtos.",
+          "next": "question"
+        },
+        {
+          "id": "gate",
+          "text": "Você conferiu como está o acesso leste? Daqui do balcão não consigo verificar a passagem nem garantir entregas por lá.",
+          "next": "question"
+        },
+        {
+          "id": "archive",
+          "text": "Você diz que recuperou um registro. Se ele explica algo sobre a rua, quero entender o que está confirmado. Documento não repõe estoque por si só.",
+          "next": "question"
+        },
+        {
+          "id": "investigation",
+          "text": "Sobre a Rua 9, sei o que vejo daqui do mercado. Posso falar do atendimento; sobre o sistema da cidade, eu também preciso de respostas.",
+          "next": "question"
+        },
+        {
+          "id": "question",
+          "text": "Abastecimento, atendimento ou necessidades dos moradores?",
+          "choices": [
+            {
+              "id": "energy",
+              "text": "Como está o abastecimento?",
+              "next": "energy"
+            },
+            {
+              "id": "services",
+              "text": "O mercado continuará atendendo?",
+              "next": "services"
+            },
+            {
+              "id": "access",
+              "text": "Os moradores precisam de ajuda?",
+              "next": "access"
+            },
+            {
+              "id": "blackout",
+              "text": "Retomar sua preocupação com o apagão.",
+              "next": "off",
+              "when": {
+                "cityPowered": false
+              }
+            },
+            {
+              "id": "restored",
+              "text": "Como você avalia a volta da energia?",
+              "next": "on",
+              "when": {
+                "cityPowered": true
+              }
+            },
+            {
+              "id": "investigation",
+              "text": "Posso te perguntar sobre a investigação?",
+              "next": "investigation",
+              "when": {
+                "phaseMax": 1
+              }
+            },
+            {
+              "id": "gate_progress",
+              "text": "Quero conversar sobre o acesso liberado.",
+              "next": "gate",
+              "when": {
+                "gateOpen": true,
+                "archive": false
+              }
+            },
+            {
+              "id": "archive",
+              "text": "Recuperei o Registro 19-A. Podemos conversar?",
+              "next": "archive",
+              "when": {
+                "archive": true
+              }
+            },
+            {
+              "id": "leave",
+              "text": "Até mais, Celina.",
+              "next": "end"
+            }
+          ]
+        },
+        {
+          "id": "energy",
+          "text": "Não tenho uma próxima entrega confirmada para te passar. Trabalho com o que consigo conferir aqui; seria errado garantir reposição sem essa informação.",
+          "next": "followup"
+        },
+        {
+          "id": "services",
+          "text": "Quero manter o atendimento, respeitando o que eu conseguir verificar com segurança. Não adianta vender um produto sem saber se está em boas condições.",
+          "next": "followup"
+        },
+        {
+          "id": "access",
+          "text": "Conservar o que já temos e evitar desperdício é um começo. Para saber o que falta em cada casa, precisamos perguntar a quem mora nela.",
+          "next": "followup"
+        },
+        {
+          "id": "end",
+          "text": "Até mais, Matteo. Se precisar voltar ao assunto, estou por aqui no mercado.",
+          "next": null
+        },
+        {
+          "id": "followup",
+          "text": "Quer retomar outro assunto?",
+          "choices": [
+            {
+              "id": "more",
+              "text": "Quero fazer outra pergunta.",
+              "next": "question"
+            },
+            {
+              "id": "leave",
+              "text": "Por enquanto é só. Até mais.",
+              "next": "end"
+            }
+          ]
+        }
+      ]
+    },
+    "technician_initial": {
+      "id": "technician_initial",
+      "preliminary": true,
+      "start": [
+        {
+          "when": {
+            "unseen": "technician_initial_intro"
+          },
+          "node": "intro"
+        },
+        {
+          "when": {
+            "archive": true,
+            "unseen": "technician_initial_archive"
+          },
+          "node": "archive"
+        },
+        {
+          "when": {
+            "gateOpen": true,
+            "archive": false,
+            "unseen": "technician_initial_gate"
+          },
+          "node": "gate"
+        },
+        {
+          "when": {
+            "cityPowered": true,
+            "unseen": "technician_initial_on"
+          },
+          "node": "on"
+        },
+        {
+          "when": {
+            "cityPowered": false,
+            "unseen": "technician_initial_off"
+          },
+          "node": "off"
+        },
+        {
+          "when": {
+            "archive": true
+          },
+          "node": "archive"
+        },
+        {
+          "when": {
+            "gateOpen": true,
+            "archive": false
+          },
+          "node": "gate"
+        },
+        {
+          "when": {
+            "cityPowered": true
+          },
+          "node": "return_on"
+        },
+        {
+          "node": "return_off"
+        }
+      ],
+      "nodes": [
+        {
+          "id": "intro",
+          "text": "Ivo. Cuido de eletrônica aqui na loja. Antes de dizer que algo queimou, prefiro entender em que condição deixou de funcionar.",
+          "next": "question"
+        },
+        {
+          "id": "repeat",
+          "text": "Matteo, quer retomar algum ponto? Separamos observação de hipótese e fica mais fácil não nos perdermos.",
+          "next": "question"
+        },
+        {
+          "id": "off",
+          "text": "Sem alimentação, um aparelho parado não prova defeito no circuito. Primeiro eu verificaria a fonte; só depois procuraria falhas nos componentes.",
+          "next": "question"
+        },
+        {
+          "id": "on",
+          "text": "Com energia, já é possível comparar o comportamento. Isso permite testar; não garante que cada aparelho esteja pronto para uso.",
+          "next": "question"
+        },
+        {
+          "id": "return_off",
+          "text": "Matteo, quer retomar algum ponto? Separamos observação de hipótese e fica mais fácil não nos perdermos. Sem alimentação, um aparelho parado não prova defeito no circuito. Primeiro eu verificaria a fonte; só depois procuraria falhas nos componentes.",
+          "next": "question"
+        },
+        {
+          "id": "return_on",
+          "text": "Matteo, quer retomar algum ponto? Separamos observação de hipótese e fica mais fácil não nos perdermos. Com energia, já é possível comparar o comportamento. Isso permite testar; não garante que cada aparelho esteja pronto para uso.",
+          "next": "question"
+        },
+        {
+          "id": "gate",
+          "text": "Se a barreira foi liberada, o controle aceitou uma entrada. Isso descreve uma resposta do equipamento, não a causa do apagão.",
+          "next": "question"
+        },
+        {
+          "id": "archive",
+          "text": "Você recuperou o Registro 19-A? Sem examinar o conteúdo, não posso confirmar hipótese alguma. Preserve a origem da informação ao descrevê-la.",
+          "next": "question"
+        },
+        {
+          "id": "investigation",
+          "text": "Não tenho acesso ao controle da cidade. Posso explicar como examinar um dispositivo, mas não atribuir uma causa ao que ocorreu na Rua 9.",
+          "next": "question"
+        },
+        {
+          "id": "question",
+          "text": "Qual parte você quer examinar comigo?",
+          "choices": [
+            {
+              "id": "energy",
+              "text": "Você sabe o que causou o apagão?",
+              "next": "energy"
+            },
+            {
+              "id": "services",
+              "text": "Consegue recuperar algum equipamento?",
+              "next": "services"
+            },
+            {
+              "id": "access",
+              "text": "Encontrou algo incomum nos sistemas?",
+              "next": "access"
+            },
+            {
+              "id": "blackout",
+              "text": "Retomar sua preocupação com o apagão.",
+              "next": "off",
+              "when": {
+                "cityPowered": false
+              }
+            },
+            {
+              "id": "restored",
+              "text": "Como você avalia a volta da energia?",
+              "next": "on",
+              "when": {
+                "cityPowered": true
+              }
+            },
+            {
+              "id": "investigation",
+              "text": "Posso te perguntar sobre a investigação?",
+              "next": "investigation",
+              "when": {
+                "phaseMax": 1
+              }
+            },
+            {
+              "id": "gate_progress",
+              "text": "Quero conversar sobre o acesso liberado.",
+              "next": "gate",
+              "when": {
+                "gateOpen": true,
+                "archive": false
+              }
+            },
+            {
+              "id": "archive",
+              "text": "Recuperei o Registro 19-A. Podemos conversar?",
+              "next": "archive",
+              "when": {
+                "archive": true
+              }
+            },
+            {
+              "id": "leave",
+              "text": "Até mais, Ivo.",
+              "next": "end"
+            }
+          ]
+        },
+        {
+          "id": "energy",
+          "text": "Não. Para distinguir falha de alimentação, comando e defeito físico, seriam necessárias medições que eu não tenho aqui. Culpar um sistema agora seria especulação.",
+          "next": "followup"
+        },
+        {
+          "id": "services",
+          "text": "Posso orientar uma inspeção: alimentação, conexões e resposta do aparelho, nessa ordem. Não estou oferecendo uma peça ou um reparo concluído sem examinar o equipamento.",
+          "next": "followup"
+        },
+        {
+          "id": "access",
+          "text": "Não tenho um achado confirmado para relatar. Um dispositivo responder a um nome exige usar a informação que ele fornece; adivinhar comandos não substitui observação.",
+          "next": "followup"
+        },
+        {
+          "id": "end",
+          "text": "Traga observações verificáveis se quiser retomar. Um diagnóstico precisa delas.",
+          "next": null
+        },
+        {
+          "id": "followup",
+          "text": "Quer retomar outro assunto?",
+          "choices": [
+            {
+              "id": "more",
+              "text": "Quero fazer outra pergunta.",
+              "next": "question"
+            },
+            {
+              "id": "leave",
+              "text": "Por enquanto é só. Até mais.",
+              "next": "end"
+            }
+          ]
+        }
+      ]
+    },
+    "worker_initial": {
+      "id": "worker_initial",
+      "preliminary": true,
+      "start": [
+        {
+          "when": {
+            "unseen": "worker_initial_intro"
+          },
+          "node": "intro"
+        },
+        {
+          "when": {
+            "archive": true,
+            "unseen": "worker_initial_archive"
+          },
+          "node": "archive"
+        },
+        {
+          "when": {
+            "gateOpen": true,
+            "archive": false,
+            "unseen": "worker_initial_gate"
+          },
+          "node": "gate"
+        },
+        {
+          "when": {
+            "cityPowered": true,
+            "unseen": "worker_initial_on"
+          },
+          "node": "on"
+        },
+        {
+          "when": {
+            "cityPowered": false,
+            "unseen": "worker_initial_off"
+          },
+          "node": "off"
+        },
+        {
+          "when": {
+            "archive": true
+          },
+          "node": "archive"
+        },
+        {
+          "when": {
+            "gateOpen": true,
+            "archive": false
+          },
+          "node": "gate"
+        },
+        {
+          "when": {
+            "cityPowered": true
+          },
+          "node": "return_on"
+        },
+        {
+          "node": "return_off"
+        }
+      ],
+      "nodes": [
+        {
+          "id": "intro",
+          "text": "Bento. Trabalho neste depósito. Quer saber daqui? Posso falar. Do controle da cidade, não.",
+          "next": "question"
+        },
+        {
+          "id": "repeat",
+          "text": "Diga, Matteo. Se é sobre o depósito, vamos direto ao ponto.",
+          "next": "question"
+        },
+        {
+          "id": "off",
+          "text": "Sem energia, nada de presumir que equipamento está pronto. Primeiro conferir. Trabalho interrompido já é problema; acidente seria outro.",
+          "next": "question"
+        },
+        {
+          "id": "on",
+          "text": "Voltou a energia. Agora falta conferir as condições antes de retomar qualquer serviço.",
+          "next": "question"
+        },
+        {
+          "id": "return_off",
+          "text": "Diga, Matteo. Se é sobre o depósito, vamos direto ao ponto. Sem energia, nada de presumir que equipamento está pronto. Primeiro conferir. Trabalho interrompido já é problema; acidente seria outro.",
+          "next": "question"
+        },
+        {
+          "id": "return_on",
+          "text": "Diga, Matteo. Se é sobre o depósito, vamos direto ao ponto. Voltou a energia. Agora falta conferir as condições antes de retomar qualquer serviço.",
+          "next": "question"
+        },
+        {
+          "id": "gate",
+          "text": "Você confirmou a abertura do acesso? Daqui do depósito não consigo verificar. Para movimentar carga, ainda seria preciso conferir o trajeto e as condições do trabalho.",
+          "next": "question"
+        },
+        {
+          "id": "archive",
+          "text": "Recuperou um registro? Certo. Eu não li. O que posso fazer é ouvir o que você confirmou, sem acrescentar versão minha.",
+          "next": "question"
+        },
+        {
+          "id": "investigation",
+          "text": "Você procura respostas sobre a rua. Eu não vi o que houve no sistema. Não vou inventar testemunho para preencher essa falta.",
+          "next": "question"
+        },
+        {
+          "id": "question",
+          "text": "Equipamento, segurança ou retomada do trabalho?",
+          "choices": [
+            {
+              "id": "energy",
+              "text": "O que depende de energia no trabalho?",
+              "next": "energy"
+            },
+            {
+              "id": "services",
+              "text": "Como evitar riscos no depósito?",
+              "next": "services"
+            },
+            {
+              "id": "access",
+              "text": "As atividades podem ser retomadas?",
+              "next": "access"
+            },
+            {
+              "id": "blackout",
+              "text": "Retomar sua preocupação com o apagão.",
+              "next": "off",
+              "when": {
+                "cityPowered": false
+              }
+            },
+            {
+              "id": "restored",
+              "text": "Como você avalia a volta da energia?",
+              "next": "on",
+              "when": {
+                "cityPowered": true
+              }
+            },
+            {
+              "id": "investigation",
+              "text": "Posso te perguntar sobre a investigação?",
+              "next": "investigation",
+              "when": {
+                "phaseMax": 1
+              }
+            },
+            {
+              "id": "gate_progress",
+              "text": "Quero conversar sobre o acesso liberado.",
+              "next": "gate",
+              "when": {
+                "gateOpen": true,
+                "archive": false
+              }
+            },
+            {
+              "id": "archive",
+              "text": "Recuperei o Registro 19-A. Podemos conversar?",
+              "next": "archive",
+              "when": {
+                "archive": true
+              }
+            },
+            {
+              "id": "leave",
+              "text": "Até mais, Bento.",
+              "next": "end"
+            }
+          ]
+        },
+        {
+          "id": "energy",
+          "text": "O que usa alimentação precisa ser conferido antes de operar. Equipamento parado não informa sozinho se falta energia ou se há defeito.",
+          "next": "followup"
+        },
+        {
+          "id": "services",
+          "text": "Não mexer no que não conhece. Manter a passagem livre. Conferir antes de ligar. Parece pouco, mas evita muito problema.",
+          "next": "followup"
+        },
+        {
+          "id": "access",
+          "text": "Só depois da conferência. Não tenho prazo para te dar nem confirmação de que todos os equipamentos estão disponíveis.",
+          "next": "followup"
+        },
+        {
+          "id": "end",
+          "text": "Certo. Vou ficar por aqui. Cuidado no trajeto.",
+          "next": null
+        },
+        {
+          "id": "followup",
+          "text": "Quer retomar outro assunto?",
+          "choices": [
+            {
+              "id": "more",
+              "text": "Quero fazer outra pergunta.",
+              "next": "question"
+            },
+            {
+              "id": "leave",
+              "text": "Por enquanto é só. Até mais.",
+              "next": "end"
+            }
+          ]
+        }
+      ]
+    },
+    "maia_context": {
+      "id": "maia_context",
+      "preliminary": true,
+      "start": [
+        {
+          "when": {
+            "unseen": "maia_context_intro"
+          },
+          "node": "intro"
+        },
+        {
+          "when": {
+            "archive": true,
+            "unseen": "maia_context_archive"
+          },
+          "node": "archive"
+        },
+        {
+          "when": {
+            "gateOpen": true,
+            "archive": false,
+            "unseen": "maia_context_gate"
+          },
+          "node": "gate"
+        },
+        {
+          "when": {
+            "cityPowered": true,
+            "unseen": "maia_context_on"
+          },
+          "node": "on"
+        },
+        {
+          "when": {
+            "cityPowered": false,
+            "unseen": "maia_context_off"
+          },
+          "node": "off"
+        },
+        {
+          "when": {
+            "archive": true
+          },
+          "node": "archive"
+        },
+        {
+          "when": {
+            "gateOpen": true,
+            "archive": false
+          },
+          "node": "gate"
+        },
+        {
+          "when": {
+            "cityPowered": true
+          },
+          "node": "return_on"
+        },
+        {
+          "node": "return_off"
+        }
+      ],
+      "nodes": [
+        {
+          "id": "intro",
+          "text": "Matteo, podemos retomar o que sabemos da Rua 9. As pessoas continuam aqui; é por elas que precisamos entender essa ausência no mapa.",
+          "next": "question"
+        },
+        {
+          "id": "repeat",
+          "text": "Estou ouvindo, Matteo. O que você quer conferir desta vez?",
+          "next": "question"
+        },
+        {
+          "id": "off",
+          "text": "A rua apagada torna tudo mais difícil para quem continua vivendo aqui. Não quero que os moradores virem apenas uma pergunta no sistema.",
+          "next": "question"
+        },
+        {
+          "id": "on",
+          "text": "Consigo ver a rua iluminada de novo. Isso ajuda os moradores, mas ainda precisamos entender por que deixaram de constar no mapa.",
+          "next": "question"
+        },
+        {
+          "id": "return_off",
+          "text": "Estou ouvindo, Matteo. O que você quer conferir desta vez? A rua apagada torna tudo mais difícil para quem continua vivendo aqui. Não quero que os moradores virem apenas uma pergunta no sistema.",
+          "next": "question"
+        },
+        {
+          "id": "return_on",
+          "text": "Estou ouvindo, Matteo. O que você quer conferir desta vez? Consigo ver a rua iluminada de novo. Isso ajuda os moradores, mas ainda precisamos entender por que deixaram de constar no mapa.",
+          "next": "question"
+        },
+        {
+          "id": "gate",
+          "text": "A passagem foi liberada. Continue atento ao que puder confirmar, Matteo; abrir o caminho ainda não explica a ausência da Rua 9 no mapa.",
+          "next": "question"
+        },
+        {
+          "id": "archive",
+          "text": "Você recuperou o Registro 19-A. Antes de tirar conclusões, precisamos saber o que ele confirma sobre a Rua 9. Eu ainda não examinei seu conteúdo.",
+          "next": "question"
+        },
+        {
+          "id": "investigation",
+          "text": "A Rua 9 continua habitada. Mas o mapa da cidade diz que aqui não mora ninguém.",
+          "next": "question"
+        },
+        {
+          "id": "question",
+          "text": "Quer retomar os fatos, falar dos moradores ou conferir o próximo passo?",
+          "choices": [
+            {
+              "id": "energy",
+              "text": "O que sabemos sobre a ausência da Rua 9?",
+              "next": "energy"
+            },
+            {
+              "id": "services",
+              "text": "E os moradores que continuam aqui?",
+              "next": "services"
+            },
+            {
+              "id": "access",
+              "text": "Pode repetir a orientação da barreira?",
+              "next": "access",
+              "when": {
+                "gateOpen": false
+              }
+            },
+            {
+              "id": "blackout",
+              "text": "Retomar sua preocupação com o apagão.",
+              "next": "off",
+              "when": {
+                "cityPowered": false
+              }
+            },
+            {
+              "id": "restored",
+              "text": "Como você avalia a volta da energia?",
+              "next": "on",
+              "when": {
+                "cityPowered": true
+              }
+            },
+            {
+              "id": "investigation",
+              "text": "Posso te perguntar sobre a investigação?",
+              "next": "investigation",
+              "when": {
+                "phaseMax": 1
+              }
+            },
+            {
+              "id": "gate_progress",
+              "text": "Quero conversar sobre o acesso liberado.",
+              "next": "gate",
+              "when": {
+                "gateOpen": true,
+                "archive": false
+              }
+            },
+            {
+              "id": "archive",
+              "text": "Recuperei o Registro 19-A. Podemos conversar?",
+              "next": "archive",
+              "when": {
+                "archive": true
+              }
+            },
+            {
+              "id": "leave",
+              "text": "Até mais, Maia.",
+              "next": "end"
+            }
+          ]
+        },
+        {
+          "id": "energy",
+          "text": "A Rua 9 continua habitada. Mas o mapa da cidade diz que aqui não mora ninguém.",
+          "next": "followup"
+        },
+        {
+          "id": "services",
+          "text": "É neles que estou pensando. Investigue sem tratar quem mora aqui como se já tivesse desaparecido.",
+          "next": "followup"
+        },
+        {
+          "id": "access",
+          "text": "O droide da oficina conhece a variável. Use o computador ao lado da barreira.",
+          "next": "followup"
+        },
+        {
+          "id": "end",
+          "text": "Cuide-se, Matteo. A comunidade continua aqui.",
+          "next": null
+        },
+        {
+          "id": "followup",
+          "text": "Quer retomar outro assunto?",
+          "choices": [
+            {
+              "id": "more",
+              "text": "Quero fazer outra pergunta.",
+              "next": "question"
+            },
+            {
+              "id": "leave",
+              "text": "Por enquanto é só. Até mais.",
+              "next": "end"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}
