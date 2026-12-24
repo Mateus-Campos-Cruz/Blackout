@@ -46,7 +46,7 @@ function renderer(){
  const game={player,time:1,enemies:[],gateOpen:false,gateStun:0,archive:true,upgrades:1,phase:0,bullets:[],fx:[],ion:{x:160,y:190,laserUntil:0,scanUntil:0}};
  const tiles=Array.from({length:44},()=>Array(64).fill(null));for(let x=3;x<7;x++)tiles[8][x]=0;
  const map={width:64,height:44,entities:[{id:'f',type:'facade',x:160,y:288,width:128,height:32,depthOffset:0}],graphicLayers:[{name:'terrain'},{name:'details'},{name:'structures',opacity:1,tiles},{name:'foreground'}],props:{trees:[],crates:[],lamps:[],panels:[],npc:[8,8],gate:[34,18],switch:[37,18],archive:[2,2],exit:[60,40],cell:[1,1]}};
- const env={campaign:null,W:960,H:576,T:32,Math,ctx,game,map,shake:0,graphics:{catalog:[{image:{},sx:0,sy:0,tw:32,th:32}]},clamp:(v,a,b)=>Math.max(a,Math.min(b,v)),xy:(x,y)=>({x:(x+.5)*32,y:(y+.5)*32}),dist:(a,b)=>Math.hypot(a.x-b.x,a.y-b.y),px:noop,drawGraphicLayer:noop,propTree:noop,propBox:noop,propLamp:noop,propConsole:noop,drawImage:n=>events.push(n==='mateus'?'player':'ion'),spriteKey:()=> 'mateus'};
+ const env={...require('./ion-render-fixture')(source),campaign:null,W:960,H:576,T:32,Math,ctx,game,map,shake:0,graphics:{catalog:[{image:{},sx:0,sy:0,tw:32,th:32}]},clamp:(v,a,b)=>Math.max(a,Math.min(b,v)),xy:(x,y)=>({x:(x+.5)*32,y:(y+.5)*32}),dist:(a,b)=>Math.hypot(a.x-b.x,a.y-b.y),px:noop,drawGraphicLayer:noop,propTree:noop,propBox:noop,propLamp:noop,propConsole:noop,drawImage:n=>events.push(n==='mateus'?'player':'ion'),spriteKey:()=> 'mateus'};
  vm.runInNewContext(source.slice(start,end)+';this.drawWorld=drawWorld',env);return {game,render(){events.length=0;env.drawWorld();return events.slice()}};
 }
 test('fachada inteira compartilha a ordem de profundidade do jogador',()=>{

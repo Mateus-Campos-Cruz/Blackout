@@ -1,0 +1,14 @@
+{
+  "type": "tileset",
+  "version": "1.10",
+  "name": "doc_t01_g_04",
+  "tilewidth": 288,
+  "tileheight": 128,
+  "tilecount": 1,
+  "columns": 1,
+  "margin": 0,
+  "spacing": 0,
+  "image": "doc-t01-g-04_embarcacao_carga_atracada.png",
+  "imagewidth": 288,
+  "imageheight": 128
+}

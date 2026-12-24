@@ -1,0 +1,26 @@
+{
+  "cargo_records": {
+    "title": "Registros de carga incompletos",
+    "text": "O terminal guarda as datas das saídas, mas os campos de destino estão vazios. As fichas de conferência ficaram no armazém.",
+    "source": "Administração e terminal logístico",
+    "objective": "Consulte as remessas na Administração, a nordeste."
+  },
+  "warehouse_trace": {
+    "title": "Sinais de movimentação",
+    "text": "Há marcas recentes sob os paletes vazios. Os números dos lotes coincidem com os das fichas de saída. O controle de acesso ficava na portaria.",
+    "source": "Armazém de carga",
+    "objective": "Confira os paletes no armazém a noroeste."
+  },
+  "security_log": {
+    "title": "Acesso operacional",
+    "text": "O posto ainda recebe pulsos do setor operacional. A consulta ao arquivo de embarque está restrita à instalação do guindaste.",
+    "source": "Posto de segurança",
+    "objective": "Leia o registro no posto de segurança, junto à entrada."
+  },
+  "maintenance_note": {
+    "title": "Turno de manutenção",
+    "text": "A alimentação de emergência mantém os sinalizadores e o controle de acesso. A bancada está parada desde o último turno.",
+    "source": "Oficina de manutenção",
+    "objective": null
+  }
+}

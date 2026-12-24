@@ -1,0 +1,7758 @@
+{
+  "package": "DOC-T02",
+  "version": "1.0",
+  "indexing": "local, row-major, 0-based",
+  "format": "RGBA8",
+  "rect": "x,y,width,height",
+  "bbox": "left,top,right-exclusive,bottom-exclusive",
+  "margin": 0,
+  "spacing": 0,
+  "atlases": [
+    {
+      "file": "atlas/g9_c00_inativo.png",
+      "cell": [
+        256,
+        256
+      ],
+      "cols": 4,
+      "count": 4,
+      "size": [
+        1024,
+        256
+      ],
+      "mask": "emissive/atlas/g9_c00_inativo.png"
+    },
+    {
+      "file": "atlas/g9_c01_inicializacao.png",
+      "cell": [
+        256,
+        256
+      ],
+      "cols": 4,
+      "count": 8,
+      "size": [
+        1024,
+        512
+      ],
+      "mask": "emissive/atlas/g9_c01_inicializacao.png"
+    },
+    {
+      "file": "atlas/g9_c02_vigilancia.png",
+      "cell": [
+        256,
+        256
+      ],
+      "cols": 4,
+      "count": 4,
+      "size": [
+        1024,
+        256
+      ],
+      "mask": "emissive/atlas/g9_c02_vigilancia.png"
+    },
+    {
+      "file": "atlas/g9_c03_preparacao_de_ataque.png",
+      "cell": [
+        256,
+        256
+      ],
+      "cols": 4,
+      "count": 6,
+      "size": [
+        1024,
+        512
+      ],
+      "mask": "emissive/atlas/g9_c03_preparacao_de_ataque.png"
+    },
+    {
+      "file": "atlas/g9_c04_ataque_horizontal.png",
+      "cell": [
+        256,
+        256
+      ],
+      "cols": 4,
+      "count": 8,
+      "size": [
+        1024,
+        512
+      ],
+      "mask": "emissive/atlas/g9_c04_ataque_horizontal.png"
+    },
+    {
+      "file": "atlas/g9_c05_impacto_do_braco.png",
+      "cell": [
+        256,
+        256
+      ],
+      "cols": 4,
+      "count": 8,
+      "size": [
+        1024,
+        512
+      ],
+      "mask": "emissive/atlas/g9_c05_impacto_do_braco.png"
+    },
+    {
+      "file": "atlas/g9_c06_retracao_do_braco.png",
+      "cell": [
+        256,
+        256
+      ],
+      "cols": 4,
+      "count": 6,
+      "size": [
+        1024,
+        512
+      ],
+      "mask": "emissive/atlas/g9_c06_retracao_do_braco.png"
+    },
+    {
+      "file": "atlas/g9_c07_recuperacao.png",
+      "cell": [
+        256,
+        256
+      ],
+      "cols": 4,
+      "count": 4,
+      "size": [
+        1024,
+        256
+      ],
+      "mask": "emissive/atlas/g9_c07_recuperacao.png"
+    },
+    {
+      "file": "atlas/g9_c08_exposicao_de_vulnerabilidade.png",
+      "cell": [
+        256,
+        256
+      ],
+      "cols": 4,
+      "count": 6,
+      "size": [
+        1024,
+        512
+      ],
+      "mask": "emissive/atlas/g9_c08_exposicao_de_vulnerabilidade.png"
+    },
+    {
+      "file": "atlas/g9_c09_reacao_ao_pem.png",
+      "cell": [
+        256,
+        256
+      ],
+      "cols": 4,
+      "count": 6,
+      "size": [
+        1024,
+        512
+      ],
+      "mask": "emissive/atlas/g9_c09_reacao_ao_pem.png"
+    },
+    {
+      "file": "atlas/g9_c10_reacao_ao_laser_de_ion.png",
+      "cell": [
+        256,
+        256
+      ],
+      "cols": 4,
+      "count": 4,
+      "size": [
+        1024,
+        256
+      ],
+      "mask": "emissive/atlas/g9_c10_reacao_ao_laser_de_ion.png"
+    },
+    {
+      "file": "atlas/g9_c11_transicao_de_fase.png",
+      "cell": [
+        256,
+        256
+      ],
+      "cols": 4,
+      "count": 10,
+      "size": [
+        1024,
+        768
+      ],
+      "mask": "emissive/atlas/g9_c11_transicao_de_fase.png"
+    },
+    {
+      "file": "atlas/g9_c12_sobrecarga.png",
+      "cell": [
+        256,
+        256
+      ],
+      "cols": 4,
+      "count": 8,
+      "size": [
+        1024,
+        512
+      ],
+      "mask": "emissive/atlas/g9_c12_sobrecarga.png"
+    },
+    {
+      "file": "atlas/g9_c13_derrota.png",
+      "cell": [
+        256,
+        256
+      ],
+      "cols": 4,
+      "count": 12,
+      "size": [
+        1024,
+        768
+      ],
+      "mask": "emissive/atlas/g9_c13_derrota.png"
+    },
+    {
+      "file": "atlas/g9_energy.png",
+      "cell": [
+        48,
+        48
+      ],
+      "cols": 3,
+      "count": 9,
+      "size": [
+        144,
+        144
+      ],
+      "mask": "emissive/atlas/g9_energy.png"
+    },
+    {
+      "file": "atlas/g9_body.png",
+      "cell": [
+        128,
+        128
+      ],
+      "cols": 5,
+      "count": 10,
+      "size": [
+        640,
+        256
+      ],
+      "mask": "emissive/atlas/g9_body.png"
+    },
+    {
+      "file": "atlas/g9_arm.png",
+      "cell": [
+        96,
+        56
+      ],
+      "cols": 7,
+      "count": 14,
+      "size": [
+        672,
+        112
+      ],
+      "mask": "emissive/atlas/g9_arm.png"
+    },
+    {
+      "file": "atlas/g9_signals.png",
+      "cell": [
+        128,
+        128
+      ],
+      "cols": 4,
+      "count": 7,
+      "size": [
+        512,
+        256
+      ],
+      "mask": "emissive/atlas/g9_signals.png"
+    },
+    {
+      "file": "atlas/g9_arena.png",
+      "cell": [
+        160,
+        96
+      ],
+      "cols": 4,
+      "count": 12,
+      "size": [
+        640,
+        288
+      ],
+      "mask": "emissive/atlas/g9_arena.png"
+    },
+    {
+      "file": "atlas/g9_f00_contato_metalico.png",
+      "cell": [
+        96,
+        96
+      ],
+      "cols": 6,
+      "count": 6,
+      "size": [
+        576,
+        96
+      ],
+      "mask": null
+    },
+    {
+      "file": "atlas/g9_f01_choque_no_piso.png",
+      "cell": [
+        96,
+        96
+      ],
+      "cols": 6,
+      "count": 6,
+      "size": [
+        576,
+        96
+      ],
+      "mask": null
+    },
+    {
+      "file": "atlas/g9_f02_poeira_do_patio.png",
+      "cell": [
+        96,
+        96
+      ],
+      "cols": 6,
+      "count": 6,
+      "size": [
+        576,
+        96
+      ],
+      "mask": null
+    },
+    {
+      "file": "atlas/g9_f03_centelhas_de_aco.png",
+      "cell": [
+        96,
+        96
+      ],
+      "cols": 6,
+      "count": 6,
+      "size": [
+        576,
+        96
+      ],
+      "mask": null
+    },
+    {
+      "file": "atlas/g9_f04_arco_entre_contatos.png",
+      "cell": [
+        96,
+        96
+      ],
+      "cols": 6,
+      "count": 6,
+      "size": [
+        576,
+        96
+      ],
+      "mask": null
+    },
+    {
+      "file": "atlas/g9_f05_fumaca_do_motor.png",
+      "cell": [
+        96,
+        96
+      ],
+      "cols": 6,
+      "count": 6,
+      "size": [
+        576,
+        96
+      ],
+      "mask": null
+    },
+    {
+      "file": "atlas/g9_f06_vapor_do_embolo.png",
+      "cell": [
+        96,
+        96
+      ],
+      "cols": 6,
+      "count": 6,
+      "size": [
+        576,
+        96
+      ],
+      "mask": null
+    },
+    {
+      "file": "atlas/g9_f07_coroa_de_sobrecarga.png",
+      "cell": [
+        96,
+        96
+      ],
+      "cols": 6,
+      "count": 6,
+      "size": [
+        576,
+        96
+      ],
+      "mask": null
+    },
+    {
+      "file": "atlas/g9_f08_lascas_de_carenagem.png",
+      "cell": [
+        96,
+        96
+      ],
+      "cols": 6,
+      "count": 6,
+      "size": [
+        576,
+        96
+      ],
+      "mask": null
+    },
+    {
+      "file": "atlas/g9_f09_onda_de_choque_no_piso.png",
+      "cell": [
+        96,
+        96
+      ],
+      "cols": 6,
+      "count": 6,
+      "size": [
+        576,
+        96
+      ],
+      "mask": null
+    },
+    {
+      "file": "atlas/g9_f10_corte_de_alimentacao.png",
+      "cell": [
+        96,
+        96
+      ],
+      "cols": 6,
+      "count": 6,
+      "size": [
+        576,
+        96
+      ],
+      "mask": null
+    },
+    {
+      "file": "atlas/g9_f11_estouro_mecanico.png",
+      "cell": [
+        96,
+        96
+      ],
+      "cols": 6,
+      "count": 6,
+      "size": [
+        576,
+        96
+      ],
+      "mask": null
+    },
+    {
+      "file": "atlas/g9_residual.png",
+      "cell": [
+        256,
+        256
+      ],
+      "cols": 3,
+      "count": 6,
+      "size": [
+        768,
+        512
+      ],
+      "mask": null
+    },
+    {
+      "file": "atlas/g9_telegraphs.png",
+      "cell": [
+        192,
+        128
+      ],
+      "cols": 2,
+      "count": 12,
+      "size": [
+        384,
+        768
+      ],
+      "mask": null
+    }
+  ],
+  "assets": {
+    "A00": {
+      "name": "Base sobre trilhos",
+      "file": "sprites/boss/a00_base_sobre_trilhos.png",
+      "size": [
+        128,
+        96
+      ],
+      "visible_xyxy": [
+        1,
+        10,
+        127,
+        91
+      ],
+      "anchor": [
+        64,
+        90
+      ],
+      "depth": "floor_support",
+      "atlas": "atlas/g9_body.png",
+      "local_index": 0,
+      "rect": [
+        0,
+        0,
+        128,
+        96
+      ],
+      "alpha": "binary",
+      "mask_id": null
+    },
+    "A01": {
+      "name": "Coroa giratória",
+      "file": "sprites/boss/a01_coroa_giratoria.png",
+      "size": [
+        128,
+        64
+      ],
+      "visible_xyxy": [
+        7,
+        2,
+        121,
+        60
+      ],
+      "anchor": [
+        64,
+        27
+      ],
+      "depth": "joint",
+      "atlas": "atlas/g9_body.png",
+      "local_index": 1,
+      "rect": [
+        128,
+        0,
+        128,
+        64
+      ],
+      "alpha": "binary",
+      "mask_id": null
+    },
+    "A02": {
+      "name": "Chassi e cabine automatizada",
+      "file": "sprites/boss/a02_chassi_e_cabine_automatizada.png",
+      "size": [
+        128,
+        128
+      ],
+      "visible_xyxy": [
+        3,
+        2,
+        126,
+        116
+      ],
+      "anchor": [
+        64,
+        112
+      ],
+      "depth": "joint",
+      "atlas": "atlas/g9_body.png",
+      "local_index": 2,
+      "rect": [
+        256,
+        0,
+        128,
+        128
+      ],
+      "alpha": "binary",
+      "mask_id": null
+    },
+    "A03": {
+      "name": "Compartimento de energia",
+      "file": "sprites/boss/a03_compartimento_de_energia.png",
+      "size": [
+        64,
+        64
+      ],
+      "visible_xyxy": [
+        1,
+        1,
+        63,
+        63
+      ],
+      "anchor": [
+        32,
+        32
+      ],
+      "depth": "joint",
+      "atlas": "atlas/g9_body.png",
+      "local_index": 3,
+      "rect": [
+        384,
+        0,
+        64,
+        64
+      ],
+      "alpha": "binary",
+      "mask_id": null
+    },
+    "A04": {
+      "name": "Blindagem frontal bipartida",
+      "file": "sprites/boss/a04_blindagem_frontal_bipartida.png",
+      "size": [
+        96,
+        64
+      ],
+      "visible_xyxy": [
+        1,
+        1,
+        95,
+        63
+      ],
+      "anchor": [
+        48,
+        32
+      ],
+      "depth": "joint",
+      "atlas": "atlas/g9_body.png",
+      "local_index": 4,
+      "rect": [
+        512,
+        0,
+        96,
+        64
+      ],
+      "alpha": "binary",
+      "mask_id": null
+    },
+    "A05": {
+      "name": "Carenagem lateral",
+      "file": "sprites/boss/a05_carenagem_lateral.png",
+      "size": [
+        32,
+        64
+      ],
+      "visible_xyxy": [
+        1,
+        2,
+        31,
+        63
+      ],
+      "anchor": [
+        16,
+        32
+      ],
+      "depth": "joint",
+      "atlas": "atlas/g9_body.png",
+      "local_index": 5,
+      "rect": [
+        0,
+        128,
+        32,
+        64
+      ],
+      "alpha": "binary",
+      "mask_id": null
+    },
+    "A06": {
+      "name": "Compartimento hidráulico",
+      "file": "sprites/boss/a06_compartimento_hidraulico.png",
+      "size": [
+        40,
+        72
+      ],
+      "visible_xyxy": [
+        1,
+        1,
+        40,
+        68
+      ],
+      "anchor": [
+        20,
+        36
+      ],
+      "depth": "joint",
+      "atlas": "atlas/g9_body.png",
+      "local_index": 6,
+      "rect": [
+        128,
+        128,
+        40,
+        72
+      ],
+      "alpha": "binary",
+      "mask_id": null
+    },
+    "E00": {
+      "name": "Protegido",
+      "file": "sprites/vulnerability/e00_protegido.png",
+      "size": [
+        48,
+        48
+      ],
+      "visible_xyxy": [
+        1,
+        1,
+        48,
+        48
+      ],
+      "anchor": [
+        24,
+        24
+      ],
+      "depth": "socket",
+      "atlas": "atlas/g9_energy.png",
+      "local_index": 0,
+      "rect": [
+        0,
+        0,
+        48,
+        48
+      ],
+      "alpha": "binary",
+      "mask_id": "E00"
+    },
+    "E01": {
+      "name": "Exposto",
+      "file": "sprites/vulnerability/e01_exposto.png",
+      "size": [
+        48,
+        48
+      ],
+      "visible_xyxy": [
+        1,
+        1,
+        48,
+        48
+      ],
+      "anchor": [
+        24,
+        24
+      ],
+      "depth": "socket",
+      "atlas": "atlas/g9_energy.png",
+      "local_index": 1,
+      "rect": [
+        48,
+        0,
+        48,
+        48
+      ],
+      "alpha": "binary",
+      "mask_id": "E01"
+    },
+    "E02": {
+      "name": "Energizado",
+      "file": "sprites/vulnerability/e02_energizado.png",
+      "size": [
+        48,
+        48
+      ],
+      "visible_xyxy": [
+        1,
+        1,
+        48,
+        48
+      ],
+      "anchor": [
+        24,
+        24
+      ],
+      "depth": "socket",
+      "atlas": "atlas/g9_energy.png",
+      "local_index": 2,
+      "rect": [
+        96,
+        0,
+        48,
+        48
+      ],
+      "alpha": "binary",
+      "mask_id": "E02"
+    },
+    "E03": {
+      "name": "Desativado pelo PEM",
+      "file": "sprites/vulnerability/e03_desativado_pelo_pem.png",
+      "size": [
+        48,
+        48
+      ],
+      "visible_xyxy": [
+        1,
+        1,
+        48,
+        48
+      ],
+      "anchor": [
+        24,
+        24
+      ],
+      "depth": "socket",
+      "atlas": "atlas/g9_energy.png",
+      "local_index": 3,
+      "rect": [
+        0,
+        48,
+        48,
+        48
+      ],
+      "alpha": "binary",
+      "mask_id": "E03"
+    },
+    "E04": {
+      "name": "Contato do laser de Íon",
+      "file": "sprites/vulnerability/e04_contato_do_laser_de_ion.png",
+      "size": [
+        48,
+        48
+      ],
+      "visible_xyxy": [
+        1,
+        1,
+        48,
+        48
+      ],
+      "anchor": [
+        24,
+        24
+      ],
+      "depth": "socket",
+      "atlas": "atlas/g9_energy.png",
+      "local_index": 4,
+      "rect": [
+        48,
+        48,
+        48,
+        48
+      ],
+      "alpha": "binary",
+      "mask_id": "E04"
+    },
+    "E05": {
+      "name": "Superaquecido",
+      "file": "sprites/vulnerability/e05_superaquecido.png",
+      "size": [
+        48,
+        48
+      ],
+      "visible_xyxy": [
+        1,
+        1,
+        48,
+        48
+      ],
+      "anchor": [
+        24,
+        24
+      ],
+      "depth": "socket",
+      "atlas": "atlas/g9_energy.png",
+      "local_index": 5,
+      "rect": [
+        96,
+        48,
+        48,
+        48
+      ],
+      "alpha": "binary",
+      "mask_id": "E05"
+    },
+    "E06": {
+      "name": "Danificado",
+      "file": "sprites/vulnerability/e06_danificado.png",
+      "size": [
+        48,
+        48
+      ],
+      "visible_xyxy": [
+        1,
+        1,
+        48,
+        48
+      ],
+      "anchor": [
+        24,
+        24
+      ],
+      "depth": "socket",
+      "atlas": "atlas/g9_energy.png",
+      "local_index": 6,
+      "rect": [
+        0,
+        96,
+        48,
+        48
+      ],
+      "alpha": "binary",
+      "mask_id": "E06"
+    },
+    "E07": {
+      "name": "Destruído",
+      "file": "sprites/vulnerability/e07_destruido.png",
+      "size": [
+        48,
+        48
+      ],
+      "visible_xyxy": [
+        1,
+        1,
+        48,
+        48
+      ],
+      "anchor": [
+        24,
+        24
+      ],
+      "depth": "socket",
+      "atlas": "atlas/g9_energy.png",
+      "local_index": 7,
+      "rect": [
+        48,
+        96,
+        48,
+        48
+      ],
+      "alpha": "binary",
+      "mask_id": "E07"
+    },
+    "E08": {
+      "name": "Protegido sem alimentação",
+      "file": "sprites/vulnerability/e08_protegido_sem_alimentacao.png",
+      "size": [
+        48,
+        48
+      ],
+      "visible_xyxy": [
+        1,
+        1,
+        48,
+        48
+      ],
+      "anchor": [
+        24,
+        24
+      ],
+      "depth": "socket",
+      "atlas": "atlas/g9_energy.png",
+      "local_index": 8,
+      "rect": [
+        96,
+        96,
+        48,
+        48
+      ],
+      "alpha": "binary",
+      "mask_id": "E08"
+    },
+    "A07": {
+      "name": "Núcleo protegido",
+      "file": "sprites/boss/a07_nucleo_protegido.png",
+      "size": [
+        64,
+        64
+      ],
+      "visible_xyxy": [
+        1,
+        1,
+        63,
+        63
+      ],
+      "anchor": [
+        32,
+        32
+      ],
+      "depth": "socket",
+      "recipe": [
+        "A03",
+        "E00"
+      ],
+      "atlas": "atlas/g9_body.png",
+      "local_index": 7,
+      "rect": [
+        256,
+        128,
+        64,
+        64
+      ],
+      "alpha": "binary",
+      "mask_id": "A07"
+    },
+    "A08": {
+      "name": "Núcleo exposto",
+      "file": "sprites/boss/a08_nucleo_exposto.png",
+      "size": [
+        64,
+        64
+      ],
+      "visible_xyxy": [
+        1,
+        1,
+        63,
+        63
+      ],
+      "anchor": [
+        32,
+        32
+      ],
+      "depth": "socket",
+      "recipe": [
+        "A03",
+        "E01"
+      ],
+      "atlas": "atlas/g9_body.png",
+      "local_index": 8,
+      "rect": [
+        384,
+        128,
+        64,
+        64
+      ],
+      "alpha": "binary",
+      "mask_id": "A08"
+    },
+    "A09": {
+      "name": "Chapas rompidas e cabos soltos",
+      "file": "sprites/boss/a09_chapas_rompidas_e_cabos_soltos.png",
+      "size": [
+        128,
+        128
+      ],
+      "visible_xyxy": [
+        1,
+        25,
+        128,
+        126
+      ],
+      "anchor": [
+        64,
+        112
+      ],
+      "depth": "joint",
+      "atlas": "atlas/g9_body.png",
+      "local_index": 9,
+      "rect": [
+        512,
+        128,
+        128,
+        128
+      ],
+      "alpha": "binary",
+      "mask_id": null
+    },
+    "B00": {
+      "name": "Articulação principal",
+      "file": "sprites/mechanical_parts/b00_articulacao_principal.png",
+      "size": [
+        48,
+        48
+      ],
+      "visible_xyxy": [
+        1,
+        1,
+        48,
+        48
+      ],
+      "anchor": [
+        24,
+        24
+      ],
+      "depth": "joint",
+      "atlas": "atlas/g9_arm.png",
+      "local_index": 0,
+      "rect": [
+        0,
+        0,
+        48,
+        48
+      ],
+      "alpha": "binary",
+      "mask_id": null
+    },
+    "B01": {
+      "name": "Lança principal",
+      "file": "sprites/mechanical_parts/b01_lanca_principal.png",
+      "size": [
+        96,
+        48
+      ],
+      "visible_xyxy": [
+        11,
+        10,
+        84,
+        39
+      ],
+      "anchor": [
+        14,
+        24
+      ],
+      "depth": "joint",
+      "outlet": [
+        80,
+        24
+      ],
+      "atlas": "atlas/g9_arm.png",
+      "local_index": 1,
+      "rect": [
+        96,
+        0,
+        96,
+        48
+      ],
+      "alpha": "binary",
+      "mask_id": null
+    },
+    "B02": {
+      "name": "Lança secundária",
+      "file": "sprites/mechanical_parts/b02_lanca_secundaria.png",
+      "size": [
+        96,
+        48
+      ],
+      "visible_xyxy": [
+        11,
+        10,
+        85,
+        39
+      ],
+      "anchor": [
+        14,
+        24
+      ],
+      "depth": "joint",
+      "outlet": [
+        72,
+        24
+      ],
+      "atlas": "atlas/g9_arm.png",
+      "local_index": 2,
+      "rect": [
+        192,
+        0,
+        96,
+        48
+      ],
+      "alpha": "binary",
+      "mask_id": null
+    },
+    "B03": {
+      "name": "Cilindro e êmbolo",
+      "file": "sprites/mechanical_parts/b03_cilindro_e_embolo.png",
+      "size": [
+        96,
+        48
+      ],
+      "visible_xyxy": [
+        10,
+        31,
+        83,
+        46
+      ],
+      "anchor": [
+        14,
+        24
+      ],
+      "depth": "joint",
+      "atlas": "atlas/g9_arm.png",
+      "local_index": 3,
+      "rect": [
+        288,
+        0,
+        96,
+        48
+      ],
+      "alpha": "binary",
+      "mask_id": null
+    },
+    "B04": {
+      "name": "Alimentação da lança",
+      "file": "sprites/mechanical_parts/b04_alimentacao_da_lanca.png",
+      "size": [
+        96,
+        48
+      ],
+      "visible_xyxy": [
+        7,
+        1,
+        85,
+        24
+      ],
+      "anchor": [
+        14,
+        24
+      ],
+      "depth": "joint",
+      "atlas": "atlas/g9_arm.png",
+      "local_index": 4,
+      "rect": [
+        384,
+        0,
+        96,
+        48
+      ],
+      "alpha": "binary",
+      "mask_id": null
+    },
+    "B05": {
+      "name": "Junta rotativa",
+      "file": "sprites/mechanical_parts/b05_junta_rotativa.png",
+      "size": [
+        40,
+        40
+      ],
+      "visible_xyxy": [
+        1,
+        1,
+        40,
+        40
+      ],
+      "anchor": [
+        20,
+        20
+      ],
+      "depth": "joint",
+      "atlas": "atlas/g9_arm.png",
+      "local_index": 5,
+      "rect": [
+        480,
+        0,
+        40,
+        40
+      ],
+      "alpha": "binary",
+      "mask_id": null
+    },
+    "B06": {
+      "name": "Garra aberta",
+      "file": "sprites/mechanical_parts/b06_garra_aberta.png",
+      "size": [
+        56,
+        56
+      ],
+      "visible_xyxy": [
+        2,
+        1,
+        56,
+        53
+      ],
+      "anchor": [
+        28,
+        2
+      ],
+      "depth": "suspended",
+      "tip": [
+        28,
+        52
+      ],
+      "atlas": "atlas/g9_arm.png",
+      "local_index": 6,
+      "rect": [
+        576,
+        0,
+        56,
+        56
+      ],
+      "alpha": "binary",
+      "mask_id": null
+    },
+    "B07": {
+      "name": "Garra fechada",
+      "file": "sprites/mechanical_parts/b07_garra_fechada.png",
+      "size": [
+        56,
+        56
+      ],
+      "visible_xyxy": [
+        7,
+        1,
+        51,
+        53
+      ],
+      "anchor": [
+        28,
+        2
+      ],
+      "depth": "suspended",
+      "tip": [
+        28,
+        52
+      ],
+      "atlas": "atlas/g9_arm.png",
+      "local_index": 7,
+      "rect": [
+        0,
+        56,
+        56,
+        56
+      ],
+      "alpha": "binary",
+      "mask_id": null
+    },
+    "B08": {
+      "name": "Sapatas de impacto",
+      "file": "sprites/mechanical_parts/b08_sapatas_de_impacto.png",
+      "size": [
+        56,
+        56
+      ],
+      "visible_xyxy": [
+        5,
+        1,
+        52,
+        54
+      ],
+      "anchor": [
+        28,
+        2
+      ],
+      "depth": "suspended",
+      "tip": [
+        28,
+        53
+      ],
+      "atlas": "atlas/g9_arm.png",
+      "local_index": 8,
+      "rect": [
+        96,
+        56,
+        56,
+        56
+      ],
+      "alpha": "binary",
+      "mask_id": null
+    },
+    "B09": {
+      "name": "Blindagem da lança",
+      "file": "sprites/mechanical_parts/b09_blindagem_da_lanca.png",
+      "size": [
+        96,
+        48
+      ],
+      "visible_xyxy": [
+        13,
+        9,
+        66,
+        30
+      ],
+      "anchor": [
+        14,
+        24
+      ],
+      "depth": "joint",
+      "atlas": "atlas/g9_arm.png",
+      "local_index": 9,
+      "rect": [
+        192,
+        56,
+        96,
+        48
+      ],
+      "alpha": "binary",
+      "mask_id": null
+    },
+    "B10": {
+      "name": "Conector exposto",
+      "file": "sprites/mechanical_parts/b10_conector_exposto.png",
+      "size": [
+        32,
+        32
+      ],
+      "visible_xyxy": [
+        2,
+        2,
+        31,
+        31
+      ],
+      "anchor": [
+        16,
+        16
+      ],
+      "depth": "joint",
+      "atlas": "atlas/g9_arm.png",
+      "local_index": 10,
+      "rect": [
+        288,
+        56,
+        32,
+        32
+      ],
+      "alpha": "binary",
+      "mask_id": "B10"
+    },
+    "B11": {
+      "name": "Chapa partida e chicote exposto",
+      "file": "sprites/mechanical_parts/b11_chapa_partida_e_chicote_exposto.png",
+      "size": [
+        96,
+        56
+      ],
+      "visible_xyxy": [
+        15,
+        9,
+        70,
+        55
+      ],
+      "anchor": [
+        14,
+        24
+      ],
+      "depth": "joint",
+      "atlas": "atlas/g9_arm.png",
+      "local_index": 11,
+      "rect": [
+        384,
+        56,
+        96,
+        56
+      ],
+      "alpha": "binary",
+      "mask_id": null
+    },
+    "X00": {
+      "name": "Partida",
+      "file": "sprites/boss/x00_partida.png",
+      "size": [
+        128,
+        128
+      ],
+      "visible_xyxy": [
+        11,
+        10,
+        112,
+        104
+      ],
+      "anchor": [
+        64,
+        112
+      ],
+      "depth": "joint",
+      "atlas": "atlas/g9_signals.png",
+      "local_index": 0,
+      "rect": [
+        0,
+        0,
+        128,
+        128
+      ],
+      "alpha": "binary",
+      "mask_id": "X00"
+    },
+    "X01": {
+      "name": "Operação",
+      "file": "sprites/boss/x01_operacao.png",
+      "size": [
+        128,
+        128
+      ],
+      "visible_xyxy": [
+        11,
+        10,
+        112,
+        104
+      ],
+      "anchor": [
+        64,
+        112
+      ],
+      "depth": "joint",
+      "atlas": "atlas/g9_signals.png",
+      "local_index": 1,
+      "rect": [
+        128,
+        0,
+        128,
+        128
+      ],
+      "alpha": "binary",
+      "mask_id": "X01"
+    },
+    "X02": {
+      "name": "Emergência",
+      "file": "sprites/boss/x02_emergencia.png",
+      "size": [
+        128,
+        128
+      ],
+      "visible_xyxy": [
+        11,
+        10,
+        112,
+        104
+      ],
+      "anchor": [
+        64,
+        112
+      ],
+      "depth": "joint",
+      "atlas": "atlas/g9_signals.png",
+      "local_index": 2,
+      "rect": [
+        256,
+        0,
+        128,
+        128
+      ],
+      "alpha": "binary",
+      "mask_id": "X02"
+    },
+    "X03": {
+      "name": "Pico térmico",
+      "file": "sprites/boss/x03_pico_termico.png",
+      "size": [
+        128,
+        128
+      ],
+      "visible_xyxy": [
+        11,
+        10,
+        112,
+        104
+      ],
+      "anchor": [
+        64,
+        112
+      ],
+      "depth": "joint",
+      "atlas": "atlas/g9_signals.png",
+      "local_index": 3,
+      "rect": [
+        384,
+        0,
+        128,
+        128
+      ],
+      "alpha": "binary",
+      "mask_id": "X03"
+    },
+    "B12": {
+      "name": "Cabo de içamento recortável",
+      "file": "sprites/mechanical_parts/b12_cabo_de_icamento_recortavel.png",
+      "size": [
+        24,
+        32
+      ],
+      "visible_xyxy": [
+        4,
+        0,
+        19,
+        32
+      ],
+      "anchor": [
+        12,
+        0
+      ],
+      "depth": "joint",
+      "outlet": [
+        12,
+        32
+      ],
+      "atlas": "atlas/g9_arm.png",
+      "local_index": 12,
+      "rect": [
+        480,
+        56,
+        24,
+        32
+      ],
+      "alpha": "binary",
+      "mask_id": null
+    },
+    "B13": {
+      "name": "Polia do moitão",
+      "file": "sprites/mechanical_parts/b13_polia_do_moitao.png",
+      "size": [
+        32,
+        32
+      ],
+      "visible_xyxy": [
+        2,
+        2,
+        31,
+        31
+      ],
+      "anchor": [
+        16,
+        16
+      ],
+      "depth": "joint",
+      "atlas": "atlas/g9_arm.png",
+      "local_index": 13,
+      "rect": [
+        576,
+        56,
+        32,
+        32
+      ],
+      "alpha": "binary",
+      "mask_id": null
+    },
+    "X04": {
+      "name": "Arco de ruptura",
+      "file": "sprites/boss/x04_arco_de_ruptura.png",
+      "size": [
+        48,
+        48
+      ],
+      "visible_xyxy": [
+        3,
+        6,
+        38,
+        38
+      ],
+      "anchor": [
+        24,
+        24
+      ],
+      "depth": "fx",
+      "atlas": "atlas/g9_signals.png",
+      "local_index": 4,
+      "rect": [
+        0,
+        128,
+        48,
+        48
+      ],
+      "alpha": "binary",
+      "mask_id": "X04"
+    },
+    "X05": {
+      "name": "Fagulhas de ruptura",
+      "file": "sprites/boss/x05_fagulhas_de_ruptura.png",
+      "size": [
+        48,
+        48
+      ],
+      "visible_xyxy": [
+        9,
+        3,
+        43,
+        37
+      ],
+      "anchor": [
+        24,
+        24
+      ],
+      "depth": "fx",
+      "atlas": "atlas/g9_signals.png",
+      "local_index": 5,
+      "rect": [
+        128,
+        128,
+        48,
+        48
+      ],
+      "alpha": "binary",
+      "mask_id": "X05"
+    },
+    "X06": {
+      "name": "Descarga de contato",
+      "file": "sprites/boss/x06_descarga_de_contato.png",
+      "size": [
+        48,
+        48
+      ],
+      "visible_xyxy": [
+        13,
+        10,
+        42,
+        40
+      ],
+      "anchor": [
+        24,
+        24
+      ],
+      "depth": "fx",
+      "atlas": "atlas/g9_signals.png",
+      "local_index": 6,
+      "rect": [
+        256,
+        128,
+        48,
+        48
+      ],
+      "alpha": "binary",
+      "mask_id": "X06"
+    },
+    "H00": {
+      "name": "Trilho duplo de translação",
+      "file": "sprites/arena/h00_trilho_duplo_de_translacao.png",
+      "size": [
+        32,
+        96
+      ],
+      "visible_xyxy": [
+        0,
+        3,
+        32,
+        89
+      ],
+      "anchor": [
+        16,
+        48
+      ],
+      "depth": "ground",
+      "atlas": "atlas/g9_arena.png",
+      "local_index": 0,
+      "rect": [
+        0,
+        0,
+        32,
+        96
+      ],
+      "alpha": "binary",
+      "mask_id": null
+    },
+    "H01": {
+      "name": "Mesa de translação do portal",
+      "file": "sprites/arena/h01_mesa_de_translacao_do_portal.png",
+      "size": [
+        160,
+        96
+      ],
+      "visible_xyxy": [
+        0,
+        1,
+        160,
+        95
+      ],
+      "anchor": [
+        80,
+        80
+      ],
+      "depth": "ground",
+      "atlas": "atlas/g9_arena.png",
+      "local_index": 1,
+      "rect": [
+        160,
+        0,
+        160,
+        96
+      ],
+      "alpha": "binary",
+      "mask_id": null
+    },
+    "H02": {
+      "name": "Feixe de alta tensão",
+      "file": "sprites/arena/h02_feixe_de_alta_tensao.png",
+      "size": [
+        96,
+        32
+      ],
+      "visible_xyxy": [
+        0,
+        1,
+        96,
+        31
+      ],
+      "anchor": [
+        48,
+        16
+      ],
+      "depth": "ground",
+      "atlas": "atlas/g9_arena.png",
+      "local_index": 2,
+      "rect": [
+        320,
+        0,
+        96,
+        32
+      ],
+      "alpha": "binary",
+      "mask_id": null
+    },
+    "H03": {
+      "name": "Contêiner perfurado por impacto",
+      "file": "sprites/arena/h03_conteiner_perfurado_por_impacto.png",
+      "size": [
+        96,
+        64
+      ],
+      "visible_xyxy": [
+        1,
+        2,
+        95,
+        61
+      ],
+      "anchor": [
+        48,
+        63
+      ],
+      "depth": "prop_y",
+      "ref": "DOC-T01-C-COMP-01-0",
+      "atlas": "atlas/g9_arena.png",
+      "local_index": 3,
+      "rect": [
+        480,
+        0,
+        96,
+        64
+      ],
+      "alpha": "binary",
+      "mask_id": null
+    },
+    "H04": {
+      "name": "Contêiner com flanco amassado",
+      "file": "sprites/arena/h04_conteiner_com_flanco_amassado.png",
+      "size": [
+        96,
+        64
+      ],
+      "visible_xyxy": [
+        1,
+        2,
+        95,
+        61
+      ],
+      "anchor": [
+        48,
+        63
+      ],
+      "depth": "prop_y",
+      "ref": "DOC-T01-C-COMP-00-0",
+      "atlas": "atlas/g9_arena.png",
+      "local_index": 4,
+      "rect": [
+        0,
+        96,
+        96,
+        64
+      ],
+      "alpha": "binary",
+      "mask_id": null
+    },
+    "H05": {
+      "name": "Fratura radial no concreto",
+      "file": "sprites/arena/h05_fratura_radial_no_concreto.png",
+      "size": [
+        96,
+        64
+      ],
+      "visible_xyxy": [
+        17,
+        7,
+        84,
+        58
+      ],
+      "anchor": [
+        48,
+        32
+      ],
+      "depth": "ground",
+      "atlas": "atlas/g9_arena.png",
+      "local_index": 5,
+      "rect": [
+        160,
+        96,
+        96,
+        64
+      ],
+      "alpha": "binary",
+      "mask_id": null
+    },
+    "H06": {
+      "name": "Barreira cisalhada",
+      "file": "sprites/arena/h06_barreira_cisalhada.png",
+      "size": [
+        96,
+        32
+      ],
+      "visible_xyxy": [
+        3,
+        1,
+        92,
+        31
+      ],
+      "anchor": [
+        48,
+        30
+      ],
+      "depth": "prop_y",
+      "atlas": "atlas/g9_arena.png",
+      "local_index": 6,
+      "rect": [
+        320,
+        96,
+        96,
+        32
+      ],
+      "alpha": "binary",
+      "mask_id": null
+    },
+    "H07": {
+      "name": "Dentes e chapas desprendidos",
+      "file": "sprites/arena/h07_dentes_e_chapas_desprendidos.png",
+      "size": [
+        96,
+        32
+      ],
+      "visible_xyxy": [
+        1,
+        2,
+        93,
+        30
+      ],
+      "anchor": [
+        48,
+        29
+      ],
+      "depth": "ground",
+      "atlas": "atlas/g9_arena.png",
+      "local_index": 7,
+      "rect": [
+        480,
+        96,
+        96,
+        32
+      ],
+      "alpha": "binary",
+      "mask_id": null
+    },
+    "H08": {
+      "name": "Baliza de parada de emergência",
+      "file": "sprites/arena/h08_baliza_de_parada_de_emergencia.png",
+      "size": [
+        32,
+        64
+      ],
+      "visible_xyxy": [
+        4,
+        4,
+        28,
+        63
+      ],
+      "anchor": [
+        16,
+        62
+      ],
+      "depth": "prop_y",
+      "atlas": "atlas/g9_arena.png",
+      "local_index": 8,
+      "rect": [
+        0,
+        192,
+        32,
+        64
+      ],
+      "alpha": "binary",
+      "mask_id": "H08"
+    },
+    "H09": {
+      "name": "Console de freio avariado",
+      "file": "sprites/arena/h09_console_de_freio_avariado.png",
+      "size": [
+        64,
+        64
+      ],
+      "visible_xyxy": [
+        4,
+        7,
+        63,
+        61
+      ],
+      "anchor": [
+        31,
+        60
+      ],
+      "depth": "prop_y",
+      "atlas": "atlas/g9_arena.png",
+      "local_index": 9,
+      "rect": [
+        160,
+        192,
+        64,
+        64
+      ],
+      "alpha": "binary",
+      "mask_id": "H09"
+    },
+    "H10": {
+      "name": "Pórtico de manutenção do braço",
+      "file": "sprites/arena/h10_portico_de_manutencao_do_braco.png",
+      "size": [
+        96,
+        96
+      ],
+      "visible_xyxy": [
+        1,
+        5,
+        95,
+        94
+      ],
+      "anchor": [
+        48,
+        93
+      ],
+      "depth": "overhead",
+      "atlas": "atlas/g9_arena.png",
+      "local_index": 10,
+      "rect": [
+        320,
+        192,
+        96,
+        96
+      ],
+      "alpha": "binary",
+      "mask_id": null
+    },
+    "H11": {
+      "name": "Berço de polias sobressalentes",
+      "file": "sprites/arena/h11_berco_de_polias_sobressalentes.png",
+      "size": [
+        96,
+        64
+      ],
+      "visible_xyxy": [
+        1,
+        4,
+        95,
+        62
+      ],
+      "anchor": [
+        48,
+        61
+      ],
+      "depth": "prop_y",
+      "atlas": "atlas/g9_arena.png",
+      "local_index": 11,
+      "rect": [
+        480,
+        192,
+        96,
+        64
+      ],
+      "alpha": "binary",
+      "mask_id": null
+    },
+    "U00": {
+      "name": "Moldura industrial",
+      "file": "ui/u00_moldura_industrial.png",
+      "size": [
+        320,
+        40
+      ],
+      "visible_xyxy": [
+        1,
+        1,
+        319,
+        39
+      ],
+      "anchor": [
+        0,
+        0
+      ],
+      "depth": "hud",
+      "alpha": "binary",
+      "mask_id": null,
+      "atlas": null,
+      "local_index": null,
+      "rect": [
+        0,
+        0,
+        320,
+        40
+      ]
+    },
+    "U01": {
+      "name": "Fundo",
+      "file": "ui/u01_fundo.png",
+      "size": [
+        256,
+        24
+      ],
+      "visible_xyxy": [
+        0,
+        0,
+        256,
+        24
+      ],
+      "anchor": [
+        0,
+        0
+      ],
+      "depth": "hud",
+      "alpha": "binary",
+      "mask_id": null,
+      "atlas": null,
+      "local_index": null,
+      "rect": [
+        0,
+        0,
+        256,
+        24
+      ]
+    },
+    "U02": {
+      "name": "Preenchimento recortável",
+      "file": "ui/u02_preenchimento_recortavel.png",
+      "size": [
+        248,
+        14
+      ],
+      "visible_xyxy": [
+        0,
+        0,
+        248,
+        14
+      ],
+      "anchor": [
+        0,
+        0
+      ],
+      "depth": "hud",
+      "alpha": "binary",
+      "mask_id": null,
+      "atlas": null,
+      "local_index": null,
+      "rect": [
+        0,
+        0,
+        248,
+        14
+      ]
+    },
+    "U03": {
+      "name": "Mudança de fase",
+      "file": "ui/u03_mudanca_de_fase.png",
+      "size": [
+        16,
+        24
+      ],
+      "visible_xyxy": [
+        1,
+        2,
+        15,
+        23
+      ],
+      "anchor": [
+        0,
+        0
+      ],
+      "depth": "hud",
+      "alpha": "binary",
+      "mask_id": null,
+      "atlas": null,
+      "local_index": null,
+      "rect": [
+        0,
+        0,
+        16,
+        24
+      ]
+    },
+    "U04": {
+      "name": "Ícone de guindaste",
+      "file": "ui/u04_icone_de_guindaste.png",
+      "size": [
+        32,
+        32
+      ],
+      "visible_xyxy": [
+        2,
+        2,
+        32,
+        30
+      ],
+      "anchor": [
+        0,
+        0
+      ],
+      "depth": "hud",
+      "alpha": "binary",
+      "mask_id": null,
+      "atlas": null,
+      "local_index": null,
+      "rect": [
+        0,
+        0,
+        32,
+        32
+      ]
+    },
+    "C00_00": {
+      "name": "Inativo",
+      "file": "animations/c00_inativo/c00_00_inativo.png",
+      "size": [
+        256,
+        256
+      ],
+      "visible_xyxy": [
+        19,
+        29,
+        226,
+        221
+      ],
+      "anchor": [
+        82,
+        220
+      ],
+      "depth": "boss_y",
+      "state": "E08",
+      "atlas": "atlas/g9_c00_inativo.png",
+      "local_index": 0,
+      "rect": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "alpha": "binary",
+      "mask_id": "C00_00"
+    },
+    "C00_01": {
+      "name": "Inativo",
+      "file": "animations/c00_inativo/c00_01_inativo.png",
+      "size": [
+        256,
+        256
+      ],
+      "visible_xyxy": [
+        19,
+        29,
+        226,
+        221
+      ],
+      "anchor": [
+        82,
+        220
+      ],
+      "depth": "boss_y",
+      "state": "E08",
+      "atlas": "atlas/g9_c00_inativo.png",
+      "local_index": 1,
+      "rect": [
+        256,
+        0,
+        256,
+        256
+      ],
+      "alpha": "binary",
+      "mask_id": "C00_01"
+    },
+    "C00_02": {
+      "name": "Inativo",
+      "file": "animations/c00_inativo/c00_02_inativo.png",
+      "size": [
+        256,
+        256
+      ],
+      "visible_xyxy": [
+        19,
+        29,
+        226,
+        221
+      ],
+      "anchor": [
+        82,
+        220
+      ],
+      "depth": "boss_y",
+      "state": "E08",
+      "atlas": "atlas/g9_c00_inativo.png",
+      "local_index": 2,
+      "rect": [
+        512,
+        0,
+        256,
+        256
+      ],
+      "alpha": "binary",
+      "mask_id": "C00_02"
+    },
+    "C00_03": {
+      "name": "Inativo",
+      "file": "animations/c00_inativo/c00_03_inativo.png",
+      "size": [
+        256,
+        256
+      ],
+      "visible_xyxy": [
+        19,
+        29,
+        226,
+        221
+      ],
+      "anchor": [
+        82,
+        220
+      ],
+      "depth": "boss_y",
+      "state": "E08",
+      "atlas": "atlas/g9_c00_inativo.png",
+      "local_index": 3,
+      "rect": [
+        768,
+        0,
+        256,
+        256
+      ],
+      "alpha": "binary",
+      "mask_id": "C00_03"
+    },
+    "C01_00": {
+      "name": "Inicialização",
+      "file": "animations/c01_inicializacao/c01_00_inicializacao.png",
+      "size": [
+        256,
+        256
+      ],
+      "visible_xyxy": [
+        19,
+        29,
+        226,
+        221
+      ],
+      "anchor": [
+        82,
+        220
+      ],
+      "depth": "boss_y",
+      "state": "E08",
+      "atlas": "atlas/g9_c01_inicializacao.png",
+      "local_index": 0,
+      "rect": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "alpha": "binary",
+      "mask_id": "C01_00"
+    },
+    "C01_01": {
+      "name": "Inicialização",
+      "file": "animations/c01_inicializacao/c01_01_inicializacao.png",
+      "size": [
+        256,
+        256
+      ],
+      "visible_xyxy": [
+        19,
+        29,
+        226,
+        221
+      ],
+      "anchor": [
+        82,
+        220
+      ],
+      "depth": "boss_y",
+      "state": "E00",
+      "atlas": "atlas/g9_c01_inicializacao.png",
+      "local_index": 1,
+      "rect": [
+        256,
+        0,
+        256,
+        256
+      ],
+      "alpha": "binary",
+      "mask_id": "C01_01"
+    },
+    "C01_02": {
+      "name": "Inicialização",
+      "file": "animations/c01_inicializacao/c01_02_inicializacao.png",
+      "size": [
+        256,
+        256
+      ],
+      "visible_xyxy": [
+        19,
+        28,
+        225,
+        221
+      ],
+      "anchor": [
+        82,
+        220
+      ],
+      "depth": "boss_y",
+      "state": "E00",
+      "atlas": "atlas/g9_c01_inicializacao.png",
+      "local_index": 2,
+      "rect": [
+        512,
+        0,
+        256,
+        256
+      ],
+      "alpha": "binary",
+      "mask_id": "C01_02"
+    },
+    "C01_03": {
+      "name": "Inicialização",
+      "file": "animations/c01_inicializacao/c01_03_inicializacao.png",
+      "size": [
+        256,
+        256
+      ],
+      "visible_xyxy": [
+        19,
+        26,
+        224,
+        221
+      ],
+      "anchor": [
+        82,
+        220
+      ],
+      "depth": "boss_y",
+      "state": "E00",
+      "atlas": "atlas/g9_c01_inicializacao.png",
+      "local_index": 3,
+      "rect": [
+        768,
+        0,
+        256,
+        256
+      ],
+      "alpha": "binary",
+      "mask_id": "C01_03"
+    },
+    "C01_04": {
+      "name": "Inicialização",
+      "file": "animations/c01_inicializacao/c01_04_inicializacao.png",
+      "size": [
+        256,
+        256
+      ],
+      "visible_xyxy": [
+        19,
+        24,
+        224,
+        221
+      ],
+      "anchor": [
+        82,
+        220
+      ],
+      "depth": "boss_y",
+      "state": "E00",
+      "atlas": "atlas/g9_c01_inicializacao.png",
+      "local_index": 4,
+      "rect": [
+        0,
+        256,
+        256,
+        256
+      ],
+      "alpha": "binary",
+      "mask_id": "C01_04"
+    },
+    "C01_05": {
+      "name": "Inicialização",
+      "file": "animations/c01_inicializacao/c01_05_inicializacao.png",
+      "size": [
+        256,
+        256
+      ],
+      "visible_xyxy": [
+        19,
+        23,
+        228,
+        221
+      ],
+      "anchor": [
+        82,
+        220
+      ],
+      "depth": "boss_y",
+      "state": "E00",
+      "atlas": "atlas/g9_c01_inicializacao.png",
+      "local_index": 5,
+      "rect": [
+        256,
+        256,
+        256,
+        256
+      ],
+      "alpha": "binary",
+      "mask_id": "C01_05"
+    },
+    "C01_06": {
+      "name": "Inicialização",
+      "file": "animations/c01_inicializacao/c01_06_inicializacao.png",
+      "size": [
+        256,
+        256
+      ],
+      "visible_xyxy": [
+        19,
+        24,
+        229,
+        221
+      ],
+      "anchor": [
+        82,
+        220
+      ],
+      "depth": "boss_y",
+      "state": "E00",
+      "atlas": "atlas/g9_c01_inicializacao.png",
+      "local_index": 6,
+      "rect": [
+        512,
+        256,
+        256,
+        256
+      ],
+      "alpha": "binary",
+      "mask_id": "C01_06"
+    },
+    "C01_07": {
+      "name": "Inicialização",
+      "file": "animations/c01_inicializacao/c01_07_inicializacao.png",
+      "size": [
+        256,
+        256
+      ],
+      "visible_xyxy": [
+        19,
+        25,
+        231,
+        221
+      ],
+      "anchor": [
+        82,
+        220
+      ],
+      "depth": "boss_y",
+      "state": "E00",
+      "atlas": "atlas/g9_c01_inicializacao.png",
+      "local_index": 7,
+      "rect": [
+        768,
+        256,
+        256,
+        256
+      ],
+      "alpha": "binary",
+      "mask_id": "C01_07"
+    },
+    "C02_00": {
+      "name": "Vigilância",
+      "file": "animations/c02_vigilancia/c02_00_vigilancia.png",
+      "size": [
+        256,
+        256
+      ],
+      "visible_xyxy": [
+        19,
+        25,
+        231,
+        221
+      ],
+      "anchor": [
+        82,
+        220
+      ],
+      "depth": "boss_y",
+      "state": "E00",
+      "atlas": "atlas/g9_c02_vigilancia.png",
+      "local_index": 0,
+      "rect": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "alpha": "binary",
+      "mask_id": "C02_00"
+    },
+    "C02_01": {
+      "name": "Vigilância",
+      "file": "animations/c02_vigilancia/c02_01_vigilancia.png",
+      "size": [
+        256,
+        256
+      ],
+      "visible_xyxy": [
+        19,
+        24,
+        231,
+        221
+      ],
+      "anchor": [
+        82,
+        220
+      ],
+      "depth": "boss_y",
+      "state": "E00",
+      "atlas": "atlas/g9_c02_vigilancia.png",
+      "local_index": 1,
+      "rect": [
+        256,
+        0,
+        256,
+        256
+      ],
+      "alpha": "binary",
+      "mask_id": "C02_01"
+    },
+    "C02_02": {
+      "name": "Vigilância",
+      "file": "animations/c02_vigilancia/c02_02_vigilancia.png",
+      "size": [
+        256,
+        256
+      ],
+      "visible_xyxy": [
+        19,
+        24,
+        231,
+        221
+      ],
+      "anchor": [
+        82,
+        220
+      ],
+      "depth": "boss_y",
+      "state": "E00",
+      "atlas": "atlas/g9_c02_vigilancia.png",
+      "local_index": 2,
+      "rect": [
+        512,
+        0,
+        256,
+        256
+      ],
+      "alpha": "binary",
+      "mask_id": "C02_02"
+    },
+    "C02_03": {
+      "name": "Vigilância",
+      "file": "animations/c02_vigilancia/c02_03_vigilancia.png",
+      "size": [
+        256,
+        256
+      ],
+      "visible_xyxy": [
+        19,
+        24,
+        231,
+        221
+      ],
+      "anchor": [
+        82,
+        220
+      ],
+      "depth": "boss_y",
+      "state": "E00",
+      "atlas": "atlas/g9_c02_vigilancia.png",
+      "local_index": 3,
+      "rect": [
+        768,
+        0,
+        256,
+        256
+      ],
+      "alpha": "binary",
+      "mask_id": "C02_03"
+    },
+    "C03_00": {
+      "name": "Preparação de ataque",
+      "file": "animations/c03_preparacao_de_ataque/c03_00_preparacao_de_ataque.png",
+      "size": [
+        256,
+        256
+      ],
+      "visible_xyxy": [
+        19,
+        25,
+        231,
+        221
+      ],
+      "anchor": [
+        82,
+        220
+      ],
+      "depth": "boss_y",
+      "state": "E00",
+      "atlas": "atlas/g9_c03_preparacao_de_ataque.png",
+      "local_index": 0,
+      "rect": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "alpha": "binary",
+      "mask_id": "C03_00"
+    },
+    "C03_01": {
+      "name": "Preparação de ataque",
+      "file": "animations/c03_preparacao_de_ataque/c03_01_preparacao_de_ataque.png",
+      "size": [
+        256,
+        256
+      ],
+      "visible_xyxy": [
+        19,
+        24,
+        231,
+        221
+      ],
+      "anchor": [
+        82,
+        220
+      ],
+      "depth": "boss_y",
+      "state": "E00",
+      "atlas": "atlas/g9_c03_preparacao_de_ataque.png",
+      "local_index": 1,
+      "rect": [
+        256,
+        0,
+        256,
+        256
+      ],
+      "alpha": "binary",
+      "mask_id": "C03_01"
+    },
+    "C03_02": {
+      "name": "Preparação de ataque",
+      "file": "animations/c03_preparacao_de_ataque/c03_02_preparacao_de_ataque.png",
+      "size": [
+        256,
+        256
+      ],
+      "visible_xyxy": [
+        19,
+        21,
+        229,
+        221
+      ],
+      "anchor": [
+        82,
+        220
+      ],
+      "depth": "boss_y",
+      "state": "E00",
+      "atlas": "atlas/g9_c03_preparacao_de_ataque.png",
+      "local_index": 2,
+      "rect": [
+        512,
+        0,
+        256,
+        256
+      ],
+      "alpha": "binary",
+      "mask_id": "C03_02"
+    },
+    "C03_03": {
+      "name": "Preparação de ataque",
+      "file": "animations/c03_preparacao_de_ataque/c03_03_preparacao_de_ataque.png",
+      "size": [
+        256,
+        256
+      ],
+      "visible_xyxy": [
+        19,
+        18,
+        220,
+        221
+      ],
+      "anchor": [
+        82,
+        220
+      ],
+      "depth": "boss_y",
+      "state": "E00",
+      "atlas": "atlas/g9_c03_preparacao_de_ataque.png",
+      "local_index": 3,
+      "rect": [
+        768,
+        0,
+        256,
+        256
+      ],
+      "alpha": "binary",
+      "mask_id": "C03_03"
+    },
+    "C03_04": {
+      "name": "Preparação de ataque",
+      "file": "animations/c03_preparacao_de_ataque/c03_04_preparacao_de_ataque.png",
+      "size": [
+        256,
+        256
+      ],
+      "visible_xyxy": [
+        19,
+        17,
+        218,
+        221
+      ],
+      "anchor": [
+        82,
+        220
+      ],
+      "depth": "boss_y",
+      "state": "E00",
+      "atlas": "atlas/g9_c03_preparacao_de_ataque.png",
+      "local_index": 4,
+      "rect": [
+        0,
+        256,
+        256,
+        256
+      ],
+      "alpha": "binary",
+      "mask_id": "C03_04"
+    },
+    "C03_05": {
+      "name": "Preparação de ataque",
+      "file": "animations/c03_preparacao_de_ataque/c03_05_preparacao_de_ataque.png",
+      "size": [
+        256,
+        256
+      ],
+      "visible_xyxy": [
+        19,
+        16,
+        217,
+        221
+      ],
+      "anchor": [
+        82,
+        220
+      ],
+      "depth": "boss_y",
+      "state": "E00",
+      "atlas": "atlas/g9_c03_preparacao_de_ataque.png",
+      "local_index": 5,
+      "rect": [
+        256,
+        256,
+        256,
+        256
+      ],
+      "alpha": "binary",
+      "mask_id": "C03_05"
+    },
+    "C04_00": {
+      "name": "Ataque horizontal",
+      "file": "animations/c04_ataque_horizontal/c04_00_ataque_horizontal.png",
+      "size": [
+        256,
+        256
+      ],
+      "visible_xyxy": [
+        19,
+        23,
+        197,
+        221
+      ],
+      "anchor": [
+        82,
+        220
+      ],
+      "depth": "boss_y",
+      "state": "E00",
+      "atlas": "atlas/g9_c04_ataque_horizontal.png",
+      "local_index": 0,
+      "rect": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "alpha": "binary",
+      "mask_id": "C04_00"
+    },
+    "C04_01": {
+      "name": "Ataque horizontal",
+      "file": "animations/c04_ataque_horizontal/c04_01_ataque_horizontal.png",
+      "size": [
+        256,
+        256
+      ],
+      "visible_xyxy": [
+        19,
+        26,
+        206,
+        221
+      ],
+      "anchor": [
+        82,
+        220
+      ],
+      "depth": "boss_y",
+      "state": "E00",
+      "atlas": "atlas/g9_c04_ataque_horizontal.png",
+      "local_index": 1,
+      "rect": [
+        256,
+        0,
+        256,
+        256
+      ],
+      "alpha": "binary",
+      "mask_id": "C04_01"
+    },
+    "C04_02": {
+      "name": "Ataque horizontal",
+      "file": "animations/c04_ataque_horizontal/c04_02_ataque_horizontal.png",
+      "size": [
+        256,
+        256
+      ],
+      "visible_xyxy": [
+        19,
+        32,
+        220,
+        221
+      ],
+      "anchor": [
+        82,
+        220
+      ],
+      "depth": "boss_y",
+      "state": "E00",
+      "atlas": "atlas/g9_c04_ataque_horizontal.png",
+      "local_index": 2,
+      "rect": [
+        512,
+        0,
+        256,
+        256
+      ],
+      "alpha": "binary",
+      "mask_id": "C04_02"
+    },
+    "C04_03": {
+      "name": "Ataque horizontal",
+      "file": "animations/c04_ataque_horizontal/c04_03_ataque_horizontal.png",
+      "size": [
+        256,
+        256
+      ],
+      "visible_xyxy": [
+        19,
+        41,
+        235,
+        221
+      ],
+      "anchor": [
+        82,
+        220
+      ],
+      "depth": "boss_y",
+      "state": "E00",
+      "atlas": "atlas/g9_c04_ataque_horizontal.png",
+      "local_index": 3,
+      "rect": [
+        768,
+        0,
+        256,
+        256
+      ],
+      "alpha": "binary",
+      "mask_id": "C04_03"
+    },
+    "C04_04": {
+      "name": "Ataque horizontal",
+      "file": "animations/c04_ataque_horizontal/c04_04_ataque_horizontal.png",
+      "size": [
+        256,
+        256
+      ],
+      "visible_xyxy": [
+        19,
+        50,
+        246,
+        221
+      ],
+      "anchor": [
+        82,
+        220
+      ],
+      "depth": "boss_y",
+      "state": "E00",
+      "atlas": "atlas/g9_c04_ataque_horizontal.png",
+      "local_index": 4,
+      "rect": [
+        0,
+        256,
+        256,
+        256
+      ],
+      "alpha": "binary",
+      "mask_id": "C04_04"
+    },
+    "C04_05": {
+      "name": "Ataque horizontal",
+      "file": "animations/c04_ataque_horizontal/c04_05_ataque_horizontal.png",
+      "size": [
+        256,
+        256
+      ],
+      "visible_xyxy": [
+        19,
+        58,
+        252,
+        221
+      ],
+      "anchor": [
+        82,
+        220
+      ],
+      "depth": "boss_y",
+      "state": "E00",
+      "atlas": "atlas/g9_c04_ataque_horizontal.png",
+      "local_index": 5,
+      "rect": [
+        256,
+        256,
+        256,
+        256
+      ],
+      "alpha": "binary",
+      "mask_id": "C04_05"
+    },
+    "C04_06": {
+      "name": "Ataque horizontal",
+      "file": "animations/c04_ataque_horizontal/c04_06_ataque_horizontal.png",
+      "size": [
+        256,
+        256
+      ],
+      "visible_xyxy": [
+        19,
+        53,
+        249,
+        221
+      ],
+      "anchor": [
+        82,
+        220
+      ],
+      "depth": "boss_y",
+      "state": "E00",
+      "atlas": "atlas/g9_c04_ataque_horizontal.png",
+      "local_index": 6,
+      "rect": [
+        512,
+        256,
+        256,
+        256
+      ],
+      "alpha": "binary",
+      "mask_id": "C04_06"
+    },
+    "C04_07": {
+      "name": "Ataque horizontal",
+      "file": "animations/c04_ataque_horizontal/c04_07_ataque_horizontal.png",
+      "size": [
+        256,
+        256
+      ],
+      "visible_xyxy": [
+        19,
+        45,
+        241,
+        221
+      ],
+      "anchor": [
+        82,
+        220
+      ],
+      "depth": "boss_y",
+      "state": "E00",
+      "atlas": "atlas/g9_c04_ataque_horizontal.png",
+      "local_index": 7,
+      "rect": [
+        768,
+        256,
+        256,
+        256
+      ],
+      "alpha": "binary",
+      "mask_id": "C04_07"
+    },
+    "C05_00": {
+      "name": "Impacto do braço",
+      "file": "animations/c05_impacto_do_braco/c05_00_impacto_do_braco.png",
+      "size": [
+        256,
+        256
+      ],
+      "visible_xyxy": [
+        19,
+        16,
+        217,
+        221
+      ],
+      "anchor": [
+        82,
+        220
+      ],
+      "depth": "boss_y",
+      "state": "E00",
+      "atlas": "atlas/g9_c05_impacto_do_braco.png",
+      "local_index": 0,
+      "rect": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "alpha": "binary",
+      "mask_id": "C05_00"
+    },
+    "C05_01": {
+      "name": "Impacto do braço",
+      "file": "animations/c05_impacto_do_braco/c05_01_impacto_do_braco.png",
+      "size": [
+        256,
+        256
+      ],
+      "visible_xyxy": [
+        19,
+        18,
+        221,
+        221
+      ],
+      "anchor": [
+        82,
+        220
+      ],
+      "depth": "boss_y",
+      "state": "E00",
+      "atlas": "atlas/g9_c05_impacto_do_braco.png",
+      "local_index": 1,
+      "rect": [
+        256,
+        0,
+        256,
+        256
+      ],
+      "alpha": "binary",
+      "mask_id": "C05_01"
+    },
+    "C05_02": {
+      "name": "Impacto do braço",
+      "file": "animations/c05_impacto_do_braco/c05_02_impacto_do_braco.png",
+      "size": [
+        256,
+        256
+      ],
+      "visible_xyxy": [
+        19,
+        27,
+        230,
+        221
+      ],
+      "anchor": [
+        82,
+        220
+      ],
+      "depth": "boss_y",
+      "state": "E00",
+      "atlas": "atlas/g9_c05_impacto_do_braco.png",
+      "local_index": 2,
+      "rect": [
+        512,
+        0,
+        256,
+        256
+      ],
+      "alpha": "binary",
+      "mask_id": "C05_02"
+    },
+    "C05_03": {
+      "name": "Impacto do braço",
+      "file": "animations/c05_impacto_do_braco/c05_03_impacto_do_braco.png",
+      "size": [
+        256,
+        256
+      ],
+      "visible_xyxy": [
+        19,
+        45,
+        239,
+        221
+      ],
+      "anchor": [
+        82,
+        220
+      ],
+      "depth": "boss_y",
+      "state": "E00",
+      "atlas": "atlas/g9_c05_impacto_do_braco.png",
+      "local_index": 3,
+      "rect": [
+        768,
+        0,
+        256,
+        256
+      ],
+      "alpha": "binary",
+      "mask_id": "C05_03"
+    },
+    "C05_04": {
+      "name": "Impacto do braço",
+      "file": "animations/c05_impacto_do_braco/c05_04_impacto_do_braco.png",
+      "size": [
+        256,
+        256
+      ],
+      "visible_xyxy": [
+        19,
+        61,
+        239,
+        221
+      ],
+      "anchor": [
+        82,
+        220
+      ],
+      "depth": "boss_y",
+      "state": "E00",
+      "atlas": "atlas/g9_c05_impacto_do_braco.png",
+      "local_index": 4,
+      "rect": [
+        0,
+        256,
+        256,
+        256
+      ],
+      "alpha": "binary",
+      "mask_id": "C05_04"
+    },
+    "C05_05": {
+      "name": "Impacto do braço",
+      "file": "animations/c05_impacto_do_braco/c05_05_impacto_do_braco.png",
+      "size": [
+        256,
+        256
+      ],
+      "visible_xyxy": [
+        19,
+        64,
+        234,
+        233
+      ],
+      "anchor": [
+        82,
+        220
+      ],
+      "depth": "boss_y",
+      "state": "E00",
+      "atlas": "atlas/g9_c05_impacto_do_braco.png",
+      "local_index": 5,
+      "rect": [
+        256,
+        256,
+        256,
+        256
+      ],
+      "alpha": "binary",
+      "mask_id": "C05_05"
+    },
+    "C05_06": {
+      "name": "Impacto do braço",
+      "file": "animations/c05_impacto_do_braco/c05_06_impacto_do_braco.png",
+      "size": [
+        256,
+        256
+      ],
+      "visible_xyxy": [
+        19,
+        62,
+        237,
+        226
+      ],
+      "anchor": [
+        82,
+        220
+      ],
+      "depth": "boss_y",
+      "state": "E00",
+      "atlas": "atlas/g9_c05_impacto_do_braco.png",
+      "local_index": 6,
+      "rect": [
+        512,
+        256,
+        256,
+        256
+      ],
+      "alpha": "binary",
+      "mask_id": "C05_06"
+    },
+    "C05_07": {
+      "name": "Impacto do braço",
+      "file": "animations/c05_impacto_do_braco/c05_07_impacto_do_braco.png",
+      "size": [
+        256,
+        256
+      ],
+      "visible_xyxy": [
+        19,
+        63,
+        235,
+        232
+      ],
+      "anchor": [
+        82,
+        220
+      ],
+      "depth": "boss_y",
+      "state": "E00",
+      "atlas": "atlas/g9_c05_impacto_do_braco.png",
+      "local_index": 7,
+      "rect": [
+        768,
+        256,
+        256,
+        256
+      ],
+      "alpha": "binary",
+      "mask_id": "C05_07"
+    },
+    "C06_00": {
+      "name": "Retração do braço",
+      "file": "animations/c06_retracao_do_braco/c06_00_retracao_do_braco.png",
+      "size": [
+        256,
+        256
+      ],
+      "visible_xyxy": [
+        19,
+        63,
+        235,
+        232
+      ],
+      "anchor": [
+        82,
+        220
+      ],
+      "depth": "boss_y",
+      "state": "E00",
+      "atlas": "atlas/g9_c06_retracao_do_braco.png",
+      "local_index": 0,
+      "rect": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "alpha": "binary",
+      "mask_id": "C06_00"
+    },
+    "C06_01": {
+      "name": "Retração do braço",
+      "file": "animations/c06_retracao_do_braco/c06_01_retracao_do_braco.png",
+      "size": [
+        256,
+        256
+      ],
+      "visible_xyxy": [
+        19,
+        61,
+        236,
+        221
+      ],
+      "anchor": [
+        82,
+        220
+      ],
+      "depth": "boss_y",
+      "state": "E00",
+      "atlas": "atlas/g9_c06_retracao_do_braco.png",
+      "local_index": 1,
+      "rect": [
+        256,
+        0,
+        256,
+        256
+      ],
+      "alpha": "binary",
+      "mask_id": "C06_01"
+    },
+    "C06_02": {
+      "name": "Retração do braço",
+      "file": "animations/c06_retracao_do_braco/c06_02_retracao_do_braco.png",
+      "size": [
+        256,
+        256
+      ],
+      "visible_xyxy": [
+        19,
+        61,
+        237,
+        221
+      ],
+      "anchor": [
+        82,
+        220
+      ],
+      "depth": "boss_y",
+      "state": "E00",
+      "atlas": "atlas/g9_c06_retracao_do_braco.png",
+      "local_index": 2,
+      "rect": [
+        512,
+        0,
+        256,
+        256
+      ],
+      "alpha": "binary",
+      "mask_id": "C06_02"
+    },
+    "C06_03": {
+      "name": "Retração do braço",
+      "file": "animations/c06_retracao_do_braco/c06_03_retracao_do_braco.png",
+      "size": [
+        256,
+        256
+      ],
+      "visible_xyxy": [
+        19,
+        40,
+        234,
+        221
+      ],
+      "anchor": [
+        82,
+        220
+      ],
+      "depth": "boss_y",
+      "state": "E00",
+      "atlas": "atlas/g9_c06_retracao_do_braco.png",
+      "local_index": 3,
+      "rect": [
+        768,
+        0,
+        256,
+        256
+      ],
+      "alpha": "binary",
+      "mask_id": "C06_03"
+    },
+    "C06_04": {
+      "name": "Retração do braço",
+      "file": "animations/c06_retracao_do_braco/c06_04_retracao_do_braco.png",
+      "size": [
+        256,
+        256
+      ],
+      "visible_xyxy": [
+        19,
+        29,
+        234,
+        221
+      ],
+      "anchor": [
+        82,
+        220
+      ],
+      "depth": "boss_y",
+      "state": "E00",
+      "atlas": "atlas/g9_c06_retracao_do_braco.png",
+      "local_index": 4,
+      "rect": [
+        0,
+        256,
+        256,
+        256
+      ],
+      "alpha": "binary",
+      "mask_id": "C06_04"
+    },
+    "C06_05": {
+      "name": "Retração do braço",
+      "file": "animations/c06_retracao_do_braco/c06_05_retracao_do_braco.png",
+      "size": [
+        256,
+        256
+      ],
+      "visible_xyxy": [
+        19,
+        25,
+        231,
+        221
+      ],
+      "anchor": [
+        82,
+        220
+      ],
+      "depth": "boss_y",
+      "state": "E00",
+      "atlas": "atlas/g9_c06_retracao_do_braco.png",
+      "local_index": 5,
+      "rect": [
+        256,
+        256,
+        256,
+        256
+      ],
+      "alpha": "binary",
+      "mask_id": "C06_05"
+    },
+    "C07_00": {
+      "name": "Recuperação",
+      "file": "animations/c07_recuperacao/c07_00_recuperacao.png",
+      "size": [
+        256,
+        256
+      ],
+      "visible_xyxy": [
+        19,
+        25,
+        231,
+        221
+      ],
+      "anchor": [
+        82,
+        220
+      ],
+      "depth": "boss_y",
+      "state": "E00",
+      "atlas": "atlas/g9_c07_recuperacao.png",
+      "local_index": 0,
+      "rect": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "alpha": "binary",
+      "mask_id": "C07_00"
+    },
+    "C07_01": {
+      "name": "Recuperação",
+      "file": "animations/c07_recuperacao/c07_01_recuperacao.png",
+      "size": [
+        256,
+        256
+      ],
+      "visible_xyxy": [
+        19,
+        25,
+        228,
+        221
+      ],
+      "anchor": [
+        82,
+        220
+      ],
+      "depth": "boss_y",
+      "state": "E00",
+      "atlas": "atlas/g9_c07_recuperacao.png",
+      "local_index": 1,
+      "rect": [
+        256,
+        0,
+        256,
+        256
+      ],
+      "alpha": "binary",
+      "mask_id": "C07_01"
+    },
+    "C07_02": {
+      "name": "Recuperação",
+      "file": "animations/c07_recuperacao/c07_02_recuperacao.png",
+      "size": [
+        256,
+        256
+      ],
+      "visible_xyxy": [
+        19,
+        24,
+        230,
+        221
+      ],
+      "anchor": [
+        82,
+        220
+      ],
+      "depth": "boss_y",
+      "state": "E00",
+      "atlas": "atlas/g9_c07_recuperacao.png",
+      "local_index": 2,
+      "rect": [
+        512,
+        0,
+        256,
+        256
+      ],
+      "alpha": "binary",
+      "mask_id": "C07_02"
+    },
+    "C07_03": {
+      "name": "Recuperação",
+      "file": "animations/c07_recuperacao/c07_03_recuperacao.png",
+      "size": [
+        256,
+        256
+      ],
+      "visible_xyxy": [
+        19,
+        25,
+        231,
+        221
+      ],
+      "anchor": [
+        82,
+        220
+      ],
+      "depth": "boss_y",
+      "state": "E00",
+      "atlas": "atlas/g9_c07_recuperacao.png",
+      "local_index": 3,
+      "rect": [
+        768,
+        0,
+        256,
+        256
+      ],
+      "alpha": "binary",
+      "mask_id": "C07_03"
+    },
+    "C08_00": {
+      "name": "Exposição de vulnerabilidade",
+      "file": "animations/c08_exposicao_de_vulnerabilidade/c08_00_exposicao_de_vulnerabilidade.png",
+      "size": [
+        256,
+        256
+      ],
+      "visible_xyxy": [
+        19,
+        63,
+        235,
+        232
+      ],
+      "anchor": [
+        82,
+        220
+      ],
+      "depth": "boss_y",
+      "state": "E00",
+      "atlas": "atlas/g9_c08_exposicao_de_vulnerabilidade.png",
+      "local_index": 0,
+      "rect": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "alpha": "binary",
+      "mask_id": "C08_00"
+    },
+    "C08_01": {
+      "name": "Exposição de vulnerabilidade",
+      "file": "animations/c08_exposicao_de_vulnerabilidade/c08_01_exposicao_de_vulnerabilidade.png",
+      "size": [
+        256,
+        256
+      ],
+      "visible_xyxy": [
+        19,
+        63,
+        235,
+        232
+      ],
+      "anchor": [
+        82,
+        220
+      ],
+      "depth": "boss_y",
+      "state": "E00",
+      "atlas": "atlas/g9_c08_exposicao_de_vulnerabilidade.png",
+      "local_index": 1,
+      "rect": [
+        256,
+        0,
+        256,
+        256
+      ],
+      "alpha": "binary",
+      "mask_id": "C08_01"
+    },
+    "C08_02": {
+      "name": "Exposição de vulnerabilidade",
+      "file": "animations/c08_exposicao_de_vulnerabilidade/c08_02_exposicao_de_vulnerabilidade.png",
+      "size": [
+        256,
+        256
+      ],
+      "visible_xyxy": [
+        19,
+        63,
+        234,
+        232
+      ],
+      "anchor": [
+        82,
+        220
+      ],
+      "depth": "boss_y",
+      "state": "E01",
+      "atlas": "atlas/g9_c08_exposicao_de_vulnerabilidade.png",
+      "local_index": 2,
+      "rect": [
+        512,
+        0,
+        256,
+        256
+      ],
+      "alpha": "binary",
+      "mask_id": "C08_02"
+    },
+    "C08_03": {
+      "name": "Exposição de vulnerabilidade",
+      "file": "animations/c08_exposicao_de_vulnerabilidade/c08_03_exposicao_de_vulnerabilidade.png",
+      "size": [
+        256,
+        256
+      ],
+      "visible_xyxy": [
+        19,
+        63,
+        234,
+        233
+      ],
+      "anchor": [
+        82,
+        220
+      ],
+      "depth": "boss_y",
+      "state": "E02",
+      "atlas": "atlas/g9_c08_exposicao_de_vulnerabilidade.png",
+      "local_index": 3,
+      "rect": [
+        768,
+        0,
+        256,
+        256
+      ],
+      "alpha": "binary",
+      "mask_id": "C08_03"
+    },
+    "C08_04": {
+      "name": "Exposição de vulnerabilidade",
+      "file": "animations/c08_exposicao_de_vulnerabilidade/c08_04_exposicao_de_vulnerabilidade.png",
+      "size": [
+        256,
+        256
+      ],
+      "visible_xyxy": [
+        19,
+        63,
+        234,
+        233
+      ],
+      "anchor": [
+        82,
+        220
+      ],
+      "depth": "boss_y",
+      "state": "E02",
+      "atlas": "atlas/g9_c08_exposicao_de_vulnerabilidade.png",
+      "local_index": 4,
+      "rect": [
+        0,
+        256,
+        256,
+        256
+      ],
+      "alpha": "binary",
+      "mask_id": "C08_04"
+    },
+    "C08_05": {
+      "name": "Exposição de vulnerabilidade",
+      "file": "animations/c08_exposicao_de_vulnerabilidade/c08_05_exposicao_de_vulnerabilidade.png",
+      "size": [
+        256,
+        256
+      ],
+      "visible_xyxy": [
+        19,
+        63,
+        235,
+        232
+      ],
+      "anchor": [
+        82,
+        220
+      ],
+      "depth": "boss_y",
+      "state": "E01",
+      "atlas": "atlas/g9_c08_exposicao_de_vulnerabilidade.png",
+      "local_index": 5,
+      "rect": [
+        256,
+        256,
+        256,
+        256
+      ],
+      "alpha": "binary",
+      "mask_id": "C08_05"
+    },
+    "C09_00": {
+      "name": "Reação ao PEM",
+      "file": "animations/c09_reacao_ao_pem/c09_00_reacao_ao_pem.png",
+      "size": [
+        256,
+        256
+      ],
+      "visible_xyxy": [
+        19,
+        63,
+        235,
+        232
+      ],
+      "anchor": [
+        82,
+        220
+      ],
+      "depth": "boss_y",
+      "state": "E00",
+      "atlas": "atlas/g9_c09_reacao_ao_pem.png",
+      "local_index": 0,
+      "rect": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "alpha": "binary",
+      "mask_id": "C09_00"
+    },
+    "C09_01": {
+      "name": "Reação ao PEM",
+      "file": "animations/c09_reacao_ao_pem/c09_01_reacao_ao_pem.png",
+      "size": [
+        256,
+        256
+      ],
+      "visible_xyxy": [
+        19,
+        62,
+        236,
+        227
+      ],
+      "anchor": [
+        82,
+        220
+      ],
+      "depth": "boss_y",
+      "state": "E02",
+      "atlas": "atlas/g9_c09_reacao_ao_pem.png",
+      "local_index": 1,
+      "rect": [
+        256,
+        0,
+        256,
+        256
+      ],
+      "alpha": "binary",
+      "mask_id": "C09_01"
+    },
+    "C09_02": {
+      "name": "Reação ao PEM",
+      "file": "animations/c09_reacao_ao_pem/c09_02_reacao_ao_pem.png",
+      "size": [
+        256,
+        256
+      ],
+      "visible_xyxy": [
+        19,
+        64,
+        235,
+        230
+      ],
+      "anchor": [
+        82,
+        220
+      ],
+      "depth": "boss_y",
+      "state": "E03",
+      "atlas": "atlas/g9_c09_reacao_ao_pem.png",
+      "local_index": 2,
+      "rect": [
+        512,
+        0,
+        256,
+        256
+      ],
+      "alpha": "binary",
+      "mask_id": "C09_02"
+    },
+    "C09_03": {
+      "name": "Reação ao PEM",
+      "file": "animations/c09_reacao_ao_pem/c09_03_reacao_ao_pem.png",
+      "size": [
+        256,
+        256
+      ],
+      "visible_xyxy": [
+        19,
+        64,
+        235,
+        232
+      ],
+      "anchor": [
+        82,
+        220
+      ],
+      "depth": "boss_y",
+      "state": "E03",
+      "atlas": "atlas/g9_c09_reacao_ao_pem.png",
+      "local_index": 3,
+      "rect": [
+        768,
+        0,
+        256,
+        256
+      ],
+      "alpha": "binary",
+      "mask_id": "C09_03"
+    },
+    "C09_04": {
+      "name": "Reação ao PEM",
+      "file": "animations/c09_reacao_ao_pem/c09_04_reacao_ao_pem.png",
+      "size": [
+        256,
+        256
+      ],
+      "visible_xyxy": [
+        19,
+        63,
+        234,
+        232
+      ],
+      "anchor": [
+        82,
+        220
+      ],
+      "depth": "boss_y",
+      "state": "E01",
+      "atlas": "atlas/g9_c09_reacao_ao_pem.png",
+      "local_index": 4,
+      "rect": [
+        0,
+        256,
+        256,
+        256
+      ],
+      "alpha": "binary",
+      "mask_id": "C09_04"
+    },
+    "C09_05": {
+      "name": "Reação ao PEM",
+      "file": "animations/c09_reacao_ao_pem/c09_05_reacao_ao_pem.png",
+      "size": [
+        256,
+        256
+      ],
+      "visible_xyxy": [
+        19,
+        63,
+        235,
+        232
+      ],
+      "anchor": [
+        82,
+        220
+      ],
+      "depth": "boss_y",
+      "state": "E01",
+      "atlas": "atlas/g9_c09_reacao_ao_pem.png",
+      "local_index": 5,
+      "rect": [
+        256,
+        256,
+        256,
+        256
+      ],
+      "alpha": "binary",
+      "mask_id": "C09_05"
+    },
+    "C10_00": {
+      "name": "Reação ao laser de Íon",
+      "file": "animations/c10_reacao_ao_laser_de_ion/c10_00_reacao_ao_laser_de_ion.png",
+      "size": [
+        256,
+        256
+      ],
+      "visible_xyxy": [
+        19,
+        63,
+        235,
+        232
+      ],
+      "anchor": [
+        82,
+        220
+      ],
+      "depth": "boss_y",
+      "state": "E04",
+      "atlas": "atlas/g9_c10_reacao_ao_laser_de_ion.png",
+      "local_index": 0,
+      "rect": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "alpha": "binary",
+      "mask_id": "C10_00"
+    },
+    "C10_01": {
+      "name": "Reação ao laser de Íon",
+      "file": "animations/c10_reacao_ao_laser_de_ion/c10_01_reacao_ao_laser_de_ion.png",
+      "size": [
+        256,
+        256
+      ],
+      "visible_xyxy": [
+        19,
+        62,
+        238,
+        224
+      ],
+      "anchor": [
+        82,
+        220
+      ],
+      "depth": "boss_y",
+      "state": "E04",
+      "atlas": "atlas/g9_c10_reacao_ao_laser_de_ion.png",
+      "local_index": 1,
+      "rect": [
+        256,
+        0,
+        256,
+        256
+      ],
+      "alpha": "binary",
+      "mask_id": "C10_01"
+    },
+    "C10_02": {
+      "name": "Reação ao laser de Íon",
+      "file": "animations/c10_reacao_ao_laser_de_ion/c10_02_reacao_ao_laser_de_ion.png",
+      "size": [
+        256,
+        256
+      ],
+      "visible_xyxy": [
+        19,
+        63,
+        236,
+        229
+      ],
+      "anchor": [
+        82,
+        220
+      ],
+      "depth": "boss_y",
+      "state": "E02",
+      "atlas": "atlas/g9_c10_reacao_ao_laser_de_ion.png",
+      "local_index": 2,
+      "rect": [
+        512,
+        0,
+        256,
+        256
+      ],
+      "alpha": "binary",
+      "mask_id": "C10_02"
+    },
+    "C10_03": {
+      "name": "Reação ao laser de Íon",
+      "file": "animations/c10_reacao_ao_laser_de_ion/c10_03_reacao_ao_laser_de_ion.png",
+      "size": [
+        256,
+        256
+      ],
+      "visible_xyxy": [
+        19,
+        63,
+        235,
+        232
+      ],
+      "anchor": [
+        82,
+        220
+      ],
+      "depth": "boss_y",
+      "state": "E01",
+      "atlas": "atlas/g9_c10_reacao_ao_laser_de_ion.png",
+      "local_index": 3,
+      "rect": [
+        768,
+        0,
+        256,
+        256
+      ],
+      "alpha": "binary",
+      "mask_id": "C10_03"
+    },
+    "C11_00": {
+      "name": "Transição de fase",
+      "file": "animations/c11_transicao_de_fase/c11_00_transicao_de_fase.png",
+      "size": [
+        256,
+        256
+      ],
+      "visible_xyxy": [
+        19,
+        63,
+        235,
+        232
+      ],
+      "anchor": [
+        82,
+        220
+      ],
+      "depth": "boss_y",
+      "state": "E01",
+      "atlas": "atlas/g9_c11_transicao_de_fase.png",
+      "local_index": 0,
+      "rect": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "alpha": "binary",
+      "mask_id": "C11_00"
+    },
+    "C11_01": {
+      "name": "Transição de fase",
+      "file": "animations/c11_transicao_de_fase/c11_01_transicao_de_fase.png",
+      "size": [
+        256,
+        256
+      ],
+      "visible_xyxy": [
+        19,
+        61,
+        235,
+        223
+      ],
+      "anchor": [
+        82,
+        220
+      ],
+      "depth": "boss_y",
+      "state": "E02",
+      "atlas": "atlas/g9_c11_transicao_de_fase.png",
+      "local_index": 1,
+      "rect": [
+        256,
+        0,
+        256,
+        256
+      ],
+      "alpha": "binary",
+      "mask_id": "C11_01"
+    },
+    "C11_02": {
+      "name": "Transição de fase",
+      "file": "animations/c11_transicao_de_fase/c11_02_transicao_de_fase.png",
+      "size": [
+        256,
+        256
+      ],
+      "visible_xyxy": [
+        19,
+        61,
+        237,
+        221
+      ],
+      "anchor": [
+        82,
+        220
+      ],
+      "depth": "boss_y",
+      "state": "E02",
+      "atlas": "atlas/g9_c11_transicao_de_fase.png",
+      "local_index": 2,
+      "rect": [
+        512,
+        0,
+        256,
+        256
+      ],
+      "alpha": "binary",
+      "mask_id": "C11_02"
+    },
+    "C11_03": {
+      "name": "Transição de fase",
+      "file": "animations/c11_transicao_de_fase/c11_03_transicao_de_fase.png",
+      "size": [
+        256,
+        256
+      ],
+      "visible_xyxy": [
+        19,
+        51,
+        235,
+        221
+      ],
+      "anchor": [
+        82,
+        220
+      ],
+      "depth": "boss_y",
+      "state": "E05",
+      "atlas": "atlas/g9_c11_transicao_de_fase.png",
+      "local_index": 3,
+      "rect": [
+        768,
+        0,
+        256,
+        256
+      ],
+      "alpha": "binary",
+      "mask_id": "C11_03"
+    },
+    "C11_04": {
+      "name": "Transição de fase",
+      "file": "animations/c11_transicao_de_fase/c11_04_transicao_de_fase.png",
+      "size": [
+        256,
+        256
+      ],
+      "visible_xyxy": [
+        19,
+        39,
+        231,
+        221
+      ],
+      "anchor": [
+        82,
+        220
+      ],
+      "depth": "boss_y",
+      "state": "E06",
+      "atlas": "atlas/g9_c11_transicao_de_fase.png",
+      "local_index": 4,
+      "rect": [
+        0,
+        256,
+        256,
+        256
+      ],
+      "alpha": "binary",
+      "mask_id": "C11_04"
+    },
+    "C11_05": {
+      "name": "Transição de fase",
+      "file": "animations/c11_transicao_de_fase/c11_05_transicao_de_fase.png",
+      "size": [
+        256,
+        256
+      ],
+      "visible_xyxy": [
+        19,
+        29,
+        224,
+        221
+      ],
+      "anchor": [
+        82,
+        220
+      ],
+      "depth": "boss_y",
+      "state": "E05",
+      "atlas": "atlas/g9_c11_transicao_de_fase.png",
+      "local_index": 5,
+      "rect": [
+        256,
+        256,
+        256,
+        256
+      ],
+      "alpha": "binary",
+      "mask_id": "C11_05"
+    },
+    "C11_06": {
+      "name": "Transição de fase",
+      "file": "animations/c11_transicao_de_fase/c11_06_transicao_de_fase.png",
+      "size": [
+        256,
+        256
+      ],
+      "visible_xyxy": [
+        19,
+        28,
+        230,
+        221
+      ],
+      "anchor": [
+        82,
+        220
+      ],
+      "depth": "boss_y",
+      "state": "E06",
+      "atlas": "atlas/g9_c11_transicao_de_fase.png",
+      "local_index": 6,
+      "rect": [
+        512,
+        256,
+        256,
+        256
+      ],
+      "alpha": "binary",
+      "mask_id": "C11_06"
+    },
+    "C11_07": {
+      "name": "Transição de fase",
+      "file": "animations/c11_transicao_de_fase/c11_07_transicao_de_fase.png",
+      "size": [
+        256,
+        256
+      ],
+      "visible_xyxy": [
+        19,
+        29,
+        236,
+        221
+      ],
+      "anchor": [
+        82,
+        220
+      ],
+      "depth": "boss_y",
+      "state": "E05",
+      "atlas": "atlas/g9_c11_transicao_de_fase.png",
+      "local_index": 7,
+      "rect": [
+        768,
+        256,
+        256,
+        256
+      ],
+      "alpha": "binary",
+      "mask_id": "C11_07"
+    },
+    "C11_08": {
+      "name": "Transição de fase",
+      "file": "animations/c11_transicao_de_fase/c11_08_transicao_de_fase.png",
+      "size": [
+        256,
+        256
+      ],
+      "visible_xyxy": [
+        19,
+        35,
+        238,
+        221
+      ],
+      "anchor": [
+        82,
+        220
+      ],
+      "depth": "boss_y",
+      "state": "E06",
+      "atlas": "atlas/g9_c11_transicao_de_fase.png",
+      "local_index": 8,
+      "rect": [
+        0,
+        512,
+        256,
+        256
+      ],
+      "alpha": "binary",
+      "mask_id": "C11_08"
+    },
+    "C11_09": {
+      "name": "Transição de fase",
+      "file": "animations/c11_transicao_de_fase/c11_09_transicao_de_fase.png",
+      "size": [
+        256,
+        256
+      ],
+      "visible_xyxy": [
+        19,
+        36,
+        239,
+        221
+      ],
+      "anchor": [
+        82,
+        220
+      ],
+      "depth": "boss_y",
+      "state": "E05",
+      "atlas": "atlas/g9_c11_transicao_de_fase.png",
+      "local_index": 9,
+      "rect": [
+        256,
+        512,
+        256,
+        256
+      ],
+      "alpha": "binary",
+      "mask_id": "C11_09"
+    },
+    "C12_00": {
+      "name": "Sobrecarga",
+      "file": "animations/c12_sobrecarga/c12_00_sobrecarga.png",
+      "size": [
+        256,
+        256
+      ],
+      "visible_xyxy": [
+        19,
+        36,
+        239,
+        221
+      ],
+      "anchor": [
+        82,
+        220
+      ],
+      "depth": "boss_y",
+      "state": "E05",
+      "atlas": "atlas/g9_c12_sobrecarga.png",
+      "local_index": 0,
+      "rect": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "alpha": "binary",
+      "mask_id": "C12_00"
+    },
+    "C12_01": {
+      "name": "Sobrecarga",
+      "file": "animations/c12_sobrecarga/c12_01_sobrecarga.png",
+      "size": [
+        256,
+        256
+      ],
+      "visible_xyxy": [
+        19,
+        33,
+        237,
+        221
+      ],
+      "anchor": [
+        82,
+        220
+      ],
+      "depth": "boss_y",
+      "state": "E06",
+      "atlas": "atlas/g9_c12_sobrecarga.png",
+      "local_index": 1,
+      "rect": [
+        256,
+        0,
+        256,
+        256
+      ],
+      "alpha": "binary",
+      "mask_id": "C12_01"
+    },
+    "C12_02": {
+      "name": "Sobrecarga",
+      "file": "animations/c12_sobrecarga/c12_02_sobrecarga.png",
+      "size": [
+        256,
+        256
+      ],
+      "visible_xyxy": [
+        19,
+        29,
+        230,
+        221
+      ],
+      "anchor": [
+        82,
+        220
+      ],
+      "depth": "boss_y",
+      "state": "E05",
+      "atlas": "atlas/g9_c12_sobrecarga.png",
+      "local_index": 2,
+      "rect": [
+        512,
+        0,
+        256,
+        256
+      ],
+      "alpha": "binary",
+      "mask_id": "C12_02"
+    },
+    "C12_03": {
+      "name": "Sobrecarga",
+      "file": "animations/c12_sobrecarga/c12_03_sobrecarga.png",
+      "size": [
+        256,
+        256
+      ],
+      "visible_xyxy": [
+        19,
+        25,
+        229,
+        221
+      ],
+      "anchor": [
+        82,
+        220
+      ],
+      "depth": "boss_y",
+      "state": "E05",
+      "atlas": "atlas/g9_c12_sobrecarga.png",
+      "local_index": 3,
+      "rect": [
+        768,
+        0,
+        256,
+        256
+      ],
+      "alpha": "binary",
+      "mask_id": "C12_03"
+    },
+    "C12_04": {
+      "name": "Sobrecarga",
+      "file": "animations/c12_sobrecarga/c12_04_sobrecarga.png",
+      "size": [
+        256,
+        256
+      ],
+      "visible_xyxy": [
+        19,
+        30,
+        230,
+        221
+      ],
+      "anchor": [
+        82,
+        220
+      ],
+      "depth": "boss_y",
+      "state": "E06",
+      "atlas": "atlas/g9_c12_sobrecarga.png",
+      "local_index": 4,
+      "rect": [
+        0,
+        256,
+        256,
+        256
+      ],
+      "alpha": "binary",
+      "mask_id": "C12_04"
+    },
+    "C12_05": {
+      "name": "Sobrecarga",
+      "file": "animations/c12_sobrecarga/c12_05_sobrecarga.png",
+      "size": [
+        256,
+        256
+      ],
+      "visible_xyxy": [
+        19,
+        31,
+        231,
+        221
+      ],
+      "anchor": [
+        82,
+        220
+      ],
+      "depth": "boss_y",
+      "state": "E05",
+      "atlas": "atlas/g9_c12_sobrecarga.png",
+      "local_index": 5,
+      "rect": [
+        256,
+        256,
+        256,
+        256
+      ],
+      "alpha": "binary",
+      "mask_id": "C12_05"
+    },
+    "C12_06": {
+      "name": "Sobrecarga",
+      "file": "animations/c12_sobrecarga/c12_06_sobrecarga.png",
+      "size": [
+        256,
+        256
+      ],
+      "visible_xyxy": [
+        19,
+        32,
+        236,
+        221
+      ],
+      "anchor": [
+        82,
+        220
+      ],
+      "depth": "boss_y",
+      "state": "E06",
+      "atlas": "atlas/g9_c12_sobrecarga.png",
+      "local_index": 6,
+      "rect": [
+        512,
+        256,
+        256,
+        256
+      ],
+      "alpha": "binary",
+      "mask_id": "C12_06"
+    },
+    "C12_07": {
+      "name": "Sobrecarga",
+      "file": "animations/c12_sobrecarga/c12_07_sobrecarga.png",
+      "size": [
+        256,
+        256
+      ],
+      "visible_xyxy": [
+        19,
+        35,
+        238,
+        221
+      ],
+      "anchor": [
+        82,
+        220
+      ],
+      "depth": "boss_y",
+      "state": "E05",
+      "atlas": "atlas/g9_c12_sobrecarga.png",
+      "local_index": 7,
+      "rect": [
+        768,
+        256,
+        256,
+        256
+      ],
+      "alpha": "binary",
+      "mask_id": "C12_07"
+    },
+    "C13_00": {
+      "name": "Derrota",
+      "file": "animations/c13_derrota/c13_00_derrota.png",
+      "size": [
+        256,
+        256
+      ],
+      "visible_xyxy": [
+        19,
+        36,
+        239,
+        221
+      ],
+      "anchor": [
+        82,
+        220
+      ],
+      "depth": "boss_y",
+      "state": "E05",
+      "atlas": "atlas/g9_c13_derrota.png",
+      "local_index": 0,
+      "rect": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "alpha": "binary",
+      "mask_id": "C13_00"
+    },
+    "C13_01": {
+      "name": "Derrota",
+      "file": "animations/c13_derrota/c13_01_derrota.png",
+      "size": [
+        256,
+        256
+      ],
+      "visible_xyxy": [
+        19,
+        32,
+        237,
+        221
+      ],
+      "anchor": [
+        82,
+        220
+      ],
+      "depth": "boss_y",
+      "state": "E06",
+      "atlas": "atlas/g9_c13_derrota.png",
+      "local_index": 1,
+      "rect": [
+        256,
+        0,
+        256,
+        256
+      ],
+      "alpha": "binary",
+      "mask_id": "C13_01"
+    },
+    "C13_02": {
+      "name": "Derrota",
+      "file": "animations/c13_derrota/c13_02_derrota.png",
+      "size": [
+        256,
+        256
+      ],
+      "visible_xyxy": [
+        19,
+        29,
+        230,
+        221
+      ],
+      "anchor": [
+        82,
+        220
+      ],
+      "depth": "boss_y",
+      "state": "E05",
+      "atlas": "atlas/g9_c13_derrota.png",
+      "local_index": 2,
+      "rect": [
+        512,
+        0,
+        256,
+        256
+      ],
+      "alpha": "binary",
+      "mask_id": "C13_02"
+    },
+    "C13_03": {
+      "name": "Derrota",
+      "file": "animations/c13_derrota/c13_03_derrota.png",
+      "size": [
+        256,
+        256
+      ],
+      "visible_xyxy": [
+        19,
+        33,
+        229,
+        221
+      ],
+      "anchor": [
+        82,
+        220
+      ],
+      "depth": "boss_y",
+      "state": "E06",
+      "atlas": "atlas/g9_c13_derrota.png",
+      "local_index": 3,
+      "rect": [
+        768,
+        0,
+        256,
+        256
+      ],
+      "alpha": "binary",
+      "mask_id": "C13_03"
+    },
+    "C13_04": {
+      "name": "Derrota",
+      "file": "animations/c13_derrota/c13_04_derrota.png",
+      "size": [
+        256,
+        256
+      ],
+      "visible_xyxy": [
+        19,
+        35,
+        232,
+        221
+      ],
+      "anchor": [
+        82,
+        220
+      ],
+      "depth": "boss_y",
+      "state": "E06",
+      "atlas": "atlas/g9_c13_derrota.png",
+      "local_index": 4,
+      "rect": [
+        0,
+        256,
+        256,
+        256
+      ],
+      "alpha": "binary",
+      "mask_id": "C13_04"
+    },
+    "C13_05": {
+      "name": "Derrota",
+      "file": "animations/c13_derrota/c13_05_derrota.png",
+      "size": [
+        256,
+        256
+      ],
+      "visible_xyxy": [
+        19,
+        49,
+        234,
+        221
+      ],
+      "anchor": [
+        82,
+        220
+      ],
+      "depth": "boss_y",
+      "state": "E06",
+      "atlas": "atlas/g9_c13_derrota.png",
+      "local_index": 5,
+      "rect": [
+        256,
+        256,
+        256,
+        256
+      ],
+      "alpha": "binary",
+      "mask_id": "C13_05"
+    },
+    "C13_06": {
+      "name": "Derrota",
+      "file": "animations/c13_derrota/c13_06_derrota.png",
+      "size": [
+        256,
+        256
+      ],
+      "visible_xyxy": [
+        19,
+        63,
+        234,
+        221
+      ],
+      "anchor": [
+        82,
+        220
+      ],
+      "depth": "boss_y",
+      "state": "E06",
+      "atlas": "atlas/g9_c13_derrota.png",
+      "local_index": 6,
+      "rect": [
+        512,
+        256,
+        256,
+        256
+      ],
+      "alpha": "binary",
+      "mask_id": "C13_06"
+    },
+    "C13_07": {
+      "name": "Derrota",
+      "file": "animations/c13_derrota/c13_07_derrota.png",
+      "size": [
+        256,
+        256
+      ],
+      "visible_xyxy": [
+        19,
+        66,
+        231,
+        223
+      ],
+      "anchor": [
+        82,
+        220
+      ],
+      "depth": "boss_y",
+      "state": "E07",
+      "atlas": "atlas/g9_c13_derrota.png",
+      "local_index": 7,
+      "rect": [
+        768,
+        256,
+        256,
+        256
+      ],
+      "alpha": "binary",
+      "mask_id": "C13_07"
+    },
+    "C13_08": {
+      "name": "Derrota",
+      "file": "animations/c13_derrota/c13_08_derrota.png",
+      "size": [
+        256,
+        256
+      ],
+      "visible_xyxy": [
+        19,
+        68,
+        225,
+        245
+      ],
+      "anchor": [
+        82,
+        220
+      ],
+      "depth": "boss_y",
+      "state": "E07",
+      "atlas": "atlas/g9_c13_derrota.png",
+      "local_index": 8,
+      "rect": [
+        0,
+        512,
+        256,
+        256
+      ],
+      "alpha": "binary",
+      "mask_id": "C13_08"
+    },
+    "C13_09": {
+      "name": "Derrota",
+      "file": "animations/c13_derrota/c13_09_derrota.png",
+      "size": [
+        256,
+        256
+      ],
+      "visible_xyxy": [
+        19,
+        67,
+        228,
+        245
+      ],
+      "anchor": [
+        82,
+        220
+      ],
+      "depth": "boss_y",
+      "state": "E07",
+      "atlas": "atlas/g9_c13_derrota.png",
+      "local_index": 9,
+      "rect": [
+        256,
+        512,
+        256,
+        256
+      ],
+      "alpha": "binary",
+      "mask_id": "C13_09"
+    },
+    "C13_10": {
+      "name": "Derrota",
+      "file": "animations/c13_derrota/c13_10_derrota.png",
+      "size": [
+        256,
+        256
+      ],
+      "visible_xyxy": [
+        19,
+        68,
+        225,
+        245
+      ],
+      "anchor": [
+        82,
+        220
+      ],
+      "depth": "boss_y",
+      "state": "E07",
+      "atlas": "atlas/g9_c13_derrota.png",
+      "local_index": 10,
+      "rect": [
+        512,
+        512,
+        256,
+        256
+      ],
+      "alpha": "binary",
+      "mask_id": "C13_10"
+    },
+    "C13_11": {
+      "name": "Derrota",
+      "file": "animations/c13_derrota/c13_11_derrota.png",
+      "size": [
+        256,
+        256
+      ],
+      "visible_xyxy": [
+        19,
+        68,
+        225,
+        245
+      ],
+      "anchor": [
+        82,
+        220
+      ],
+      "depth": "boss_y",
+      "state": "E07",
+      "atlas": "atlas/g9_c13_derrota.png",
+      "local_index": 11,
+      "rect": [
+        768,
+        512,
+        256,
+        256
+      ],
+      "alpha": "binary",
+      "mask_id": "C13_11"
+    },
+    "A10": {
+      "name": "Máquina completa",
+      "file": "sprites/boss/a10_maquina_completa.png",
+      "size": [
+        256,
+        256
+      ],
+      "visible_xyxy": [
+        19,
+        25,
+        231,
+        221
+      ],
+      "anchor": [
+        82,
+        220
+      ],
+      "depth": "boss_y",
+      "source_frame": "C02_00",
+      "alpha": "binary",
+      "mask_id": "A10",
+      "atlas": null,
+      "local_index": null,
+      "rect": [
+        0,
+        0,
+        256,
+        256
+      ]
+    },
+    "D00": {
+      "name": "Fase 1 operacional",
+      "file": "sprites/boss/d00_fase_1_operacional.png",
+      "size": [
+        256,
+        256
+      ],
+      "visible_xyxy": [
+        19,
+        25,
+        231,
+        221
+      ],
+      "anchor": [
+        82,
+        220
+      ],
+      "depth": "boss_y",
+      "source_frame": "C02_00",
+      "alpha": "binary",
+      "mask_id": "D00",
+      "atlas": null,
+      "local_index": null,
+      "rect": [
+        0,
+        0,
+        256,
+        256
+      ]
+    },
+    "D01": {
+      "name": "Fase 2 instável",
+      "file": "sprites/boss/d01_fase_2_instavel.png",
+      "size": [
+        256,
+        256
+      ],
+      "visible_xyxy": [
+        19,
+        36,
+        239,
+        221
+      ],
+      "anchor": [
+        82,
+        220
+      ],
+      "depth": "boss_y",
+      "source_frame": "C11_09",
+      "alpha": "binary",
+      "mask_id": "D01",
+      "atlas": null,
+      "local_index": null,
+      "rect": [
+        0,
+        0,
+        256,
+        256
+      ]
+    },
+    "I00": {
+      "name": "Estrutura desativada",
+      "file": "sprites/defeated/i00_estrutura_desativada.png",
+      "size": [
+        256,
+        256
+      ],
+      "visible_xyxy": [
+        19,
+        68,
+        225,
+        245
+      ],
+      "anchor": [
+        82,
+        220
+      ],
+      "depth": "boss_y",
+      "source_frame": "C13_11",
+      "alpha": "binary",
+      "mask_id": "I00",
+      "atlas": null,
+      "local_index": null,
+      "rect": [
+        0,
+        0,
+        256,
+        256
+      ]
+    },
+    "F00_00": {
+      "name": "Contato metálico",
+      "file": "vfx/f00_contato_metalico/f00_00_contato_metalico.png",
+      "size": [
+        96,
+        96
+      ],
+      "visible_xyxy": [
+        35,
+        35,
+        62,
+        62
+      ],
+      "anchor": [
+        48,
+        48
+      ],
+      "depth": "fx",
+      "atlas": "atlas/g9_f00_contato_metalico.png",
+      "local_index": 0,
+      "rect": [
+        0,
+        0,
+        96,
+        96
+      ],
+      "alpha": "coverage",
+      "mask_id": null
+    },
+    "F00_01": {
+      "name": "Contato metálico",
+      "file": "vfx/f00_contato_metalico/f00_01_contato_metalico.png",
+      "size": [
+        96,
+        96
+      ],
+      "visible_xyxy": [
+        35,
+        38,
+        63,
+        61
+      ],
+      "anchor": [
+        48,
+        48
+      ],
+      "depth": "fx",
+      "atlas": "atlas/g9_f00_contato_metalico.png",
+      "local_index": 1,
+      "rect": [
+        96,
+        0,
+        96,
+        96
+      ],
+      "alpha": "binary",
+      "mask_id": null
+    },
+    "F00_02": {
+      "name": "Contato metálico",
+      "file": "vfx/f00_contato_metalico/f00_02_contato_metalico.png",
+      "size": [
+        96,
+        96
+      ],
+      "visible_xyxy": [
+        29,
+        36,
+        70,
+        68
+      ],
+      "anchor": [
+        48,
+        48
+      ],
+      "depth": "fx",
+      "atlas": "atlas/g9_f00_contato_metalico.png",
+      "local_index": 2,
+      "rect": [
+        192,
+        0,
+        96,
+        96
+      ],
+      "alpha": "binary",
+      "mask_id": null
+    },
+    "F00_03": {
+      "name": "Contato metálico",
+      "file": "vfx/f00_contato_metalico/f00_03_contato_metalico.png",
+      "size": [
+        96,
+        96
+      ],
+      "visible_xyxy": [
+        23,
+        33,
+        77,
+        75
+      ],
+      "anchor": [
+        48,
+        48
+      ],
+      "depth": "fx",
+      "atlas": "atlas/g9_f00_contato_metalico.png",
+      "local_index": 3,
+      "rect": [
+        288,
+        0,
+        96,
+        96
+      ],
+      "alpha": "coverage",
+      "mask_id": null
+    },
+    "F00_04": {
+      "name": "Contato metálico",
+      "file": "vfx/f00_contato_metalico/f00_04_contato_metalico.png",
+      "size": [
+        96,
+        96
+      ],
+      "visible_xyxy": [
+        17,
+        30,
+        84,
+        82
+      ],
+      "anchor": [
+        48,
+        48
+      ],
+      "depth": "fx",
+      "atlas": "atlas/g9_f00_contato_metalico.png",
+      "local_index": 4,
+      "rect": [
+        384,
+        0,
+        96,
+        96
+      ],
+      "alpha": "coverage",
+      "mask_id": null
+    },
+    "F00_05": {
+      "name": "Contato metálico",
+      "file": "vfx/f00_contato_metalico/f00_05_contato_metalico.png",
+      "size": [
+        96,
+        96
+      ],
+      "visible_xyxy": [
+        10,
+        27,
+        91,
+        90
+      ],
+      "anchor": [
+        48,
+        48
+      ],
+      "depth": "fx",
+      "atlas": "atlas/g9_f00_contato_metalico.png",
+      "local_index": 5,
+      "rect": [
+        480,
+        0,
+        96,
+        96
+      ],
+      "alpha": "coverage",
+      "mask_id": null
+    },
+    "F01_00": {
+      "name": "Choque no piso",
+      "file": "vfx/f01_choque_no_piso/f01_00_choque_no_piso.png",
+      "size": [
+        96,
+        96
+      ],
+      "visible_xyxy": [
+        29,
+        38,
+        67,
+        58
+      ],
+      "anchor": [
+        48,
+        48
+      ],
+      "depth": "fx",
+      "atlas": "atlas/g9_f01_choque_no_piso.png",
+      "local_index": 0,
+      "rect": [
+        0,
+        0,
+        96,
+        96
+      ],
+      "alpha": "coverage",
+      "mask_id": null
+    },
+    "F01_01": {
+      "name": "Choque no piso",
+      "file": "vfx/f01_choque_no_piso/f01_01_choque_no_piso.png",
+      "size": [
+        96,
+        96
+      ],
+      "visible_xyxy": [
+        24,
+        29,
+        73,
+        59
+      ],
+      "anchor": [
+        48,
+        48
+      ],
+      "depth": "fx",
+      "atlas": "atlas/g9_f01_choque_no_piso.png",
+      "local_index": 1,
+      "rect": [
+        96,
+        0,
+        96,
+        96
+      ],
+      "alpha": "coverage",
+      "mask_id": null
+    },
+    "F01_02": {
+      "name": "Choque no piso",
+      "file": "vfx/f01_choque_no_piso/f01_02_choque_no_piso.png",
+      "size": [
+        96,
+        96
+      ],
+      "visible_xyxy": [
+        19,
+        20,
+        78,
+        59
+      ],
+      "anchor": [
+        48,
+        48
+      ],
+      "depth": "fx",
+      "atlas": "atlas/g9_f01_choque_no_piso.png",
+      "local_index": 2,
+      "rect": [
+        192,
+        0,
+        96,
+        96
+      ],
+      "alpha": "coverage",
+      "mask_id": null
+    },
+    "F01_03": {
+      "name": "Choque no piso",
+      "file": "vfx/f01_choque_no_piso/f01_03_choque_no_piso.png",
+      "size": [
+        96,
+        96
+      ],
+      "visible_xyxy": [
+        14,
+        26,
+        83,
+        60
+      ],
+      "anchor": [
+        48,
+        48
+      ],
+      "depth": "fx",
+      "atlas": "atlas/g9_f01_choque_no_piso.png",
+      "local_index": 3,
+      "rect": [
+        288,
+        0,
+        96,
+        96
+      ],
+      "alpha": "coverage",
+      "mask_id": null
+    },
+    "F01_04": {
+      "name": "Choque no piso",
+      "file": "vfx/f01_choque_no_piso/f01_04_choque_no_piso.png",
+      "size": [
+        96,
+        96
+      ],
+      "visible_xyxy": [
+        8,
+        29,
+        89,
+        62
+      ],
+      "anchor": [
+        48,
+        48
+      ],
+      "depth": "fx",
+      "atlas": "atlas/g9_f01_choque_no_piso.png",
+      "local_index": 4,
+      "rect": [
+        384,
+        0,
+        96,
+        96
+      ],
+      "alpha": "coverage",
+      "mask_id": null
+    },
+    "F01_05": {
+      "name": "Choque no piso",
+      "file": "vfx/f01_choque_no_piso/f01_05_choque_no_piso.png",
+      "size": [
+        96,
+        96
+      ],
+      "visible_xyxy": [
+        3,
+        26,
+        94,
+        68
+      ],
+      "anchor": [
+        48,
+        48
+      ],
+      "depth": "fx",
+      "atlas": "atlas/g9_f01_choque_no_piso.png",
+      "local_index": 5,
+      "rect": [
+        480,
+        0,
+        96,
+        96
+      ],
+      "alpha": "coverage",
+      "mask_id": null
+    },
+    "F02_00": {
+      "name": "Poeira do pátio",
+      "file": "vfx/f02_poeira_do_patio/f02_00_poeira_do_patio.png",
+      "size": [
+        96,
+        96
+      ],
+      "visible_xyxy": [
+        14,
+        39,
+        81,
+        67
+      ],
+      "anchor": [
+        48,
+        48
+      ],
+      "depth": "fx",
+      "atlas": "atlas/g9_f02_poeira_do_patio.png",
+      "local_index": 0,
+      "rect": [
+        0,
+        0,
+        96,
+        96
+      ],
+      "alpha": "coverage",
+      "mask_id": null
+    },
+    "F02_01": {
+      "name": "Poeira do pátio",
+      "file": "vfx/f02_poeira_do_patio/f02_01_poeira_do_patio.png",
+      "size": [
+        96,
+        96
+      ],
+      "visible_xyxy": [
+        16,
+        38,
+        82,
+        66
+      ],
+      "anchor": [
+        48,
+        48
+      ],
+      "depth": "fx",
+      "atlas": "atlas/g9_f02_poeira_do_patio.png",
+      "local_index": 1,
+      "rect": [
+        96,
+        0,
+        96,
+        96
+      ],
+      "alpha": "coverage",
+      "mask_id": null
+    },
+    "F02_02": {
+      "name": "Poeira do pátio",
+      "file": "vfx/f02_poeira_do_patio/f02_02_poeira_do_patio.png",
+      "size": [
+        96,
+        96
+      ],
+      "visible_xyxy": [
+        17,
+        37,
+        82,
+        65
+      ],
+      "anchor": [
+        48,
+        48
+      ],
+      "depth": "fx",
+      "atlas": "atlas/g9_f02_poeira_do_patio.png",
+      "local_index": 2,
+      "rect": [
+        192,
+        0,
+        96,
+        96
+      ],
+      "alpha": "coverage",
+      "mask_id": null
+    },
+    "F02_03": {
+      "name": "Poeira do pátio",
+      "file": "vfx/f02_poeira_do_patio/f02_03_poeira_do_patio.png",
+      "size": [
+        96,
+        96
+      ],
+      "visible_xyxy": [
+        13,
+        36,
+        83,
+        64
+      ],
+      "anchor": [
+        48,
+        48
+      ],
+      "depth": "fx",
+      "atlas": "atlas/g9_f02_poeira_do_patio.png",
+      "local_index": 3,
+      "rect": [
+        288,
+        0,
+        96,
+        96
+      ],
+      "alpha": "coverage",
+      "mask_id": null
+    },
+    "F02_04": {
+      "name": "Poeira do pátio",
+      "file": "vfx/f02_poeira_do_patio/f02_04_poeira_do_patio.png",
+      "size": [
+        96,
+        96
+      ],
+      "visible_xyxy": [
+        7,
+        35,
+        88,
+        62
+      ],
+      "anchor": [
+        48,
+        48
+      ],
+      "depth": "fx",
+      "atlas": "atlas/g9_f02_poeira_do_patio.png",
+      "local_index": 4,
+      "rect": [
+        384,
+        0,
+        96,
+        96
+      ],
+      "alpha": "coverage",
+      "mask_id": null
+    },
+    "F02_05": {
+      "name": "Poeira do pátio",
+      "file": "vfx/f02_poeira_do_patio/f02_05_poeira_do_patio.png",
+      "size": [
+        96,
+        96
+      ],
+      "visible_xyxy": [
+        2,
+        34,
+        94,
+        63
+      ],
+      "anchor": [
+        48,
+        48
+      ],
+      "depth": "fx",
+      "atlas": "atlas/g9_f02_poeira_do_patio.png",
+      "local_index": 5,
+      "rect": [
+        480,
+        0,
+        96,
+        96
+      ],
+      "alpha": "coverage",
+      "mask_id": null
+    },
+    "F03_00": {
+      "name": "Centelhas de aço",
+      "file": "vfx/f03_centelhas_de_aco/f03_00_centelhas_de_aco.png",
+      "size": [
+        96,
+        96
+      ],
+      "visible_xyxy": [
+        36,
+        43,
+        60,
+        60
+      ],
+      "anchor": [
+        48,
+        48
+      ],
+      "depth": "fx",
+      "atlas": "atlas/g9_f03_centelhas_de_aco.png",
+      "local_index": 0,
+      "rect": [
+        0,
+        0,
+        96,
+        96
+      ],
+      "alpha": "coverage",
+      "mask_id": null
+    },
+    "F03_01": {
+      "name": "Centelhas de aço",
+      "file": "vfx/f03_centelhas_de_aco/f03_01_centelhas_de_aco.png",
+      "size": [
+        96,
+        96
+      ],
+      "visible_xyxy": [
+        35,
+        39,
+        63,
+        61
+      ],
+      "anchor": [
+        48,
+        48
+      ],
+      "depth": "fx",
+      "atlas": "atlas/g9_f03_centelhas_de_aco.png",
+      "local_index": 1,
+      "rect": [
+        96,
+        0,
+        96,
+        96
+      ],
+      "alpha": "coverage",
+      "mask_id": null
+    },
+    "F03_02": {
+      "name": "Centelhas de aço",
+      "file": "vfx/f03_centelhas_de_aco/f03_02_centelhas_de_aco.png",
+      "size": [
+        96,
+        96
+      ],
+      "visible_xyxy": [
+        29,
+        36,
+        71,
+        67
+      ],
+      "anchor": [
+        48,
+        48
+      ],
+      "depth": "fx",
+      "atlas": "atlas/g9_f03_centelhas_de_aco.png",
+      "local_index": 2,
+      "rect": [
+        192,
+        0,
+        96,
+        96
+      ],
+      "alpha": "coverage",
+      "mask_id": null
+    },
+    "F03_03": {
+      "name": "Centelhas de aço",
+      "file": "vfx/f03_centelhas_de_aco/f03_03_centelhas_de_aco.png",
+      "size": [
+        96,
+        96
+      ],
+      "visible_xyxy": [
+        23,
+        32,
+        78,
+        74
+      ],
+      "anchor": [
+        48,
+        48
+      ],
+      "depth": "fx",
+      "atlas": "atlas/g9_f03_centelhas_de_aco.png",
+      "local_index": 3,
+      "rect": [
+        288,
+        0,
+        96,
+        96
+      ],
+      "alpha": "coverage",
+      "mask_id": null
+    },
+    "F03_04": {
+      "name": "Centelhas de aço",
+      "file": "vfx/f03_centelhas_de_aco/f03_04_centelhas_de_aco.png",
+      "size": [
+        96,
+        96
+      ],
+      "visible_xyxy": [
+        16,
+        30,
+        85,
+        81
+      ],
+      "anchor": [
+        48,
+        48
+      ],
+      "depth": "fx",
+      "atlas": "atlas/g9_f03_centelhas_de_aco.png",
+      "local_index": 4,
+      "rect": [
+        384,
+        0,
+        96,
+        96
+      ],
+      "alpha": "coverage",
+      "mask_id": null
+    },
+    "F03_05": {
+      "name": "Centelhas de aço",
+      "file": "vfx/f03_centelhas_de_aco/f03_05_centelhas_de_aco.png",
+      "size": [
+        96,
+        96
+      ],
+      "visible_xyxy": [
+        10,
+        28,
+        92,
+        88
+      ],
+      "anchor": [
+        48,
+        48
+      ],
+      "depth": "fx",
+      "atlas": "atlas/g9_f03_centelhas_de_aco.png",
+      "local_index": 5,
+      "rect": [
+        480,
+        0,
+        96,
+        96
+      ],
+      "alpha": "coverage",
+      "mask_id": null
+    },
+    "F04_00": {
+      "name": "Arco entre contatos",
+      "file": "vfx/f04_arco_entre_contatos/f04_00_arco_entre_contatos.png",
+      "size": [
+        96,
+        96
+      ],
+      "visible_xyxy": [
+        11,
+        38,
+        87,
+        61
+      ],
+      "anchor": [
+        48,
+        48
+      ],
+      "depth": "fx",
+      "atlas": "atlas/g9_f04_arco_entre_contatos.png",
+      "local_index": 0,
+      "rect": [
+        0,
+        0,
+        96,
+        96
+      ],
+      "alpha": "coverage",
+      "mask_id": null
+    },
+    "F04_01": {
+      "name": "Arco entre contatos",
+      "file": "vfx/f04_arco_entre_contatos/f04_01_arco_entre_contatos.png",
+      "size": [
+        96,
+        96
+      ],
+      "visible_xyxy": [
+        11,
+        37,
+        87,
+        59
+      ],
+      "anchor": [
+        48,
+        48
+      ],
+      "depth": "fx",
+      "atlas": "atlas/g9_f04_arco_entre_contatos.png",
+      "local_index": 1,
+      "rect": [
+        96,
+        0,
+        96,
+        96
+      ],
+      "alpha": "binary",
+      "mask_id": null
+    },
+    "F04_02": {
+      "name": "Arco entre contatos",
+      "file": "vfx/f04_arco_entre_contatos/f04_02_arco_entre_contatos.png",
+      "size": [
+        96,
+        96
+      ],
+      "visible_xyxy": [
+        11,
+        39,
+        87,
+        61
+      ],
+      "anchor": [
+        48,
+        48
+      ],
+      "depth": "fx",
+      "atlas": "atlas/g9_f04_arco_entre_contatos.png",
+      "local_index": 2,
+      "rect": [
+        192,
+        0,
+        96,
+        96
+      ],
+      "alpha": "binary",
+      "mask_id": null
+    },
+    "F04_03": {
+      "name": "Arco entre contatos",
+      "file": "vfx/f04_arco_entre_contatos/f04_03_arco_entre_contatos.png",
+      "size": [
+        96,
+        96
+      ],
+      "visible_xyxy": [
+        11,
+        37,
+        87,
+        60
+      ],
+      "anchor": [
+        48,
+        48
+      ],
+      "depth": "fx",
+      "atlas": "atlas/g9_f04_arco_entre_contatos.png",
+      "local_index": 3,
+      "rect": [
+        288,
+        0,
+        96,
+        96
+      ],
+      "alpha": "coverage",
+      "mask_id": null
+    },
+    "F04_04": {
+      "name": "Arco entre contatos",
+      "file": "vfx/f04_arco_entre_contatos/f04_04_arco_entre_contatos.png",
+      "size": [
+        96,
+        96
+      ],
+      "visible_xyxy": [
+        12,
+        44,
+        87,
+        61
+      ],
+      "anchor": [
+        48,
+        48
+      ],
+      "depth": "fx",
+      "atlas": "atlas/g9_f04_arco_entre_contatos.png",
+      "local_index": 4,
+      "rect": [
+        384,
+        0,
+        96,
+        96
+      ],
+      "alpha": "coverage",
+      "mask_id": null
+    },
+    "F04_05": {
+      "name": "Arco entre contatos",
+      "file": "vfx/f04_arco_entre_contatos/f04_05_arco_entre_contatos.png",
+      "size": [
+        96,
+        96
+      ],
+      "visible_xyxy": [
+        11,
+        37,
+        87,
+        61
+      ],
+      "anchor": [
+        48,
+        48
+      ],
+      "depth": "fx",
+      "atlas": "atlas/g9_f04_arco_entre_contatos.png",
+      "local_index": 5,
+      "rect": [
+        480,
+        0,
+        96,
+        96
+      ],
+      "alpha": "coverage",
+      "mask_id": null
+    },
+    "F05_00": {
+      "name": "Fumaça do motor",
+      "file": "vfx/f05_fumaca_do_motor/f05_00_fumaca_do_motor.png",
+      "size": [
+        96,
+        96
+      ],
+      "visible_xyxy": [
+        34,
+        11,
+        70,
+        85
+      ],
+      "anchor": [
+        48,
+        80
+      ],
+      "depth": "fx",
+      "atlas": "atlas/g9_f05_fumaca_do_motor.png",
+      "local_index": 0,
+      "rect": [
+        0,
+        0,
+        96,
+        96
+      ],
+      "alpha": "coverage",
+      "mask_id": null
+    },
+    "F05_01": {
+      "name": "Fumaça do motor",
+      "file": "vfx/f05_fumaca_do_motor/f05_01_fumaca_do_motor.png",
+      "size": [
+        96,
+        96
+      ],
+      "visible_xyxy": [
+        34,
+        6,
+        72,
+        81
+      ],
+      "anchor": [
+        48,
+        80
+      ],
+      "depth": "fx",
+      "atlas": "atlas/g9_f05_fumaca_do_motor.png",
+      "local_index": 1,
+      "rect": [
+        96,
+        0,
+        96,
+        96
+      ],
+      "alpha": "coverage",
+      "mask_id": null
+    },
+    "F05_02": {
+      "name": "Fumaça do motor",
+      "file": "vfx/f05_fumaca_do_motor/f05_02_fumaca_do_motor.png",
+      "size": [
+        96,
+        96
+      ],
+      "visible_xyxy": [
+        31,
+        2,
+        75,
+        79
+      ],
+      "anchor": [
+        48,
+        80
+      ],
+      "depth": "fx",
+      "atlas": "atlas/g9_f05_fumaca_do_motor.png",
+      "local_index": 2,
+      "rect": [
+        192,
+        0,
+        96,
+        96
+      ],
+      "alpha": "coverage",
+      "mask_id": null
+    },
+    "F05_03": {
+      "name": "Fumaça do motor",
+      "file": "vfx/f05_fumaca_do_motor/f05_03_fumaca_do_motor.png",
+      "size": [
+        96,
+        96
+      ],
+      "visible_xyxy": [
+        30,
+        11,
+        70,
+        85
+      ],
+      "anchor": [
+        48,
+        80
+      ],
+      "depth": "fx",
+      "atlas": "atlas/g9_f05_fumaca_do_motor.png",
+      "local_index": 3,
+      "rect": [
+        288,
+        0,
+        96,
+        96
+      ],
+      "alpha": "coverage",
+      "mask_id": null
+    },
+    "F05_04": {
+      "name": "Fumaça do motor",
+      "file": "vfx/f05_fumaca_do_motor/f05_04_fumaca_do_motor.png",
+      "size": [
+        96,
+        96
+      ],
+      "visible_xyxy": [
+        29,
+        6,
+        70,
+        81
+      ],
+      "anchor": [
+        48,
+        80
+      ],
+      "depth": "fx",
+      "atlas": "atlas/g9_f05_fumaca_do_motor.png",
+      "local_index": 4,
+      "rect": [
+        384,
+        0,
+        96,
+        96
+      ],
+      "alpha": "coverage",
+      "mask_id": null
+    },
+    "F05_05": {
+      "name": "Fumaça do motor",
+      "file": "vfx/f05_fumaca_do_motor/f05_05_fumaca_do_motor.png",
+      "size": [
+        96,
+        96
+      ],
+      "visible_xyxy": [
+        29,
+        2,
+        72,
+        78
+      ],
+      "anchor": [
+        48,
+        80
+      ],
+      "depth": "fx",
+      "atlas": "atlas/g9_f05_fumaca_do_motor.png",
+      "local_index": 5,
+      "rect": [
+        480,
+        0,
+        96,
+        96
+      ],
+      "alpha": "coverage",
+      "mask_id": null
+    },
+    "F06_00": {
+      "name": "Vapor do êmbolo",
+      "file": "vfx/f06_vapor_do_embolo/f06_00_vapor_do_embolo.png",
+      "size": [
+        96,
+        96
+      ],
+      "visible_xyxy": [
+        33,
+        11,
+        70,
+        85
+      ],
+      "anchor": [
+        48,
+        80
+      ],
+      "depth": "fx",
+      "atlas": "atlas/g9_f06_vapor_do_embolo.png",
+      "local_index": 0,
+      "rect": [
+        0,
+        0,
+        96,
+        96
+      ],
+      "alpha": "coverage",
+      "mask_id": null
+    },
+    "F06_01": {
+      "name": "Vapor do êmbolo",
+      "file": "vfx/f06_vapor_do_embolo/f06_01_vapor_do_embolo.png",
+      "size": [
+        96,
+        96
+      ],
+      "visible_xyxy": [
+        35,
+        6,
+        72,
+        81
+      ],
+      "anchor": [
+        48,
+        80
+      ],
+      "depth": "fx",
+      "atlas": "atlas/g9_f06_vapor_do_embolo.png",
+      "local_index": 1,
+      "rect": [
+        96,
+        0,
+        96,
+        96
+      ],
+      "alpha": "coverage",
+      "mask_id": null
+    },
+    "F06_02": {
+      "name": "Vapor do êmbolo",
+      "file": "vfx/f06_vapor_do_embolo/f06_02_vapor_do_embolo.png",
+      "size": [
+        96,
+        96
+      ],
+      "visible_xyxy": [
+        35,
+        2,
+        75,
+        79
+      ],
+      "anchor": [
+        48,
+        80
+      ],
+      "depth": "fx",
+      "atlas": "atlas/g9_f06_vapor_do_embolo.png",
+      "local_index": 2,
+      "rect": [
+        192,
+        0,
+        96,
+        96
+      ],
+      "alpha": "coverage",
+      "mask_id": null
+    },
+    "F06_03": {
+      "name": "Vapor do êmbolo",
+      "file": "vfx/f06_vapor_do_embolo/f06_03_vapor_do_embolo.png",
+      "size": [
+        96,
+        96
+      ],
+      "visible_xyxy": [
+        34,
+        11,
+        70,
+        85
+      ],
+      "anchor": [
+        48,
+        80
+      ],
+      "depth": "fx",
+      "atlas": "atlas/g9_f06_vapor_do_embolo.png",
+      "local_index": 3,
+      "rect": [
+        288,
+        0,
+        96,
+        96
+      ],
+      "alpha": "coverage",
+      "mask_id": null
+    },
+    "F06_04": {
+      "name": "Vapor do êmbolo",
+      "file": "vfx/f06_vapor_do_embolo/f06_04_vapor_do_embolo.png",
+      "size": [
+        96,
+        96
+      ],
+      "visible_xyxy": [
+        36,
+        6,
+        70,
+        81
+      ],
+      "anchor": [
+        48,
+        80
+      ],
+      "depth": "fx",
+      "atlas": "atlas/g9_f06_vapor_do_embolo.png",
+      "local_index": 4,
+      "rect": [
+        384,
+        0,
+        96,
+        96
+      ],
+      "alpha": "coverage",
+      "mask_id": null
+    },
+    "F06_05": {
+      "name": "Vapor do êmbolo",
+      "file": "vfx/f06_vapor_do_embolo/f06_05_vapor_do_embolo.png",
+      "size": [
+        96,
+        96
+      ],
+      "visible_xyxy": [
+        37,
+        2,
+        72,
+        78
+      ],
+      "anchor": [
+        48,
+        80
+      ],
+      "depth": "fx",
+      "atlas": "atlas/g9_f06_vapor_do_embolo.png",
+      "local_index": 5,
+      "rect": [
+        480,
+        0,
+        96,
+        96
+      ],
+      "alpha": "coverage",
+      "mask_id": null
+    },
+    "F07_00": {
+      "name": "Coroa de sobrecarga",
+      "file": "vfx/f07_coroa_de_sobrecarga/f07_00_coroa_de_sobrecarga.png",
+      "size": [
+        96,
+        96
+      ],
+      "visible_xyxy": [
+        26,
+        27,
+        73,
+        68
+      ],
+      "anchor": [
+        48,
+        48
+      ],
+      "depth": "fx",
+      "atlas": "atlas/g9_f07_coroa_de_sobrecarga.png",
+      "local_index": 0,
+      "rect": [
+        0,
+        0,
+        96,
+        96
+      ],
+      "alpha": "coverage",
+      "mask_id": null
+    },
+    "F07_01": {
+      "name": "Coroa de sobrecarga",
+      "file": "vfx/f07_coroa_de_sobrecarga/f07_01_coroa_de_sobrecarga.png",
+      "size": [
+        96,
+        96
+      ],
+      "visible_xyxy": [
+        19,
+        21,
+        73,
+        77
+      ],
+      "anchor": [
+        48,
+        48
+      ],
+      "depth": "fx",
+      "atlas": "atlas/g9_f07_coroa_de_sobrecarga.png",
+      "local_index": 1,
+      "rect": [
+        96,
+        0,
+        96,
+        96
+      ],
+      "alpha": "binary",
+      "mask_id": null
+    },
+    "F07_02": {
+      "name": "Coroa de sobrecarga",
+      "file": "vfx/f07_coroa_de_sobrecarga/f07_02_coroa_de_sobrecarga.png",
+      "size": [
+        96,
+        96
+      ],
+      "visible_xyxy": [
+        15,
+        18,
+        80,
+        82
+      ],
+      "anchor": [
+        48,
+        48
+      ],
+      "depth": "fx",
+      "atlas": "atlas/g9_f07_coroa_de_sobrecarga.png",
+      "local_index": 2,
+      "rect": [
+        192,
+        0,
+        96,
+        96
+      ],
+      "alpha": "binary",
+      "mask_id": null
+    },
+    "F07_03": {
+      "name": "Coroa de sobrecarga",
+      "file": "vfx/f07_coroa_de_sobrecarga/f07_03_coroa_de_sobrecarga.png",
+      "size": [
+        96,
+        96
+      ],
+      "visible_xyxy": [
+        15,
+        14,
+        82,
+        82
+      ],
+      "anchor": [
+        48,
+        48
+      ],
+      "depth": "fx",
+      "atlas": "atlas/g9_f07_coroa_de_sobrecarga.png",
+      "local_index": 3,
+      "rect": [
+        288,
+        0,
+        96,
+        96
+      ],
+      "alpha": "coverage",
+      "mask_id": null
+    },
+    "F07_04": {
+      "name": "Coroa de sobrecarga",
+      "file": "vfx/f07_coroa_de_sobrecarga/f07_04_coroa_de_sobrecarga.png",
+      "size": [
+        96,
+        96
+      ],
+      "visible_xyxy": [
+        7,
+        10,
+        88,
+        88
+      ],
+      "anchor": [
+        48,
+        48
+      ],
+      "depth": "fx",
+      "atlas": "atlas/g9_f07_coroa_de_sobrecarga.png",
+      "local_index": 4,
+      "rect": [
+        384,
+        0,
+        96,
+        96
+      ],
+      "alpha": "coverage",
+      "mask_id": null
+    },
+    "F07_05": {
+      "name": "Coroa de sobrecarga",
+      "file": "vfx/f07_coroa_de_sobrecarga/f07_05_coroa_de_sobrecarga.png",
+      "size": [
+        96,
+        96
+      ],
+      "visible_xyxy": [
+        4,
+        7,
+        91,
+        87
+      ],
+      "anchor": [
+        48,
+        48
+      ],
+      "depth": "fx",
+      "atlas": "atlas/g9_f07_coroa_de_sobrecarga.png",
+      "local_index": 5,
+      "rect": [
+        480,
+        0,
+        96,
+        96
+      ],
+      "alpha": "coverage",
+      "mask_id": null
+    },
+    "F08_00": {
+      "name": "Lascas de carenagem",
+      "file": "vfx/f08_lascas_de_carenagem/f08_00_lascas_de_carenagem.png",
+      "size": [
+        96,
+        96
+      ],
+      "visible_xyxy": [
+        42,
+        36,
+        58,
+        52
+      ],
+      "anchor": [
+        48,
+        48
+      ],
+      "depth": "fx",
+      "atlas": "atlas/g9_f08_lascas_de_carenagem.png",
+      "local_index": 0,
+      "rect": [
+        0,
+        0,
+        96,
+        96
+      ],
+      "alpha": "coverage",
+      "mask_id": null
+    },
+    "F08_01": {
+      "name": "Lascas de carenagem",
+      "file": "vfx/f08_lascas_de_carenagem/f08_01_lascas_de_carenagem.png",
+      "size": [
+        96,
+        96
+      ],
+      "visible_xyxy": [
+        38,
+        26,
+        65,
+        53
+      ],
+      "anchor": [
+        48,
+        48
+      ],
+      "depth": "fx",
+      "atlas": "atlas/g9_f08_lascas_de_carenagem.png",
+      "local_index": 1,
+      "rect": [
+        96,
+        0,
+        96,
+        96
+      ],
+      "alpha": "binary",
+      "mask_id": null
+    },
+    "F08_02": {
+      "name": "Lascas de carenagem",
+      "file": "vfx/f08_lascas_de_carenagem/f08_02_lascas_de_carenagem.png",
+      "size": [
+        96,
+        96
+      ],
+      "visible_xyxy": [
+        33,
+        16,
+        71,
+        54
+      ],
+      "anchor": [
+        48,
+        48
+      ],
+      "depth": "fx",
+      "atlas": "atlas/g9_f08_lascas_de_carenagem.png",
+      "local_index": 2,
+      "rect": [
+        192,
+        0,
+        96,
+        96
+      ],
+      "alpha": "binary",
+      "mask_id": null
+    },
+    "F08_03": {
+      "name": "Lascas de carenagem",
+      "file": "vfx/f08_lascas_de_carenagem/f08_03_lascas_de_carenagem.png",
+      "size": [
+        96,
+        96
+      ],
+      "visible_xyxy": [
+        29,
+        19,
+        78,
+        63
+      ],
+      "anchor": [
+        48,
+        48
+      ],
+      "depth": "fx",
+      "atlas": "atlas/g9_f08_lascas_de_carenagem.png",
+      "local_index": 3,
+      "rect": [
+        288,
+        0,
+        96,
+        96
+      ],
+      "alpha": "coverage",
+      "mask_id": null
+    },
+    "F08_04": {
+      "name": "Lascas de carenagem",
+      "file": "vfx/f08_lascas_de_carenagem/f08_04_lascas_de_carenagem.png",
+      "size": [
+        96,
+        96
+      ],
+      "visible_xyxy": [
+        25,
+        24,
+        84,
+        74
+      ],
+      "anchor": [
+        48,
+        48
+      ],
+      "depth": "fx",
+      "atlas": "atlas/g9_f08_lascas_de_carenagem.png",
+      "local_index": 4,
+      "rect": [
+        384,
+        0,
+        96,
+        96
+      ],
+      "alpha": "coverage",
+      "mask_id": null
+    },
+    "F08_05": {
+      "name": "Lascas de carenagem",
+      "file": "vfx/f08_lascas_de_carenagem/f08_05_lascas_de_carenagem.png",
+      "size": [
+        96,
+        96
+      ],
+      "visible_xyxy": [
+        21,
+        26,
+        90,
+        88
+      ],
+      "anchor": [
+        48,
+        48
+      ],
+      "depth": "fx",
+      "atlas": "atlas/g9_f08_lascas_de_carenagem.png",
+      "local_index": 5,
+      "rect": [
+        480,
+        0,
+        96,
+        96
+      ],
+      "alpha": "coverage",
+      "mask_id": null
+    },
+    "F09_00": {
+      "name": "Onda de choque no piso",
+      "file": "vfx/f09_onda_de_choque_no_piso/f09_00_onda_de_choque_no_piso.png",
+      "size": [
+        96,
+        96
+      ],
+      "visible_xyxy": [
+        33,
+        41,
+        64,
+        56
+      ],
+      "anchor": [
+        48,
+        48
+      ],
+      "depth": "fx",
+      "atlas": "atlas/g9_f09_onda_de_choque_no_piso.png",
+      "local_index": 0,
+      "rect": [
+        0,
+        0,
+        96,
+        96
+      ],
+      "alpha": "coverage",
+      "mask_id": null
+    },
+    "F09_01": {
+      "name": "Onda de choque no piso",
+      "file": "vfx/f09_onda_de_choque_no_piso/f09_01_onda_de_choque_no_piso.png",
+      "size": [
+        96,
+        96
+      ],
+      "visible_xyxy": [
+        27,
+        38,
+        70,
+        59
+      ],
+      "anchor": [
+        48,
+        48
+      ],
+      "depth": "fx",
+      "atlas": "atlas/g9_f09_onda_de_choque_no_piso.png",
+      "local_index": 1,
+      "rect": [
+        96,
+        0,
+        96,
+        96
+      ],
+      "alpha": "binary",
+      "mask_id": null
+    },
+    "F09_02": {
+      "name": "Onda de choque no piso",
+      "file": "vfx/f09_onda_de_choque_no_piso/f09_02_onda_de_choque_no_piso.png",
+      "size": [
+        96,
+        96
+      ],
+      "visible_xyxy": [
+        22,
+        35,
+        75,
+        62
+      ],
+      "anchor": [
+        48,
+        48
+      ],
+      "depth": "fx",
+      "atlas": "atlas/g9_f09_onda_de_choque_no_piso.png",
+      "local_index": 2,
+      "rect": [
+        192,
+        0,
+        96,
+        96
+      ],
+      "alpha": "binary",
+      "mask_id": null
+    },
+    "F09_03": {
+      "name": "Onda de choque no piso",
+      "file": "vfx/f09_onda_de_choque_no_piso/f09_03_onda_de_choque_no_piso.png",
+      "size": [
+        96,
+        96
+      ],
+      "visible_xyxy": [
+        16,
+        32,
+        81,
+        65
+      ],
+      "anchor": [
+        48,
+        48
+      ],
+      "depth": "fx",
+      "atlas": "atlas/g9_f09_onda_de_choque_no_piso.png",
+      "local_index": 3,
+      "rect": [
+        288,
+        0,
+        96,
+        96
+      ],
+      "alpha": "coverage",
+      "mask_id": null
+    },
+    "F09_04": {
+      "name": "Onda de choque no piso",
+      "file": "vfx/f09_onda_de_choque_no_piso/f09_04_onda_de_choque_no_piso.png",
+      "size": [
+        96,
+        96
+      ],
+      "visible_xyxy": [
+        10,
+        29,
+        87,
+        68
+      ],
+      "anchor": [
+        48,
+        48
+      ],
+      "depth": "fx",
+      "atlas": "atlas/g9_f09_onda_de_choque_no_piso.png",
+      "local_index": 4,
+      "rect": [
+        384,
+        0,
+        96,
+        96
+      ],
+      "alpha": "coverage",
+      "mask_id": null
+    },
+    "F09_05": {
+      "name": "Onda de choque no piso",
+      "file": "vfx/f09_onda_de_choque_no_piso/f09_05_onda_de_choque_no_piso.png",
+      "size": [
+        96,
+        96
+      ],
+      "visible_xyxy": [
+        4,
+        26,
+        93,
+        71
+      ],
+      "anchor": [
+        48,
+        48
+      ],
+      "depth": "fx",
+      "atlas": "atlas/g9_f09_onda_de_choque_no_piso.png",
+      "local_index": 5,
+      "rect": [
+        480,
+        0,
+        96,
+        96
+      ],
+      "alpha": "coverage",
+      "mask_id": null
+    },
+    "F10_00": {
+      "name": "Corte de alimentação",
+      "file": "vfx/f10_corte_de_alimentacao/f10_00_corte_de_alimentacao.png",
+      "size": [
+        96,
+        96
+      ],
+      "visible_xyxy": [
+        11,
+        5,
+        92,
+        91
+      ],
+      "anchor": [
+        48,
+        48
+      ],
+      "depth": "fx",
+      "atlas": "atlas/g9_f10_corte_de_alimentacao.png",
+      "local_index": 0,
+      "rect": [
+        0,
+        0,
+        96,
+        96
+      ],
+      "alpha": "coverage",
+      "mask_id": null
+    },
+    "F10_01": {
+      "name": "Corte de alimentação",
+      "file": "vfx/f10_corte_de_alimentacao/f10_01_corte_de_alimentacao.png",
+      "size": [
+        96,
+        96
+      ],
+      "visible_xyxy": [
+        12,
+        16,
+        86,
+        87
+      ],
+      "anchor": [
+        48,
+        48
+      ],
+      "depth": "fx",
+      "atlas": "atlas/g9_f10_corte_de_alimentacao.png",
+      "local_index": 1,
+      "rect": [
+        96,
+        0,
+        96,
+        96
+      ],
+      "alpha": "binary",
+      "mask_id": null
+    },
+    "F10_02": {
+      "name": "Corte de alimentação",
+      "file": "vfx/f10_corte_de_alimentacao/f10_02_corte_de_alimentacao.png",
+      "size": [
+        96,
+        96
+      ],
+      "visible_xyxy": [
+        15,
+        18,
+        76,
+        82
+      ],
+      "anchor": [
+        48,
+        48
+      ],
+      "depth": "fx",
+      "atlas": "atlas/g9_f10_corte_de_alimentacao.png",
+      "local_index": 2,
+      "rect": [
+        192,
+        0,
+        96,
+        96
+      ],
+      "alpha": "binary",
+      "mask_id": null
+    },
+    "F10_03": {
+      "name": "Corte de alimentação",
+      "file": "vfx/f10_corte_de_alimentacao/f10_03_corte_de_alimentacao.png",
+      "size": [
+        96,
+        96
+      ],
+      "visible_xyxy": [
+        21,
+        20,
+        71,
+        76
+      ],
+      "anchor": [
+        48,
+        48
+      ],
+      "depth": "fx",
+      "atlas": "atlas/g9_f10_corte_de_alimentacao.png",
+      "local_index": 3,
+      "rect": [
+        288,
+        0,
+        96,
+        96
+      ],
+      "alpha": "coverage",
+      "mask_id": null
+    },
+    "F10_04": {
+      "name": "Corte de alimentação",
+      "file": "vfx/f10_corte_de_alimentacao/f10_04_corte_de_alimentacao.png",
+      "size": [
+        96,
+        96
+      ],
+      "visible_xyxy": [
+        27,
+        25,
+        70,
+        70
+      ],
+      "anchor": [
+        48,
+        48
+      ],
+      "depth": "fx",
+      "atlas": "atlas/g9_f10_corte_de_alimentacao.png",
+      "local_index": 4,
+      "rect": [
+        384,
+        0,
+        96,
+        96
+      ],
+      "alpha": "coverage",
+      "mask_id": null
+    },
+    "F10_05": {
+      "name": "Corte de alimentação",
+      "file": "vfx/f10_corte_de_alimentacao/f10_05_corte_de_alimentacao.png",
+      "size": [
+        96,
+        96
+      ],
+      "visible_xyxy": [
+        33,
+        30,
+        67,
+        66
+      ],
+      "anchor": [
+        48,
+        48
+      ],
+      "depth": "fx",
+      "atlas": "atlas/g9_f10_corte_de_alimentacao.png",
+      "local_index": 5,
+      "rect": [
+        480,
+        0,
+        96,
+        96
+      ],
+      "alpha": "coverage",
+      "mask_id": null
+    },
+    "F11_00": {
+      "name": "Estouro mecânico",
+      "file": "vfx/f11_estouro_mecanico/f11_00_estouro_mecanico.png",
+      "size": [
+        96,
+        96
+      ],
+      "visible_xyxy": [
+        35,
+        35,
+        62,
+        62
+      ],
+      "anchor": [
+        48,
+        48
+      ],
+      "depth": "fx",
+      "atlas": "atlas/g9_f11_estouro_mecanico.png",
+      "local_index": 0,
+      "rect": [
+        0,
+        0,
+        96,
+        96
+      ],
+      "alpha": "coverage",
+      "mask_id": null
+    },
+    "F11_01": {
+      "name": "Estouro mecânico",
+      "file": "vfx/f11_estouro_mecanico/f11_01_estouro_mecanico.png",
+      "size": [
+        96,
+        96
+      ],
+      "visible_xyxy": [
+        33,
+        30,
+        65,
+        62
+      ],
+      "anchor": [
+        48,
+        48
+      ],
+      "depth": "fx",
+      "atlas": "atlas/g9_f11_estouro_mecanico.png",
+      "local_index": 1,
+      "rect": [
+        96,
+        0,
+        96,
+        96
+      ],
+      "alpha": "binary",
+      "mask_id": null
+    },
+    "F11_02": {
+      "name": "Estouro mecânico",
+      "file": "vfx/f11_estouro_mecanico/f11_02_estouro_mecanico.png",
+      "size": [
+        96,
+        96
+      ],
+      "visible_xyxy": [
+        28,
+        23,
+        71,
+        68
+      ],
+      "anchor": [
+        48,
+        48
+      ],
+      "depth": "fx",
+      "atlas": "atlas/g9_f11_estouro_mecanico.png",
+      "local_index": 2,
+      "rect": [
+        192,
+        0,
+        96,
+        96
+      ],
+      "alpha": "binary",
+      "mask_id": null
+    },
+    "F11_03": {
+      "name": "Estouro mecânico",
+      "file": "vfx/f11_estouro_mecanico/f11_03_estouro_mecanico.png",
+      "size": [
+        96,
+        96
+      ],
+      "visible_xyxy": [
+        24,
+        19,
+        75,
+        75
+      ],
+      "anchor": [
+        48,
+        48
+      ],
+      "depth": "fx",
+      "atlas": "atlas/g9_f11_estouro_mecanico.png",
+      "local_index": 3,
+      "rect": [
+        288,
+        0,
+        96,
+        96
+      ],
+      "alpha": "coverage",
+      "mask_id": null
+    },
+    "F11_04": {
+      "name": "Estouro mecânico",
+      "file": "vfx/f11_estouro_mecanico/f11_04_estouro_mecanico.png",
+      "size": [
+        96,
+        96
+      ],
+      "visible_xyxy": [
+        17,
+        15,
+        81,
+        83
+      ],
+      "anchor": [
+        48,
+        48
+      ],
+      "depth": "fx",
+      "atlas": "atlas/g9_f11_estouro_mecanico.png",
+      "local_index": 4,
+      "rect": [
+        384,
+        0,
+        96,
+        96
+      ],
+      "alpha": "coverage",
+      "mask_id": null
+    },
+    "F11_05": {
+      "name": "Estouro mecânico",
+      "file": "vfx/f11_estouro_mecanico/f11_05_estouro_mecanico.png",
+      "size": [
+        96,
+        96
+      ],
+      "visible_xyxy": [
+        11,
+        11,
+        88,
+        91
+      ],
+      "anchor": [
+        48,
+        48
+      ],
+      "depth": "fx",
+      "atlas": "atlas/g9_f11_estouro_mecanico.png",
+      "local_index": 5,
+      "rect": [
+        480,
+        0,
+        96,
+        96
+      ],
+      "alpha": "coverage",
+      "mask_id": null
+    },
+    "I01_00": {
+      "name": "Fumaça residual",
+      "file": "sprites/defeated/i01_00_fumaca_residual.png",
+      "size": [
+        256,
+        256
+      ],
+      "visible_xyxy": [
+        62,
+        48,
+        162,
+        138
+      ],
+      "anchor": [
+        82,
+        220
+      ],
+      "depth": "fx",
+      "atlas": "atlas/g9_residual.png",
+      "local_index": 0,
+      "rect": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "alpha": "coverage",
+      "mask_id": null
+    },
+    "I01_01": {
+      "name": "Fumaça residual",
+      "file": "sprites/defeated/i01_01_fumaca_residual.png",
+      "size": [
+        256,
+        256
+      ],
+      "visible_xyxy": [
+        62,
+        43,
+        157,
+        144
+      ],
+      "anchor": [
+        82,
+        220
+      ],
+      "depth": "fx",
+      "atlas": "atlas/g9_residual.png",
+      "local_index": 1,
+      "rect": [
+        256,
+        0,
+        256,
+        256
+      ],
+      "alpha": "coverage",
+      "mask_id": null
+    },
+    "I01_02": {
+      "name": "Fumaça residual",
+      "file": "sprites/defeated/i01_02_fumaca_residual.png",
+      "size": [
+        256,
+        256
+      ],
+      "visible_xyxy": [
+        59,
+        39,
+        157,
+        140
+      ],
+      "anchor": [
+        82,
+        220
+      ],
+      "depth": "fx",
+      "atlas": "atlas/g9_residual.png",
+      "local_index": 2,
+      "rect": [
+        512,
+        0,
+        256,
+        256
+      ],
+      "alpha": "coverage",
+      "mask_id": null
+    },
+    "I01_03": {
+      "name": "Fumaça residual",
+      "file": "sprites/defeated/i01_03_fumaca_residual.png",
+      "size": [
+        256,
+        256
+      ],
+      "visible_xyxy": [
+        58,
+        48,
+        159,
+        137
+      ],
+      "anchor": [
+        82,
+        220
+      ],
+      "depth": "fx",
+      "atlas": "atlas/g9_residual.png",
+      "local_index": 3,
+      "rect": [
+        0,
+        256,
+        256,
+        256
+      ],
+      "alpha": "coverage",
+      "mask_id": null
+    },
+    "I01_04": {
+      "name": "Fumaça residual",
+      "file": "sprites/defeated/i01_04_fumaca_residual.png",
+      "size": [
+        256,
+        256
+      ],
+      "visible_xyxy": [
+        57,
+        43,
+        157,
+        144
+      ],
+      "anchor": [
+        82,
+        220
+      ],
+      "depth": "fx",
+      "atlas": "atlas/g9_residual.png",
+      "local_index": 4,
+      "rect": [
+        256,
+        256,
+        256,
+        256
+      ],
+      "alpha": "coverage",
+      "mask_id": null
+    },
+    "I01_05": {
+      "name": "Fumaça residual",
+      "file": "sprites/defeated/i01_05_fumaca_residual.png",
+      "size": [
+        256,
+        256
+      ],
+      "visible_xyxy": [
+        57,
+        39,
+        159,
+        140
+      ],
+      "anchor": [
+        82,
+        220
+      ],
+      "depth": "fx",
+      "atlas": "atlas/g9_residual.png",
+      "local_index": 5,
+      "rect": [
+        512,
+        256,
+        256,
+        256
+      ],
+      "alpha": "coverage",
+      "mask_id": null
+    },
+    "I02": {
+      "name": "Destroços com fumaça",
+      "file": "sprites/defeated/i02_destrocos_com_fumaca.png",
+      "size": [
+        256,
+        256
+      ],
+      "visible_xyxy": [
+        19,
+        48,
+        225,
+        245
+      ],
+      "anchor": [
+        82,
+        220
+      ],
+      "depth": "boss_y",
+      "recipe": [
+        "I00",
+        "I01_00"
+      ],
+      "alpha": "coverage",
+      "mask_id": null,
+      "atlas": null,
+      "local_index": null,
+      "rect": [
+        0,
+        0,
+        256,
+        256
+      ]
+    },
+    "G00_0": {
+      "name": "Área circular leve",
+      "file": "telegraphs/g00_0_area_circular_leve.png",
+      "size": [
+        128,
+        128
+      ],
+      "visible_xyxy": [
+        4,
+        4,
+        125,
+        125
+      ],
+      "anchor": [
+        64,
+        64
+      ],
+      "depth": "floor_fx",
+      "opacity": 0.54,
+      "atlas": "atlas/g9_telegraphs.png",
+      "local_index": 0,
+      "rect": [
+        0,
+        0,
+        128,
+        128
+      ],
+      "alpha": "coverage",
+      "mask_id": null
+    },
+    "G00_1": {
+      "name": "Área circular acentuado",
+      "file": "telegraphs/g00_1_area_circular_acentuado.png",
+      "size": [
+        128,
+        128
+      ],
+      "visible_xyxy": [
+        4,
+        4,
+        125,
+        125
+      ],
+      "anchor": [
+        64,
+        64
+      ],
+      "depth": "floor_fx",
+      "opacity": 0.94,
+      "atlas": "atlas/g9_telegraphs.png",
+      "local_index": 1,
+      "rect": [
+        192,
+        0,
+        128,
+        128
+      ],
+      "alpha": "coverage",
+      "mask_id": null
+    },
+    "G01_0": {
+      "name": "Faixa de varredura leve",
+      "file": "telegraphs/g01_0_faixa_de_varredura_leve.png",
+      "size": [
+        192,
+        64
+      ],
+      "visible_xyxy": [
+        2,
+        2,
+        192,
+        62
+      ],
+      "anchor": [
+        96,
+        32
+      ],
+      "depth": "floor_fx",
+      "opacity": 0.54,
+      "atlas": "atlas/g9_telegraphs.png",
+      "local_index": 2,
+      "rect": [
+        0,
+        128,
+        192,
+        64
+      ],
+      "alpha": "coverage",
+      "mask_id": null
+    },
+    "G01_1": {
+      "name": "Faixa de varredura acentuado",
+      "file": "telegraphs/g01_1_faixa_de_varredura_acentuado.png",
+      "size": [
+        192,
+        64
+      ],
+      "visible_xyxy": [
+        2,
+        2,
+        192,
+        62
+      ],
+      "anchor": [
+        96,
+        32
+      ],
+      "depth": "floor_fx",
+      "opacity": 0.94,
+      "atlas": "atlas/g9_telegraphs.png",
+      "local_index": 3,
+      "rect": [
+        192,
+        128,
+        192,
+        64
+      ],
+      "alpha": "coverage",
+      "mask_id": null
+    },
+    "G02_0": {
+      "name": "Sentido do braço leve",
+      "file": "telegraphs/g02_0_sentido_do_braco_leve.png",
+      "size": [
+        96,
+        64
+      ],
+      "visible_xyxy": [
+        5,
+        9,
+        92,
+        56
+      ],
+      "anchor": [
+        48,
+        32
+      ],
+      "depth": "floor_fx",
+      "opacity": 0.54,
+      "atlas": "atlas/g9_telegraphs.png",
+      "local_index": 4,
+      "rect": [
+        0,
+        256,
+        96,
+        64
+      ],
+      "alpha": "coverage",
+      "mask_id": null
+    },
+    "G02_1": {
+      "name": "Sentido do braço acentuado",
+      "file": "telegraphs/g02_1_sentido_do_braco_acentuado.png",
+      "size": [
+        96,
+        64
+      ],
+      "visible_xyxy": [
+        5,
+        9,
+        92,
+        56
+      ],
+      "anchor": [
+        48,
+        32
+      ],
+      "depth": "floor_fx",
+      "opacity": 0.94,
+      "atlas": "atlas/g9_telegraphs.png",
+      "local_index": 5,
+      "rect": [
+        192,
+        256,
+        96,
+        64
+      ],
+      "alpha": "coverage",
+      "mask_id": null
+    },
+    "G03_0": {
+      "name": "Perigo linear leve",
+      "file": "telegraphs/g03_0_perigo_linear_leve.png",
+      "size": [
+        192,
+        32
+      ],
+      "visible_xyxy": [
+        2,
+        2,
+        192,
+        30
+      ],
+      "anchor": [
+        96,
+        16
+      ],
+      "depth": "floor_fx",
+      "opacity": 0.54,
+      "atlas": "atlas/g9_telegraphs.png",
+      "local_index": 6,
+      "rect": [
+        0,
+        384,
+        192,
+        32
+      ],
+      "alpha": "coverage",
+      "mask_id": null
+    },
+    "G03_1": {
+      "name": "Perigo linear acentuado",
+      "file": "telegraphs/g03_1_perigo_linear_acentuado.png",
+      "size": [
+        192,
+        32
+      ],
+      "visible_xyxy": [
+        2,
+        2,
+        192,
+        30
+      ],
+      "anchor": [
+        96,
+        16
+      ],
+      "depth": "floor_fx",
+      "opacity": 0.94,
+      "atlas": "atlas/g9_telegraphs.png",
+      "local_index": 7,
+      "rect": [
+        192,
+        384,
+        192,
+        32
+      ],
+      "alpha": "coverage",
+      "mask_id": null
+    },
+    "G04_0": {
+      "name": "Aviso de sobrecarga leve",
+      "file": "telegraphs/g04_0_aviso_de_sobrecarga_leve.png",
+      "size": [
+        128,
+        128
+      ],
+      "visible_xyxy": [
+        4,
+        4,
+        125,
+        125
+      ],
+      "anchor": [
+        64,
+        64
+      ],
+      "depth": "floor_fx",
+      "opacity": 0.54,
+      "atlas": "atlas/g9_telegraphs.png",
+      "local_index": 8,
+      "rect": [
+        0,
+        512,
+        128,
+        128
+      ],
+      "alpha": "coverage",
+      "mask_id": null
+    },
+    "G04_1": {
+      "name": "Aviso de sobrecarga acentuado",
+      "file": "telegraphs/g04_1_aviso_de_sobrecarga_acentuado.png",
+      "size": [
+        128,
+        128
+      ],
+      "visible_xyxy": [
+        4,
+        4,
+        125,
+        125
+      ],
+      "anchor": [
+        64,
+        64
+      ],
+      "depth": "floor_fx",
+      "opacity": 0.94,
+      "atlas": "atlas/g9_telegraphs.png",
+      "local_index": 9,
+      "rect": [
+        192,
+        512,
+        128,
+        128
+      ],
+      "alpha": "coverage",
+      "mask_id": null
+    },
+    "G05_0": {
+      "name": "Tensionamento mecânico leve",
+      "file": "telegraphs/g05_0_tensionamento_mecanico_leve.png",
+      "size": [
+        96,
+        96
+      ],
+      "visible_xyxy": [
+        4,
+        4,
+        93,
+        93
+      ],
+      "anchor": [
+        48,
+        48
+      ],
+      "depth": "floor_fx",
+      "opacity": 0.54,
+      "atlas": "atlas/g9_telegraphs.png",
+      "local_index": 10,
+      "rect": [
+        0,
+        640,
+        96,
+        96
+      ],
+      "alpha": "coverage",
+      "mask_id": null
+    },
+    "G05_1": {
+      "name": "Tensionamento mecânico acentuado",
+      "file": "telegraphs/g05_1_tensionamento_mecanico_acentuado.png",
+      "size": [
+        96,
+        96
+      ],
+      "visible_xyxy": [
+        4,
+        4,
+        93,
+        93
+      ],
+      "anchor": [
+        48,
+        48
+      ],
+      "depth": "floor_fx",
+      "opacity": 0.94,
+      "atlas": "atlas/g9_telegraphs.png",
+      "local_index": 11,
+      "rect": [
+        192,
+        640,
+        96,
+        96
+      ],
+      "alpha": "coverage",
+      "mask_id": null
+    }
+  }
+}

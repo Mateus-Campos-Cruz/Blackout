@@ -1,0 +1,15 @@
+PASS native building export and anchor diagnosis
+PASS campaign starts in powered workshop with gradual abilities and separate save
+PASS 1844 administrative map, candle, impact, drone and first automatic pulse
+PASS device pickup, real PEM, station, attack and laser tutorials, save and exit
+PASS street NPC identities, Robot, gated investigation, record and persistent journal
+PASS 015-A | campaign.html opens saved docks and animates DOC-T02 in its own frame loop
+PASS duplicate progression rejected, old saves preserved and prototype still available
+PASS ION-A01 directions and movement render on the real Canvas
+FAIL 015-B/C old checkpoint, boss defeat, two phases, manifest, reward and durable ending Error: Expected crane low
+    at check (http://127.0.0.1:63564/tests/prologue-browser.js:2:83)
+    at untilState (http://127.0.0.1:63564/tests/prologue-browser.js:185:3)
+    at http://127.0.0.1:63564/tests/prologue-browser.js:192:2
+    at async test (http://127.0.0.1:63564/tests/prologue-browser.js:3:33)
+    at async http://127.0.0.1:63564/tests/prologue-browser.js:177:1
+8 passaram; 1 falharam.

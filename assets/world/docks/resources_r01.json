@@ -1,0 +1,464 @@
+{
+  "version": 1,
+  "resources": {
+    "DOC-T01-D-BLD-00": {
+      "atlas": "doc_t01_d_bld_00.png",
+      "local_index": 0,
+      "anchor_px": [
+        112,
+        159
+      ],
+      "depth_category": "object"
+    },
+    "DOC-T01-D-BLD-01": {
+      "atlas": "doc_t01_d_bld_01.png",
+      "local_index": 0,
+      "anchor_px": [
+        96,
+        127
+      ],
+      "depth_category": "object"
+    },
+    "DOC-T01-D-BLD-02": {
+      "atlas": "doc_t01_d_bld_02.png",
+      "local_index": 0,
+      "anchor_px": [
+        80,
+        127
+      ],
+      "depth_category": "object"
+    },
+    "DOC-T01-D-BLD-03": {
+      "atlas": "doc_t01_d_bld_03.png",
+      "local_index": 0,
+      "anchor_px": [
+        80,
+        127
+      ],
+      "depth_category": "object"
+    },
+    "DOC-T01-D-BLD-04": {
+      "atlas": "doc_t01_d_bld_04.png",
+      "local_index": 0,
+      "anchor_px": [
+        48,
+        95
+      ],
+      "depth_category": "object"
+    },
+    "DOC-T01-D-BLD-05": {
+      "atlas": "doc_t01_d_bld_05.png",
+      "local_index": 0,
+      "anchor_px": [
+        96,
+        127
+      ],
+      "depth_category": "object"
+    },
+    "DOC-T01-G-04": {
+      "atlas": "doc_t01_g_04.png",
+      "local_index": 0,
+      "anchor_px": [
+        144,
+        107
+      ],
+      "depth_category": "object"
+    },
+    "DOC-T01-G-05": {
+      "atlas": "doc_t01_g_05.png",
+      "local_index": 0,
+      "anchor_px": [
+        64,
+        80
+      ],
+      "depth_category": "object"
+    },
+    "DOC-T01-G-00": {
+      "atlas": "doc_t01_g_00.png",
+      "local_index": 0,
+      "anchor_px": [
+        45,
+        150
+      ],
+      "depth_category": "object"
+    },
+    "DOC-T01-G-02": {
+      "atlas": "doc_t01_g_02.png",
+      "local_index": 0,
+      "anchor_px": [
+        80,
+        120
+      ],
+      "depth_category": "object"
+    },
+    "DOC-T01-G-01": {
+      "atlas": "doc_t01_g_01.png",
+      "local_index": 0,
+      "anchor_px": [
+        32,
+        122
+      ],
+      "depth_category": "object"
+    },
+    "DOC-T01-G-06": {
+      "atlas": "doc_t01_g_06.png",
+      "local_index": 0,
+      "anchor_px": [
+        64,
+        120
+      ],
+      "depth_category": "object"
+    },
+    "DOC-T01-G-07": {
+      "atlas": "doc_t01_g_07.png",
+      "local_index": 0,
+      "anchor_px": [
+        64,
+        152
+      ],
+      "depth_category": "object"
+    },
+    "DOC-T01-E-00": {
+      "atlas": "docks_infrastructure_01e.png",
+      "local_index": 0,
+      "anchor_px": [
+        32,
+        63
+      ],
+      "depth_category": "object"
+    },
+    "DOC-T01-E-01": {
+      "atlas": "docks_infrastructure_01e.png",
+      "local_index": 1,
+      "anchor_px": [
+        32,
+        63
+      ],
+      "depth_category": "object"
+    },
+    "DOC-T01-E-02": {
+      "atlas": "docks_infrastructure_01e.png",
+      "local_index": 2,
+      "anchor_px": [
+        32,
+        63
+      ],
+      "depth_category": "object"
+    },
+    "DOC-T01-E-03": {
+      "atlas": "docks_infrastructure_01e.png",
+      "local_index": 3,
+      "anchor_px": [
+        32,
+        63
+      ],
+      "depth_category": "object"
+    },
+    "DOC-T01-E-04": {
+      "atlas": "docks_infrastructure_01e.png",
+      "local_index": 4,
+      "anchor_px": [
+        32,
+        63
+      ],
+      "depth_category": "object"
+    },
+    "DOC-T01-E-05": {
+      "atlas": "docks_infrastructure_01e.png",
+      "local_index": 5,
+      "anchor_px": [
+        32,
+        63
+      ],
+      "depth_category": "object"
+    },
+    "DOC-T01-E-06": {
+      "atlas": "docks_infrastructure_01e.png",
+      "local_index": 6,
+      "anchor_px": [
+        32,
+        63
+      ],
+      "depth_category": "object"
+    },
+    "DOC-T01-E-07": {
+      "atlas": "docks_infrastructure_01e.png",
+      "local_index": 7,
+      "anchor_px": [
+        32,
+        63
+      ],
+      "depth_category": "object"
+    },
+    "DOC-T01-E-08": {
+      "atlas": "docks_infrastructure_01e.png",
+      "local_index": 8,
+      "anchor_px": [
+        32,
+        63
+      ],
+      "depth_category": "object"
+    },
+    "DOC-T01-E-09": {
+      "atlas": "docks_infrastructure_01e.png",
+      "local_index": 9,
+      "anchor_px": [
+        32,
+        63
+      ],
+      "depth_category": "object"
+    },
+    "DOC-T01-E-10": {
+      "atlas": "docks_infrastructure_01e.png",
+      "local_index": 10,
+      "anchor_px": [
+        32,
+        63
+      ],
+      "depth_category": "object"
+    },
+    "DOC-T01-E-11": {
+      "atlas": "docks_infrastructure_01e.png",
+      "local_index": 11,
+      "anchor_px": [
+        32,
+        63
+      ],
+      "depth_category": "object"
+    },
+    "DOC-T01-E-12": {
+      "atlas": "docks_infrastructure_01e.png",
+      "local_index": 12,
+      "anchor_px": [
+        32,
+        63
+      ],
+      "depth_category": "object"
+    },
+    "DOC-T01-E-13": {
+      "atlas": "docks_infrastructure_01e.png",
+      "local_index": 13,
+      "anchor_px": [
+        32,
+        63
+      ],
+      "depth_category": "object"
+    },
+    "DOC-T01-E-14": {
+      "atlas": "docks_infrastructure_01e.png",
+      "local_index": 14,
+      "anchor_px": [
+        32,
+        63
+      ],
+      "depth_category": "object"
+    },
+    "DOC-T01-E-15": {
+      "atlas": "docks_infrastructure_01e.png",
+      "local_index": 15,
+      "anchor_px": [
+        32,
+        63
+      ],
+      "depth_category": "object"
+    },
+    "DOC-T01-X-00": {
+      "atlas": "docks_port_fixtures_01x.png",
+      "local_index": 0,
+      "anchor_px": [
+        16,
+        31
+      ],
+      "depth_category": "object"
+    },
+    "DOC-T01-X-01": {
+      "atlas": "docks_port_fixtures_01x.png",
+      "local_index": 1,
+      "anchor_px": [
+        16,
+        31
+      ],
+      "depth_category": "object"
+    },
+    "DOC-T01-X-04": {
+      "atlas": "docks_port_fixtures_01x.png",
+      "local_index": 4,
+      "anchor_px": [
+        16,
+        31
+      ],
+      "depth_category": "object"
+    },
+    "DOC-T01-X-05": {
+      "atlas": "docks_port_fixtures_01x.png",
+      "local_index": 5,
+      "anchor_px": [
+        16,
+        31
+      ],
+      "depth_category": "object"
+    },
+    "DOC-T01-H-00": {
+      "atlas": "docks_storytelling_01h.png",
+      "local_index": 0,
+      "anchor_px": [
+        16,
+        31
+      ],
+      "depth_category": "object"
+    },
+    "DOC-T01-H-01": {
+      "atlas": "docks_storytelling_01h.png",
+      "local_index": 1,
+      "anchor_px": [
+        16,
+        31
+      ],
+      "depth_category": "object"
+    },
+    "DOC-T01-H-02": {
+      "atlas": "docks_storytelling_01h.png",
+      "local_index": 2,
+      "anchor_px": [
+        16,
+        31
+      ],
+      "depth_category": "object"
+    },
+    "DOC-T01-H-03": {
+      "atlas": "docks_storytelling_01h.png",
+      "local_index": 3,
+      "anchor_px": [
+        16,
+        31
+      ],
+      "depth_category": "object"
+    },
+    "DOC-T01-H-04": {
+      "atlas": "docks_storytelling_01h.png",
+      "local_index": 4,
+      "anchor_px": [
+        16,
+        31
+      ],
+      "depth_category": "object"
+    },
+    "DOC-T01-H-05": {
+      "atlas": "docks_storytelling_01h.png",
+      "local_index": 5,
+      "anchor_px": [
+        16,
+        31
+      ],
+      "depth_category": "object"
+    },
+    "DOC-T01-H-06": {
+      "atlas": "docks_storytelling_01h.png",
+      "local_index": 6,
+      "anchor_px": [
+        16,
+        31
+      ],
+      "depth_category": "object"
+    },
+    "DOC-T01-H-07": {
+      "atlas": "docks_storytelling_01h.png",
+      "local_index": 7,
+      "anchor_px": [
+        16,
+        31
+      ],
+      "depth_category": "object"
+    },
+    "DOC-T01-H-09": {
+      "atlas": "docks_storytelling_01h.png",
+      "local_index": 9,
+      "anchor_px": [
+        16,
+        31
+      ],
+      "depth_category": "object"
+    },
+    "DOC-T01-H-11": {
+      "atlas": "docks_storytelling_01h.png",
+      "local_index": 11,
+      "anchor_px": [
+        16,
+        31
+      ],
+      "depth_category": "object"
+    },
+    "DOC-T01-H-13": {
+      "atlas": "docks_storytelling_01h.png",
+      "local_index": 13,
+      "anchor_px": [
+        16,
+        31
+      ],
+      "depth_category": "object"
+    },
+    "DOC-T01-H-15": {
+      "atlas": "docks_storytelling_01h.png",
+      "local_index": 15,
+      "anchor_px": [
+        16,
+        31
+      ],
+      "depth_category": "object"
+    },
+    "DOC-T01-H-17": {
+      "atlas": "docks_storytelling_01h.png",
+      "local_index": 17,
+      "anchor_px": [
+        16,
+        31
+      ],
+      "depth_category": "object"
+    },
+    "DOC-T01-H-19": {
+      "atlas": "docks_storytelling_01h.png",
+      "local_index": 19,
+      "anchor_px": [
+        16,
+        31
+      ],
+      "depth_category": "object"
+    },
+    "DOC-T01-H-20": {
+      "atlas": "docks_storytelling_01h.png",
+      "local_index": 20,
+      "anchor_px": [
+        16,
+        31
+      ],
+      "depth_category": "object"
+    },
+    "DOC-T01-H-21": {
+      "atlas": "docks_storytelling_01h.png",
+      "local_index": 21,
+      "anchor_px": [
+        16,
+        31
+      ],
+      "depth_category": "object"
+    },
+    "DOC-T01-H-22": {
+      "atlas": "docks_storytelling_01h.png",
+      "local_index": 22,
+      "anchor_px": [
+        16,
+        31
+      ],
+      "depth_category": "object"
+    },
+    "DOC-T01-H-23": {
+      "atlas": "docks_storytelling_01h.png",
+      "local_index": 23,
+      "anchor_px": [
+        16,
+        31
+      ],
+      "depth_category": "object"
+    }
+  }
+}

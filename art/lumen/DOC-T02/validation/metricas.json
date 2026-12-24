@@ -1,0 +1,389 @@
+{
+  "png": 440,
+  "registered": 246,
+  "atlas": 52,
+  "crops": 236,
+  "mask_count": 119,
+  "mask_crops": 115,
+  "poses": 98,
+  "ops": 1891,
+  "max_error": 0.6003,
+  "clips": {
+    "C00": {
+      "frames": 4,
+      "total_ms": 2080,
+      "loop": true,
+      "changed_pixels": [
+        692,
+        694,
+        694,
+        692
+      ],
+      "max_tip_step_px": 1.0
+    },
+    "C01": {
+      "frames": 8,
+      "total_ms": 1275,
+      "loop": false,
+      "changed_pixels": [
+        839,
+        3283,
+        4835,
+        4994,
+        4664,
+        2930,
+        4028
+      ],
+      "max_tip_step_px": 7.07
+    },
+    "C02": {
+      "frames": 4,
+      "total_ms": 1165,
+      "loop": true,
+      "changed_pixels": [
+        3734,
+        1204,
+        2646,
+        3215
+      ],
+      "max_tip_step_px": 4.0
+    },
+    "C03": {
+      "frames": 6,
+      "total_ms": 915,
+      "loop": false,
+      "changed_pixels": [
+        4449,
+        5766,
+        5920,
+        5157,
+        3894
+      ],
+      "max_tip_step_px": 11.7
+    },
+    "C04": {
+      "frames": 8,
+      "total_ms": 900,
+      "loop": false,
+      "changed_pixels": [
+        5933,
+        6762,
+        6998,
+        6368,
+        5889,
+        5145,
+        6059
+      ],
+      "max_tip_step_px": 15.0
+    },
+    "C05": {
+      "frames": 8,
+      "total_ms": 873,
+      "loop": false,
+      "changed_pixels": [
+        5983,
+        7518,
+        8131,
+        8389,
+        15061,
+        12247,
+        9703
+      ],
+      "max_tip_step_px": 34.0
+    },
+    "C06": {
+      "frames": 6,
+      "total_ms": 785,
+      "loop": false,
+      "changed_pixels": [
+        12802,
+        7614,
+        7345,
+        6843,
+        5245
+      ],
+      "max_tip_step_px": 28.16
+    },
+    "C07": {
+      "frames": 4,
+      "total_ms": 910,
+      "loop": false,
+      "changed_pixels": [
+        8194,
+        7634,
+        2765
+      ],
+      "max_tip_step_px": 4.24
+    },
+    "C08": {
+      "frames": 6,
+      "total_ms": 930,
+      "loop": false,
+      "changed_pixels": [
+        1816,
+        3738,
+        2895,
+        1684,
+        2223
+      ],
+      "max_tip_step_px": 1.41
+    },
+    "C09": {
+      "frames": 6,
+      "total_ms": 785,
+      "loop": false,
+      "changed_pixels": [
+        10644,
+        11909,
+        4383,
+        7220,
+        1536
+      ],
+      "max_tip_step_px": 5.1
+    },
+    "C10": {
+      "frames": 4,
+      "total_ms": 502,
+      "loop": false,
+      "changed_pixels": [
+        10765,
+        10234,
+        5408
+      ],
+      "max_tip_step_px": 8.54
+    },
+    "C11": {
+      "frames": 10,
+      "total_ms": 1415,
+      "loop": false,
+      "changed_pixels": [
+        12830,
+        7058,
+        7870,
+        15354,
+        13898,
+        9356,
+        10513,
+        10660,
+        8870
+      ],
+      "max_tip_step_px": 24.08
+    },
+    "C12": {
+      "frames": 8,
+      "total_ms": 1175,
+      "loop": true,
+      "changed_pixels": [
+        5903,
+        10912,
+        5072,
+        12609,
+        9258,
+        10737,
+        8945,
+        3042
+      ],
+      "max_tip_step_px": 8.25
+    },
+    "C13": {
+      "frames": 12,
+      "total_ms": 1755,
+      "loop": false,
+      "changed_pixels": [
+        10071,
+        13286,
+        14087,
+        10417,
+        13812,
+        6905,
+        12157,
+        15293,
+        10491,
+        10081,
+        2496
+      ],
+      "max_tip_step_px": 24.19
+    },
+    "F00": {
+      "frames": 6,
+      "total_ms": 550,
+      "loop": false,
+      "changed_pixels": [
+        266,
+        350,
+        449,
+        426,
+        336
+      ],
+      "max_tip_step_px": null
+    },
+    "F01": {
+      "frames": 6,
+      "total_ms": 550,
+      "loop": false,
+      "changed_pixels": [
+        938,
+        736,
+        1468,
+        1588,
+        1830
+      ],
+      "max_tip_step_px": null
+    },
+    "F02": {
+      "frames": 6,
+      "total_ms": 930,
+      "loop": false,
+      "changed_pixels": [
+        497,
+        377,
+        712,
+        859,
+        901
+      ],
+      "max_tip_step_px": null
+    },
+    "F03": {
+      "frames": 6,
+      "total_ms": 550,
+      "loop": false,
+      "changed_pixels": [
+        292,
+        409,
+        481,
+        462,
+        402
+      ],
+      "max_tip_step_px": null
+    },
+    "F04": {
+      "frames": 6,
+      "total_ms": 550,
+      "loop": false,
+      "changed_pixels": [
+        1014,
+        819,
+        998,
+        925,
+        938
+      ],
+      "max_tip_step_px": null
+    },
+    "F05": {
+      "frames": 6,
+      "total_ms": 930,
+      "loop": true,
+      "changed_pixels": [
+        1805,
+        1991,
+        2051,
+        1764,
+        1979,
+        2062
+      ],
+      "max_tip_step_px": null
+    },
+    "F06": {
+      "frames": 6,
+      "total_ms": 930,
+      "loop": true,
+      "changed_pixels": [
+        1810,
+        1943,
+        1966,
+        1652,
+        1845,
+        1947
+      ],
+      "max_tip_step_px": null
+    },
+    "F07": {
+      "frames": 6,
+      "total_ms": 550,
+      "loop": false,
+      "changed_pixels": [
+        860,
+        1153,
+        1045,
+        1234,
+        1334
+      ],
+      "max_tip_step_px": null
+    },
+    "F08": {
+      "frames": 6,
+      "total_ms": 550,
+      "loop": false,
+      "changed_pixels": [
+        308,
+        375,
+        422,
+        454,
+        466
+      ],
+      "max_tip_step_px": null
+    },
+    "F09": {
+      "frames": 6,
+      "total_ms": 550,
+      "loop": false,
+      "changed_pixels": [
+        405,
+        558,
+        737,
+        895,
+        1069
+      ],
+      "max_tip_step_px": null
+    },
+    "F10": {
+      "frames": 6,
+      "total_ms": 550,
+      "loop": false,
+      "changed_pixels": [
+        828,
+        805,
+        713,
+        596,
+        516
+      ],
+      "max_tip_step_px": null
+    },
+    "F11": {
+      "frames": 6,
+      "total_ms": 550,
+      "loop": false,
+      "changed_pixels": [
+        826,
+        1399,
+        1829,
+        1968,
+        1649
+      ],
+      "max_tip_step_px": null
+    },
+    "I01": {
+      "frames": 6,
+      "total_ms": 1140,
+      "loop": true,
+      "changed_pixels": [
+        3856,
+        3755,
+        4030,
+        3826,
+        3784,
+        4053
+      ],
+      "max_tip_step_px": null
+    }
+  },
+  "webp": 72,
+  "webp_ms": 12385,
+  "sources_checked": 68,
+  "doc_t01_scene_assets": 29,
+  "structures": [
+    "D00",
+    "D01",
+    "I00"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "type": "tileset",
+  "version": "1.10",
+  "name": "doc_t01_g_05",
+  "tilewidth": 128,
+  "tileheight": 96,
+  "tilecount": 1,
+  "columns": 1,
+  "margin": 0,
+  "spacing": 0,
+  "image": "doc-t01-g-05_embarcacao_manutencao.png",
+  "imagewidth": 128,
+  "imageheight": 96
+}

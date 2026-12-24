@@ -10,7 +10,7 @@ def main():
             for p in folder.iterdir():
                 if p.is_file() and p.suffix in ['.js','.html','.css']:server.files['/'+p.relative_to(ROOT).as_posix()]=p
         server.requests=set();server.overrides={};server.fail_once=set();server.delayed=set()
-        run=subprocess.run(['node',str(ROOT/'tests/chrome-real.js'),str(CHROME),profile,f'http://127.0.0.1:{server.server_port}/tests/prologue-browser.html',str(dest.resolve())],capture_output=True,encoding='utf8',errors='replace',timeout=100)
+        run=subprocess.run(['node',str(ROOT/'tests/chrome-real.js'),str(CHROME),profile,f'http://127.0.0.1:{server.server_port}/tests/prologue-browser.html?isolated',str(dest.resolve())],capture_output=True,encoding='utf8',errors='replace',timeout=100)
         if run.returncode:raise RuntimeError(run.stderr[-4000:])
         match=re.search(r'<pre id="results"([^>]*)>(.*?)</pre>',run.stdout,re.S)
         if not match:raise RuntimeError(run.stdout[:1000])

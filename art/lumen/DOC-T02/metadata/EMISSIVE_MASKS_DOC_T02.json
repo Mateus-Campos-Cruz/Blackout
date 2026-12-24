@@ -1,0 +1,2133 @@
+{
+  "package": "DOC-T02",
+  "version": "1.0",
+  "method": "White alpha at reserved colors on final visible pixels",
+  "rgb": [
+    "#21cddd",
+    "#93ffff",
+    "#ffaa31",
+    "#fff1a1",
+    "#ff4140",
+    "#ff7542",
+    "#b18bff",
+    "#efffff"
+  ],
+  "blend": "Tint + additive, sem soma dupla de peça e quadro",
+  "alpha_zero": "Emissão intencionalmente desligada",
+  "entries": {
+    "E00": {
+      "file": "emissive/e00_mask.png",
+      "base": "E00",
+      "size": [
+        48,
+        48
+      ],
+      "lit_pixels": 102,
+      "mode": "alpha",
+      "enabled": true,
+      "atlas": "emissive/atlas/g9_energy.png",
+      "rect": [
+        0,
+        0,
+        48,
+        48
+      ]
+    },
+    "E01": {
+      "file": "emissive/e01_mask.png",
+      "base": "E01",
+      "size": [
+        48,
+        48
+      ],
+      "lit_pixels": 398,
+      "mode": "alpha",
+      "enabled": true,
+      "atlas": "emissive/atlas/g9_energy.png",
+      "rect": [
+        48,
+        0,
+        48,
+        48
+      ]
+    },
+    "E02": {
+      "file": "emissive/e02_mask.png",
+      "base": "E02",
+      "size": [
+        48,
+        48
+      ],
+      "lit_pixels": 465,
+      "mode": "alpha",
+      "enabled": true,
+      "atlas": "emissive/atlas/g9_energy.png",
+      "rect": [
+        96,
+        0,
+        48,
+        48
+      ]
+    },
+    "E03": {
+      "file": "emissive/e03_mask.png",
+      "base": "E03",
+      "size": [
+        48,
+        48
+      ],
+      "lit_pixels": 0,
+      "mode": "alpha",
+      "enabled": false,
+      "atlas": "emissive/atlas/g9_energy.png",
+      "rect": [
+        0,
+        48,
+        48,
+        48
+      ]
+    },
+    "E04": {
+      "file": "emissive/e04_mask.png",
+      "base": "E04",
+      "size": [
+        48,
+        48
+      ],
+      "lit_pixels": 608,
+      "mode": "alpha",
+      "enabled": true,
+      "atlas": "emissive/atlas/g9_energy.png",
+      "rect": [
+        48,
+        48,
+        48,
+        48
+      ]
+    },
+    "E05": {
+      "file": "emissive/e05_mask.png",
+      "base": "E05",
+      "size": [
+        48,
+        48
+      ],
+      "lit_pixels": 460,
+      "mode": "alpha",
+      "enabled": true,
+      "atlas": "emissive/atlas/g9_energy.png",
+      "rect": [
+        96,
+        48,
+        48,
+        48
+      ]
+    },
+    "E06": {
+      "file": "emissive/e06_mask.png",
+      "base": "E06",
+      "size": [
+        48,
+        48
+      ],
+      "lit_pixels": 239,
+      "mode": "alpha",
+      "enabled": true,
+      "atlas": "emissive/atlas/g9_energy.png",
+      "rect": [
+        0,
+        96,
+        48,
+        48
+      ]
+    },
+    "E07": {
+      "file": "emissive/e07_mask.png",
+      "base": "E07",
+      "size": [
+        48,
+        48
+      ],
+      "lit_pixels": 0,
+      "mode": "alpha",
+      "enabled": false,
+      "atlas": "emissive/atlas/g9_energy.png",
+      "rect": [
+        48,
+        96,
+        48,
+        48
+      ]
+    },
+    "E08": {
+      "file": "emissive/e08_mask.png",
+      "base": "E08",
+      "size": [
+        48,
+        48
+      ],
+      "lit_pixels": 0,
+      "mode": "alpha",
+      "enabled": false,
+      "atlas": "emissive/atlas/g9_energy.png",
+      "rect": [
+        96,
+        96,
+        48,
+        48
+      ]
+    },
+    "A07": {
+      "file": "emissive/a07_mask.png",
+      "base": "A07",
+      "size": [
+        64,
+        64
+      ],
+      "lit_pixels": 102,
+      "mode": "alpha",
+      "enabled": true,
+      "atlas": "emissive/atlas/g9_body.png",
+      "rect": [
+        256,
+        128,
+        64,
+        64
+      ]
+    },
+    "A08": {
+      "file": "emissive/a08_mask.png",
+      "base": "A08",
+      "size": [
+        64,
+        64
+      ],
+      "lit_pixels": 398,
+      "mode": "alpha",
+      "enabled": true,
+      "atlas": "emissive/atlas/g9_body.png",
+      "rect": [
+        384,
+        128,
+        64,
+        64
+      ]
+    },
+    "B10": {
+      "file": "emissive/b10_mask.png",
+      "base": "B10",
+      "size": [
+        32,
+        32
+      ],
+      "lit_pixels": 61,
+      "mode": "alpha",
+      "enabled": true,
+      "atlas": "emissive/atlas/g9_arm.png",
+      "rect": [
+        288,
+        56,
+        32,
+        32
+      ]
+    },
+    "X00": {
+      "file": "emissive/x00_mask.png",
+      "base": "X00",
+      "size": [
+        128,
+        128
+      ],
+      "lit_pixels": 84,
+      "mode": "alpha",
+      "enabled": true,
+      "atlas": "emissive/atlas/g9_signals.png",
+      "rect": [
+        0,
+        0,
+        128,
+        128
+      ]
+    },
+    "X01": {
+      "file": "emissive/x01_mask.png",
+      "base": "X01",
+      "size": [
+        128,
+        128
+      ],
+      "lit_pixels": 122,
+      "mode": "alpha",
+      "enabled": true,
+      "atlas": "emissive/atlas/g9_signals.png",
+      "rect": [
+        128,
+        0,
+        128,
+        128
+      ]
+    },
+    "X02": {
+      "file": "emissive/x02_mask.png",
+      "base": "X02",
+      "size": [
+        128,
+        128
+      ],
+      "lit_pixels": 146,
+      "mode": "alpha",
+      "enabled": true,
+      "atlas": "emissive/atlas/g9_signals.png",
+      "rect": [
+        256,
+        0,
+        128,
+        128
+      ]
+    },
+    "X03": {
+      "file": "emissive/x03_mask.png",
+      "base": "X03",
+      "size": [
+        128,
+        128
+      ],
+      "lit_pixels": 146,
+      "mode": "alpha",
+      "enabled": true,
+      "atlas": "emissive/atlas/g9_signals.png",
+      "rect": [
+        384,
+        0,
+        128,
+        128
+      ]
+    },
+    "X04": {
+      "file": "emissive/x04_mask.png",
+      "base": "X04",
+      "size": [
+        48,
+        48
+      ],
+      "lit_pixels": 81,
+      "mode": "alpha",
+      "enabled": true,
+      "atlas": "emissive/atlas/g9_signals.png",
+      "rect": [
+        0,
+        128,
+        48,
+        48
+      ]
+    },
+    "X05": {
+      "file": "emissive/x05_mask.png",
+      "base": "X05",
+      "size": [
+        48,
+        48
+      ],
+      "lit_pixels": 81,
+      "mode": "alpha",
+      "enabled": true,
+      "atlas": "emissive/atlas/g9_signals.png",
+      "rect": [
+        128,
+        128,
+        48,
+        48
+      ]
+    },
+    "X06": {
+      "file": "emissive/x06_mask.png",
+      "base": "X06",
+      "size": [
+        48,
+        48
+      ],
+      "lit_pixels": 203,
+      "mode": "alpha",
+      "enabled": true,
+      "atlas": "emissive/atlas/g9_signals.png",
+      "rect": [
+        256,
+        128,
+        48,
+        48
+      ]
+    },
+    "H08": {
+      "file": "emissive/h08_mask.png",
+      "base": "H08",
+      "size": [
+        32,
+        64
+      ],
+      "lit_pixels": 96,
+      "mode": "alpha",
+      "enabled": true,
+      "atlas": "emissive/atlas/g9_arena.png",
+      "rect": [
+        0,
+        192,
+        32,
+        64
+      ]
+    },
+    "H09": {
+      "file": "emissive/h09_mask.png",
+      "base": "H09",
+      "size": [
+        64,
+        64
+      ],
+      "lit_pixels": 41,
+      "mode": "alpha",
+      "enabled": true,
+      "atlas": "emissive/atlas/g9_arena.png",
+      "rect": [
+        160,
+        192,
+        64,
+        64
+      ]
+    },
+    "C00_00": {
+      "file": "emissive/c00_00_mask.png",
+      "base": "C00_00",
+      "size": [
+        256,
+        256
+      ],
+      "lit_pixels": 0,
+      "mode": "alpha",
+      "enabled": false,
+      "atlas": "emissive/atlas/g9_c00_inativo.png",
+      "rect": [
+        0,
+        0,
+        256,
+        256
+      ]
+    },
+    "C00_01": {
+      "file": "emissive/c00_01_mask.png",
+      "base": "C00_01",
+      "size": [
+        256,
+        256
+      ],
+      "lit_pixels": 0,
+      "mode": "alpha",
+      "enabled": false,
+      "atlas": "emissive/atlas/g9_c00_inativo.png",
+      "rect": [
+        256,
+        0,
+        256,
+        256
+      ]
+    },
+    "C00_02": {
+      "file": "emissive/c00_02_mask.png",
+      "base": "C00_02",
+      "size": [
+        256,
+        256
+      ],
+      "lit_pixels": 0,
+      "mode": "alpha",
+      "enabled": false,
+      "atlas": "emissive/atlas/g9_c00_inativo.png",
+      "rect": [
+        512,
+        0,
+        256,
+        256
+      ]
+    },
+    "C00_03": {
+      "file": "emissive/c00_03_mask.png",
+      "base": "C00_03",
+      "size": [
+        256,
+        256
+      ],
+      "lit_pixels": 0,
+      "mode": "alpha",
+      "enabled": false,
+      "atlas": "emissive/atlas/g9_c00_inativo.png",
+      "rect": [
+        768,
+        0,
+        256,
+        256
+      ]
+    },
+    "C01_00": {
+      "file": "emissive/c01_00_mask.png",
+      "base": "C01_00",
+      "size": [
+        256,
+        256
+      ],
+      "lit_pixels": 0,
+      "mode": "alpha",
+      "enabled": false,
+      "atlas": "emissive/atlas/g9_c01_inicializacao.png",
+      "rect": [
+        0,
+        0,
+        256,
+        256
+      ]
+    },
+    "C01_01": {
+      "file": "emissive/c01_01_mask.png",
+      "base": "C01_01",
+      "size": [
+        256,
+        256
+      ],
+      "lit_pixels": 147,
+      "mode": "alpha",
+      "enabled": true,
+      "atlas": "emissive/atlas/g9_c01_inicializacao.png",
+      "rect": [
+        256,
+        0,
+        256,
+        256
+      ]
+    },
+    "C01_02": {
+      "file": "emissive/c01_02_mask.png",
+      "base": "C01_02",
+      "size": [
+        256,
+        256
+      ],
+      "lit_pixels": 102,
+      "mode": "alpha",
+      "enabled": true,
+      "atlas": "emissive/atlas/g9_c01_inicializacao.png",
+      "rect": [
+        512,
+        0,
+        256,
+        256
+      ]
+    },
+    "C01_03": {
+      "file": "emissive/c01_03_mask.png",
+      "base": "C01_03",
+      "size": [
+        256,
+        256
+      ],
+      "lit_pixels": 147,
+      "mode": "alpha",
+      "enabled": true,
+      "atlas": "emissive/atlas/g9_c01_inicializacao.png",
+      "rect": [
+        768,
+        0,
+        256,
+        256
+      ]
+    },
+    "C01_04": {
+      "file": "emissive/c01_04_mask.png",
+      "base": "C01_04",
+      "size": [
+        256,
+        256
+      ],
+      "lit_pixels": 147,
+      "mode": "alpha",
+      "enabled": true,
+      "atlas": "emissive/atlas/g9_c01_inicializacao.png",
+      "rect": [
+        0,
+        256,
+        256,
+        256
+      ]
+    },
+    "C01_05": {
+      "file": "emissive/c01_05_mask.png",
+      "base": "C01_05",
+      "size": [
+        256,
+        256
+      ],
+      "lit_pixels": 185,
+      "mode": "alpha",
+      "enabled": true,
+      "atlas": "emissive/atlas/g9_c01_inicializacao.png",
+      "rect": [
+        256,
+        256,
+        256,
+        256
+      ]
+    },
+    "C01_06": {
+      "file": "emissive/c01_06_mask.png",
+      "base": "C01_06",
+      "size": [
+        256,
+        256
+      ],
+      "lit_pixels": 185,
+      "mode": "alpha",
+      "enabled": true,
+      "atlas": "emissive/atlas/g9_c01_inicializacao.png",
+      "rect": [
+        512,
+        256,
+        256,
+        256
+      ]
+    },
+    "C01_07": {
+      "file": "emissive/c01_07_mask.png",
+      "base": "C01_07",
+      "size": [
+        256,
+        256
+      ],
+      "lit_pixels": 185,
+      "mode": "alpha",
+      "enabled": true,
+      "atlas": "emissive/atlas/g9_c01_inicializacao.png",
+      "rect": [
+        768,
+        256,
+        256,
+        256
+      ]
+    },
+    "C02_00": {
+      "file": "emissive/c02_00_mask.png",
+      "base": "C02_00",
+      "size": [
+        256,
+        256
+      ],
+      "lit_pixels": 185,
+      "mode": "alpha",
+      "enabled": true,
+      "atlas": "emissive/atlas/g9_c02_vigilancia.png",
+      "rect": [
+        0,
+        0,
+        256,
+        256
+      ]
+    },
+    "C02_01": {
+      "file": "emissive/c02_01_mask.png",
+      "base": "C02_01",
+      "size": [
+        256,
+        256
+      ],
+      "lit_pixels": 185,
+      "mode": "alpha",
+      "enabled": true,
+      "atlas": "emissive/atlas/g9_c02_vigilancia.png",
+      "rect": [
+        256,
+        0,
+        256,
+        256
+      ]
+    },
+    "C02_02": {
+      "file": "emissive/c02_02_mask.png",
+      "base": "C02_02",
+      "size": [
+        256,
+        256
+      ],
+      "lit_pixels": 185,
+      "mode": "alpha",
+      "enabled": true,
+      "atlas": "emissive/atlas/g9_c02_vigilancia.png",
+      "rect": [
+        512,
+        0,
+        256,
+        256
+      ]
+    },
+    "C02_03": {
+      "file": "emissive/c02_03_mask.png",
+      "base": "C02_03",
+      "size": [
+        256,
+        256
+      ],
+      "lit_pixels": 185,
+      "mode": "alpha",
+      "enabled": true,
+      "atlas": "emissive/atlas/g9_c02_vigilancia.png",
+      "rect": [
+        768,
+        0,
+        256,
+        256
+      ]
+    },
+    "C03_00": {
+      "file": "emissive/c03_00_mask.png",
+      "base": "C03_00",
+      "size": [
+        256,
+        256
+      ],
+      "lit_pixels": 185,
+      "mode": "alpha",
+      "enabled": true,
+      "atlas": "emissive/atlas/g9_c03_preparacao_de_ataque.png",
+      "rect": [
+        0,
+        0,
+        256,
+        256
+      ]
+    },
+    "C03_01": {
+      "file": "emissive/c03_01_mask.png",
+      "base": "C03_01",
+      "size": [
+        256,
+        256
+      ],
+      "lit_pixels": 147,
+      "mode": "alpha",
+      "enabled": true,
+      "atlas": "emissive/atlas/g9_c03_preparacao_de_ataque.png",
+      "rect": [
+        256,
+        0,
+        256,
+        256
+      ]
+    },
+    "C03_02": {
+      "file": "emissive/c03_02_mask.png",
+      "base": "C03_02",
+      "size": [
+        256,
+        256
+      ],
+      "lit_pixels": 185,
+      "mode": "alpha",
+      "enabled": true,
+      "atlas": "emissive/atlas/g9_c03_preparacao_de_ataque.png",
+      "rect": [
+        512,
+        0,
+        256,
+        256
+      ]
+    },
+    "C03_03": {
+      "file": "emissive/c03_03_mask.png",
+      "base": "C03_03",
+      "size": [
+        256,
+        256
+      ],
+      "lit_pixels": 147,
+      "mode": "alpha",
+      "enabled": true,
+      "atlas": "emissive/atlas/g9_c03_preparacao_de_ataque.png",
+      "rect": [
+        768,
+        0,
+        256,
+        256
+      ]
+    },
+    "C03_04": {
+      "file": "emissive/c03_04_mask.png",
+      "base": "C03_04",
+      "size": [
+        256,
+        256
+      ],
+      "lit_pixels": 185,
+      "mode": "alpha",
+      "enabled": true,
+      "atlas": "emissive/atlas/g9_c03_preparacao_de_ataque.png",
+      "rect": [
+        0,
+        256,
+        256,
+        256
+      ]
+    },
+    "C03_05": {
+      "file": "emissive/c03_05_mask.png",
+      "base": "C03_05",
+      "size": [
+        256,
+        256
+      ],
+      "lit_pixels": 147,
+      "mode": "alpha",
+      "enabled": true,
+      "atlas": "emissive/atlas/g9_c03_preparacao_de_ataque.png",
+      "rect": [
+        256,
+        256,
+        256,
+        256
+      ]
+    },
+    "C04_00": {
+      "file": "emissive/c04_00_mask.png",
+      "base": "C04_00",
+      "size": [
+        256,
+        256
+      ],
+      "lit_pixels": 147,
+      "mode": "alpha",
+      "enabled": true,
+      "atlas": "emissive/atlas/g9_c04_ataque_horizontal.png",
+      "rect": [
+        0,
+        0,
+        256,
+        256
+      ]
+    },
+    "C04_01": {
+      "file": "emissive/c04_01_mask.png",
+      "base": "C04_01",
+      "size": [
+        256,
+        256
+      ],
+      "lit_pixels": 147,
+      "mode": "alpha",
+      "enabled": true,
+      "atlas": "emissive/atlas/g9_c04_ataque_horizontal.png",
+      "rect": [
+        256,
+        0,
+        256,
+        256
+      ]
+    },
+    "C04_02": {
+      "file": "emissive/c04_02_mask.png",
+      "base": "C04_02",
+      "size": [
+        256,
+        256
+      ],
+      "lit_pixels": 147,
+      "mode": "alpha",
+      "enabled": true,
+      "atlas": "emissive/atlas/g9_c04_ataque_horizontal.png",
+      "rect": [
+        512,
+        0,
+        256,
+        256
+      ]
+    },
+    "C04_03": {
+      "file": "emissive/c04_03_mask.png",
+      "base": "C04_03",
+      "size": [
+        256,
+        256
+      ],
+      "lit_pixels": 147,
+      "mode": "alpha",
+      "enabled": true,
+      "atlas": "emissive/atlas/g9_c04_ataque_horizontal.png",
+      "rect": [
+        768,
+        0,
+        256,
+        256
+      ]
+    },
+    "C04_04": {
+      "file": "emissive/c04_04_mask.png",
+      "base": "C04_04",
+      "size": [
+        256,
+        256
+      ],
+      "lit_pixels": 147,
+      "mode": "alpha",
+      "enabled": true,
+      "atlas": "emissive/atlas/g9_c04_ataque_horizontal.png",
+      "rect": [
+        0,
+        256,
+        256,
+        256
+      ]
+    },
+    "C04_05": {
+      "file": "emissive/c04_05_mask.png",
+      "base": "C04_05",
+      "size": [
+        256,
+        256
+      ],
+      "lit_pixels": 147,
+      "mode": "alpha",
+      "enabled": true,
+      "atlas": "emissive/atlas/g9_c04_ataque_horizontal.png",
+      "rect": [
+        256,
+        256,
+        256,
+        256
+      ]
+    },
+    "C04_06": {
+      "file": "emissive/c04_06_mask.png",
+      "base": "C04_06",
+      "size": [
+        256,
+        256
+      ],
+      "lit_pixels": 185,
+      "mode": "alpha",
+      "enabled": true,
+      "atlas": "emissive/atlas/g9_c04_ataque_horizontal.png",
+      "rect": [
+        512,
+        256,
+        256,
+        256
+      ]
+    },
+    "C04_07": {
+      "file": "emissive/c04_07_mask.png",
+      "base": "C04_07",
+      "size": [
+        256,
+        256
+      ],
+      "lit_pixels": 185,
+      "mode": "alpha",
+      "enabled": true,
+      "atlas": "emissive/atlas/g9_c04_ataque_horizontal.png",
+      "rect": [
+        768,
+        256,
+        256,
+        256
+      ]
+    },
+    "C05_00": {
+      "file": "emissive/c05_00_mask.png",
+      "base": "C05_00",
+      "size": [
+        256,
+        256
+      ],
+      "lit_pixels": 147,
+      "mode": "alpha",
+      "enabled": true,
+      "atlas": "emissive/atlas/g9_c05_impacto_do_braco.png",
+      "rect": [
+        0,
+        0,
+        256,
+        256
+      ]
+    },
+    "C05_01": {
+      "file": "emissive/c05_01_mask.png",
+      "base": "C05_01",
+      "size": [
+        256,
+        256
+      ],
+      "lit_pixels": 147,
+      "mode": "alpha",
+      "enabled": true,
+      "atlas": "emissive/atlas/g9_c05_impacto_do_braco.png",
+      "rect": [
+        256,
+        0,
+        256,
+        256
+      ]
+    },
+    "C05_02": {
+      "file": "emissive/c05_02_mask.png",
+      "base": "C05_02",
+      "size": [
+        256,
+        256
+      ],
+      "lit_pixels": 147,
+      "mode": "alpha",
+      "enabled": true,
+      "atlas": "emissive/atlas/g9_c05_impacto_do_braco.png",
+      "rect": [
+        512,
+        0,
+        256,
+        256
+      ]
+    },
+    "C05_03": {
+      "file": "emissive/c05_03_mask.png",
+      "base": "C05_03",
+      "size": [
+        256,
+        256
+      ],
+      "lit_pixels": 147,
+      "mode": "alpha",
+      "enabled": true,
+      "atlas": "emissive/atlas/g9_c05_impacto_do_braco.png",
+      "rect": [
+        768,
+        0,
+        256,
+        256
+      ]
+    },
+    "C05_04": {
+      "file": "emissive/c05_04_mask.png",
+      "base": "C05_04",
+      "size": [
+        256,
+        256
+      ],
+      "lit_pixels": 147,
+      "mode": "alpha",
+      "enabled": true,
+      "atlas": "emissive/atlas/g9_c05_impacto_do_braco.png",
+      "rect": [
+        0,
+        256,
+        256,
+        256
+      ]
+    },
+    "C05_05": {
+      "file": "emissive/c05_05_mask.png",
+      "base": "C05_05",
+      "size": [
+        256,
+        256
+      ],
+      "lit_pixels": 147,
+      "mode": "alpha",
+      "enabled": true,
+      "atlas": "emissive/atlas/g9_c05_impacto_do_braco.png",
+      "rect": [
+        256,
+        256,
+        256,
+        256
+      ]
+    },
+    "C05_06": {
+      "file": "emissive/c05_06_mask.png",
+      "base": "C05_06",
+      "size": [
+        256,
+        256
+      ],
+      "lit_pixels": 147,
+      "mode": "alpha",
+      "enabled": true,
+      "atlas": "emissive/atlas/g9_c05_impacto_do_braco.png",
+      "rect": [
+        512,
+        256,
+        256,
+        256
+      ]
+    },
+    "C05_07": {
+      "file": "emissive/c05_07_mask.png",
+      "base": "C05_07",
+      "size": [
+        256,
+        256
+      ],
+      "lit_pixels": 147,
+      "mode": "alpha",
+      "enabled": true,
+      "atlas": "emissive/atlas/g9_c05_impacto_do_braco.png",
+      "rect": [
+        768,
+        256,
+        256,
+        256
+      ]
+    },
+    "C06_00": {
+      "file": "emissive/c06_00_mask.png",
+      "base": "C06_00",
+      "size": [
+        256,
+        256
+      ],
+      "lit_pixels": 147,
+      "mode": "alpha",
+      "enabled": true,
+      "atlas": "emissive/atlas/g9_c06_retracao_do_braco.png",
+      "rect": [
+        0,
+        0,
+        256,
+        256
+      ]
+    },
+    "C06_01": {
+      "file": "emissive/c06_01_mask.png",
+      "base": "C06_01",
+      "size": [
+        256,
+        256
+      ],
+      "lit_pixels": 147,
+      "mode": "alpha",
+      "enabled": true,
+      "atlas": "emissive/atlas/g9_c06_retracao_do_braco.png",
+      "rect": [
+        256,
+        0,
+        256,
+        256
+      ]
+    },
+    "C06_02": {
+      "file": "emissive/c06_02_mask.png",
+      "base": "C06_02",
+      "size": [
+        256,
+        256
+      ],
+      "lit_pixels": 185,
+      "mode": "alpha",
+      "enabled": true,
+      "atlas": "emissive/atlas/g9_c06_retracao_do_braco.png",
+      "rect": [
+        512,
+        0,
+        256,
+        256
+      ]
+    },
+    "C06_03": {
+      "file": "emissive/c06_03_mask.png",
+      "base": "C06_03",
+      "size": [
+        256,
+        256
+      ],
+      "lit_pixels": 185,
+      "mode": "alpha",
+      "enabled": true,
+      "atlas": "emissive/atlas/g9_c06_retracao_do_braco.png",
+      "rect": [
+        768,
+        0,
+        256,
+        256
+      ]
+    },
+    "C06_04": {
+      "file": "emissive/c06_04_mask.png",
+      "base": "C06_04",
+      "size": [
+        256,
+        256
+      ],
+      "lit_pixels": 185,
+      "mode": "alpha",
+      "enabled": true,
+      "atlas": "emissive/atlas/g9_c06_retracao_do_braco.png",
+      "rect": [
+        0,
+        256,
+        256,
+        256
+      ]
+    },
+    "C06_05": {
+      "file": "emissive/c06_05_mask.png",
+      "base": "C06_05",
+      "size": [
+        256,
+        256
+      ],
+      "lit_pixels": 185,
+      "mode": "alpha",
+      "enabled": true,
+      "atlas": "emissive/atlas/g9_c06_retracao_do_braco.png",
+      "rect": [
+        256,
+        256,
+        256,
+        256
+      ]
+    },
+    "C07_00": {
+      "file": "emissive/c07_00_mask.png",
+      "base": "C07_00",
+      "size": [
+        256,
+        256
+      ],
+      "lit_pixels": 185,
+      "mode": "alpha",
+      "enabled": true,
+      "atlas": "emissive/atlas/g9_c07_recuperacao.png",
+      "rect": [
+        0,
+        0,
+        256,
+        256
+      ]
+    },
+    "C07_01": {
+      "file": "emissive/c07_01_mask.png",
+      "base": "C07_01",
+      "size": [
+        256,
+        256
+      ],
+      "lit_pixels": 147,
+      "mode": "alpha",
+      "enabled": true,
+      "atlas": "emissive/atlas/g9_c07_recuperacao.png",
+      "rect": [
+        256,
+        0,
+        256,
+        256
+      ]
+    },
+    "C07_02": {
+      "file": "emissive/c07_02_mask.png",
+      "base": "C07_02",
+      "size": [
+        256,
+        256
+      ],
+      "lit_pixels": 185,
+      "mode": "alpha",
+      "enabled": true,
+      "atlas": "emissive/atlas/g9_c07_recuperacao.png",
+      "rect": [
+        512,
+        0,
+        256,
+        256
+      ]
+    },
+    "C07_03": {
+      "file": "emissive/c07_03_mask.png",
+      "base": "C07_03",
+      "size": [
+        256,
+        256
+      ],
+      "lit_pixels": 185,
+      "mode": "alpha",
+      "enabled": true,
+      "atlas": "emissive/atlas/g9_c07_recuperacao.png",
+      "rect": [
+        768,
+        0,
+        256,
+        256
+      ]
+    },
+    "C08_00": {
+      "file": "emissive/c08_00_mask.png",
+      "base": "C08_00",
+      "size": [
+        256,
+        256
+      ],
+      "lit_pixels": 147,
+      "mode": "alpha",
+      "enabled": true,
+      "atlas": "emissive/atlas/g9_c08_exposicao_de_vulnerabilidade.png",
+      "rect": [
+        0,
+        0,
+        256,
+        256
+      ]
+    },
+    "C08_01": {
+      "file": "emissive/c08_01_mask.png",
+      "base": "C08_01",
+      "size": [
+        256,
+        256
+      ],
+      "lit_pixels": 185,
+      "mode": "alpha",
+      "enabled": true,
+      "atlas": "emissive/atlas/g9_c08_exposicao_de_vulnerabilidade.png",
+      "rect": [
+        256,
+        0,
+        256,
+        256
+      ]
+    },
+    "C08_02": {
+      "file": "emissive/c08_02_mask.png",
+      "base": "C08_02",
+      "size": [
+        256,
+        256
+      ],
+      "lit_pixels": 542,
+      "mode": "alpha",
+      "enabled": true,
+      "atlas": "emissive/atlas/g9_c08_exposicao_de_vulnerabilidade.png",
+      "rect": [
+        512,
+        0,
+        256,
+        256
+      ]
+    },
+    "C08_03": {
+      "file": "emissive/c08_03_mask.png",
+      "base": "C08_03",
+      "size": [
+        256,
+        256
+      ],
+      "lit_pixels": 609,
+      "mode": "alpha",
+      "enabled": true,
+      "atlas": "emissive/atlas/g9_c08_exposicao_de_vulnerabilidade.png",
+      "rect": [
+        768,
+        0,
+        256,
+        256
+      ]
+    },
+    "C08_04": {
+      "file": "emissive/c08_04_mask.png",
+      "base": "C08_04",
+      "size": [
+        256,
+        256
+      ],
+      "lit_pixels": 609,
+      "mode": "alpha",
+      "enabled": true,
+      "atlas": "emissive/atlas/g9_c08_exposicao_de_vulnerabilidade.png",
+      "rect": [
+        0,
+        256,
+        256,
+        256
+      ]
+    },
+    "C08_05": {
+      "file": "emissive/c08_05_mask.png",
+      "base": "C08_05",
+      "size": [
+        256,
+        256
+      ],
+      "lit_pixels": 542,
+      "mode": "alpha",
+      "enabled": true,
+      "atlas": "emissive/atlas/g9_c08_exposicao_de_vulnerabilidade.png",
+      "rect": [
+        256,
+        256,
+        256,
+        256
+      ]
+    },
+    "C09_00": {
+      "file": "emissive/c09_00_mask.png",
+      "base": "C09_00",
+      "size": [
+        256,
+        256
+      ],
+      "lit_pixels": 287,
+      "mode": "alpha",
+      "enabled": true,
+      "atlas": "emissive/atlas/g9_c09_reacao_ao_pem.png",
+      "rect": [
+        0,
+        0,
+        256,
+        256
+      ]
+    },
+    "C09_01": {
+      "file": "emissive/c09_01_mask.png",
+      "base": "C09_01",
+      "size": [
+        256,
+        256
+      ],
+      "lit_pixels": 578,
+      "mode": "alpha",
+      "enabled": true,
+      "atlas": "emissive/atlas/g9_c09_reacao_ao_pem.png",
+      "rect": [
+        256,
+        0,
+        256,
+        256
+      ]
+    },
+    "C09_02": {
+      "file": "emissive/c09_02_mask.png",
+      "base": "C09_02",
+      "size": [
+        256,
+        256
+      ],
+      "lit_pixels": 203,
+      "mode": "alpha",
+      "enabled": true,
+      "atlas": "emissive/atlas/g9_c09_reacao_ao_pem.png",
+      "rect": [
+        512,
+        0,
+        256,
+        256
+      ]
+    },
+    "C09_03": {
+      "file": "emissive/c09_03_mask.png",
+      "base": "C09_03",
+      "size": [
+        256,
+        256
+      ],
+      "lit_pixels": 0,
+      "mode": "alpha",
+      "enabled": false,
+      "atlas": "emissive/atlas/g9_c09_reacao_ao_pem.png",
+      "rect": [
+        768,
+        0,
+        256,
+        256
+      ]
+    },
+    "C09_04": {
+      "file": "emissive/c09_04_mask.png",
+      "base": "C09_04",
+      "size": [
+        256,
+        256
+      ],
+      "lit_pixels": 459,
+      "mode": "alpha",
+      "enabled": true,
+      "atlas": "emissive/atlas/g9_c09_reacao_ao_pem.png",
+      "rect": [
+        0,
+        256,
+        256,
+        256
+      ]
+    },
+    "C09_05": {
+      "file": "emissive/c09_05_mask.png",
+      "base": "C09_05",
+      "size": [
+        256,
+        256
+      ],
+      "lit_pixels": 542,
+      "mode": "alpha",
+      "enabled": true,
+      "atlas": "emissive/atlas/g9_c09_reacao_ao_pem.png",
+      "rect": [
+        256,
+        256,
+        256,
+        256
+      ]
+    },
+    "C10_00": {
+      "file": "emissive/c10_00_mask.png",
+      "base": "C10_00",
+      "size": [
+        256,
+        256
+      ],
+      "lit_pixels": 797,
+      "mode": "alpha",
+      "enabled": true,
+      "atlas": "emissive/atlas/g9_c10_reacao_ao_laser_de_ion.png",
+      "rect": [
+        0,
+        0,
+        256,
+        256
+      ]
+    },
+    "C10_01": {
+      "file": "emissive/c10_01_mask.png",
+      "base": "C10_01",
+      "size": [
+        256,
+        256
+      ],
+      "lit_pixels": 743,
+      "mode": "alpha",
+      "enabled": true,
+      "atlas": "emissive/atlas/g9_c10_reacao_ao_laser_de_ion.png",
+      "rect": [
+        256,
+        0,
+        256,
+        256
+      ]
+    },
+    "C10_02": {
+      "file": "emissive/c10_02_mask.png",
+      "base": "C10_02",
+      "size": [
+        256,
+        256
+      ],
+      "lit_pixels": 609,
+      "mode": "alpha",
+      "enabled": true,
+      "atlas": "emissive/atlas/g9_c10_reacao_ao_laser_de_ion.png",
+      "rect": [
+        512,
+        0,
+        256,
+        256
+      ]
+    },
+    "C10_03": {
+      "file": "emissive/c10_03_mask.png",
+      "base": "C10_03",
+      "size": [
+        256,
+        256
+      ],
+      "lit_pixels": 542,
+      "mode": "alpha",
+      "enabled": true,
+      "atlas": "emissive/atlas/g9_c10_reacao_ao_laser_de_ion.png",
+      "rect": [
+        768,
+        0,
+        256,
+        256
+      ]
+    },
+    "C11_00": {
+      "file": "emissive/c11_00_mask.png",
+      "base": "C11_00",
+      "size": [
+        256,
+        256
+      ],
+      "lit_pixels": 542,
+      "mode": "alpha",
+      "enabled": true,
+      "atlas": "emissive/atlas/g9_c11_transicao_de_fase.png",
+      "rect": [
+        0,
+        0,
+        256,
+        256
+      ]
+    },
+    "C11_01": {
+      "file": "emissive/c11_01_mask.png",
+      "base": "C11_01",
+      "size": [
+        256,
+        256
+      ],
+      "lit_pixels": 571,
+      "mode": "alpha",
+      "enabled": true,
+      "atlas": "emissive/atlas/g9_c11_transicao_de_fase.png",
+      "rect": [
+        256,
+        0,
+        256,
+        256
+      ]
+    },
+    "C11_02": {
+      "file": "emissive/c11_02_mask.png",
+      "base": "C11_02",
+      "size": [
+        256,
+        256
+      ],
+      "lit_pixels": 571,
+      "mode": "alpha",
+      "enabled": true,
+      "atlas": "emissive/atlas/g9_c11_transicao_de_fase.png",
+      "rect": [
+        512,
+        0,
+        256,
+        256
+      ]
+    },
+    "C11_03": {
+      "file": "emissive/c11_03_mask.png",
+      "base": "C11_03",
+      "size": [
+        256,
+        256
+      ],
+      "lit_pixels": 648,
+      "mode": "alpha",
+      "enabled": true,
+      "atlas": "emissive/atlas/g9_c11_transicao_de_fase.png",
+      "rect": [
+        768,
+        0,
+        256,
+        256
+      ]
+    },
+    "C11_04": {
+      "file": "emissive/c11_04_mask.png",
+      "base": "C11_04",
+      "size": [
+        256,
+        256
+      ],
+      "lit_pixels": 459,
+      "mode": "alpha",
+      "enabled": true,
+      "atlas": "emissive/atlas/g9_c11_transicao_de_fase.png",
+      "rect": [
+        0,
+        256,
+        256,
+        256
+      ]
+    },
+    "C11_05": {
+      "file": "emissive/c11_05_mask.png",
+      "base": "C11_05",
+      "size": [
+        256,
+        256
+      ],
+      "lit_pixels": 680,
+      "mode": "alpha",
+      "enabled": true,
+      "atlas": "emissive/atlas/g9_c11_transicao_de_fase.png",
+      "rect": [
+        256,
+        256,
+        256,
+        256
+      ]
+    },
+    "C11_06": {
+      "file": "emissive/c11_06_mask.png",
+      "base": "C11_06",
+      "size": [
+        256,
+        256
+      ],
+      "lit_pixels": 239,
+      "mode": "alpha",
+      "enabled": true,
+      "atlas": "emissive/atlas/g9_c11_transicao_de_fase.png",
+      "rect": [
+        512,
+        256,
+        256,
+        256
+      ]
+    },
+    "C11_07": {
+      "file": "emissive/c11_07_mask.png",
+      "base": "C11_07",
+      "size": [
+        256,
+        256
+      ],
+      "lit_pixels": 680,
+      "mode": "alpha",
+      "enabled": true,
+      "atlas": "emissive/atlas/g9_c11_transicao_de_fase.png",
+      "rect": [
+        768,
+        256,
+        256,
+        256
+      ]
+    },
+    "C11_08": {
+      "file": "emissive/c11_08_mask.png",
+      "base": "C11_08",
+      "size": [
+        256,
+        256
+      ],
+      "lit_pixels": 378,
+      "mode": "alpha",
+      "enabled": true,
+      "atlas": "emissive/atlas/g9_c11_transicao_de_fase.png",
+      "rect": [
+        0,
+        512,
+        256,
+        256
+      ]
+    },
+    "C11_09": {
+      "file": "emissive/c11_09_mask.png",
+      "base": "C11_09",
+      "size": [
+        256,
+        256
+      ],
+      "lit_pixels": 680,
+      "mode": "alpha",
+      "enabled": true,
+      "atlas": "emissive/atlas/g9_c11_transicao_de_fase.png",
+      "rect": [
+        256,
+        512,
+        256,
+        256
+      ]
+    },
+    "C12_00": {
+      "file": "emissive/c12_00_mask.png",
+      "base": "C12_00",
+      "size": [
+        256,
+        256
+      ],
+      "lit_pixels": 680,
+      "mode": "alpha",
+      "enabled": true,
+      "atlas": "emissive/atlas/g9_c12_sobrecarga.png",
+      "rect": [
+        0,
+        0,
+        256,
+        256
+      ]
+    },
+    "C12_01": {
+      "file": "emissive/c12_01_mask.png",
+      "base": "C12_01",
+      "size": [
+        256,
+        256
+      ],
+      "lit_pixels": 378,
+      "mode": "alpha",
+      "enabled": true,
+      "atlas": "emissive/atlas/g9_c12_sobrecarga.png",
+      "rect": [
+        256,
+        0,
+        256,
+        256
+      ]
+    },
+    "C12_02": {
+      "file": "emissive/c12_02_mask.png",
+      "base": "C12_02",
+      "size": [
+        256,
+        256
+      ],
+      "lit_pixels": 680,
+      "mode": "alpha",
+      "enabled": true,
+      "atlas": "emissive/atlas/g9_c12_sobrecarga.png",
+      "rect": [
+        512,
+        0,
+        256,
+        256
+      ]
+    },
+    "C12_03": {
+      "file": "emissive/c12_03_mask.png",
+      "base": "C12_03",
+      "size": [
+        256,
+        256
+      ],
+      "lit_pixels": 680,
+      "mode": "alpha",
+      "enabled": true,
+      "atlas": "emissive/atlas/g9_c12_sobrecarga.png",
+      "rect": [
+        768,
+        0,
+        256,
+        256
+      ]
+    },
+    "C12_04": {
+      "file": "emissive/c12_04_mask.png",
+      "base": "C12_04",
+      "size": [
+        256,
+        256
+      ],
+      "lit_pixels": 459,
+      "mode": "alpha",
+      "enabled": true,
+      "atlas": "emissive/atlas/g9_c12_sobrecarga.png",
+      "rect": [
+        0,
+        256,
+        256,
+        256
+      ]
+    },
+    "C12_05": {
+      "file": "emissive/c12_05_mask.png",
+      "base": "C12_05",
+      "size": [
+        256,
+        256
+      ],
+      "lit_pixels": 599,
+      "mode": "alpha",
+      "enabled": true,
+      "atlas": "emissive/atlas/g9_c12_sobrecarga.png",
+      "rect": [
+        256,
+        256,
+        256,
+        256
+      ]
+    },
+    "C12_06": {
+      "file": "emissive/c12_06_mask.png",
+      "base": "C12_06",
+      "size": [
+        256,
+        256
+      ],
+      "lit_pixels": 459,
+      "mode": "alpha",
+      "enabled": true,
+      "atlas": "emissive/atlas/g9_c12_sobrecarga.png",
+      "rect": [
+        512,
+        256,
+        256,
+        256
+      ]
+    },
+    "C12_07": {
+      "file": "emissive/c12_07_mask.png",
+      "base": "C12_07",
+      "size": [
+        256,
+        256
+      ],
+      "lit_pixels": 599,
+      "mode": "alpha",
+      "enabled": true,
+      "atlas": "emissive/atlas/g9_c12_sobrecarga.png",
+      "rect": [
+        768,
+        256,
+        256,
+        256
+      ]
+    },
+    "C13_00": {
+      "file": "emissive/c13_00_mask.png",
+      "base": "C13_00",
+      "size": [
+        256,
+        256
+      ],
+      "lit_pixels": 680,
+      "mode": "alpha",
+      "enabled": true,
+      "atlas": "emissive/atlas/g9_c13_derrota.png",
+      "rect": [
+        0,
+        0,
+        256,
+        256
+      ]
+    },
+    "C13_01": {
+      "file": "emissive/c13_01_mask.png",
+      "base": "C13_01",
+      "size": [
+        256,
+        256
+      ],
+      "lit_pixels": 459,
+      "mode": "alpha",
+      "enabled": true,
+      "atlas": "emissive/atlas/g9_c13_derrota.png",
+      "rect": [
+        256,
+        0,
+        256,
+        256
+      ]
+    },
+    "C13_02": {
+      "file": "emissive/c13_02_mask.png",
+      "base": "C13_02",
+      "size": [
+        256,
+        256
+      ],
+      "lit_pixels": 680,
+      "mode": "alpha",
+      "enabled": true,
+      "atlas": "emissive/atlas/g9_c13_derrota.png",
+      "rect": [
+        512,
+        0,
+        256,
+        256
+      ]
+    },
+    "C13_03": {
+      "file": "emissive/c13_03_mask.png",
+      "base": "C13_03",
+      "size": [
+        256,
+        256
+      ],
+      "lit_pixels": 239,
+      "mode": "alpha",
+      "enabled": true,
+      "atlas": "emissive/atlas/g9_c13_derrota.png",
+      "rect": [
+        768,
+        0,
+        256,
+        256
+      ]
+    },
+    "C13_04": {
+      "file": "emissive/c13_04_mask.png",
+      "base": "C13_04",
+      "size": [
+        256,
+        256
+      ],
+      "lit_pixels": 459,
+      "mode": "alpha",
+      "enabled": true,
+      "atlas": "emissive/atlas/g9_c13_derrota.png",
+      "rect": [
+        0,
+        256,
+        256,
+        256
+      ]
+    },
+    "C13_05": {
+      "file": "emissive/c13_05_mask.png",
+      "base": "C13_05",
+      "size": [
+        256,
+        256
+      ],
+      "lit_pixels": 239,
+      "mode": "alpha",
+      "enabled": true,
+      "atlas": "emissive/atlas/g9_c13_derrota.png",
+      "rect": [
+        256,
+        256,
+        256,
+        256
+      ]
+    },
+    "C13_06": {
+      "file": "emissive/c13_06_mask.png",
+      "base": "C13_06",
+      "size": [
+        256,
+        256
+      ],
+      "lit_pixels": 320,
+      "mode": "alpha",
+      "enabled": true,
+      "atlas": "emissive/atlas/g9_c13_derrota.png",
+      "rect": [
+        512,
+        256,
+        256,
+        256
+      ]
+    },
+    "C13_07": {
+      "file": "emissive/c13_07_mask.png",
+      "base": "C13_07",
+      "size": [
+        256,
+        256
+      ],
+      "lit_pixels": 0,
+      "mode": "alpha",
+      "enabled": false,
+      "atlas": "emissive/atlas/g9_c13_derrota.png",
+      "rect": [
+        768,
+        256,
+        256,
+        256
+      ]
+    },
+    "C13_08": {
+      "file": "emissive/c13_08_mask.png",
+      "base": "C13_08",
+      "size": [
+        256,
+        256
+      ],
+      "lit_pixels": 81,
+      "mode": "alpha",
+      "enabled": true,
+      "atlas": "emissive/atlas/g9_c13_derrota.png",
+      "rect": [
+        0,
+        512,
+        256,
+        256
+      ]
+    },
+    "C13_09": {
+      "file": "emissive/c13_09_mask.png",
+      "base": "C13_09",
+      "size": [
+        256,
+        256
+      ],
+      "lit_pixels": 0,
+      "mode": "alpha",
+      "enabled": false,
+      "atlas": "emissive/atlas/g9_c13_derrota.png",
+      "rect": [
+        256,
+        512,
+        256,
+        256
+      ]
+    },
+    "C13_10": {
+      "file": "emissive/c13_10_mask.png",
+      "base": "C13_10",
+      "size": [
+        256,
+        256
+      ],
+      "lit_pixels": 0,
+      "mode": "alpha",
+      "enabled": false,
+      "atlas": "emissive/atlas/g9_c13_derrota.png",
+      "rect": [
+        512,
+        512,
+        256,
+        256
+      ]
+    },
+    "C13_11": {
+      "file": "emissive/c13_11_mask.png",
+      "base": "C13_11",
+      "size": [
+        256,
+        256
+      ],
+      "lit_pixels": 0,
+      "mode": "alpha",
+      "enabled": false,
+      "atlas": "emissive/atlas/g9_c13_derrota.png",
+      "rect": [
+        768,
+        512,
+        256,
+        256
+      ]
+    },
+    "A10": {
+      "file": "emissive/a10_mask.png",
+      "base": "A10",
+      "size": [
+        256,
+        256
+      ],
+      "lit_pixels": 185,
+      "mode": "alpha",
+      "enabled": true
+    },
+    "D00": {
+      "file": "emissive/d00_mask.png",
+      "base": "D00",
+      "size": [
+        256,
+        256
+      ],
+      "lit_pixels": 185,
+      "mode": "alpha",
+      "enabled": true
+    },
+    "D01": {
+      "file": "emissive/d01_mask.png",
+      "base": "D01",
+      "size": [
+        256,
+        256
+      ],
+      "lit_pixels": 680,
+      "mode": "alpha",
+      "enabled": true
+    },
+    "I00": {
+      "file": "emissive/i00_mask.png",
+      "base": "I00",
+      "size": [
+        256,
+        256
+      ],
+      "lit_pixels": 0,
+      "mode": "alpha",
+      "enabled": false
+    }
+  }
+}

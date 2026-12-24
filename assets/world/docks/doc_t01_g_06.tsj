@@ -1,0 +1,14 @@
+{
+  "type": "tileset",
+  "version": "1.10",
+  "name": "doc_t01_g_06",
+  "tilewidth": 128,
+  "tileheight": 128,
+  "tilecount": 1,
+  "columns": 1,
+  "margin": 0,
+  "spacing": 0,
+  "image": "doc-t01-g-06_tanque_armazenamento.png",
+  "imagewidth": 128,
+  "imageheight": 128
+}

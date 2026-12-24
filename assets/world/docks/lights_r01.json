@@ -1,0 +1,290 @@
+{
+  "rules": [
+    {
+      "source": "docks_containers_01c",
+      "rect": [
+        128,
+        192,
+        32,
+        32
+      ],
+      "crop": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "mask": "emissive_reefer.png",
+      "points": [
+        [
+          19.0,
+          17.5
+        ]
+      ],
+      "color": "#f6bc56",
+      "radius": 32,
+      "intensity": 0.33,
+      "power": "grid"
+    },
+    {
+      "source": "docks_infrastructure_01e",
+      "rect": [
+        128,
+        128,
+        64,
+        64
+      ],
+      "crop": [
+        0,
+        0,
+        64,
+        64
+      ],
+      "mask": "doc-t01-e-10_f6bc56.png",
+      "points": [
+        [
+          24.61,
+          22.56
+        ]
+      ],
+      "color": "#5ccbd1",
+      "radius": 56,
+      "intensity": 0.24,
+      "power": "independent"
+    },
+    {
+      "source": "docks_infrastructure_01e",
+      "rect": [
+        128,
+        128,
+        64,
+        64
+      ],
+      "crop": [
+        0,
+        0,
+        64,
+        64
+      ],
+      "mask": "doc-t01-e-10_5ccbd1.png",
+      "points": [
+        [
+          24.61,
+          22.56
+        ]
+      ],
+      "color": "#5ccbd1",
+      "radius": 56,
+      "intensity": 0.24,
+      "power": "independent"
+    },
+    {
+      "source": "doc_t01_g_01",
+      "rect": [
+        0,
+        0,
+        64,
+        128
+      ],
+      "crop": [
+        0,
+        0,
+        64,
+        128
+      ],
+      "mask": "doc-t01-g-01_f6bc56.png",
+      "points": [
+        [
+          31.5,
+          7.5
+        ]
+      ],
+      "color": "#ce5550",
+      "radius": 56,
+      "intensity": 0.19,
+      "power": "independent"
+    },
+    {
+      "source": "doc_t01_g_01",
+      "rect": [
+        0,
+        0,
+        64,
+        128
+      ],
+      "crop": [
+        0,
+        0,
+        64,
+        128
+      ],
+      "mask": "doc-t01-g-01_ce5550.png",
+      "points": [
+        [
+          31.5,
+          7.5
+        ]
+      ],
+      "color": "#ce5550",
+      "radius": 56,
+      "intensity": 0.19,
+      "power": "independent"
+    },
+    {
+      "source": "doc_t01_g_07",
+      "rect": [
+        0,
+        0,
+        128,
+        160
+      ],
+      "crop": [
+        0,
+        0,
+        128,
+        160
+      ],
+      "mask": "doc-t01-g-07_5ccbd1.png",
+      "points": [
+        [
+          78.0,
+          6.0
+        ]
+      ],
+      "color": "#ce5550",
+      "radius": 56,
+      "intensity": 0.19,
+      "power": "independent"
+    },
+    {
+      "source": "doc_t01_g_07",
+      "rect": [
+        0,
+        0,
+        128,
+        160
+      ],
+      "crop": [
+        0,
+        0,
+        128,
+        160
+      ],
+      "mask": "doc-t01-g-07_ce5550.png",
+      "points": [
+        [
+          78.0,
+          6.0
+        ]
+      ],
+      "color": "#ce5550",
+      "radius": 56,
+      "intensity": 0.19,
+      "power": "independent"
+    },
+    {
+      "source": "docks_storytelling_01h",
+      "rect": [
+        160,
+        96,
+        32,
+        32
+      ],
+      "crop": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "mask": "doc-t01-h-23_f6bc56.png",
+      "points": [
+        [
+          16.0,
+          14.5
+        ]
+      ],
+      "color": "#ce5550",
+      "radius": 56,
+      "intensity": 0.19,
+      "power": "independent"
+    },
+    {
+      "source": "docks_storytelling_01h",
+      "rect": [
+        160,
+        96,
+        32,
+        32
+      ],
+      "crop": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "mask": "doc-t01-h-23_ce5550.png",
+      "points": [
+        [
+          16.0,
+          14.5
+        ]
+      ],
+      "color": "#ce5550",
+      "radius": 56,
+      "intensity": 0.19,
+      "power": "independent"
+    },
+    {
+      "source": "docks_port_fixtures_01x",
+      "rect": [
+        32,
+        0,
+        32,
+        32
+      ],
+      "crop": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "mask": "doc-t01-x-01_f6bc56.png",
+      "points": [
+        [
+          16.0,
+          9.0
+        ]
+      ],
+      "color": "#f6bc56",
+      "radius": 56,
+      "intensity": 0.33,
+      "power": "independent"
+    },
+    {
+      "source": "docks_port_fixtures_01x",
+      "rect": [
+        160,
+        0,
+        32,
+        32
+      ],
+      "crop": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "mask": "doc-t01-x-05_f6bc56.png",
+      "points": [
+        [
+          15.5,
+          11.0
+        ]
+      ],
+      "color": "#f6bc56",
+      "radius": 56,
+      "intensity": 0.33,
+      "power": "independent"
+    }
+  ]
+}

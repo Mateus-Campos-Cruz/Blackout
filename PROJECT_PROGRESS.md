@@ -1,5 +1,25 @@
 # BLACKOUT — progresso
 
+## Fechamento da 015 — validação para publicação
+
+Retomado o envio ao Git autorizado no relatório da 015. Nesta execução passaram 223 testes JavaScript, 53 Python, nove grupos integrados em Chrome, o validador dos 11 mapas, os dois ciclos Tiled dos cinco mapas R01 e as integrações oficial e artística sem divergências. Conferidos 439 hashes DOC-T01 e 462 DOC-T02. Mapas de referência e física histórica permanecem sem alterações.
+
+O primeiro ensaio Chrome revelou dependência da vida restante na inspeção visual anterior: o personagem morria antes da verificação de cobertura do chefe. A fixture do cenário 015-B/C agora começa com vida cheia; o percurso completo passou novamente com patrulhas e combate reais. Nenhuma regra de gameplay foi alterada nesta retomada. Resultados e limites estão no [relatório da 015](docs/IMPLEMENTACAO_015.md). A 016 não foi iniciada.
+
+## Patrulhas das Docas ampliadas
+
+O exterior R01 agora contém 12 inimigos, com quatro drones, quatro dogs e quatro humanoides. As nove novas patrulhas ocupam os acessos norte, pátios centrais e faixa sul do porto. Os três IDs anteriores foram mantidos e os novos usam saveId de 14 a 22. A contagem, variedade, unicidade dos IDs e acessibilidade passaram no teste direcionado. O validador operacional e a exportação/reimportação Tiled dos mapas R01 passaram.
+
+## 015-B/C — combate e encerramento do Ato I implementados
+
+Guindaste-9 tem duas fases, indicadores de perigo, cobertura, esquiva, exposição por PEM e dano pelo laser direcional de Íon. A derrota recupera Matteo no checkpoint operacional. A vitória libera o manifesto na âncora protegida, revela a retirada antecipada dos recursos, concede dois pontos de vida máxima uma única vez e registra o encerramento do Ato I e a rota para Mata de Vidro.
+
+A continuação dos saves parados na 015-A foi exercitada no Chrome. Passaram 223 testes JavaScript, 53 Python e nove grupos integrados, incluindo vitória persistente, recompensa única e retorno a Lúmen. Mata de Vidro fica desbloqueada na progressão para a futura região da 016. A revisão foi posteriormente aprovada para versionamento e envio, conforme o relatório. [Relatório e evidências](docs/IMPLEMENTACAO_015.md)
+
+## 015-A/R01 — revisão técnica das Docas concluída
+
+Matteo investiga quatro interiores, retorna pelas respectivas portas e alcança Guindaste-9 pelo acesso oeste. A revisão visual corrigiu a sobreposição da lança pelo minimapa e o corte pelo cabeçalho. O ensaio em Chrome confirmou a profundidade dos sprites nos dois lados da máquina e aprovou os oito grupos da campanha. Passaram 222 testes JavaScript, 53 Python e a reimportação dos cinco mapas das Docas no Tiled. A apresentação da máquina está pronta para a aprovação artística do diretor. O combate e o desfecho do Ato I são a etapa seguinte. [Relatório e capturas](docs/IMPLEMENTACAO_015.md)
+
 ## Refinamento ION-A01 — para avaliação manual
 
 Atlas direcionais de voo e laser integrados, com direção pelo movimento de Íon, quadros de aceleração, frenagem e curvas, feixe ancorado e máscaras no sistema de iluminação. A preparação é apresentada ao identificar um alvo, mantendo o disparo imediato. Ensaio integrado e oito direções em Chrome passaram em sete grupos. GIFs e limitações estão em [IMPLEMENTACAO_ION_A01.md](docs/IMPLEMENTACAO_ION_A01.md). A aprovação estética permanece com o diretor.

@@ -1,0 +1,14 @@
+{
+  "type": "tileset",
+  "version": "1.10",
+  "name": "doc_t01_d_bld_00",
+  "tilewidth": 224,
+  "tileheight": 160,
+  "tilecount": 1,
+  "columns": 1,
+  "margin": 0,
+  "spacing": 0,
+  "image": "doc-t01-d-bld-00_armazem_portuario.png",
+  "imagewidth": 224,
+  "imageheight": 160
+}

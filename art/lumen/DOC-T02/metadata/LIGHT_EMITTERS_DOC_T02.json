@@ -1,0 +1,954 @@
+{
+  "package": "DOC-T02",
+  "version": "1.0",
+  "note": "Sugestões em pixels para uma luz local predominante por sprite. Para múltiplas luzes, usar componentes e pivôs. A cor da luz é ajustável.",
+  "blend": "additive",
+  "source": "EMISSIVE_MASKS_DOC_T02.json",
+  "entries": {
+    "E00": {
+      "center": [
+        24.0,
+        24.0
+      ],
+      "tint": "#ffaa31",
+      "range_px": 32,
+      "gain": 0.43
+    },
+    "E01": {
+      "center": [
+        24.0,
+        24.0
+      ],
+      "tint": "#21cddd",
+      "range_px": 32,
+      "gain": 0.43
+    },
+    "E02": {
+      "center": [
+        24.0,
+        24.0
+      ],
+      "tint": "#21cddd",
+      "range_px": 32,
+      "gain": 0.43
+    },
+    "E04": {
+      "center": [
+        24.0,
+        24.0
+      ],
+      "tint": "#93ffff",
+      "range_px": 32,
+      "gain": 0.43
+    },
+    "E05": {
+      "center": [
+        24.0,
+        24.0
+      ],
+      "tint": "#ff4140",
+      "range_px": 32,
+      "gain": 0.43
+    },
+    "E06": {
+      "center": [
+        24.0,
+        24.0
+      ],
+      "tint": "#ff4140",
+      "range_px": 32,
+      "gain": 0.43
+    },
+    "A07": {
+      "center": [
+        32.0,
+        32.0
+      ],
+      "tint": "#ffaa31",
+      "range_px": 32,
+      "gain": 0.43
+    },
+    "A08": {
+      "center": [
+        32.0,
+        32.0
+      ],
+      "tint": "#21cddd",
+      "range_px": 32,
+      "gain": 0.43
+    },
+    "B10": {
+      "center": [
+        16.0,
+        16.0
+      ],
+      "tint": "#21cddd",
+      "range_px": 32,
+      "gain": 0.43
+    },
+    "X00": {
+      "center": [
+        61.0,
+        56.5
+      ],
+      "tint": "#ffaa31",
+      "range_px": 52,
+      "gain": 0.43
+    },
+    "X01": {
+      "center": [
+        61.0,
+        56.5
+      ],
+      "tint": "#21cddd",
+      "range_px": 52,
+      "gain": 0.43
+    },
+    "X02": {
+      "center": [
+        61.0,
+        56.5
+      ],
+      "tint": "#ff4140",
+      "range_px": 52,
+      "gain": 0.43
+    },
+    "X03": {
+      "center": [
+        61.0,
+        56.5
+      ],
+      "tint": "#ff7542",
+      "range_px": 52,
+      "gain": 0.43
+    },
+    "X04": {
+      "center": [
+        20.0,
+        21.5
+      ],
+      "tint": "#ff7542",
+      "range_px": 32,
+      "gain": 0.43
+    },
+    "X05": {
+      "center": [
+        25.5,
+        19.5
+      ],
+      "tint": "#ffaa31",
+      "range_px": 32,
+      "gain": 0.43
+    },
+    "X06": {
+      "center": [
+        27.0,
+        24.0
+      ],
+      "tint": "#21cddd",
+      "range_px": 32,
+      "gain": 0.43
+    },
+    "H08": {
+      "center": [
+        15.5,
+        13.0
+      ],
+      "tint": "#ff4140",
+      "range_px": 32,
+      "gain": 0.43
+    },
+    "H09": {
+      "center": [
+        25.0,
+        20.0
+      ],
+      "tint": "#21cddd",
+      "range_px": 32,
+      "gain": 0.43
+    },
+    "C01_01": {
+      "center": [
+        78,
+        143
+      ],
+      "tint": "#ffaa31",
+      "range_px": 52,
+      "gain": 0.43
+    },
+    "C01_02": {
+      "center": [
+        78,
+        143
+      ],
+      "tint": "#ffaa31",
+      "range_px": 52,
+      "gain": 0.43
+    },
+    "C01_03": {
+      "center": [
+        78,
+        143
+      ],
+      "tint": "#ffaa31",
+      "range_px": 52,
+      "gain": 0.43
+    },
+    "C01_04": {
+      "center": [
+        78,
+        143
+      ],
+      "tint": "#ffaa31",
+      "range_px": 52,
+      "gain": 0.43
+    },
+    "C01_05": {
+      "center": [
+        78,
+        143
+      ],
+      "tint": "#ffaa31",
+      "range_px": 52,
+      "gain": 0.43
+    },
+    "C01_06": {
+      "center": [
+        78,
+        143
+      ],
+      "tint": "#ffaa31",
+      "range_px": 52,
+      "gain": 0.43
+    },
+    "C01_07": {
+      "center": [
+        78,
+        143
+      ],
+      "tint": "#ffaa31",
+      "range_px": 52,
+      "gain": 0.43
+    },
+    "C02_00": {
+      "center": [
+        78,
+        143
+      ],
+      "tint": "#ffaa31",
+      "range_px": 52,
+      "gain": 0.43
+    },
+    "C02_01": {
+      "center": [
+        78,
+        143
+      ],
+      "tint": "#ffaa31",
+      "range_px": 52,
+      "gain": 0.43
+    },
+    "C02_02": {
+      "center": [
+        78,
+        143
+      ],
+      "tint": "#ffaa31",
+      "range_px": 52,
+      "gain": 0.43
+    },
+    "C02_03": {
+      "center": [
+        78,
+        143
+      ],
+      "tint": "#ffaa31",
+      "range_px": 52,
+      "gain": 0.43
+    },
+    "C03_00": {
+      "center": [
+        78,
+        143
+      ],
+      "tint": "#ffaa31",
+      "range_px": 52,
+      "gain": 0.43
+    },
+    "C03_01": {
+      "center": [
+        78,
+        143
+      ],
+      "tint": "#ffaa31",
+      "range_px": 52,
+      "gain": 0.43
+    },
+    "C03_02": {
+      "center": [
+        78,
+        143
+      ],
+      "tint": "#ffaa31",
+      "range_px": 52,
+      "gain": 0.43
+    },
+    "C03_03": {
+      "center": [
+        78,
+        143
+      ],
+      "tint": "#ffaa31",
+      "range_px": 52,
+      "gain": 0.43
+    },
+    "C03_04": {
+      "center": [
+        78,
+        143
+      ],
+      "tint": "#ffaa31",
+      "range_px": 52,
+      "gain": 0.43
+    },
+    "C03_05": {
+      "center": [
+        78,
+        143
+      ],
+      "tint": "#ffaa31",
+      "range_px": 52,
+      "gain": 0.43
+    },
+    "C04_00": {
+      "center": [
+        78,
+        143
+      ],
+      "tint": "#ffaa31",
+      "range_px": 52,
+      "gain": 0.43
+    },
+    "C04_01": {
+      "center": [
+        78,
+        143
+      ],
+      "tint": "#ffaa31",
+      "range_px": 52,
+      "gain": 0.43
+    },
+    "C04_02": {
+      "center": [
+        78,
+        143
+      ],
+      "tint": "#ffaa31",
+      "range_px": 52,
+      "gain": 0.43
+    },
+    "C04_03": {
+      "center": [
+        78,
+        143
+      ],
+      "tint": "#ffaa31",
+      "range_px": 52,
+      "gain": 0.43
+    },
+    "C04_04": {
+      "center": [
+        78,
+        143
+      ],
+      "tint": "#ffaa31",
+      "range_px": 52,
+      "gain": 0.43
+    },
+    "C04_05": {
+      "center": [
+        78,
+        143
+      ],
+      "tint": "#ffaa31",
+      "range_px": 52,
+      "gain": 0.43
+    },
+    "C04_06": {
+      "center": [
+        78,
+        143
+      ],
+      "tint": "#ffaa31",
+      "range_px": 52,
+      "gain": 0.43
+    },
+    "C04_07": {
+      "center": [
+        78,
+        143
+      ],
+      "tint": "#ffaa31",
+      "range_px": 52,
+      "gain": 0.43
+    },
+    "C05_00": {
+      "center": [
+        78,
+        143
+      ],
+      "tint": "#ffaa31",
+      "range_px": 52,
+      "gain": 0.43
+    },
+    "C05_01": {
+      "center": [
+        78,
+        143
+      ],
+      "tint": "#ffaa31",
+      "range_px": 52,
+      "gain": 0.43
+    },
+    "C05_02": {
+      "center": [
+        78,
+        143
+      ],
+      "tint": "#ffaa31",
+      "range_px": 52,
+      "gain": 0.43
+    },
+    "C05_03": {
+      "center": [
+        78,
+        143
+      ],
+      "tint": "#ffaa31",
+      "range_px": 52,
+      "gain": 0.43
+    },
+    "C05_04": {
+      "center": [
+        78,
+        143
+      ],
+      "tint": "#ffaa31",
+      "range_px": 52,
+      "gain": 0.43
+    },
+    "C05_05": {
+      "center": [
+        78,
+        146
+      ],
+      "tint": "#ffaa31",
+      "range_px": 52,
+      "gain": 0.43
+    },
+    "C05_06": {
+      "center": [
+        78,
+        144
+      ],
+      "tint": "#ffaa31",
+      "range_px": 52,
+      "gain": 0.43
+    },
+    "C05_07": {
+      "center": [
+        78,
+        145
+      ],
+      "tint": "#ffaa31",
+      "range_px": 52,
+      "gain": 0.43
+    },
+    "C06_00": {
+      "center": [
+        78,
+        145
+      ],
+      "tint": "#ffaa31",
+      "range_px": 52,
+      "gain": 0.43
+    },
+    "C06_01": {
+      "center": [
+        78,
+        143
+      ],
+      "tint": "#ffaa31",
+      "range_px": 52,
+      "gain": 0.43
+    },
+    "C06_02": {
+      "center": [
+        78,
+        143
+      ],
+      "tint": "#ffaa31",
+      "range_px": 52,
+      "gain": 0.43
+    },
+    "C06_03": {
+      "center": [
+        78,
+        143
+      ],
+      "tint": "#ffaa31",
+      "range_px": 52,
+      "gain": 0.43
+    },
+    "C06_04": {
+      "center": [
+        78,
+        143
+      ],
+      "tint": "#ffaa31",
+      "range_px": 52,
+      "gain": 0.43
+    },
+    "C06_05": {
+      "center": [
+        78,
+        143
+      ],
+      "tint": "#ffaa31",
+      "range_px": 52,
+      "gain": 0.43
+    },
+    "C07_00": {
+      "center": [
+        78,
+        143
+      ],
+      "tint": "#ffaa31",
+      "range_px": 52,
+      "gain": 0.43
+    },
+    "C07_01": {
+      "center": [
+        78,
+        144
+      ],
+      "tint": "#ffaa31",
+      "range_px": 52,
+      "gain": 0.43
+    },
+    "C07_02": {
+      "center": [
+        78,
+        143
+      ],
+      "tint": "#ffaa31",
+      "range_px": 52,
+      "gain": 0.43
+    },
+    "C07_03": {
+      "center": [
+        78,
+        143
+      ],
+      "tint": "#ffaa31",
+      "range_px": 52,
+      "gain": 0.43
+    },
+    "C08_00": {
+      "center": [
+        78,
+        145
+      ],
+      "tint": "#ffaa31",
+      "range_px": 52,
+      "gain": 0.43
+    },
+    "C08_01": {
+      "center": [
+        78,
+        145
+      ],
+      "tint": "#ffaa31",
+      "range_px": 52,
+      "gain": 0.43
+    },
+    "C08_02": {
+      "center": [
+        78,
+        145
+      ],
+      "tint": "#21cddd",
+      "range_px": 52,
+      "gain": 0.43
+    },
+    "C08_03": {
+      "center": [
+        78,
+        145
+      ],
+      "tint": "#21cddd",
+      "range_px": 52,
+      "gain": 0.43
+    },
+    "C08_04": {
+      "center": [
+        78,
+        145
+      ],
+      "tint": "#21cddd",
+      "range_px": 52,
+      "gain": 0.43
+    },
+    "C08_05": {
+      "center": [
+        78,
+        145
+      ],
+      "tint": "#21cddd",
+      "range_px": 52,
+      "gain": 0.43
+    },
+    "C09_00": {
+      "center": [
+        78,
+        145
+      ],
+      "tint": "#ffaa31",
+      "range_px": 52,
+      "gain": 0.43
+    },
+    "C09_01": {
+      "center": [
+        78,
+        144
+      ],
+      "tint": "#21cddd",
+      "range_px": 52,
+      "gain": 0.43
+    },
+    "C09_02": {
+      "center": [
+        177,
+        105
+      ],
+      "tint": "#ff7542",
+      "range_px": 22,
+      "gain": 0.22
+    },
+    "C09_04": {
+      "center": [
+        78,
+        145
+      ],
+      "tint": "#21cddd",
+      "range_px": 52,
+      "gain": 0.43
+    },
+    "C09_05": {
+      "center": [
+        78,
+        145
+      ],
+      "tint": "#21cddd",
+      "range_px": 52,
+      "gain": 0.43
+    },
+    "C10_00": {
+      "center": [
+        78,
+        145
+      ],
+      "tint": "#93ffff",
+      "range_px": 52,
+      "gain": 0.43
+    },
+    "C10_01": {
+      "center": [
+        78,
+        144
+      ],
+      "tint": "#93ffff",
+      "range_px": 52,
+      "gain": 0.43
+    },
+    "C10_02": {
+      "center": [
+        78,
+        145
+      ],
+      "tint": "#21cddd",
+      "range_px": 52,
+      "gain": 0.43
+    },
+    "C10_03": {
+      "center": [
+        78,
+        145
+      ],
+      "tint": "#21cddd",
+      "range_px": 52,
+      "gain": 0.43
+    },
+    "C11_00": {
+      "center": [
+        78,
+        145
+      ],
+      "tint": "#21cddd",
+      "range_px": 52,
+      "gain": 0.43
+    },
+    "C11_01": {
+      "center": [
+        78,
+        143
+      ],
+      "tint": "#21cddd",
+      "range_px": 52,
+      "gain": 0.43
+    },
+    "C11_02": {
+      "center": [
+        78,
+        143
+      ],
+      "tint": "#21cddd",
+      "range_px": 52,
+      "gain": 0.43
+    },
+    "C11_03": {
+      "center": [
+        78,
+        143
+      ],
+      "tint": "#ff7542",
+      "range_px": 52,
+      "gain": 0.43
+    },
+    "C11_04": {
+      "center": [
+        78,
+        146
+      ],
+      "tint": "#ff4140",
+      "range_px": 52,
+      "gain": 0.43
+    },
+    "C11_05": {
+      "center": [
+        78,
+        144
+      ],
+      "tint": "#ff7542",
+      "range_px": 52,
+      "gain": 0.43
+    },
+    "C11_06": {
+      "center": [
+        78,
+        145
+      ],
+      "tint": "#ff4140",
+      "range_px": 52,
+      "gain": 0.43
+    },
+    "C11_07": {
+      "center": [
+        78,
+        144
+      ],
+      "tint": "#ff7542",
+      "range_px": 52,
+      "gain": 0.43
+    },
+    "C11_08": {
+      "center": [
+        78,
+        145
+      ],
+      "tint": "#ff4140",
+      "range_px": 52,
+      "gain": 0.43
+    },
+    "C11_09": {
+      "center": [
+        78,
+        144
+      ],
+      "tint": "#ff7542",
+      "range_px": 52,
+      "gain": 0.43
+    },
+    "C12_00": {
+      "center": [
+        78,
+        144
+      ],
+      "tint": "#ff7542",
+      "range_px": 52,
+      "gain": 0.43
+    },
+    "C12_01": {
+      "center": [
+        78,
+        144
+      ],
+      "tint": "#ff4140",
+      "range_px": 52,
+      "gain": 0.43
+    },
+    "C12_02": {
+      "center": [
+        78,
+        143
+      ],
+      "tint": "#ff7542",
+      "range_px": 52,
+      "gain": 0.43
+    },
+    "C12_03": {
+      "center": [
+        78,
+        143
+      ],
+      "tint": "#ff7542",
+      "range_px": 52,
+      "gain": 0.43
+    },
+    "C12_04": {
+      "center": [
+        78,
+        145
+      ],
+      "tint": "#ff4140",
+      "range_px": 52,
+      "gain": 0.43
+    },
+    "C12_05": {
+      "center": [
+        78,
+        144
+      ],
+      "tint": "#ff7542",
+      "range_px": 52,
+      "gain": 0.43
+    },
+    "C12_06": {
+      "center": [
+        78,
+        145
+      ],
+      "tint": "#ff4140",
+      "range_px": 52,
+      "gain": 0.43
+    },
+    "C12_07": {
+      "center": [
+        78,
+        144
+      ],
+      "tint": "#ff7542",
+      "range_px": 52,
+      "gain": 0.43
+    },
+    "C13_00": {
+      "center": [
+        78,
+        144
+      ],
+      "tint": "#ff7542",
+      "range_px": 52,
+      "gain": 0.43
+    },
+    "C13_01": {
+      "center": [
+        78,
+        145
+      ],
+      "tint": "#ff4140",
+      "range_px": 52,
+      "gain": 0.43
+    },
+    "C13_02": {
+      "center": [
+        78,
+        143
+      ],
+      "tint": "#ff7542",
+      "range_px": 52,
+      "gain": 0.43
+    },
+    "C13_03": {
+      "center": [
+        78,
+        146
+      ],
+      "tint": "#ff4140",
+      "range_px": 52,
+      "gain": 0.43
+    },
+    "C13_04": {
+      "center": [
+        78,
+        145
+      ],
+      "tint": "#ff4140",
+      "range_px": 52,
+      "gain": 0.43
+    },
+    "C13_05": {
+      "center": [
+        78,
+        147
+      ],
+      "tint": "#ff4140",
+      "range_px": 52,
+      "gain": 0.43
+    },
+    "C13_06": {
+      "center": [
+        78,
+        147
+      ],
+      "tint": "#ff4140",
+      "range_px": 52,
+      "gain": 0.43
+    },
+    "C13_08": {
+      "center": [
+        175,
+        120
+      ],
+      "tint": "#ff7542",
+      "range_px": 22,
+      "gain": 0.22
+    },
+    "A10": {
+      "center": [
+        78,
+        143
+      ],
+      "tint": "#ffaa31",
+      "range_px": 52,
+      "gain": 0.43
+    },
+    "D00": {
+      "center": [
+        78,
+        143
+      ],
+      "tint": "#ffaa31",
+      "range_px": 52,
+      "gain": 0.43
+    },
+    "D01": {
+      "center": [
+        78,
+        144
+      ],
+      "tint": "#ff7542",
+      "range_px": 52,
+      "gain": 0.43
+    }
+  }
+}

@@ -12,11 +12,24 @@ async function create(b,pack,options={}){
  if(rua){remember(rua);if(narrative){await narrative.prepare(rua,catalog.maps.get('rua9'));narrative.activate(rua);}}
  function snapshot(){const g=b.game(),c=manager.active;if(restoring||!c||!g)return;const entities=Object.create(null);if(legacyEntry&&c.id==='rua9'){
   for(const e of c.map.entities){if(e.type==='gate')entities[e.id]={open:g.gateOpen};if(e.type==='switch')entities[e.id]={on:g.gateOpen};if(e.type==='archive')entities[e.id]={collected:g.archive};if(e.type==='cell')entities[e.id]={collected:!!g.upgrades};if(['drone','dog','humanoid'].includes(e.type))entities[e.id]={dead:g.dead.includes(e.saveId)};}
- }else for(const e of c.map.entities){if(e.type==='door')entities[e.id]={open:e.open};if(e.type==='toggle')entities[e.id]={on:e.on};if(e.type==='collectible')entities[e.id]={collected:e.collected};}
+ }else for(const e of c.map.entities){if(c.id==='docas_ferrugem'&&Number.isInteger(e.saveId))entities[e.id]={dead:g.dead.includes(e.saveId)};if(e.type==='door')entities[e.id]={open:e.open};if(e.type==='toggle')entities[e.id]={on:e.on};if(e.type==='collectible')entities[e.id]={collected:e.collected};}
  if(c.droid)entities[c.droid.id]=c.droid.snapshot();
  states[c.id]={entities,checkpoint:{...g.checkpoint}};
  }
- function validateState(c){const s=states[c.id];if(!s)return;for(const id of Object.keys(s.entities))if(!c.map.entities.some(e=>e.id===id))throw Error('Identidade persistente ausente: '+id);if(s.checkpoint&&!adapter.free(c.map.collision,s.checkpoint.x,s.checkpoint.y))throw Error('Checkpoint bloqueado');if(c.droid){const r=s.entities[c.droid.id];if(r&&!c.droid.free(r.x??c.droid.dock.x,r.y??c.droid.dock.y))throw Error('Posição salva do droide bloqueada');}}
+ function dockFloor(c,p){
+  if(c.id!=='docas_ferrugem'||adapter.free(c.map.collision,p.x,p.y))return p;
+  const origin=c.arrivals.get('entrada'),queue=[[Math.floor(origin.x/32),Math.floor(origin.y/32)]],seen=new Set();
+  let best=origin,distance=Infinity;
+  for(let i=0;i<queue.length;i++){
+   const [x,y]=queue[i],key=y*c.map.width+x;
+   if(x<0||x>=c.map.width||y<0||y>=c.map.height||seen.has(key)||c.map.collision[y][x])continue;
+   seen.add(key);const point={x:x*32+16,y:y*32+16},d=Math.hypot(point.x-p.x,point.y-p.y);
+   if(d<distance){best=point;distance=d;}
+   queue.push([x-1,y],[x+1,y],[x,y-1],[x,y+1]);
+  }
+  return {x:best.x,y:best.y};
+ }
+ function validateState(c){const s=states[c.id];if(!s)return;for(const id of Object.keys(s.entities))if(!c.map.entities.some(e=>e.id===id))throw Error('Identidade persistente ausente: '+id);if(s.checkpoint && c.id==='docas_ferrugem')s.checkpoint=dockFloor(c,s.checkpoint);if(s.checkpoint&&!adapter.free(c.map.collision,s.checkpoint.x,s.checkpoint.y))throw Error('Checkpoint bloqueado');if(c.droid){const r=s.entities[c.droid.id];if(r&&!c.droid.free(r.x??c.droid.dock.x,r.y??c.droid.dock.y))throw Error('Posição salva do droide bloqueada');}}
  function legalPosition(c,p,s,legacyGate=false){const gate=c.map.entities.find(e=>e.type==='gate'),gateOpen=legacyGate||s?.entities[gate?.id]?.open;return [[p.x-10,p.y-9],[p.x+10,p.y-9],[p.x-10,p.y+9],[p.x+10,p.y+9]].every(([x,y])=>{const tx=Math.floor(x/32),ty=Math.floor(y/32),row=c.map.collision[ty];if(!row||tx<0||tx>=c.map.width)return false;if(row[tx]&&!(gate&&gateOpen&&Math.floor(gate.x/32)===tx&&Math.floor(gate.y/32)===ty))return false;return !c.map.entities.some(e=>e.type==='door'&&(s?.entities[e.id]?.open??e.open)===false&&Math.floor(e.x/32)===tx&&Math.floor(e.y/32)===ty);});}
  function restore(c,g){const s=states[c.id];for(const v of defaults.get(c.id)||[]){const e=c.map.entities.find(e=>e.id===v.id);for(const key of ['open','on','collected'])if(v[key]!==undefined)e[key]=v[key];}g.dead=[];const previousGate=g.gateOpen;g.gateOpen=legacyEntry&&c.id==='rua9'?false:previousGate;
  for(const e of c.map.entities){const v=s?.entities[e.id];if(!v)continue;if(e.type==='gate')g.gateOpen=!!v.open;if(['drone','dog','humanoid'].includes(e.type)&&v.dead){g.dead.push(e.saveId);const enemy=g.enemies.find(a=>a.id===e.saveId);if(enemy)enemy.dead=true;}if(!legacyEntry||c.id!=='rua9')Object.assign(e,v);}
@@ -26,6 +39,12 @@ async function create(b,pack,options={}){
  const manager=root.BlackoutWorld.create({catalog,async load(d){
   if(legacyEntry&&d.id==='rua9'){rua.map.lighting=root.BlackoutLighting.create({map:rua.map,graphics:rua.graphics,assets:b.assets(),pack});return rua;}
   const c=await adapter.residential(d,catalog,io);c.id=d.id;
+  if(options.craneEncounter && d.id==='docas_ferrugem'){
+   const anchor=c.entities.find(e=>e.id==='area_guindaste_reservada');
+   if(!anchor)throw Error('Âncora de Guindaste-9 ausente nas Docas');
+   c.map.craneSite={x:anchor.x,y:anchor.y,art:await root.BlackoutCraneNineArt.load({io})};
+
+  }
   if(d.id==='oficina_matteo'){if(!root.BlackoutWorkshopDroid)throw Error('Módulo do droide indisponível');c.droid=root.BlackoutWorkshopDroid.create(c);c.map.workshopDroid=c.droid;}
   // Cache the presentation palette once; preserve the native T13 source atlas and alpha.
   const wall=c.graphics.catalog.find(t=>t.id==='lumen_interior_walls_13b');
@@ -43,7 +62,10 @@ async function create(b,pack,options={}){
   const record=fresh?null:saveApi.read(localStorage,catalog);narrative?.restore(record?.save?.narrative);let target=catalog.initial,c;
   if(!fresh&&!record)throw Error('Nenhum salvamento encontrado');
   if(record?.legacy&&!legalPosition(rua,record.legacy.player,null,record.legacy.gateOpen))throw Error('Posição do salvamento anterior bloqueada');
-  if(record?.save){target=record.save.activeMap;c=await manager.prepare(target);states=record.save.maps;validateState(c);narrative?.validateContext(c);if(!legalPosition(c,record.save.player,states[target]))throw Error('Posição salva bloqueada');}
+  if(record?.save){target=record.save.activeMap;c=await manager.prepare(target);states=record.save.maps;validateState(c);narrative?.validateContext(c);if(target==='docas_ferrugem'){
+   const p=record.save.player,point=dockFloor(c,p);
+   if(point!==p){Object.assign(p,point);Object.assign(record.save.ion,{x:p.x+20,y:p.y-16});}
+  }if(!legalPosition(c,record.save.player,states[target]))throw Error('Posição salva bloqueada');}
   states=Object.create(null);await manager.enter(catalog.initial,catalog.maps.get(catalog.initial).arrivals[0]);b.startBase(fresh);states=record?.save?.maps||Object.create(null);
   if(record?.save){if(legacyEntry){const gate=rua.map.entities.find(e=>e.type==='gate');b.game().gateOpen=!!states.rua9?.entities?.[gate?.id]?.open;}await manager.enter(target,catalog.maps.get(target).arrivals[0]);for(const key of ['x','y','hp','maxhp','dir','mode'])b.game().player[key]=record.save.player[key];b.game().ion.x=record.save.ion.x;b.game().ion.y=record.save.ion.y;for(const key of ['phase','upgrades','archive','complete'])b.game()[key]=record.save.global[key];}
   else if(record?.legacy){const s=record.legacy;Object.assign(b.game().player,s.player);for(const key of ['phase','gateOpen','archive','upgrades','complete','dead'])b.game()[key]=s[key];b.game().enemies.forEach(e=>e.dead=s.dead.includes(e.id));saveAfterMigration();}

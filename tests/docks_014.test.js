@@ -8,10 +8,31 @@ function reachable(mask,start){const q=[start],seen=new Set([start.join(',')]);f
 (async()=>{
  const c=await BlackoutWorldMaps.residential(d,catalog,io),m=c.map,arrival=c.arrivals.get('entrada');
  assert.equal(m.interior,false);assert.deepEqual(m.graphicLayers.map(x=>x.name),['terrain','details','structures','foreground']);assert.equal(m.collision.length,44);assert.equal(m.collision[0].length,64);assert.ok(BlackoutWorldMaps.free(m.collision,arrival.x,arrival.y));
- assert.equal(c.graphics.catalog.filter(t=>t.id==='docks_building_sprites').length,3);assert.equal(m.animations.doc_water_01.frames,4);assert.equal(c.lights.rules.length,1);assert.ok(c.masks['emissive_reefer.png']);
- const reachableCells=reachable(m.collision,[Math.floor(arrival.x/32),Math.floor(arrival.y/32)]);for(const target of [[8,10],[45,27],[49,12]])assert.ok(reachableCells.has(target.join(',')),'route to '+target);
- assert.ok(!reachableCells.has('57,13'),'reserved area remains closed');assert.equal(c.entities.filter(e=>['drone','dog','humanoid','guindaste9'].includes(e.type)).length,0);
- assert.equal(c.entities.find(e=>e.id==='portal_lumen').targetSpawn,'retorno_oficina');assert.ok(catalog.maps.get('rua9').arrivals.includes('retorno_oficina'));
- for(const a of d.sprites){const b=fs.readFileSync(path.join(root,'assets/world',a.image));assert.equal(b.readUInt32BE(16),a.width);assert.equal(b.readUInt32BE(20),a.height);}
- console.log('PASS DOC-T01 atlas loading, native sprites, water animation, emissive mask, 64x44 collision, accessible evidence route, secured reserved yard, return portal and no boss');
+ assert.equal(m.animations.doc_water_01.frames,4);assert.ok(c.lights.rules.length>1);
+ const cells=reachable(m.collision,[6,30]);
+ assert.equal(cells.size,m.collision.flat().filter(v=>!v).length,'all free cells connected');
+ for(const e of c.entities.filter(e=>['portal','arrival','checkpoint','poi','drone','dog','humanoid'].includes(e.type))){
+   assert.ok(cells.has([Math.floor(e.x/32),Math.floor(e.y/32)].join(',')),e.id);
+ }
+ for(let y=0;y<m.height;y++)for(let x=0;x<m.width;x++){
+   const tile=c.graphics.catalog[c.graphics.terrain.tiles[y][x]];
+   if(tile.id==='docks_water_edges_01b'&&tile.localId<4)assert.equal(m.collision[y][x],true,'water '+[x,y]);
+   const box=m.graphicLayers.find(l=>l.name==='structures').tiles[y][x];
+   if(c.graphics.catalog[box]?.id==='docks_containers_01c')assert.equal(m.collision[y][x],true,'container '+[x,y]);
+ }
+ for(const [x,y] of [[7,7],[44,6],[33,6],[5,25],[51,9],[55,13],[27,38],[9,38]])assert.equal(m.collision[y][x],true,'solid '+[x,y]);
+ for(const [x,y] of [[7,9],[44,8],[51,12],[32,36],[50,14]])assert.equal(m.collision[y][x],false,'walkable '+[x,y]);
+ assert.equal(c.entities.filter(e=>Number.isInteger(e.saveId)).length,12);
+ for(const type of ['drone','dog','humanoid'])assert.equal(c.entities.filter(e=>e.type===type).length,4);
+ assert.equal(new Set(c.entities.filter(e=>Number.isInteger(e.saveId)).map(e=>e.saveId)).size,12);
+ const doors=c.entities.filter(e=>e.type==='portal'&&e.targetMap!=='rua9');
+ assert.equal(doors.length,4);
+ for(const e of doors){
+  const inside=await BlackoutWorldMaps.residential(catalog.maps.get(e.targetMap),catalog,io);
+  const reachableInside=reachable(inside.map.collision,[Math.floor(inside.arrivals.get('entrada').x/32),Math.floor(inside.arrivals.get('entrada').y/32)]);
+  const exit=inside.entities.find(n=>n.type==='portal');
+  assert.equal(exit.targetMap,d.id);assert(c.arrivals.has(exit.targetSpawn));
+  for(const n of inside.entities.filter(n=>n.type==='portal'||n.clue))assert(reachableInside.has([Math.floor(n.x/32),Math.floor(n.y/32)].join(',')),n.id);
+ }
+ console.log('PASS physical coast, piers, hulls, buildings, fence, containers, patrol starts, approach to crane and all four interior return routes');
 })().catch(e=>{console.error(e);process.exitCode=1;});

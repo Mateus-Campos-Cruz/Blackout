@@ -1,0 +1,14 @@
+{
+  "type": "tileset",
+  "version": "1.10",
+  "name": "doc_t01_d_bld_05",
+  "tilewidth": 192,
+  "tileheight": 128,
+  "tilecount": 1,
+  "columns": 1,
+  "margin": 0,
+  "spacing": 0,
+  "image": "doc-t01-d-bld-05_galpao_danificado.png",
+  "imagewidth": 192,
+  "imageheight": 128
+}

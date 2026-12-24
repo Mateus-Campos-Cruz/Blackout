@@ -12,7 +12,7 @@ function objects(tmj,d,c){
  if(tmj.width!==d.width||tmj.height!==d.height||tmj.tilewidth!==32||tmj.tileheight!==32||tmj.orientation!=='orthogonal'||tmj.infinite)fail('Dimensões do mapa incompatíveis');
  const layers=tmj.layers.filter(l=>l.type==='objectgroup');if(layers.length!==1||layers[0].name!=='Entities'||['x','y','offsetx','offsety'].some(k=>(layers[0][k]||0)!==0))fail('Entities ausente ou deslocada');
  const ids=new Set(),names=new Set();return layers[0].objects.map(o=>{
-  const allowed=['arrival','portal','prop','door','toggle','collectible',...(d.exploration?['anchor','poi','checkpoint','urban','building']:[])];
+  const allowed=[...(d.kind==='docks'?['drone','dog','humanoid']:[]),'arrival','portal','prop','door','toggle','collectible',...(d.exploration?['anchor','poi','checkpoint','urban','building']:[])];
   if(!Number.isSafeInteger(o.id)||o.id<=0||ids.has(o.id)||!id(o.name)||names.has(o.name)||!allowed.includes(o.type)||!Number.isFinite(o.x)||!Number.isFinite(o.y)||o.x<0||o.y<0||o.x>d.width*32||o.y>d.height*32||o.rotation)fail('Objeto inválido');ids.add(o.id);names.add(o.name);
   const p=Object.create(null);for(const x of o.properties||[]){if(Object.hasOwn(p,x.name)||['__proto__','constructor','prototype'].includes(x.name))fail('Propriedade duplicada/insegura');p[x.name]=x.value;}
   const e={...o,...p,id:o.name,tiledId:o.id};
@@ -40,6 +40,7 @@ async function residential(d,c,io){
  const props={start,checkpoint:start,npc:[-100,-100],gate:[-100,-100],switch:[-100,-100],archive:[-100,-100],exit:[-100,-100],cell:[-100,-100],trees:[],lamps:[],crates:[],panels:[]};
  const map={width:d.width,height:d.height,collision:mask,graphicLayers:layers,entities,props,interior:d.environment==='interior',resourceMap,visualOccluders:[],exploration:d.exploration===true,environment:d.environment||'interior',displayName:d.name,urbanRefs:new Map(catalog.map((t,i)=>[t.id+':'+t.localId,i]))};
  for(const e of entities.filter(e=>e.type==='urban'))if(!id(e.atlasId)||!Number.isInteger(e.localId)||e.localId<0||!e.width||!e.height||!new Map(catalog.map((t,i)=>[t.id+':'+t.localId,i])).has(e.atlasId+':'+e.localId))fail('Entidade urban inv??lida');
+ map.portRegion=d.id.startsWith('docas_');
  const arrivalMap=arrivals(entities,d,mask);
  if(d.occluders?.length){for(const r of d.occluders){if(![r.x,r.y,r.w,r.h].every(Number.isFinite)||r.x<0||r.y<0||r.w<=0||r.h<=0||r.x+r.w>d.width*32||r.y+r.h>d.height*32)fail('Oclusor inválido');map.visualOccluders.push({...r});}}
  else for(let y=0;y<d.height;y++)for(let x=0;x<d.width;x++)if(layers.find(l=>l.name==='structures').tiles[y][x]!==null)map.visualOccluders.push({x:x*32,y:y*32,w:32,h:32});

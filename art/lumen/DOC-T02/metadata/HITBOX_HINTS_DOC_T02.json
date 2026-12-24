@@ -1,0 +1,1136 @@
+{
+  "package": "DOC-T02",
+  "version": "1.0",
+  "advisory_only": true,
+  "space": "local 256x256, tip é a referência visual inferior. extent_xy contém semieixos sugeridos. Sem janela de acerto.",
+  "poses": {
+    "C00_00": {
+      "contact_center": [
+        203,
+        161
+      ],
+      "extent_xy": [
+        12,
+        5
+      ],
+      "core_hint_r": 14
+    },
+    "C00_01": {
+      "contact_center": [
+        203,
+        162
+      ],
+      "extent_xy": [
+        12,
+        5
+      ],
+      "core_hint_r": 14
+    },
+    "C00_02": {
+      "contact_center": [
+        203,
+        163
+      ],
+      "extent_xy": [
+        12,
+        5
+      ],
+      "core_hint_r": 14
+    },
+    "C00_03": {
+      "contact_center": [
+        203,
+        162
+      ],
+      "extent_xy": [
+        12,
+        5
+      ],
+      "core_hint_r": 14
+    },
+    "C01_00": {
+      "contact_center": [
+        203,
+        161
+      ],
+      "extent_xy": [
+        12,
+        5
+      ],
+      "core_hint_r": 14
+    },
+    "C01_01": {
+      "contact_center": [
+        203,
+        160
+      ],
+      "extent_xy": [
+        12,
+        5
+      ],
+      "core_hint_r": 14
+    },
+    "C01_02": {
+      "contact_center": [
+        202,
+        157
+      ],
+      "extent_xy": [
+        12,
+        5
+      ],
+      "core_hint_r": 14
+    },
+    "C01_03": {
+      "contact_center": [
+        201,
+        150
+      ],
+      "extent_xy": [
+        12,
+        5
+      ],
+      "core_hint_r": 14
+    },
+    "C01_04": {
+      "contact_center": [
+        201,
+        144
+      ],
+      "extent_xy": [
+        12,
+        5
+      ],
+      "core_hint_r": 14
+    },
+    "C01_05": {
+      "contact_center": [
+        200,
+        140
+      ],
+      "extent_xy": [
+        12,
+        5
+      ],
+      "core_hint_r": 14
+    },
+    "C01_06": {
+      "contact_center": [
+        201,
+        142
+      ],
+      "extent_xy": [
+        12,
+        5
+      ],
+      "core_hint_r": 14
+    },
+    "C01_07": {
+      "contact_center": [
+        203,
+        146
+      ],
+      "extent_xy": [
+        12,
+        5
+      ],
+      "core_hint_r": 14
+    },
+    "C02_00": {
+      "contact_center": [
+        203,
+        146
+      ],
+      "extent_xy": [
+        12,
+        5
+      ],
+      "core_hint_r": 14
+    },
+    "C02_01": {
+      "contact_center": [
+        203,
+        142
+      ],
+      "extent_xy": [
+        12,
+        5
+      ],
+      "core_hint_r": 14
+    },
+    "C02_02": {
+      "contact_center": [
+        203,
+        142
+      ],
+      "extent_xy": [
+        12,
+        5
+      ],
+      "core_hint_r": 14
+    },
+    "C02_03": {
+      "contact_center": [
+        203,
+        144
+      ],
+      "extent_xy": [
+        12,
+        5
+      ],
+      "core_hint_r": 14
+    },
+    "C03_00": {
+      "contact_center": [
+        203,
+        146
+      ],
+      "extent_xy": [
+        12,
+        5
+      ],
+      "core_hint_r": 14
+    },
+    "C03_01": {
+      "contact_center": [
+        203,
+        141
+      ],
+      "extent_xy": [
+        12,
+        5
+      ],
+      "core_hint_r": 14
+    },
+    "C03_02": {
+      "contact_center": [
+        201,
+        130
+      ],
+      "extent_xy": [
+        12,
+        5
+      ],
+      "core_hint_r": 14
+    },
+    "C03_03": {
+      "contact_center": [
+        197,
+        119
+      ],
+      "extent_xy": [
+        12,
+        5
+      ],
+      "core_hint_r": 14
+    },
+    "C03_04": {
+      "contact_center": [
+        195,
+        112
+      ],
+      "extent_xy": [
+        12,
+        5
+      ],
+      "core_hint_r": 14
+    },
+    "C03_05": {
+      "contact_center": [
+        194,
+        108
+      ],
+      "extent_xy": [
+        12,
+        5
+      ],
+      "core_hint_r": 14
+    },
+    "C04_00": {
+      "contact_center": [
+        174,
+        182
+      ],
+      "extent_xy": [
+        12,
+        5
+      ],
+      "core_hint_r": 14
+    },
+    "C04_01": {
+      "contact_center": [
+        183,
+        182
+      ],
+      "extent_xy": [
+        12,
+        5
+      ],
+      "core_hint_r": 14
+    },
+    "C04_02": {
+      "contact_center": [
+        197,
+        182
+      ],
+      "extent_xy": [
+        12,
+        5
+      ],
+      "core_hint_r": 14
+    },
+    "C04_03": {
+      "contact_center": [
+        212,
+        182
+      ],
+      "extent_xy": [
+        12,
+        5
+      ],
+      "core_hint_r": 14
+    },
+    "C04_04": {
+      "contact_center": [
+        223,
+        182
+      ],
+      "extent_xy": [
+        12,
+        5
+      ],
+      "core_hint_r": 14
+    },
+    "C04_05": {
+      "contact_center": [
+        229,
+        182
+      ],
+      "extent_xy": [
+        12,
+        5
+      ],
+      "core_hint_r": 14
+    },
+    "C04_06": {
+      "contact_center": [
+        226,
+        182
+      ],
+      "extent_xy": [
+        12,
+        5
+      ],
+      "core_hint_r": 14
+    },
+    "C04_07": {
+      "contact_center": [
+        218,
+        182
+      ],
+      "extent_xy": [
+        12,
+        5
+      ],
+      "core_hint_r": 14
+    },
+    "C05_00": {
+      "contact_center": [
+        194,
+        108
+      ],
+      "extent_xy": [
+        12,
+        5
+      ],
+      "core_hint_r": 14
+    },
+    "C05_01": {
+      "contact_center": [
+        197,
+        119
+      ],
+      "extent_xy": [
+        18,
+        6
+      ],
+      "core_hint_r": 14
+    },
+    "C05_02": {
+      "contact_center": [
+        206,
+        143
+      ],
+      "extent_xy": [
+        18,
+        6
+      ],
+      "core_hint_r": 14
+    },
+    "C05_03": {
+      "contact_center": [
+        215,
+        174
+      ],
+      "extent_xy": [
+        18,
+        6
+      ],
+      "core_hint_r": 14
+    },
+    "C05_04": {
+      "contact_center": [
+        215,
+        208
+      ],
+      "extent_xy": [
+        18,
+        6
+      ],
+      "core_hint_r": 14
+    },
+    "C05_05": {
+      "contact_center": [
+        210,
+        232
+      ],
+      "extent_xy": [
+        18,
+        6
+      ],
+      "core_hint_r": 14
+    },
+    "C05_06": {
+      "contact_center": [
+        213,
+        225
+      ],
+      "extent_xy": [
+        18,
+        6
+      ],
+      "core_hint_r": 14
+    },
+    "C05_07": {
+      "contact_center": [
+        211,
+        231
+      ],
+      "extent_xy": [
+        18,
+        6
+      ],
+      "core_hint_r": 14
+    },
+    "C06_00": {
+      "contact_center": [
+        211,
+        231
+      ],
+      "extent_xy": [
+        18,
+        6
+      ],
+      "core_hint_r": 14
+    },
+    "C06_01": {
+      "contact_center": [
+        212,
+        217
+      ],
+      "extent_xy": [
+        18,
+        6
+      ],
+      "core_hint_r": 14
+    },
+    "C06_02": {
+      "contact_center": [
+        214,
+        193
+      ],
+      "extent_xy": [
+        12,
+        5
+      ],
+      "core_hint_r": 14
+    },
+    "C06_03": {
+      "contact_center": [
+        211,
+        165
+      ],
+      "extent_xy": [
+        12,
+        5
+      ],
+      "core_hint_r": 14
+    },
+    "C06_04": {
+      "contact_center": [
+        206,
+        148
+      ],
+      "extent_xy": [
+        12,
+        5
+      ],
+      "core_hint_r": 14
+    },
+    "C06_05": {
+      "contact_center": [
+        203,
+        146
+      ],
+      "extent_xy": [
+        12,
+        5
+      ],
+      "core_hint_r": 14
+    },
+    "C07_00": {
+      "contact_center": [
+        203,
+        146
+      ],
+      "extent_xy": [
+        12,
+        5
+      ],
+      "core_hint_r": 14
+    },
+    "C07_01": {
+      "contact_center": [
+        200,
+        149
+      ],
+      "extent_xy": [
+        12,
+        5
+      ],
+      "core_hint_r": 14
+    },
+    "C07_02": {
+      "contact_center": [
+        202,
+        147
+      ],
+      "extent_xy": [
+        12,
+        5
+      ],
+      "core_hint_r": 14
+    },
+    "C07_03": {
+      "contact_center": [
+        203,
+        146
+      ],
+      "extent_xy": [
+        12,
+        5
+      ],
+      "core_hint_r": 14
+    },
+    "C08_00": {
+      "contact_center": [
+        211,
+        231
+      ],
+      "extent_xy": [
+        18,
+        6
+      ],
+      "core_hint_r": 14
+    },
+    "C08_01": {
+      "contact_center": [
+        211,
+        231
+      ],
+      "extent_xy": [
+        18,
+        6
+      ],
+      "core_hint_r": 14
+    },
+    "C08_02": {
+      "contact_center": [
+        210,
+        231
+      ],
+      "extent_xy": [
+        18,
+        6
+      ],
+      "core_hint_r": 14
+    },
+    "C08_03": {
+      "contact_center": [
+        210,
+        232
+      ],
+      "extent_xy": [
+        18,
+        6
+      ],
+      "core_hint_r": 14
+    },
+    "C08_04": {
+      "contact_center": [
+        210,
+        232
+      ],
+      "extent_xy": [
+        18,
+        6
+      ],
+      "core_hint_r": 14
+    },
+    "C08_05": {
+      "contact_center": [
+        211,
+        231
+      ],
+      "extent_xy": [
+        18,
+        6
+      ],
+      "core_hint_r": 14
+    },
+    "C09_00": {
+      "contact_center": [
+        211,
+        231
+      ],
+      "extent_xy": [
+        18,
+        6
+      ],
+      "core_hint_r": 14
+    },
+    "C09_01": {
+      "contact_center": [
+        212,
+        226
+      ],
+      "extent_xy": [
+        18,
+        6
+      ],
+      "core_hint_r": 14
+    },
+    "C09_02": {
+      "contact_center": [
+        211,
+        229
+      ],
+      "extent_xy": [
+        18,
+        6
+      ],
+      "core_hint_r": 14
+    },
+    "C09_03": {
+      "contact_center": [
+        211,
+        231
+      ],
+      "extent_xy": [
+        18,
+        6
+      ],
+      "core_hint_r": 14
+    },
+    "C09_04": {
+      "contact_center": [
+        210,
+        231
+      ],
+      "extent_xy": [
+        18,
+        6
+      ],
+      "core_hint_r": 14
+    },
+    "C09_05": {
+      "contact_center": [
+        211,
+        231
+      ],
+      "extent_xy": [
+        18,
+        6
+      ],
+      "core_hint_r": 14
+    },
+    "C10_00": {
+      "contact_center": [
+        211,
+        231
+      ],
+      "extent_xy": [
+        18,
+        6
+      ],
+      "core_hint_r": 14
+    },
+    "C10_01": {
+      "contact_center": [
+        214,
+        223
+      ],
+      "extent_xy": [
+        18,
+        6
+      ],
+      "core_hint_r": 14
+    },
+    "C10_02": {
+      "contact_center": [
+        212,
+        228
+      ],
+      "extent_xy": [
+        18,
+        6
+      ],
+      "core_hint_r": 14
+    },
+    "C10_03": {
+      "contact_center": [
+        211,
+        231
+      ],
+      "extent_xy": [
+        18,
+        6
+      ],
+      "core_hint_r": 14
+    },
+    "C11_00": {
+      "contact_center": [
+        211,
+        231
+      ],
+      "extent_xy": [
+        18,
+        6
+      ],
+      "core_hint_r": 14
+    },
+    "C11_01": {
+      "contact_center": [
+        211,
+        222
+      ],
+      "extent_xy": [
+        18,
+        6
+      ],
+      "core_hint_r": 14
+    },
+    "C11_02": {
+      "contact_center": [
+        214,
+        205
+      ],
+      "extent_xy": [
+        12,
+        5
+      ],
+      "core_hint_r": 14
+    },
+    "C11_03": {
+      "contact_center": [
+        212,
+        181
+      ],
+      "extent_xy": [
+        12,
+        5
+      ],
+      "core_hint_r": 14
+    },
+    "C11_04": {
+      "contact_center": [
+        208,
+        165
+      ],
+      "extent_xy": [
+        12,
+        5
+      ],
+      "core_hint_r": 14
+    },
+    "C11_05": {
+      "contact_center": [
+        201,
+        149
+      ],
+      "extent_xy": [
+        12,
+        5
+      ],
+      "core_hint_r": 14
+    },
+    "C11_06": {
+      "contact_center": [
+        202,
+        148
+      ],
+      "extent_xy": [
+        12,
+        5
+      ],
+      "core_hint_r": 14
+    },
+    "C11_07": {
+      "contact_center": [
+        208,
+        153
+      ],
+      "extent_xy": [
+        12,
+        5
+      ],
+      "core_hint_r": 14
+    },
+    "C11_08": {
+      "contact_center": [
+        210,
+        159
+      ],
+      "extent_xy": [
+        12,
+        5
+      ],
+      "core_hint_r": 14
+    },
+    "C11_09": {
+      "contact_center": [
+        211,
+        162
+      ],
+      "extent_xy": [
+        12,
+        5
+      ],
+      "core_hint_r": 14
+    },
+    "C12_00": {
+      "contact_center": [
+        211,
+        162
+      ],
+      "extent_xy": [
+        12,
+        5
+      ],
+      "core_hint_r": 14
+    },
+    "C12_01": {
+      "contact_center": [
+        209,
+        155
+      ],
+      "extent_xy": [
+        12,
+        5
+      ],
+      "core_hint_r": 14
+    },
+    "C12_02": {
+      "contact_center": [
+        207,
+        147
+      ],
+      "extent_xy": [
+        12,
+        5
+      ],
+      "core_hint_r": 14
+    },
+    "C12_03": {
+      "contact_center": [
+        206,
+        141
+      ],
+      "extent_xy": [
+        12,
+        5
+      ],
+      "core_hint_r": 14
+    },
+    "C12_04": {
+      "contact_center": [
+        207,
+        146
+      ],
+      "extent_xy": [
+        12,
+        5
+      ],
+      "core_hint_r": 14
+    },
+    "C12_05": {
+      "contact_center": [
+        208,
+        150
+      ],
+      "extent_xy": [
+        12,
+        5
+      ],
+      "core_hint_r": 14
+    },
+    "C12_06": {
+      "contact_center": [
+        208,
+        158
+      ],
+      "extent_xy": [
+        12,
+        5
+      ],
+      "core_hint_r": 14
+    },
+    "C12_07": {
+      "contact_center": [
+        210,
+        161
+      ],
+      "extent_xy": [
+        12,
+        5
+      ],
+      "core_hint_r": 14
+    },
+    "C13_00": {
+      "contact_center": [
+        211,
+        162
+      ],
+      "extent_xy": [
+        12,
+        5
+      ],
+      "core_hint_r": 14
+    },
+    "C13_01": {
+      "contact_center": [
+        209,
+        155
+      ],
+      "extent_xy": [
+        12,
+        5
+      ],
+      "core_hint_r": 14
+    },
+    "C13_02": {
+      "contact_center": [
+        207,
+        145
+      ],
+      "extent_xy": [
+        12,
+        5
+      ],
+      "core_hint_r": 14
+    },
+    "C13_03": {
+      "contact_center": [
+        206,
+        156
+      ],
+      "extent_xy": [
+        12,
+        5
+      ],
+      "core_hint_r": 14
+    },
+    "C13_04": {
+      "contact_center": [
+        209,
+        163
+      ],
+      "extent_xy": [
+        12,
+        5
+      ],
+      "core_hint_r": 14
+    },
+    "C13_05": {
+      "contact_center": [
+        211,
+        180
+      ],
+      "extent_xy": [
+        12,
+        5
+      ],
+      "core_hint_r": 14
+    },
+    "C13_06": {
+      "contact_center": [
+        211,
+        198
+      ],
+      "extent_xy": [
+        12,
+        5
+      ],
+      "core_hint_r": 14
+    },
+    "C13_07": {
+      "contact_center": [
+        208,
+        222
+      ],
+      "extent_xy": [
+        12,
+        5
+      ],
+      "core_hint_r": 14
+    },
+    "C13_08": {
+      "contact_center": [
+        202,
+        241
+      ],
+      "extent_xy": [
+        12,
+        5
+      ],
+      "core_hint_r": 14
+    },
+    "C13_09": {
+      "contact_center": [
+        205,
+        233
+      ],
+      "extent_xy": [
+        12,
+        5
+      ],
+      "core_hint_r": 14
+    },
+    "C13_10": {
+      "contact_center": [
+        202,
+        239
+      ],
+      "extent_xy": [
+        12,
+        5
+      ],
+      "core_hint_r": 14
+    },
+    "C13_11": {
+      "contact_center": [
+        202,
+        240
+      ],
+      "extent_xy": [
+        12,
+        5
+      ],
+      "core_hint_r": 14
+    },
+    "A10": {
+      "contact_center": [
+        203,
+        146
+      ],
+      "extent_xy": [
+        12,
+        5
+      ],
+      "core_hint_r": 14
+    },
+    "D00": {
+      "contact_center": [
+        203,
+        146
+      ],
+      "extent_xy": [
+        12,
+        5
+      ],
+      "core_hint_r": 14
+    },
+    "D01": {
+      "contact_center": [
+        211,
+        162
+      ],
+      "extent_xy": [
+        12,
+        5
+      ],
+      "core_hint_r": 14
+    },
+    "I00": {
+      "contact_center": [
+        202,
+        240
+      ],
+      "extent_xy": [
+        12,
+        5
+      ],
+      "core_hint_r": 14
+    }
+  },
+  "indicators": [
+    {
+      "id": "G00",
+      "name": "Área circular",
+      "alternatives": [
+        "G00_0",
+        "G00_1"
+      ]
+    },
+    {
+      "id": "G01",
+      "name": "Faixa de varredura",
+      "alternatives": [
+        "G01_0",
+        "G01_1"
+      ]
+    },
+    {
+      "id": "G02",
+      "name": "Sentido do braço",
+      "alternatives": [
+        "G02_0",
+        "G02_1"
+      ]
+    },
+    {
+      "id": "G03",
+      "name": "Perigo linear",
+      "alternatives": [
+        "G03_0",
+        "G03_1"
+      ]
+    },
+    {
+      "id": "G04",
+      "name": "Aviso de sobrecarga",
+      "alternatives": [
+        "G04_0",
+        "G04_1"
+      ]
+    },
+    {
+      "id": "G05",
+      "name": "Tensionamento mecânico",
+      "alternatives": [
+        "G05_0",
+        "G05_1"
+      ]
+    }
+  ]
+}

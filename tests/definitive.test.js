@@ -20,7 +20,7 @@ test('crosswalk correction changes only documented paint on free asphalt, preser
  details.data=base.data;assert.deepEqual(revised,approved);
 });
 test('010 combines the approved artistic exterior and five unchanged interior maps',async()=>{
- const catalog=maps.catalog(read('maps_010.json'));assert.equal(catalog.initial,'rua9');assert.equal(catalog.maps.size,7);
+ const catalog=maps.catalog(read('maps_010.json'));assert.equal(catalog.initial,'rua9');assert.equal(catalog.maps.size,11);
  for(const d of catalog.maps.values()){
   if(d.kind==='artistic'){assert.equal(d.file,'rua9_review_010.tmj');const c=await require('../tools/read-multi-map').readMultiMap(require('node:path').resolve('assets/world/'+d.file));assert.equal(c.width,64);assert.equal(c.entities.filter(e=>['drone','dog','humanoid'].includes(e.type)).length,6);const links=maps.objects(read(d.connections),d,catalog);assert.equal(maps.arrivals(links,d,c.collision).size,d.arrivals.length);}
   else{const c=await maps.residential(d,catalog,io);assert(c.map.exploration);assert.equal(c.map.width,d.width);assert.equal(c.arrivals.size,d.arrivals.length);for(const a of c.arrivals.values())assert(maps.free(c.map.collision,a.x,a.y));}

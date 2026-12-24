@@ -7,9 +7,13 @@ WORLD=ROOT/'assets/world';ART=ROOT/'art/lumen/LUM-T14'
 def read(p):return json.loads(p.read_text('utf8'))
 class Definitive(unittest.TestCase):
     def test_all_new_scenarios_are_connected(self):
-        reports=validate();self.assertEqual(len(reports),7)
+        reports=validate()
+        self.assertEqual({r['id'] for r in reports}, {
+            'rua9', 'oficina_matteo', 'mercado', 'eletronica', 'deposito', 'residencia_demo',
+            'docas_ferrugem', 'docas_admin', 'docas_armazem', 'docas_oficina', 'docas_seguranca',
+        })
         for r in reports:
-            if r['id'] not in ('residencia_demo','rua9','docas_ferrugem'):self.assertEqual(r['free'],r['reachable'])
+            if r['id'] not in ('residencia_demo','rua9'):self.assertEqual(r['free'],r['reachable'])
         street=next(r for r in reports if r['id']=='rua9');self.assertEqual((street['width'],street['height'],street['free'],street['blocked']),(64,44,1709,1107))
         # The historical residence retains its existing 1-cell enclosed void.
         residence=next(r for r in reports if r['id']=='residencia_demo')

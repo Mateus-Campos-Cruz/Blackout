@@ -254,11 +254,11 @@ function create({map,graphics,assets,pack,width=960,height=576,document=root.doc
   }
   function setOwner(e){owner=e||null}
   const spriteEmissionCache=new WeakMap();
-  function spriteEmission(mask,sx,sy,sw,sh,x,y,w,h){
+  function spriteEmission(mask,sx,sy,sw,sh,x,y,w,h,sourceAtlas){
     if(!settings.enabled||settings.emissive===false||!mask)return;
     let frames=spriteEmissionCache.get(mask);if(!frames){frames=new Map();spriteEmissionCache.set(mask,frames);}
     const key=[sx,sy,sw,sh].join(',');let colored=frames.get(key);
-    if(!colored){colored=make(sw,sh);const color=colored.getContext('2d');color.drawImage(mask,sx,sy,sw,sh,0,0,sw,sh);color.globalCompositeOperation='source-in';color.fillStyle='#37c9f3';color.fillRect(0,0,sw,sh);frames.set(key,colored);}
+    if(!colored){colored=make(sw,sh);const color=colored.getContext('2d');color.drawImage(mask,sx,sy,sw,sh,0,0,sw,sh);color.globalCompositeOperation='source-in';if(sourceAtlas)color.drawImage(sourceAtlas,sx,sy,sw,sh,0,0,sw,sh);else{color.fillStyle='#37c9f3';color.fillRect(0,0,sw,sh);}frames.set(key,colored);}
     em.save();em.setTransform(ctx.getTransform());em.globalAlpha=ctx.globalAlpha*.55;
     em.globalCompositeOperation='source-over';em.drawImage(colored,0,0,sw,sh,x,y,w,h);em.restore();
     hasEmission=true;stats.emissions++;
