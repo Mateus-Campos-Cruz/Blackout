@@ -1,5 +1,9 @@
 # BLACKOUT — progresso
 
+## Embarcação após Guindaste-9
+
+Barcaça existente com aproximação e atracação animadas; manifesto atualiza o objetivo para “Embarque para a Mata de Vidro”, com interação E no cais. Chegada e desbloqueio persistem, incluindo migração dos saves anteriores. Transição conectada ao sistema existente; como a Mata ainda não existe, o embarque permanece preparado, sem mapa provisório. Seis testes direcionados passaram. [Decisões e limites](docs/EMBARQUE_DOCAS.md). Sem commit/push.
+
 ## Fechamento da 015 — validação para publicação
 
 Retomado o envio ao Git autorizado no relatório da 015. Nesta execução passaram 223 testes JavaScript, 53 Python, nove grupos integrados em Chrome, o validador dos 11 mapas, os dois ciclos Tiled dos cinco mapas R01 e as integrações oficial e artística sem divergências. Conferidos 439 hashes DOC-T01 e 462 DOC-T02. Mapas de referência e física histórica permanecem sem alterações.

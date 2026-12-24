@@ -291,7 +291,7 @@ add('switch',sw.x,sw.y,sw.y+16,0,null);
 if(!game.archive)add('archive',ar.x,ar.y,ar.y+8,0,null);
 add('exit',ex.x,ex.y,ex.y+17,0,null);
 if(!game.upgrades)add('cell',cell.x,cell.y,cell.y+6,0,null);}
-for(const e of map.entities||[])if(e.tile&&!e.parent&&!e.collected)add('interior',e.x,e.y,e.y,0,e);
+for(const original of map.entities||[]){const e=campaign?campaign.boatPose(original):original;if(e?.tile&&!e.parent&&!e.collected)add('interior',e.x,e.y,e.y,0,e);}
 for(const e of (map.entities||[]))if(['facade','building','urban'].includes(e.type))add(e.type,e.x,e.y,e.y-(e.type==='urban'?e.groundOffset:0),0,e);
 for(const n of map.humans||[])if(worldSession?.npcs?.enabled&&n.enabled&&!n.legacy)add('human',n.x,n.y,n.y,1,n);
 for(const e of game.enemies)if(!e.dead)add('enemy',e.x,e.y,e.y+18,2,e);

@@ -19,7 +19,7 @@ async function create(world,b){
  const portClues=await portResponse.json();
  const inPort=()=>context()?.id.startsWith('docas_');
  function portObjective(){
-  if(docks.actOneComplete)return 'Ato I concluído · Mata de Vidro desbloqueada.';
+  if(docks.actOneComplete)return 'Embarque para a Mata de Vidro';
   if(docks.craneDefeated)return 'Recupere o manifesto no arquivo, a sudeste do guindaste.';
   if(docks.visited.includes('area_guindaste_reservada'))return 'Guindaste-9 · Esquive, use PEM no braço baixo e L no núcleo.';
 
@@ -34,7 +34,7 @@ async function create(world,b){
  const art=await root.BlackoutCampaignArt.load();
  const images={};const paths={intact:'assets/world/definitive/tilesets/LUM-T14-X-00_telhado_intacto.png',damaged:'assets/world/definitive/tilesets/LUM-T14-X-01_telhado_danificado.png',opening:'assets/world/definitive/tilesets/LUM-T14-X-02_abertura_impacto.png',debris:'assets/world/definitive/tilesets/LUM-T14-X-03_detritos_impacto.png'};
  await Promise.all(Object.entries(paths).map(async([id,path])=>{images[id]=await new Promise((ok,fail)=>{const im=new Image();im.onload=()=>ok(im);im.onerror=()=>fail(Error('Recurso 012 ausente: '+path));im.src=path;});}));
- const roof={x:656,y:176},object={x:656,y:272},station={x:752,y:400};let drone=null,exterior=null,view=null,docks={craneDefeated:false,actOneComplete:false,mataUnlocked:false,rewardGranted:false,entered:false,clues:[],visited:[],objective:'Explore os patios e terminais das Docas.'},loading=false,ambience=null,starting={x:496,y:496},ready=false,lastStage='',audio=null,muted=false,journalOpen=false;
+ const roof={x:656,y:176},object={x:656,y:272},station={x:752,y:400};let drone=null,exterior=null,view=null,docks={boatArrival:0,craneDefeated:false,actOneComplete:false,mataUnlocked:false,rewardGranted:false,entered:false,clues:[],visited:[],objective:'Explore os patios e terminais das Docas.'},loading=false,ambience=null,starting={x:496,y:496},ready=false,lastStage='',audio=null,muted=false,journalOpen=false;
  const context=()=>world.manager.active,at=s=>order.indexOf(sequence.stage)>=order.indexOf(s),near=(p,r=80)=>Math.hypot(b.game().player.x-p.x,b.game().player.y-p.y)<r;
  const office=()=>context().id==='oficina_matteo';
  const locked=()=>ready&&(!!sequence.state.locked||!!sequence.state.modal||loading||journalOpen);
@@ -49,6 +49,9 @@ async function create(world,b){
  value.docks[key]??=false;
 }
 if(value.docks.actOneComplete!==value.docks.mataUnlocked||value.docks.actOneComplete!==value.docks.rewardGranted||value.docks.actOneComplete&&!value.docks.craneDefeated)throw Error('Desfecho das Docas incoerente');
+if(value.docks.boatArrival===undefined)value.docks.boatArrival=0;
+if(!Number.isFinite(value.docks.boatArrival)||value.docks.boatArrival<0||value.docks.boatArrival>1||!value.docks.craneDefeated&&value.docks.boatArrival!==0)throw Error('Chegada da embarcação inválida');
+if(value.docks.actOneComplete)value.docks.objective='Embarque para a Mata de Vidro';
 return value;}
  function persist(){if(!ready||loading||world.busy)return;try{world.save();}catch(e){b.toast(e.message);}}
  function derived(){const g=b.game();if(!ready)return;const active=at('reactivation');g.ion.active=active;if(!active){g.ion.x=station.x;g.ion.y=station.y-24;g.ion.laserUntil=0;}if(!at('street')){g.cityPowered=!at('blackout');g.player.mode=0;}
@@ -68,12 +71,16 @@ return value;}
  function installDocksLink(){if(!exterior||exterior.entities.some(e=>e.id==='portal_docas_ferrugem'))return;const gate=exterior.map.props.exit,point=Array.isArray(gate)?{x:(gate[0]+.5)*32,y:(gate[1]+.5)*32}:{x:exterior.map.width*32-80,y:exterior.map.height*32-80};exterior.entities.push({id:'portal_docas_ferrugem',name:'portal_docas_ferrugem',type:'portal',x:point.x,y:point.y,width:32,height:32,enabled:false,interaction:'manual',targetMap:'docas_ferrugem',targetSpawn:'entrada',narrative:true});}
  function syncDocksLink(){const portal=exterior?.entities.find(e=>e.id==='portal_docas_ferrugem');if(portal)portal.enabled=!!b.game().complete;}
  wrapper.start=async fresh=>{unlockAudio();if(loading)return;let saved=null;if(!fresh){const raw=localStorage.getItem(world.saveKey);if(!raw)throw Error('Nenhuma campanha salva');const record=JSON.parse(raw);saved=validate(record.campaign);if(saved.sequence.stage!=='street'&&record.activeMap!=='oficina_matteo')throw Error('Checkpoint do prólogo fora da oficina');}loading=true;ready=false;view=null;drone=null;journalOpen=false;document.getElementById('campaign-journal')?.setAttribute('aria-expanded','false');
-  try{await baseStart(fresh);if(fresh){sequence.reset();investigation.reset();docks={craneDefeated:false,actOneComplete:false,mataUnlocked:false,rewardGranted:false,entered:false,clues:[],visited:[],objective:'Explore os patios e terminais das Docas.'};await world.manager.enter('oficina_matteo','entrada');Object.assign(b.game().player,starting);b.game().checkpoint={...starting};}else{sequence.restore(saved.sequence);if(saved.investigation)investigation.restore(saved.investigation);else investigation.reset();docks=saved.docks||{craneDefeated:false,actOneComplete:false,mataUnlocked:false,rewardGranted:false,entered:false,clues:[],visited:[],objective:'Explore os patios e terminais das Docas.'};const id=world.manager.active.id;if(sequence.stage!=='street'&&id!=='oficina_matteo')throw Error('Checkpoint do prólogo fora da oficina');}
+  try{await baseStart(fresh);if(fresh){sequence.reset();investigation.reset();docks={boatArrival:0,craneDefeated:false,actOneComplete:false,mataUnlocked:false,rewardGranted:false,entered:false,clues:[],visited:[],objective:'Explore os patios e terminais das Docas.'};await world.manager.enter('oficina_matteo','entrada');Object.assign(b.game().player,starting);b.game().checkpoint={...starting};}else{sequence.restore(saved.sequence);if(saved.investigation)investigation.restore(saved.investigation);else investigation.reset();docks=saved.docks||{boatArrival:0,craneDefeated:false,actOneComplete:false,mataUnlocked:false,rewardGranted:false,entered:false,clues:[],visited:[],objective:'Explore os patios e terminais das Docas.'};const id=world.manager.active.id;if(sequence.stage!=='street'&&id!=='oficina_matteo')throw Error('Checkpoint do prólogo fora da oficina');}
    exterior=await world.manager.prepare('rua9');installDocksLink();syncDocksLink();ready=true;enter(true);world.setPower(!at('blackout'),false);
   }finally{loading=false;}persist();
  };
  wrapper.tick=dt=>{world.tick(dt);const g=b.game();if(!ready||loading||world.busy||!g.playing||g.paused){ambient();return;}ambient();syncInvestigation();syncDocksLink();updateJournalButton();if(inPort()){
   const id=context().id;
+  if(id==='docas_ferrugem'&&docks.craneDefeated&&(docks.boatArrival||0)<1){
+   docks.boatArrival=Math.min(1,(docks.boatArrival||0)+dt/8);
+   if(docks.boatArrival===1){b.toast('Embarcação atracada no cais.');persist();}
+  }
   if(docks.craneDefeated&&g.crane&&g.crane.view().state!=='defeated')g.crane.finish();
   if(!docks.visited.includes(id)){docks.entered=true;docks.visited.push(id);docks.objective=portObjective();b.toast(docks.objective);persist();}
   if(g.crane && g.crane.view().state!=='inactive' && !docks.visited.includes('area_guindaste_reservada')){docks.visited.push('area_guindaste_reservada');docks.objective=portObjective();persist();}
@@ -85,7 +92,7 @@ return value;}
  };
  wrapper.save=()=>{if(sequence.stage==='save')send('save_checkpoint');world.save();};
  wrapper.interact=()=>{
-  if(!ready||loading)return true;unlockAudio();const s=sequence.stage;
+  if(!ready||loading||world.busy)return true;unlockAudio();const s=sequence.stage;
   if(s==='administrative'){send('confirm');view=null;return true;}
   if(locked())return true;
   if(office()){
@@ -102,6 +109,16 @@ return value;}
    return world.interact();
   }
   if(inPort()){
+   if(atBoat()){
+    if((docks.boatArrival||0)<1)b.toast('Aguarde a embarcação atracar.');
+    else if(!docks.mataUnlocked)b.toast('Recupere o manifesto antes de embarcar.');
+    else {
+     const destination=world.catalog.maps.get('mata_vidro');
+     if(!destination?.arrivals.includes('entrada'))b.toast('Embarque preparado. Mata de Vidro ainda não está disponível.');
+     else {persist();world.travel({enabled:true,targetMap:destination.id,targetSpawn:'entrada'});}
+    }
+    return true;
+   }
    const archive=context().entities.find(e=>e.id==='ponto_manifesto_protegido');
    if(archive&&near(archive,64)){
     if(!docks.craneDefeated){b.toast('Arquivo protegido por Guindaste-9. Use PEM quando o braço baixar.');return true;}
@@ -136,7 +153,15 @@ return value;}
   }
   b.toast(investigation.view().objective);return true;
  };
- wrapper.hint=()=>{if(ready&&inPort()){const archive=context().entities.find(e=>e.id==='ponto_manifesto_protegido');if(archive&&near(archive,64))return docks.craneDefeated?'E · Manifesto de embarque':'Arquivo protegido · Neutralize Guindaste-9';const e=portTarget();return e?'E · '+(e.label||world.catalog.maps.get(e.targetMap)?.name||'Examinar'):'I · Pistas   M · Mapa do porto';}if(ready&&sequence.stage==='street')return 'OBJETIVO · '+investigation.view().objective;if(ready)return 'OBJETIVO · '+sequence.state.objective;return world.hint();};
+ wrapper.hint=()=>{if(world.busy)return world.hint();if(ready&&inPort()){if(atBoat())return (docks.boatArrival||0)<1?'EMBARCAÇÃO A CAMINHO':docks.mataUnlocked?'E · Embarque para a Mata de Vidro':'Recupere o manifesto para embarcar';const archive=context().entities.find(e=>e.id==='ponto_manifesto_protegido');if(archive&&near(archive,64))return docks.craneDefeated?'E · Manifesto de embarque':'Arquivo protegido · Neutralize Guindaste-9';const e=portTarget();return e?'E · '+(e.label||world.catalog.maps.get(e.targetMap)?.name||'Examinar'):'I · Pistas   M · Mapa do porto';}if(ready&&sequence.stage==='street')return 'OBJETIVO · '+investigation.view().objective;if(ready)return 'OBJETIVO · '+sequence.state.objective;return world.hint();};
+ function atBoat(){const quay=context()?.entities.find(e=>e.id==='poi_quay');return context()?.id==='docas_ferrugem'&&docks.craneDefeated&&quay&&near(quay,58);}
+ // Move only the existing cargo sprite; the Tiled scene and collision stay intact.
+ function boatPose(e){
+  if(context()?.id!=='docas_ferrugem'||e.resource!=='DOC-T01-G-04')return e;
+  if(!ready||!docks.craneDefeated)return null;
+  const t=docks.boatArrival||0,remaining=(1-t)*(1-t),dx=1400*remaining,dy=32*Math.sin(Math.PI*t);
+  return {...e,x:e.x+dx,y:e.y+dy,ox:e.ox+dx,oy:e.oy+dy};
+ }
  function craneStarted(){persist();}
  function craneVictory(){
   if(docks.craneDefeated)return;
@@ -147,7 +172,7 @@ return value;}
   b.speak([
    ['ATO I CONCLUÍDO','Manifesto recuperado. A retirada antecipada de recursos foi comprovada.'],
    ['RECOMPENSA','Reserva de vitalidade ampliada em 2 pontos.'],
-   ['MATA DE VIDRO','Rota desbloqueada. A próxima região estará disponível na continuação. Você pode continuar explorando as Docas e Lúmen.']
+   ['MATA DE VIDRO','Rota desbloqueada. Vá ao cais e pressione E junto à embarcação.']
   ]);
  }
  function updateJournalButton(){const button=document.getElementById('campaign-journal');if(button){button.disabled=!ready||!(sequence.stage==='street'||context()?.id==='docas_ferrugem');button.setAttribute('aria-expanded',String(journalOpen));button.textContent=journalOpen?'FECHAR PISTAS':'PISTAS · I';}}
@@ -248,7 +273,7 @@ return value;}
  }
  const audioButton=document.createElement('button');audioButton.textContent='SOM LIGADO';audioButton.setAttribute('aria-pressed','true');audioButton.onclick=()=>{unlockAudio();muted=!muted;audioButton.textContent=muted?'SOM DESLIGADO':'SOM LIGADO';audioButton.setAttribute('aria-pressed',String(!muted));ambient();};document.querySelector('.header-right').append(audioButton);
  root.addEventListener('pagehide',()=>{if(ambience)ambience.osc.stop();audio?.close();});
- return {world:wrapper,craneStarted,craneVictory,allows,action,camera,worldDraw,screenDraw,unlockAudio,input,get locked(){return locked();},get active(){return ready;},get journalOpen(){return journalOpen;},get objective(){return inPort()?portObjective():sequence.stage==='street'?investigation.view().objective:sequence.state.objective;},get ionActive(){return at('reactivation');},get stage(){return sequence.stage;},snapshot,validate,investigation,diagnostics:()=>({stage:sequence.stage,elapsed:sequence.elapsed,history:sequence.snapshot().history,guidance:false,camera:camera(),artGaps:[],investigation:investigation.diagnostics(),docks:structuredClone(docks),art:{package:'LUM-PRO-C01',images:art.imageCount,device:deviceAsset(),activationMs:art.pack.activation.durationMs,pemAtMs:art.pack.activation.pemAtMs,candle:staging.candle.cinematic},sound:{enabled:!muted,state:audio?.state||'not_started'}})};
+ return {world:wrapper,boatPose,craneStarted,craneVictory,allows,action,camera,worldDraw,screenDraw,unlockAudio,input,get locked(){return locked();},get active(){return ready;},get journalOpen(){return journalOpen;},get objective(){return inPort()?portObjective():sequence.stage==='street'?investigation.view().objective:sequence.state.objective;},get ionActive(){return at('reactivation');},get stage(){return sequence.stage;},snapshot,validate,investigation,diagnostics:()=>({stage:sequence.stage,elapsed:sequence.elapsed,history:sequence.snapshot().history,guidance:false,camera:camera(),artGaps:[],investigation:investigation.diagnostics(),docks:structuredClone(docks),art:{package:'LUM-PRO-C01',images:art.imageCount,device:deviceAsset(),activationMs:art.pack.activation.durationMs,pemAtMs:art.pack.activation.pemAtMs,candle:staging.candle.cinematic},sound:{enabled:!muted,state:audio?.state||'not_started'}})};
 }
 if(typeof module==='object'&&module.exports)module.exports={create,upgrade};else root.BlackoutCampaign={create,upgrade};
 })(globalThis);
